@@ -1,0 +1,31 @@
+# Project Brief: Edge of Tomorrow (2014) Long-Form Recap
+
+## 1. Project & Deliverable Scope
+- **Title**: *Edge of Tomorrow* (2014) — Chronological Long-Form Recap
+- **Working Directory**: `projects/edge-of-tomorrow/`
+- **Current Phase Scope**: Script and edit-planning deliverables only (`BRIEF.md`, `MEDIA_NOTES.md`, `EDIT_PLAN.md`, `SCRIPT.md`). Do not run TTS synthesis, `plan.py voice/build`, or `render.py` video compilation yet.
+- **Language**: English
+
+## 2. Source Footage Specifications (`media/probe.json`)
+- **Primary Source (`s1`)**: `D:\Movies\Movies\Edge Of Tomorrow 2014 1080p DS4K SDR BluRay x265 10bit H.mkv`
+- **Container & Size**: Matroska (`.mkv`), `3,285,162,435` bytes (`~3.06 GiB`)
+- **Duration**: `6869.869s` (`1h 54m 29.87s`); main narrative spans `15.0s`–`6346.2s` (`1h 45m 46s`), cutting to end credits at `6346.5s`.
+- **Video Stream**: `1920x1080` (`dar 16:9`, `sar 1:1`), `29.97 fps` (`30000/1001` CFR), `hevc` (`yuv420p10le`, `bt709`, `tv` range).
+  - **Visual Inspection Finding**: The `1920x1080` frame carries baked-in `~2.39:1` horizontal black letterbox bars with clean theatrical composition inside `[15.0, 6350.0]` and zero hardcoded subtitles or corner watermarks. No `recap.crop` override is needed.
+- **Audio Streams**: Stream 1 `eng` AC3 `5.1` (`48000 Hz`, 6 channels, `6869.869s`); Stream 2 `hin` AC3 `5.1`.
+- **Subtitle Streams**: Stream 3 `eng` `subrip` (`SRT-SDH`, 1,402 cues extracted to `media/transcript.json` and `media/transcript.srt`); Stream 4 `hin` `hdmv_pgs_subtitle`.
+
+## 3. Output Format & Pacing Targets
+- **Aspect Ratio & Canvas**: `16:9` (`1920x1080`, `30000/1001` fps), `viewport.fit = "cover"`.
+- **Target Runtime**: `12–15` minutes (`720–900s`) total watch-in-one-sitting chronological recap.
+- **Structure**:
+  - **Opening Hook**: `20–35s` single causal thread (predicament -> conflict -> exclusive original-audio clip -> concrete suspense question).
+  - **Main Body**: `8–12` chronological sections (`10` locked in `EDIT_PLAN.md`), alternating storyteller narration blocks (`1–4` crisp single-beat sentences per block) with intact `8–20s` (pause-trimmed) original-audio dialogue exchanges, targeting a `~50/50` narration-to-original-audio balance.
+
+## 4. Audio Mode & Network Authorization
+- **Network Mode**: `100% local / offline` — zero cloud APIs authorized.
+- **Transcription**: Completed strictly offline using `transcribe.py --provider embedded --lang en`.
+- **Voice & Mix Policy (for downstream production phase)**:
+  - Future TTS must run strictly offline (`--engine local`) or wait for explicit user approval before using any cloud TTS provider.
+  - Original-audio clips retain source dialogue (`audio: keep`), while narration beds are muted (`audio: mute`).
+  - Downstream audio prep should run vocal isolation (`demucs --two-stems vocals`) per `references/long-form.md` Section 5 so embedded score and diegetic barracks music (`"Railroad Track"`) do not clash with continuous instrumental BGM (`~18 dB` below speech).
