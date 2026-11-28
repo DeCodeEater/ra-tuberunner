@@ -25,7 +25,18 @@
 
 ---
 
-## 2. Chronological Script (Narration & Original-Audio Clips)
+## 2. How to Read This Script
+- **NARR (Narrator Voiceover) vs. ORIG (Original Movie Clip)**: `NARR` lines (`n01`–`n66`) are spoken by your channel narrator while muted movie footage plays underneath. `ORIG` blocks (`o01`–`o28`) are moments where the narrator pauses and the real movie actors speak on screen (`8–20s` each). Reading `NARR` and `ORIG` straight down mirrors watching the finished recap.
+- **Why a 5-Second Narrator Line Has a 40–90 Second Visual Window**: A range like `00:02:36 -> 00:03:30` on a `4.7s` line is not how long that clip plays; it marks the *footage pool* from which the editor pulls a matching `~5s` B-roll shot while that sentence is read.
+- **Why Movie Clips List `2 part(s)` or `3 part(s)`**: Long silences over `1.2s` inside an actor exchange are automatically tightened to `0.6s` (`part(s)` show the exact sub-cuts kept intact without clipping a single word).
+- **Subtitle Labels (`MAN 4:`, `WOMAN 5:`, `[CHUCKLES]`, `[PHONE RINGS]`)**: Copied verbatim from the Blu-ray's English SDH subtitles (`MAN`/`WOMAN` denote unnamed TV anchors or pub patrons; bracketed tags mark sound effects or non-speech reactions).
+- **Quick Story Key — Time-Loop Rules in Edge of Tomorrow**:
+  - **Drones, Alphas & the Omega**: Common Mimic soldiers are *Drones*; rare large blue Mimics are *Alphas*; the *Omega* is the central hive brain that resets the day by 24 hours whenever an Alpha dies.
+  - **Hijacking & Losing the Reset Power**: Dying drenched in an Alpha's blue blood lets Major Cage hijack the 24-hour reset (waking handcuffed at `FOB Heathrow` remembering past loops). Receiving a **hospital blood transfusion** flushes out the alien blood and permanently strips the reset ability (which happened to Sergeant Rita Vrataski at Verdun and happens to Cage in Section 9).
+
+---
+
+## 3. Chronological Script (Narration & Original-Audio Clips)
 
 ### Opening Hook
 
@@ -361,7 +372,7 @@
 
 ---
 
-## 3. Section 4 Read-Through Revision Log (`references/long-form-script.md`)
+## 4. Section 4 Read-Through Revision Log (`references/long-form-script.md`)
 
 1. **Clarity & Continuity**:
    - Introduced every character and key concept prior to original audio (`General Brigham`, `Operation Downfall`, `Exosuit`, `Master Sergeant Farell`, `J Squad`, `Sergeant Rita Vrataski`, `Dr. Carter`, `Omega`, `Curnera Dam`, `Hendricks`, `Secretary Iris`, `the Louvre`).

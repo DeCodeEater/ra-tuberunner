@@ -3,11 +3,21 @@
 ## 1. Story Spine, Point of View & Overarching Mystery
 - **Primary Point of View**: Major (demoted to Private) **William "Bill" Cage**, a sleek military public-relations officer with zero real combat training who gets dragged onto the front line and hijacks an alien time-reset mechanism.
 - **Overarching Mystery**: Why did humanity miraculously win at Verdun after five years of defeat—and how can an ordinary PR major survive an alien hive mind that resets yesterday whenever it loses, until he locates and destroys its brain before Operation Downfall wipes out Earth?
-- **Runtime & Balance Target**: `12–15` minutes (`~14.0–14.5` min target): `~31s` Opening Hook + `10` chronological sections combining `27` main-body intact original-audio clips (`416.02s`) + `1` exclusive Hook clip (`19.92s`) = `435.94s` (`7.27 min`) original audio, balanced ~50/50 against `~410–430s` (`~6.9–7.2 min`) storyteller narration.
+- **Runtime & Balance Target**: `12–15` minutes (`~13.8 min` / `828.4s` planned): `~33.5s` Opening Hook + `10` chronological sections combining `27` main-body intact original-audio clips (`416.02s`) + `1` exclusive Hook clip (`19.92s`) = `435.94s` (`7.27 min`) original audio, balanced ~50/50 against `~392.5s` (`6.54 min`) storyteller narration.
 
 ---
 
-## 2. Ranked Original-Audio Highlight List (`#01`–`#35`)
+## 2. How to Read This Edit Plan
+- **Movie Clock Time vs. Raw Seconds**: Timestamps like `01:08:18.30 -> 01:08:38.12` are standard `HH:MM:SS` movie clock times you can scrub to directly in any video player; numbers like `4098.30 -> 4118.12` are the exact same moments converted into total seconds for editing automation.
+- **Highlight Rank (`#01`–`#35`, `H01`–`H35`) vs. Movie Order**: Highlights are ranked `#01` to `#35` by dramatic impact (`#01` = strongest emotional climax in the film), while Sections 1–10 run strictly in movie chronological order. That is why `H25` (the TV broadcast about Verdun at `01:45`) appears in Section 1 ahead of `H16` and `H09`.
+- **Trimmed Duration**: Dead silences longer than `1.2s` inside an intact movie clip are automatically tightened to `0.6s` so pacing never stalls. The `Trimmed` column shows the actual playback length after tightening silences.
+- **"Bridged via narration" (`#29`–`#35`)**: Strong runner-up scenes whose story facts are summarized by the narrator instead of played in full actor dialogue so total runtime stays inside `12–15` minutes. Any bridged clip can be swapped back in if you prefer.
+- **Speaker Arrows (`<->` vs. `->`)**: `Cage <-> Rita` indicates a back-and-forth conversation; `Cage -> Farell` indicates one speaker addressing the other.
+- **Why the Opening Hook Starts at `30:40` Before Section 1 Starts at `00:37`**: The opening `33.5` seconds pull one intense moment (`H02`) from 30 minutes into the movie to hook viewers immediately, then Section 1 rewinds to the start of the story and plays chronologically to the end.
+
+---
+
+## 3. Ranked Original-Audio Highlight List (`#01`–`#35`)
 All 28 top-ranked clips (`H01`–`H28`, pause-trimmed `8.38s`–`19.92s` via `plan.py`'s `orig_parts()`) enter the final cut with zero overlap; `H02` is reserved exclusively for the Opening Hook; `H29`–`H35` are cleanly bridged by narration to keep runtime inside the `12–15` minute window.
 
 | Rank | ID | Source `[in -> out]` | Trimmed | Speaker -> Listener | Category | One-line Reason | Status |
@@ -50,21 +60,21 @@ All 28 top-ranked clips (`H01`–`H28`, pause-trimmed `8.38s`–`19.92s` via `pl
 
 ---
 
-## 3. Opening Hook Plan (`20–35s` Total)
-- **Target Duration**: `~31s` (`~11s` narration + `19.92s` exclusive original clip `H02`).
+## 4. Opening Hook Plan (`20–35s` Total)
+- **Target Duration**: `~33.5s` (`~13.6s` narration + `19.92s` exclusive original clip `H02`).
 - **Causal Thread**:
-  1. **Predicament (`N`, ~4.5s, visuals from `[150.0 -> 215.0]`)**: Introduce Major William Cage as a smooth military PR pitchman who has never fought a single battle.
-  2. **Conflict (`N`, ~4.0s, visuals from `[1480.0 -> 1538.0]`)**: After dying on an alien-held beach, Cage wakes up handcuffed one day earlier under fake desertion orders and corners Master Sergeant Farell.
+  1. **Predicament (`N`, ~4.7s, visuals from `[156.0 -> 210.0]`)**: Introduce Major William Cage as a military spokesman with zero combat experience.
+  2. **Conflict (`N`, ~5.8s, visuals from `[1485.0 -> 1524.5]`)**: Killed in battle, Cage wakes one day earlier in handcuffs under Master Sergeant Farell.
   3. **Original-Audio Peak (`H02` `[1840.08 -> 1860.00]`, `19.92s`)**: Cage proves his real identity, names Farell's hometown of Science Hill, Kentucky, and begs for 30 seconds to save every soldier on base.
-  4. **Concrete Suspense Question (`N`, ~3.0s, visuals from `[1833.0 -> 1840.0]`)**: Will an officer who faints at blood convince anyone of tomorrow's massacre before the clock runs out?
+  4. **Concrete Suspense Question (`N`, ~3.0s, visuals from `[1860.5 -> 1869.5]`)**: Will Farell believe him before tomorrow's ambush?
 - **Isolation Check**: `H02` (`1840.08 -> 1860.00`) is NEVER reused in Sections 1–10; Section 1 opens cleanly with the alien invasion origin (never repeating the hook lines).
 
 ---
 
-## 4. Ten-Section Chronological Outline (`Sec 1`–`Sec 10`)
+## 5. Ten-Section Chronological Outline (`Sec 1`–`Sec 10`)
 
 ### Section 1 (`15.0 -> 495.0s`): The PR Major Blackmails the Wrong General
-- **Cause -> Turn -> Outcome**: Five years after a Mimic meteor devastates Europe, Sergeant Rita Vrataski's miracle stand at Verdun rallies the United Defense Force into launching Operation Downfall (`H25`). General Brigham orders PR Major William Cage to film the first invasion wave (`H16`); Cage threatens to blame Brigham on television, only for Brigham to have him tasered and arrested (`H09`).
+- **Cause -> Turn -> Outcome**: Five years after a Mimic meteor devastates Europe, Sergeant Rita Vrataski's miracle stand at Verdun rallies the United Defense Force into launching Operation Downfall (`H25`). General Brigham orders PR Major William Cage to film the first invasion wave (`H16`); Cage threatens to blame Brigham on television, only for Brigham to have him arrested (`H09`).
 - **Highlights Used**: `H25` (`18.05s`), `H16` (`17.92s`), `H09` (`15.08s`) = `51.05s`. (`H32` blackmail threat bridged in 2 narration lines leading into `H09`).
 - **Informational Dialogue Summarized by Narration**: Global news recap of Hamburg meteor strike (`54–75s`), 17-nation UDF coalition details (`144–156s`), and Cage's college ROTC / lost ad-firm backstory (`319–335s`).
 - **Handoffs**: Open Sec 1 with 3 narration lines establishing the five-year Mimic war leading into `H25`; bridge Cage's arrival at Whitehall into `H16`; bridge Cage's refusal and blackmail bluff into `H09`.
