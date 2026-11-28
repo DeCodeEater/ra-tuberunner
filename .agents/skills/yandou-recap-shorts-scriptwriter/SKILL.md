@@ -1,6 +1,6 @@
 ---
 name: yandou-recap-shorts-scriptwriter
-description: Write, rewrite, or review YouTube Shorts movie-recap narration scripts in the proven style of the 烟斗侃故事 (Yandou-stories) channel. Use every time the user asks for a Shorts script, a movie/story recap, a hook, a title, or a review of a draft script.
+description: Write, rewrite, or review YouTube Shorts movie-recap narration scripts in the proven style of the 烟斗侃故事 (Yandou-stories) channel. Use only when the user explicitly asks for Yandou style or invokes yandou-recap-shorts-scriptwriter.
 ---
 
 # Yandou Recap Shorts Scriptwriter
