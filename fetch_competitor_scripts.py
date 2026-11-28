@@ -548,6 +548,29 @@ def export_transcripts_txt(
     output_path.write_text(output_text, encoding="utf-8", newline="\n")
 
 
+_TRANSIENT_NET_MARKERS = (
+    "getaddrinfo failed",
+    "ssleoferror",
+    "unexpected_eof_while_reading",
+    "transporterror",
+    "timed out",
+    "connectionerror",
+    "timeouterror",
+    "incomplete read",
+    "remotedisconnected",
+    "connection reset",
+    "winerror",
+)
+
+
+def _is_transient_network_error(exc: Exception) -> bool:
+    """Return True when an exception indicates a transient DNS/TLS/socket drop."""
+    if isinstance(exc, (ConnectionError, TimeoutError, OSError)):
+        return True
+    msg = f"{type(exc).__name__}: {exc}".lower()
+    return any(marker in msg for marker in _TRANSIENT_NET_MARKERS)
+
+
 def collect_top_transcripts(
     channel_url: str,
     limit: int,
@@ -564,11 +587,13 @@ def collect_top_transcripts(
     skipped_count = 0
     extra_boundary_checked = 0
     boundary_flat_views: int | None = None
+    retry_delays = (3, 8, 15, 30)
 
     sub_tmp_dir = cache_dir / "tmp_subs"
     sub_tmp_dir.mkdir(parents=True, exist_ok=True)
 
-    with yt_dlp.YoutubeDL(_build_ydl_opts(sub_tmp_dir)) as shared_ydl:
+    shared_ydl = yt_dlp.YoutubeDL(_build_ydl_opts(sub_tmp_dir))
+    try:
         for idx, stub in enumerate(ranked_videos, start=1):
             if len(collected) >= limit:
                 stub_views = stub.get("view_count")
@@ -580,12 +605,35 @@ def collect_top_transcripts(
                     break
                 extra_boundary_checked += 1
 
-            try:
-                record = fetch_video_transcript(
-                    stub, cache_dir=cache_dir, ydl=shared_ydl
-                )
-            except Exception as exc:
-                print(f"[WARN] Failed {stub['id']} ({idx}/{total_found}): {exc}", flush=True)
+            record: dict[str, Any] | None = None
+            non_transient_failed = False
+
+            for attempt, delay in enumerate(retry_delays, start=1):
+                try:
+                    record = fetch_video_transcript(
+                        stub, cache_dir=cache_dir, ydl=shared_ydl
+                    )
+                    break
+                except Exception as exc:
+                    if not _is_transient_network_error(exc):
+                        print(f"[WARN] Failed {stub['id']} ({idx}/{total_found}): {exc}", flush=True)
+                        non_transient_failed = True
+                        break
+                    if attempt == len(retry_delays):
+                        raise RuntimeError(
+                            f"Network unreachable after {len(retry_delays)} attempts on "
+                            f"{stub['id']} ({idx}/{total_found}): {exc}"
+                        ) from exc
+                    print(
+                        f"[WARN] Transient network error on {stub['id']} "
+                        f"(attempt {attempt}/{len(retry_delays)}): {exc}; retrying in {delay}s...",
+                        flush=True,
+                    )
+                    shared_ydl.close()
+                    time.sleep(delay)
+                    shared_ydl = yt_dlp.YoutubeDL(_build_ydl_opts(sub_tmp_dir))
+
+            if non_transient_failed:
                 skipped_count += 1
                 continue
 
@@ -604,6 +652,8 @@ def collect_top_transcripts(
                 f"({record['view_count']:,} views, {words} words)",
                 flush=True,
             )
+    finally:
+        shared_ydl.close()
 
     collected.sort(key=lambda r: int(r.get("view_count") or 0), reverse=True)
     top_records = collected[:limit]
