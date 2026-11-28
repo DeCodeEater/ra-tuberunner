@@ -3,14 +3,14 @@
 ## 1. Production & Timing Summary
 - **Source Footage**: `D:\Movies\Movies\Edge Of Tomorrow 2014 1080p DS4K SDR BluRay x265 10bit H.mkv` (`1920x1080`, `29.97 fps`, `16:9` container with theatrical `~2.39:1` letterbox bars; `viewport.fit = "cover"`).
 - **Audio & Network Mode**: 100% local/offline script and timing estimate (`150 wpm` storyteller baseline + `0.25s` breathing pad per sentence; original-audio lengths measured via `plan.py`'s `orig_parts()`).
-- **Estimated Total Runtime**: `828.4s` (`13.81 min`, `13:48.4`).
-- **Opening Hook Duration**: `33.5s` (`32w` narration + `19.92s` exclusive highlight `H02`).
-- **Balance**: Narration `392.5s` (`47.4%`, `66` sentences / `940` words) vs. Original Audio `435.9s` (`52.6%`, `28` intact clips).
+- **Estimated Total Runtime**: `828.7s` (`13.81 min`, `13:48.7`).
+- **Opening Hook Duration**: `33.7s` (`36w` narration + `18.59s` exclusive highlight `H02`).
+- **Balance**: Narration `394.1s` (`47.6%`, `66` sentences / `944` words) vs. Original Audio `434.6s` (`52.4%`, `28` intact clips).
 
 ### Section Timing Breakdown
 | Segment | Narration Sentences | Words | Est. Narration | Orig Clips | Trimmed Orig Audio | Segment Total |
 |---|---|---|---|---|---|---|
-| Opening Hook | 3 | 32 | 13.6s | 1 | 19.92s | 33.5s |
+| Opening Hook | 3 | 36 | 15.2s | 1 | 18.59s | 33.7s |
 | Section 1: The PR Major Blackmails the Wrong General | 6 | 83 | 34.7s | 3 | 51.05s | 85.8s |
 | Section 2: Branded a Deserter in J Squad | 5 | 73 | 30.4s | 2 | 30.83s | 61.3s |
 | Section 3: The Beach Ambush and the Blue Alpha | 6 | 80 | 33.5s | 2 | 29.00s | 62.5s |
@@ -21,13 +21,13 @@
 | Section 8: The Dam Trap and Storming Whitehall | 6 | 89 | 37.1s | 2 | 33.13s | 70.2s |
 | Section 9: One Life Left and Recruiting J Squad | 6 | 86 | 35.9s | 3 | 46.85s | 82.7s |
 | Section 10: The Louvre Sacrifice and a New Tomorrow | 10 | 151 | 62.9s | 4 | 45.38s | 108.3s |
-| **Total** | **66** | **940** | **392.5s** | **28** | **435.94s** | **828.4s (13.81 min)** |
+| **Total** | **66** | **944** | **394.1s** | **28** | **434.60s** | **828.7s (13.81 min)** |
 
 ---
 
 ## 2. How to Read This Script
 - **NARR (Narrator Voiceover) vs. ORIG (Original Movie Clip)**: `NARR` lines (`n01`–`n66`) are spoken by your channel narrator while muted movie footage plays underneath. `ORIG` blocks (`o01`–`o28`) are moments where the narrator pauses and the real movie actors speak on screen (`8–20s` each). Reading `NARR` and `ORIG` straight down mirrors watching the finished recap.
-- **Why a 5-Second Narrator Line Has a 40–90 Second Visual Window**: A range like `00:02:36 -> 00:03:30` on a `4.7s` line is not how long that clip plays; it marks the *footage pool* from which the editor pulls a matching `~5s` B-roll shot while that sentence is read.
+- **Why a 5-Second Narrator Line Has a 40–90 Second Visual Window**: A range like `00:18:45 -> 00:19:20` on a `5.0s` line is not how long that clip plays; it marks the *footage pool* from which the editor pulls a matching `~5s` B-roll shot while that sentence is read.
 - **Why Movie Clips List `2 part(s)` or `3 part(s)`**: Long silences over `1.2s` inside an actor exchange are automatically tightened to `0.6s` (`part(s)` show the exact sub-cuts kept intact without clipping a single word).
 - **Subtitle Labels (`MAN 4:`, `WOMAN 5:`, `[CHUCKLES]`, `[PHONE RINGS]`)**: Copied verbatim from the Blu-ray's English SDH subtitles (`MAN`/`WOMAN` denote unnamed TV anchors or pub patrons; bracketed tags mark sound effects or non-speech reactions).
 - **Quick Story Key — Time-Loop Rules in Edge of Tomorrow**:
@@ -40,18 +40,18 @@
 
 ### Opening Hook
 
-- **[NARR `n01`]** | Source visual window: `[156.00 -> 210.00]` (`00:02:36.00 -> 00:03:30.00`) | Est. `4.7s` (`11w`)
-  > Major William Cage sells the war on TV without ever fighting.
+- **[NARR `n01`]** | Source visual window: `[1125.00 -> 1160.00]` (`00:18:45.00 -> 00:19:20.00`) | Est. `5.0s` (`12w`)
+  > Army spokesman Major William Cage drops into battle with zero combat training.
 
-- **[NARR `n02`]** | Source visual window: `[1485.00 -> 1524.50]` (`00:24:45.00 -> 00:25:24.50`) | Est. `5.8s` (`14w`)
-  > Killed in battle, he wakes one day earlier in handcuffs under Master Sergeant Farell.
+- **[NARR `n02`]** | Source visual window: `[1231.00 -> 1275.00]` (`00:20:31.00 -> 00:21:15.00`) | Est. `4.2s` (`10w`)
+  > Cage hits a burning French beach with a locked rifle.
 
-- **[ORIG `o01` | `H02` Rank #02 — Cage -> Farell]** | Source clip: `[1840.08 -> 1860.00]` (`00:30:40.08 -> 00:31:00.00`) | Trimmed: `19.92s` (`1` part(s): `[1840.08 -> 1860.00]`)
-  - *Purpose*: Plot Hook / Confrontation — Loop 3 tarmac plea proving foreknowledge of Farell's orders and Kentucky hometown.
-  - *Verbatim Audio*: "My name is Major Bill Cage. I'm U.S. Army Media Relations. / I was not at a bachelor party or a poker game. / You have an order that says I'm a deserter caught impersonating an officer. / But what it doesn't say is... / your name is Master Sergeant Farell from Science Hill, Kentucky. / If you give me 30 seconds to explain how I know that, / you may save the lives of every soldier on this base."
+- **[ORIG `o01` | `H02` Rank #02 — Cage / Nance / Farell]** | Source clip: `[1360.44 -> 1379.04]` (`00:22:40.44 -> 00:22:59.04`) | Trimmed: `18.59s` (`1` part(s): `[1360.44 -> 1379.03]`)
+  - *Purpose*: Action Hook / Combat — Pinned on the burning beach with a locked safety as Mimics charge within 500 meters.
+  - *Verbatim Audio*: "- Safety! My safety! - FARELL: Griff, Ford, cover the flank! / My safety. My safety. How do I get my safety...? / - I'm waiting, Nance! - NANCE: I got traces! / Five hundred meters and they're coming in fast! / FARELL: Son of a bitch. / Out of the way! / Look alive if you wanna stay that way!"
 
-- **[NARR `n03`]** | Source visual window: `[1860.50 -> 1869.50]` (`00:31:00.50 -> 00:31:09.50`) | Est. `3.0s` (`7w`)
-  > Will Farell believe him before tomorrow's ambush?
+- **[NARR `n03`]** | Source visual window: `[1485.00 -> 1524.50]` (`00:24:45.00 -> 00:25:24.50`) | Est. `5.8s` (`14w`)
+  > Alien blood rewinds his day upon death, but can dying repeatedly win this war?
 
 ### Section 1: The PR Major Blackmails the Wrong General
 
@@ -119,18 +119,18 @@
   - *Purpose*: Dark Humor — Skinner taunts Cage in the dropship that there is already a dead guy in his suit.
   - *Verbatim Audio*: "SKINNER: Oi! / Oi, mate! I think there's something wrong with your suit. / Yeah. There's a dead guy in it. / [ALL LAUGHING] / Hey, watch your back out there, sir. / No one else will."
 
-- **[NARR `n16`]** | Source visual window: `[1103.00 -> 1230.00]` (`00:18:23.00 -> 00:20:30.00`) | Est. `5.5s` (`13w`)
+- **[NARR `n16`]** | Source visual window: `[1161.00 -> 1230.00]` (`00:19:21.00 -> 00:20:30.00`) | Est. `5.5s` (`13w`)
   > Enemy flak tears the dropship apart mid-air, hurling Cage onto the coastal dunes.
 
-- **[NARR `n17`]** | Source visual window: `[1231.00 -> 1339.00]` (`00:20:31.00 -> 00:22:19.00`) | Est. `5.8s` (`14w`)
+- **[NARR `n17`]** | Source visual window: `[1276.00 -> 1339.00]` (`00:21:16.00 -> 00:22:19.00`) | Est. `5.8s` (`14w`)
   > Instead of light resistance, concentrated alien fire pins the invasion force across the sand.
 
 - **[ORIG `o08` | `H23` Rank #23 — Farell / Soldiers]** | Source clip: `[1339.28 -> 1352.86]` (`00:22:19.28 -> 00:22:32.86`) | Trimmed: `13.55s` (`1` part(s): `[1339.28 -> 1352.83]`)
   - *Purpose*: Combat Shock — Landing troops realize the Mimics anticipated the beach invasion.
   - *Verbatim Audio*: "FARELL: Private Cage! / You're going the wrong way. / You're gonna miss your moment. / What the hell? / They're not supposed to know we're coming. / We walked into a slaughterhouse, man. / It's a slaughterhouse!"
 
-- **[NARR `n18`]** | Source visual window: `[1355.00 -> 1435.00]` (`00:22:35.00 -> 00:23:55.00`) | Est. `5.5s` (`13w`)
-  > Cage still cannot unlock his rifle safety while Mimics cut down his squadmates.
+- **[NARR `n18`]** | Source visual window: `[1380.00 -> 1435.00]` (`00:23:00.00 -> 00:23:55.00`) | Est. `5.5s` (`13w`)
+  > Fast-moving Mimics tear through the dunes and cut down Farell's squadmates around Cage.
 
 - **[NARR `n19`]** | Source visual window: `[1436.00 -> 1468.00]` (`00:23:56.00 -> 00:24:28.00`) | Est. `6.2s` (`15w`)
   > He crawls into a crater and triggers a Claymore mine against a giant blue Mimic.
@@ -379,7 +379,7 @@
    - Added explicit setup before `H11` (`n47` reporting the empty dam) so Cage's opening line `"My guess is it never was"` has immediate context.
    - Added explicit setup before `H01` (`n43` explaining Rita refuses the cellar against the yard ambush) so Cage's plea `"I can't save you"` lands without confusion.
    - Named all Section 10 courtyard survivors (`Cage, Rita, Ford, Skinner, and injured Griff`) in `n57` prior to `H28` (`o25`).
-   - Kept Hook clip `H02` (`[1840.08 -> 1860.00]`) and Hook picture windows (`[156.0 -> 210.0]`, `[1485.0 -> 1524.5]`, `[1860.5 -> 1869.5]`) isolated from all main-body narration windows and clips.
+   - Kept Hook clip `H02` (`[1360.44 -> 1379.04]`) and Hook picture windows (`[1125.0 -> 1160.0]`, `[1231.0 -> 1275.0]`, `[1485.0 -> 1524.5]`) isolated from all main-body narration windows and clips.
 2. **One Beat per Sentence & Person-First Order**:
    - Rewrote front-loaded participial modifiers (`"Subdued by guards..."`, `"Cornered in a crater..."`, `"Too crippled to keep up..."`, `"Knowing neither..."`) into active subject-verb-object sentences (`n10`, `n19`, `n58`, `n61`).
    - Split multi-beat transitions in Sections 3, 4, 5, 7, 8, and 10 (`n19`/`n20`, `n24`/`n25`, `n29`/`n30`, `n42`/`n43`, `n46`/`n47`, `n63`/`n64`) so each sentence delivers one clear beat.

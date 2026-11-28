@@ -3,27 +3,27 @@
 ## 1. Story Spine, Point of View & Overarching Mystery
 - **Primary Point of View**: Major (demoted to Private) **William "Bill" Cage**, a sleek military public-relations officer with zero real combat training who gets dragged onto the front line and hijacks an alien time-reset mechanism.
 - **Overarching Mystery**: Why did humanity miraculously win at Verdun after five years of defeat—and how can an ordinary PR major survive an alien hive mind that resets yesterday whenever it loses, until he locates and destroys its brain before Operation Downfall wipes out Earth?
-- **Runtime & Balance Target**: `12–15` minutes (`~13.8 min` / `828.4s` planned): `~33.5s` Opening Hook + `10` chronological sections combining `27` main-body intact original-audio clips (`416.02s`) + `1` exclusive Hook clip (`19.92s`) = `435.94s` (`7.27 min`) original audio, balanced ~50/50 against `~392.5s` (`6.54 min`) storyteller narration.
+- **Runtime & Balance Target**: `12–15` minutes (`~13.8 min` / `828.7s` planned): `~33.7s` Opening Hook + `10` chronological sections combining `27` main-body intact original-audio clips (`416.01s`) + `1` exclusive Hook clip (`18.59s`) = `434.60s` (`7.24 min`) original audio, balanced ~50/50 against `~394.1s` (`6.57 min`) storyteller narration.
 
 ---
 
 ## 2. How to Read This Edit Plan
 - **Movie Clock Time vs. Raw Seconds**: Timestamps like `01:08:18.30 -> 01:08:38.12` are standard `HH:MM:SS` movie clock times you can scrub to directly in any video player; numbers like `4098.30 -> 4118.12` are the exact same moments converted into total seconds for editing automation.
-- **Highlight Rank (`#01`–`#35`, `H01`–`H35`) vs. Movie Order**: Highlights are ranked `#01` to `#35` by dramatic impact (`#01` = strongest emotional climax in the film), while Sections 1–10 run strictly in movie chronological order. That is why `H25` (the TV broadcast about Verdun at `01:45`) appears in Section 1 ahead of `H16` and `H09`.
+- **Highlight Rank (`#01`–`#36`, `H01`–`H36`) vs. Movie Order**: Highlights are ranked `#01` to `#36` by dramatic impact (`#01` = strongest emotional climax in the film), while Sections 1–10 run strictly in movie chronological order. That is why `H25` (the TV broadcast about Verdun at `01:45`) appears in Section 1 ahead of `H16` and `H09`.
 - **Trimmed Duration**: Dead silences longer than `1.2s` inside an intact movie clip are automatically tightened to `0.6s` so pacing never stalls. The `Trimmed` column shows the actual playback length after tightening silences.
-- **"Bridged via narration" (`#29`–`#35`)**: Strong runner-up scenes whose story facts are summarized by the narrator instead of played in full actor dialogue so total runtime stays inside `12–15` minutes. Any bridged clip can be swapped back in if you prefer.
+- **"Bridged via narration" (`#29`–`#36`)**: Strong runner-up scenes whose story facts are summarized by the narrator instead of played in full actor dialogue so total runtime stays inside `12–15` minutes. Any bridged clip can be swapped back in if you prefer.
 - **Speaker Arrows (`<->` vs. `->`)**: `Cage <-> Rita` indicates a back-and-forth conversation; `Cage -> Farell` indicates one speaker addressing the other.
-- **Why the Opening Hook Starts at `30:40` Before Section 1 Starts at `00:37`**: The opening `33.5` seconds pull one intense moment (`H02`) from 30 minutes into the movie to hook viewers immediately, then Section 1 rewinds to the start of the story and plays chronologically to the end.
+- **Why the Opening Hook Starts in Combat (`18:45` / `22:40`) Before Section 1 Starts at `00:37`**: The opening `33.7` seconds jump straight into the mid-air dropship flak hit and beach Mimic ambush (`H02` at `00:22:40`) to hook viewers with immediate action, then Section 1 rewinds to the start of the story and plays chronologically to the end.
 
 ---
 
-## 3. Ranked Original-Audio Highlight List (`#01`–`#35`)
-All 28 top-ranked clips (`H01`–`H28`, pause-trimmed `8.38s`–`19.92s` via `plan.py`'s `orig_parts()`) enter the final cut with zero overlap; `H02` is reserved exclusively for the Opening Hook; `H29`–`H35` are cleanly bridged by narration to keep runtime inside the `12–15` minute window.
+## 3. Ranked Original-Audio Highlight List (`#01`–`#36`)
+All 28 top-ranked clips (`H01`–`H28`, pause-trimmed `8.38s`–`19.69s` via `plan.py`'s `orig_parts()`) enter the final cut with zero overlap; `H02` is reserved exclusively for the Opening Hook; `H29`–`H36` are cleanly bridged by narration to keep runtime inside the `12–15` minute window.
 
 | Rank | ID | Source `[in -> out]` | Trimmed | Speaker -> Listener | Category | One-line Reason | Status |
 |---|---|---|---|---|---|---|---|
 | #01 | H01 | `4098.30 -> 4118.12` (`01:08:18.30 -> 01:08:38.12`) | 16.65s | Cage <-> Rita | Emotional Peak | Farmhouse confession: Cage admits he cannot save her and wishes he did not know her | Sec 7 |
-| #02 | H02 | `1840.08 -> 1860.00` (`00:30:40.08 -> 00:31:00.00`) | 19.92s | Cage -> Farell | Plot Hook / Confrontation | Loop 3 tarmac plea proving foreknowledge of Farell's orders and Kentucky hometown | Hook |
+| #02 | H02 | `1360.44 -> 1379.04` (`00:22:40.44 -> 00:22:59.04`) | 18.59s | Cage / Nance / Farell | Action Hook / Combat | Pinned on the burning beach with a locked safety as Mimics charge within 500 meters | Hook |
 | #03 | H03 | `3746.20 -> 3765.00` (`01:02:26.20 -> 01:02:45.00`) | 16.85s | Rita <-> Cage | Emotional Peak | Rita reveals why she keeps everyone at a distance: watching Hendricks die 300 times | Sec 7 |
 | #04 | H04 | `2637.68 -> 2655.00` (`00:43:57.68 -> 00:44:15.00`) | 14.05s | Cage <-> Rita | Plot Twist / Rules | Rita drops the grim rule of the loop: Cage must die every single day | Sec 5 |
 | #05 | H05 | `5095.60 -> 5113.50` (`01:24:55.60 -> 01:25:13.50`) | 14.98s | Rita <-> Cage | Reversal / Crisis | Hospital blood transfusion strips Cage's reset power permanently | Sec 9 |
@@ -57,17 +57,18 @@ All 28 top-ranked clips (`H01`–`H28`, pause-trimmed `8.38s`–`19.92s` via `pl
 | #33 | H33 | `3515.56 -> 3534.19` (`00:58:35.56 -> 00:58:54.19`) | 18.62s | Cage <-> Rita | Escape Setup | Rita draws Mimics to the green SUV while Cage hotwires the caravan minivan | Bridged via narration |
 | #34 | H34 | `4267.80 -> 4283.80` (`01:11:07.80 -> 01:11:23.80`) | 11.58s | Rita <-> Cage | Quiet Contrast | After the farmhouse tragedy, Cage walks past Rita without involving her | Bridged via narration |
 | #35 | H35 | `5559.00 -> 5578.60` (`01:32:39.00 -> 01:32:58.60`) | 19.59s | Skinner / Cage / Rita | Crisis | Outside the Louvre with little ammo, Cage admits he has never lived this day | Bridged via narration |
+| #36 | H36 | `1840.08 -> 1860.00` (`00:30:40.08 -> 00:31:00.00`) | 19.92s | Cage -> Farell | Confrontation | Loop 3 tarmac plea proving foreknowledge of Farell's orders and Kentucky hometown | Bridged via narration |
 
 ---
 
 ## 4. Opening Hook Plan (`20–35s` Total)
-- **Target Duration**: `~33.5s` (`~13.6s` narration + `19.92s` exclusive original clip `H02`).
+- **Target Duration**: `~33.7s` (`~15.2s` narration + `18.59s` exclusive combat clip `H02`).
 - **Causal Thread**:
-  1. **Predicament (`N`, ~4.7s, visuals from `[156.0 -> 210.0]`)**: Introduce Major William Cage as a military spokesman with zero combat experience.
-  2. **Conflict (`N`, ~5.8s, visuals from `[1485.0 -> 1524.5]`)**: Killed in battle, Cage wakes one day earlier in handcuffs under Master Sergeant Farell.
-  3. **Original-Audio Peak (`H02` `[1840.08 -> 1860.00]`, `19.92s`)**: Cage proves his real identity, names Farell's hometown of Science Hill, Kentucky, and begs for 30 seconds to save every soldier on base.
-  4. **Concrete Suspense Question (`N`, ~3.0s, visuals from `[1860.5 -> 1869.5]`)**: Will Farell believe him before tomorrow's ambush?
-- **Isolation Check**: `H02` (`1840.08 -> 1860.00`) is NEVER reused in Sections 1–10; Section 1 opens cleanly with the alien invasion origin (never repeating the hook lines).
+  1. **Predicament (`N`, ~5.0s, visuals from `[1125.0 -> 1160.0]`)**: Army spokesman Major William Cage drops into battle amid dropship flak with zero combat training.
+  2. **Conflict (`N`, ~4.2s, visuals from `[1231.0 -> 1275.0]`)**: Pinned on a burning French beach, Cage faces an alien ambush with a locked rifle.
+  3. **Original-Audio Action Peak (`H02` `[1360.44 -> 1379.04]`, `18.59s`)**: Cage panics over his weapon safety while Nance and Farell spot charging Mimics closing within 500 meters.
+  4. **Concrete Suspense Question (`N`, ~5.8s, visuals from `[1485.0 -> 1524.5]`)**: Alien blood rewinds his day upon death, asking whether dying repeatedly can win this war.
+- **Isolation Check**: `H02` (`1360.44 -> 1379.04`) and Hook picture windows (`[1125.0 -> 1160.0]`, `[1231.0 -> 1275.0]`, `[1485.0 -> 1524.5]`) are NEVER reused in Sections 1–10; Section 1 opens cleanly with the alien invasion origin (never repeating the hook lines).
 
 ---
 
@@ -88,14 +89,14 @@ All 28 top-ranked clips (`H01`–`H28`, pause-trimmed `8.38s`–`19.92s` via `pl
 ### Section 3 (`1000.0 -> 1498.0s`): The Beach Ambush and the Blue Alpha
 - **Cause -> Turn -> Outcome**: Packed onto a dropship over the English Channel, Cage endures Skinner's fatalistic taunt (`H20`) right before flak destroys the ship. On the French beach, the Mimics spring a prepared slaughterhouse ambush (`H23`); cornered in a crater, Cage detonates a Claymore against a giant glowing-blue Alpha Mimic, and its acidic blood burns into him as he dies.
 - **Highlights Used**: `H20` (`15.45s`), `H23` (`13.55s`) = `29.00s`.
-- **Informational Dialogue Summarized by Narration**: Farell's pre-drop speech (`1051–1068s`), dropship panic (`1129–1159s`), Japanese suit-UI glitch (`1219–1367s`), and Claymore kill (`1445–1494s`).
+- **Informational Dialogue Summarized by Narration**: Farell's pre-drop speech (`1051–1068s`), dropship panic (`1129–1159s`), Japanese suit-UI glitch (`1219–1327s`), and Claymore kill (`1445–1494s`).
 - **Handoffs**: Lead out of `H26` into the Channel flight and dropship tension before `H20`; bridge the mid-air crash onto the beach into `H23`; narrate the Alpha kill and blue blood dissolution at the section close.
 
 ### Section 4 (`1498.0 -> 2072.0s`): Trapped in Yesterday Until Rita Sees Proof
 - **Cause -> Turn -> Outcome**: Cage snaps awake back on Heathrow's tarmac in cuffs and accidentally interrupts Farell's speech verbatim (`H13`). Sent back to the same fatal beach, he dies alongside Sergeant Rita Vrataski (`H14`), then spends subsequent loops trying to warn Farell and J Squad before finally saving Rita near a burning dropship—where she realizes he carries the loop and tells him to find her (`H07`).
 - **Highlights Used**: `H13` (`18.89s`), `H14` (`19.69s`), `H07` (`14.25s`) = `52.82s`.
-- **Informational Dialogue Summarized by Narration**: Processing Sergeant's repeat (`1499–1549s`), Loop 3 J Squad secret-telling (`1861–1934s` — keeping `H02` untouched), and duct-taped dropship run (`1960–2042s`).
-- **Handoffs**: Establish waking right back on the same morning before `H13`; bridge back onto the beach into `H14`; summarize failed warning attempts in Loop 3 (without reusing `H02`) before landing `H07`.
+- **Informational Dialogue Summarized by Narration**: Processing Sergeant's repeat (`1499–1549s`), Loop 3 tarmac plea (`H36`, `1840–1860s`) & J Squad secret-telling (`1861–1934s`), and duct-taped dropship run (`1960–2042s`).
+- **Handoffs**: Establish waking right back on the same morning before `H13`; bridge back onto the beach into `H14`; summarize failed Loop 3 tarmac (`H36`) and barracks warnings before landing `H07`.
 
 ### Section 5 (`2072.0 -> 2786.0s`): The Mimic Hive Mind and Verdun's Trap
 - **Cause -> Turn -> Outcome**: Playing along with Farell to slip away after failing a truck escape, Cage confronts Rita in the training gym using her own beach words (`H12`). She takes him to discredited Whitehall analyst Dr. Carter, who explains how Drones, rare Alphas, and the time-resetting Omega brain work—and Rita exposes Verdun as enemy bait (`H08`) before forcing Cage to accept he must die every day (`H04`).
