@@ -1,9 +1,9 @@
-# Project Brief: Edge of Tomorrow (2014) Long-Form Recap
+# Project Brief: Edge of Tomorrow (2014) Long-Form Recap (V3)
 
 ## 1. Project & Deliverable Scope
-- **Title**: *Edge of Tomorrow* (2014) — Chronological Long-Form Recap
+- **Title**: *Edge of Tomorrow* (2014) — Chronological Extended Action Recap (V3)
 - **Working Directory**: `projects/edge-of-tomorrow/`
-- **Current Phase Scope**: Script, edit-planning, Fish Audio voiceover synthesis, ElevenLabs custom instrumental BGM, and `render.py` video compilation (`BRIEF.md`, `MEDIA_NOTES.md`, `EDIT_PLAN.md`, `SCRIPT.md`, `timeline.json`, `tts.py --engine fish`, and `render.py`).
+- **Current Phase Scope**: V3 extended script (`25–30` min), edit plan, Fish Audio voiceover synthesis, strict visual-matched shot planning, and `render.py` video compilation (`BRIEF.md`, `MEDIA_NOTES.md`, `EDIT_PLAN.md`, `SCRIPT.md`, `timeline.json`, `tts.py --engine fish`, and `render.py`).
 - **Language**: English
 
 ## 2. Source Footage Specifications (`media/probe.json`)
@@ -17,16 +17,15 @@
 
 ## 3. Output Format & Pacing Targets
 - **Aspect Ratio & Canvas**: `16:9` (`1920x1080`, `30000/1001` fps), `viewport.fit = "cover"`.
-- **Target Runtime**: `12–15` minutes (`720–900s`) total watch-in-one-sitting chronological recap.
+- **Target Runtime**: `25–30` minutes strictly (`1500–1800s`, `~27.27 min` / `1636.0s` planned) chronological action-forward recap.
+- **On-Screen Subtitles**: Disabled (`none` — do not add on-screen subtitles yet).
 - **Structure**:
-  - **Opening Hook**: `20–35s` single causal thread (predicament -> conflict -> exclusive original-audio clip -> concrete suspense question).
-  - **Main Body**: `8–12` chronological sections (`10` locked in `EDIT_PLAN.md`), alternating storyteller narration blocks (`1–4` crisp single-beat sentences per block) with intact `8–20s` (pause-trimmed) original-audio dialogue exchanges, targeting a `~50/50` narration-to-original-audio balance.
+  - **Opening Hook (`~30s`)**: Opens with `7.04s` of pure original movie audio (`52:17` beach Mimic combat, zero narration) followed by `~24s` of intense Mimic action and the central time-loop question, leading directly into Section 1 (`"Five years ago, an alien meteor hit Germany..."`).
+  - **Main Body**: `10` chronological sections combining `90` visually matched storyteller narration blocks (`~1,953` words, `~9.25 min` at empirical `220 wpm`) and `63` intact original-audio dialogue/action clips (`~18.0 min`), maximizing Mimic and combat showcases across the film.
 
 ## 4. Audio Mode & Network Authorization
-- **Network Mode**: Local-first pipeline with outbound HTTPS authorized strictly for Fish Audio TTS (`https://api.fish.audio/v1/tts`, default model `s2.1-pro-free`) and ElevenLabs Music API (`https://api.elevenlabs.io/v1/music`) for custom instrumental BGM generation.
+- **Network Mode**: Local-first pipeline with outbound HTTPS authorized strictly for Fish Audio TTS (`https://api.fish.audio/v1/tts`, default model `s2.1-pro-free`).
 - **Transcription**: Completed strictly offline using `transcribe.py --provider embedded --lang en`.
 - **Voice & Mix Policy**:
   - Narration TTS runs via `tts.py --engine fish` reading `FISH_API_KEY` and `FISH_VOICE_ID` strictly from environment variables (never stored in project files).
-  - Continuous instrumental BGM is generated via ElevenLabs Music API reading `ELEVENLABS_API_KEY` strictly from environment variables (never stored in project files), crossfade-extended across the full runtime, and mixed at `~18 dB` below speech without ducking or pumping.
-  - Original-audio clips retain source dialogue (`audio: keep`), while narration beds are muted (`audio: mute`).
-  - Downstream audio prep should run vocal isolation (`demucs --two-stems vocals`) per `references/long-form.md` Section 5 so embedded score and diegetic barracks music (`"Railroad Track"`) do not clash with continuous instrumental BGM (`~18 dB` below speech).
+  - Continuous external BGM is removed; the mix uses restored original movie audio (`audio: keep`) across all video clips with narration-only ducking (`~8 dB` / narration-gated) so original dialogue, combat SFX, and score remain intact.
