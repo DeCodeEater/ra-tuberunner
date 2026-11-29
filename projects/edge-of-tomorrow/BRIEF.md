@@ -3,7 +3,7 @@
 ## 1. Project & Deliverable Scope
 - **Title**: *Edge of Tomorrow* (2014) — Chronological Long-Form Recap
 - **Working Directory**: `projects/edge-of-tomorrow/`
-- **Current Phase Scope**: Script and edit-planning deliverables only (`BRIEF.md`, `MEDIA_NOTES.md`, `EDIT_PLAN.md`, `SCRIPT.md`). Do not run TTS synthesis, `plan.py voice/build`, or `render.py` video compilation yet.
+- **Current Phase Scope**: Script, edit-planning, and Fish Audio voiceover synthesis (`BRIEF.md`, `MEDIA_NOTES.md`, `EDIT_PLAN.md`, `SCRIPT.md`, `timeline.json`, and `tts.py --engine fish`). Video compilation (`render.py`) waits until voiceover and shot timing are verified.
 - **Language**: English
 
 ## 2. Source Footage Specifications (`media/probe.json`)
@@ -23,9 +23,9 @@
   - **Main Body**: `8–12` chronological sections (`10` locked in `EDIT_PLAN.md`), alternating storyteller narration blocks (`1–4` crisp single-beat sentences per block) with intact `8–20s` (pause-trimmed) original-audio dialogue exchanges, targeting a `~50/50` narration-to-original-audio balance.
 
 ## 4. Audio Mode & Network Authorization
-- **Network Mode**: `100% local / offline` — zero cloud APIs authorized.
+- **Network Mode**: Local-first pipeline with outbound HTTPS authorized strictly for Fish Audio TTS (`https://api.fish.audio/v1/tts`, default model `s2.1-pro-free`).
 - **Transcription**: Completed strictly offline using `transcribe.py --provider embedded --lang en`.
-- **Voice & Mix Policy (for downstream production phase)**:
-  - Future TTS must run strictly offline (`--engine local`) or wait for explicit user approval before using any cloud TTS provider.
+- **Voice & Mix Policy**:
+  - Narration TTS runs via `tts.py --engine fish` reading `FISH_API_KEY` and `FISH_VOICE_ID` strictly from environment variables (never stored in project files).
   - Original-audio clips retain source dialogue (`audio: keep`), while narration beds are muted (`audio: mute`).
   - Downstream audio prep should run vocal isolation (`demucs --two-stems vocals`) per `references/long-form.md` Section 5 so embedded score and diegetic barracks music (`"Railroad Track"`) do not clash with continuous instrumental BGM (`~18 dB` below speech).
