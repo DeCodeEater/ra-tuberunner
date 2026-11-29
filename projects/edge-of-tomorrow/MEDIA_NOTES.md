@@ -46,7 +46,7 @@
   - `319.0 -> 347.7` `CAGE -> BRIGHAM`: Admits he only did college ROTC, lost his advertising firm, `"I'm not a soldier, really"`, and `"Can't stand the sight of blood. Not so much as a paper cut."`
   - `364.0 -> 383.0` `BRIGHAM -> CAGE`: `"It's not an offer, major. It's an order."` Confirms he already transferred Cage under his command.
   - `408.0 -> 443.2` `CAGE -> BRIGHAM`: Threatens to use his media influence to blame Brigham when the body bags return: `"Are you blackmailing me, major?"` / `"I would prefer not to be filming acts of heroism and valor on that beach tomorrow."`
-  - `456.1 -> 476.1` `BRIGHAM -> CAGE / GUARDS`: `"You won't be."` Cage exits thanking him; Brigham orders `"Arrest this man."` Cage runs (`478.2 -> 486.4`) before being tasered/subdued (observed unconscious in cuffs in tile 15).
+  - `456.1 -> 476.1` `BRIGHAM -> CAGE / GUARDS`: `"You won't be."` Cage exits thanking him; Brigham orders `"Arrest this man."` Cage bolts down the Whitehall corridor (`478.2 -> 485.0`), faces an MP raising a taser (`485.67 -> 486.33`), gets tasered and knocked out, and lies unconscious in cuffs on gray duffel bags at FOB Heathrow (`487.0 -> 495.7`) before blinking awake (`497.8 -> 504.0`).
 
 ### Window 03 (`496.0 -> 700.0s`) — Loop 1: Awakening at FOB Heathrow & Meeting Farell
 - **Sheet**: `media/frames/w03_heathrow_farell.jpg`
@@ -84,7 +84,7 @@
 - **Visual Facts**:
   - Tile 0–2 show rows of Exosuit soldiers boarding tilt-rotor dropships taking off from Heathrow; tile 3 shows the fleet crossing the White Cliffs of Dover.
   - Tiles 4–10 show soldiers hanging locked in ceiling drop racks (`Cage` with bright orange `"RELEASE"` handle near his shoulder; `Kimmel` laughing in tile 5; `Griff` and `Nance` visible in tiles 8–9).
-  - Tile 11 shows a dropship hit by flak mid-air with soldiers tumbling down through smoke; tiles 12–15 show Cage crashing onto smoky sand, Kimmel smiling on landing (`tile 13`, stuffed teddy bear strapped on chest), and soldiers scattering under fire.
+  - Tile 11 (`1133.4 -> 1152.0`) shows a dropship hit by flak mid-air with the hull/wing exploding and soldiers dropping (`1142.5 -> 1159.3`); `1160.0 -> 1179.0` shows Cage and burning ship wreckage plummeting through the sky toward the beach (`1183.6`); tiles 12–15 show Cage crashing onto smoky sand, Kimmel smiling on landing (`tile 13`, stuffed teddy bear strapped on chest), and soldiers scattering under fire.
 - **Key Dialogue**:
   - `1051.0 -> 1068.4` `FARELL`: `"We lost Germany. We lost France. If we lose today we won't get to fight another."`
   - `1070.1 -> 1085.5` `SKINNER -> CAGE`: `"I think there's something wrong with your suit... There's a dead guy in it."` / `"Watch your back out there, sir. No one else will."`
@@ -98,10 +98,9 @@
 - **Locations**: Smoking French invasion beach and bomb craters.
 - **Characters**: Cage, Farell, J Squad, drones, giant blue Alpha Mimic.
 - **Visual Facts**:
-  - Tiles 0–5 show armored troops cut down amid explosions; Cage crawls through sand and craters, pinned down behind rubble.
+  - Tiles 0–5 (`1230.0 -> 1339.0`) show armored troops blown up and falling all around Cage (`1233 -> 1255`, `1294 -> 1305`, `1328 -> 1338`) amid crashing dropships and explosions; Cage crawls through sand and craters, pinned down behind rubble.
   - Tile 9 shows Cage's wrist/shoulder screen displaying a red triangle and Japanese text `"安全オン"` (safety on).
-  - Tiles 12–13 show Cage firing a Claymore mine right into a larger blue-glowing Alpha Mimic (`1445s`) that towers over fallen Exosuit bodies in a crater.
-  - Tiles 14–15 show Cage slumped in the crater (`1481s`) and then his face covered in burning, glowing blue-orange Alpha blood as he dies screaming (`1490s`).
+  - Detailed Blue Alpha sequence (`1431.7 -> 1495.0`): Cage blasts a Drone (`1438.5 -> 1448.5`), gets knocked into a crater (`1452.1 -> 1455.5`), and watches a larger glowing-blue Alpha Mimic approach (`1458.9 -> 1463.0`). Cage pulls his trigger only for his rifle/wrist display to flash `"リロード"` (`Reload` — out of bullets, `1464.8 -> 1468.1`). Looking beside a fallen soldier's helmet, he spots a Claymore mine (`"FRONT TOWARD ENEMY"`, `1469.1 -> 1473.5`). The blue Alpha spots him and lunges (`1475.9 -> 1480.5`), Cage triggers the mine point-blank (`1482.7`), and glowing blue-orange Alpha blood pours over Cage's face (`1486.1 -> 1494.9`) as he screams and dies.
 - **Key Dialogue**:
   - `1339.3 -> 1352.8` `FARELL / SOLDIERS`: Farell tells retreating Cage `"You're going the wrong way"`; panicking soldiers yell `"They're not supposed to know we're coming. We walked into a slaughterhouse, man!"`
   - `1360.4 -> 1372.9` `CAGE / NANCE / FARELL`: Cage frantically repeats `"My safety! How do I get my safety...?"` while `Nance` detects traces `"Five hundred meters and they're coming in fast!"`
@@ -131,7 +130,7 @@
   - Tiles 0–1 show Cage pleading urgently with Farell on the Heathrow tarmac (`1840–1859s`).
   - Tile 2 shows red-beret MPs (`"MP"` armband) restraining Cage inside the barracks; tiles 3–4 show Nance and Kimmel listening in surprise as Cage calls out their secrets (`tile 4`: Kimmel shirtless wearing dog tags).
   - Tile 8 shows Cage strapped into the dropship with silver duct tape slapped across his mouth while squadmates ignore him.
-  - Tiles 9–15 show Cage fighting more smoothly on the beach (`tiles 9–11`), intercepting a blast/ambush beside Rita (`tiles 12–15`), and Rita staring intently into his helmetless/open visor (`tiles 12, 14, 15`) before an explosion hits.
+  - Tiles 9–15 show Cage fighting more smoothly on the beach (`tiles 9–11`), diving on top of Rita inside the wrecked dropship hull to shield her while firing at charging Mimics (`2016.25 -> 2023.8`, `"You need to get us off this beach"`), shooting swarming Mimics on the hull (`2038.75 -> 2043.75`), and intercepting a blast beside Rita (`tiles 12–15`, `2057.7 -> 2071.95`) where she stares into his open visor (`"Find me when you wake up"`) before an explosion hits.
 - **Key Dialogue**:
   - `1840.1 -> 1859.9` `CAGE -> FARELL`: Gives his full real identity (`"Major Bill Cage. I'm U.S. Army Media Relations"`), calls out Farell's hometown (`"Master Sergeant Farell from Science Hill, Kentucky"`), and begs for 30 seconds to save every soldier on base.
   - `1861.2 -> 1930.4` `CAGE -> J SQUAD`: Names every squad member (`Nance`, `Bibble/Kimmel`, `Ford`, `Skinner`, `Griff`), exposes Kimmel's hidden poker hand (`"clubs"`), and pleads `"They know we're coming! ... Your very lives depend on it."`
@@ -202,7 +201,9 @@
 - **Visual Facts**:
   - Tiles 0–2 show Cage and Rita rehearsing beach survival runs across fiery craters.
   - Tile 3–4 show a dark vision/corridor; tiles 5–6 show Cage dodging Skinner's punch blindfolded in barracks and walking away past supply crates.
-  - Tile 7 shows Cage watching white logistics/military vehicles outside Buckingham Palace/Whitehall; tiles 8–10 show Cage sitting at a dimly lit British pub bar while patrons watch TV news and drink; tile 11 shows Cage sprinting across a London bridge as panic erupts.
+  - Tile 7 shows Cage watching white logistics/military vehicles outside Buckingham Palace/Whitehall; tiles 8–10 show Cage sitting at a dimly lit British pub bar while patrons watch TV news and drink; tile 11 (`3352 -> 3368.5`) shows Cage sprinting onto Westminster Bridge as Mimics surge and swim through the churning River Thames, leaping out of the water (`3360.5 -> 3368.5`) as London falls.
+  - `3369 -> 3399` & `3445.2 -> 3464.0`: Next loop, Cage demolishes the spinning training dummy in the gym (`3383 -> 3398`, and again right after saying `"You already have"` with a single Exosuit punch at `3445.5`), then cuts immediately to intense beach combat (`3446.5 -> 3464.0`) where he leaps and guns down Mimics alongside Rita.
+  - Intense beach combat around `52:17` (`3133.0 -> 3172.0`): Cage and Rita fight side by side across exploding beach trenches (`3135.0 -> 3152.0`) with heavy Exosuit gunfire, Mimic charges, and explosions.
   - Tiles 12–15 show Cage back in Carter's lab (`tile 14–15`) looking defeated as Carter shows him research on the dam.
 - **Key Dialogue**:
   - `3112.7 -> 3183.4` `RITA / CAGE`: Through repeated deaths, Cage learns exact beach choreography (`"Stepping left, ducking right"` / `"run 30 paces northwest"`).
@@ -292,7 +293,7 @@
 - **Visual Facts**:
   - Tiles 0–1 show MPs swarming outside Whitehall as Cage and Rita steal a car; Cage holds the silver cylindrical transponder inside the front seat (`tile 1`).
   - Tiles 2–3 show dark underwater vision flashes (steel/glass grid and submerged vehicle space).
-  - Tiles 4–5 show an armored truck chasing and slamming into their car outside Whitehall (`tile 5`).
+  - Tiles 4–5 (`4967.6 -> 4976.5`) show a pursuing soldier in a black combat Exosuit leaping onto and slamming into the side/front of their stolen sedan outside Whitehall (`tile 4–5`), violently flipping the car (`4973 -> 4976`; NOT a truck).
   - Tiles 6–13 show Cage regaining consciousness on a hospital bed (`tiles 6–10`) with a red blood transfusion bag hanging over him (`tile 13`: Rita breaking through the hospital door beside the IV drip).
   - Tiles 14–15 show Cage and Rita walking across rain-slicked tarmac outside Heathrow (`tile 15`: `"EDF"` or `"UDF"` stenciled fence behind them).
 - **Key Dialogue**:
@@ -329,7 +330,7 @@
 - **Key Dialogue**:
   - `5559.0 -> 5588.2` `SKINNER / CAGE / RITA`: Almost out of ammo (`"one Claymore"`, Ford empty, Griff immobile), Cage admits `"I haven't lived this day. I don't know what's gonna happen"` with `"a thousand mimics between us and the pyramid."`
   - `5595.2 -> 5618.4` `CAGE`: Points to the downed dropship (`"Doesn't need to fly. It just needs to get us across there with speed"`).
-  - `5644.8 -> 5696.9` `GRIFF / FORD / SKINNER`: Injured Griff stays behind (`"Let me buy you some time. ... I'll see you in the next life"`) alongside Skinner (`"Bollocks"`), sacrificing themselves so Cage, Rita, and Ford can launch the dropship.
+  - `5644.8 -> 5733.5` `GRIFF / FORD / SKINNER`: Injured Griff stays behind (`"Let me buy you some time. ... I'll see you in the next life"`) alongside Skinner (`"Bollocks"`), standing at the back as the dropship skids away (`5700 -> 5716`). Both fire into the swarming Mimics until their rifles click empty (`"COMPUTER: Reload. Reload. Reload."`, `5718.0 -> 5725.4`), then pull the pins on their chest explosives (`5726.1`) and blow themselves up (`5729.8`) to clear the Mimic horde.
 
 ### Window 21 (`5705.0 -> 6010.0s`) — Crashing Into the Louvre Pyramid & Final Goodbye
 - **Sheet**: `media/frames/w21_pyramid_crash_goodbye.jpg` (plus `check_kiss` frames `5968–5983s`)
