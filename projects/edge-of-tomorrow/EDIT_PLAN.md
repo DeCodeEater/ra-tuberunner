@@ -3,7 +3,7 @@
 ## 1. Story Spine, Point of View & Overarching Mystery
 - **Primary Point of View**: Major (demoted to Private) **William "Bill" Cage**, a sleek military public-relations officer with zero real combat training who gets dragged onto the front line and hijacks an alien time-reset mechanism.
 - **Overarching Mystery**: Why did humanity miraculously win at Verdun after five years of defeat—and how can an ordinary PR major survive an alien hive mind that resets yesterday whenever it loses, until he locates and destroys its brain before Operation Downfall wipes out Earth?
-- **Runtime & Balance Target**: `12–15` minutes (`~13.8 min` / `828.7s` planned): `~33.7s` Opening Hook + `10` chronological sections combining `27` main-body intact original-audio clips (`416.01s`) + `1` exclusive Hook clip (`18.59s`) = `434.60s` (`7.24 min`) original audio, balanced ~50/50 against `~394.1s` (`6.57 min`) storyteller narration.
+- **Runtime & Balance Target**: `12–15` minutes (`~14.2 min` / `851.9s` planned): `~34.9s` Opening Hook + `10` chronological sections combining `27` main-body intact original-audio clips (`416.01s`) + `1` exclusive Hook clip (`18.59s`) = `434.60s` (`7.24 min`, `51.0%`) original audio, balanced ~50/50 against `~417.3s` (`6.96 min`, `49.0%`, `1,002` words across `66` lines) storyteller narration.
 
 ---
 
@@ -13,7 +13,7 @@
 - **Trimmed Duration**: Dead silences longer than `1.2s` inside an intact movie clip are automatically tightened to `0.6s` so pacing never stalls. The `Trimmed` column shows the actual playback length after tightening silences.
 - **"Bridged via narration" (`#29`–`#36`)**: Strong runner-up scenes whose story facts are summarized by the narrator instead of played in full actor dialogue so total runtime stays inside `12–15` minutes. Any bridged clip can be swapped back in if you prefer.
 - **Speaker Arrows (`<->` vs. `->`)**: `Cage <-> Rita` indicates a back-and-forth conversation; `Cage -> Farell` indicates one speaker addressing the other.
-- **Why the Opening Hook Starts in Combat (`18:45` / `22:40`) Before Section 1 Starts at `00:37`**: The opening `33.7` seconds jump straight into the mid-air dropship flak hit and beach Mimic ambush (`H02` at `00:22:40`) to hook viewers with immediate action, then Section 1 rewinds to the start of the story and plays chronologically to the end.
+- **Why the Opening Hook Starts in Combat (`18:45` / `22:40`) Before Section 1 Starts at `00:37`**: The opening `34.9` seconds jump straight into the mid-air dropship flak hit and beach Mimic ambush (`H02` at `00:22:40`) to hook viewers with immediate action, then Section 1 rewinds to the start of the story and plays chronologically to the end.
 
 ---
 
@@ -62,12 +62,12 @@ All 28 top-ranked clips (`H01`–`H28`, pause-trimmed `8.38s`–`19.69s` via `pl
 ---
 
 ## 4. Opening Hook Plan (`20–35s` Total)
-- **Target Duration**: `~33.7s` (`~15.2s` narration + `18.59s` exclusive combat clip `H02`).
+- **Target Duration**: `~34.9s` (`~16.4s` narration across `39w` + `18.59s` exclusive combat clip `H02`).
 - **Causal Thread**:
-  1. **Predicament (`N`, ~5.0s, visuals from `[1125.0 -> 1160.0]`)**: Army spokesman Major William Cage drops into battle amid dropship flak with zero combat training.
-  2. **Conflict (`N`, ~4.2s, visuals from `[1231.0 -> 1275.0]`)**: Pinned on a burning French beach, Cage faces an alien ambush with a locked rifle.
+  1. **Predicament (`N`, ~5.5s, visuals from `[1125.0 -> 1160.0]`)**: Major William Cage sells the war on TV without ever having fired a shot.
+  2. **Conflict (`N`, ~4.7s, visuals from `[1231.0 -> 1275.0]`)**: Stranded on a French beach, his rifle will not fire.
   3. **Original-Audio Action Peak (`H02` `[1360.44 -> 1379.04]`, `18.59s`)**: Cage panics over his weapon safety while Nance and Farell spot charging Mimics closing within 500 meters.
-  4. **Concrete Suspense Question (`N`, ~5.8s, visuals from `[1485.0 -> 1524.5]`)**: Alien blood rewinds his day upon death, asking whether dying repeatedly can win this war.
+  4. **Concrete Suspense Question (`N`, ~6.2s, visuals from `[1485.0 -> 1524.5]`)**: He dies and wakes up yesterday -- how many deaths will it take to win?
 - **Isolation Check**: `H02` (`1360.44 -> 1379.04`) and Hook picture windows (`[1125.0 -> 1160.0]`, `[1231.0 -> 1275.0]`, `[1485.0 -> 1524.5]`) are NEVER reused in Sections 1–10; Section 1 opens cleanly with the alien invasion origin (never repeating the hook lines).
 
 ---

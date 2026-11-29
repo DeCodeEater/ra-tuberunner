@@ -33,7 +33,7 @@
         "id": "n01",
         "seg": "hook",
         "source": "s1",
-        "text": "Army spokesman Major William Cage drops into battle with zero combat training.",
+        "text": "Major William Cage sells this war on TV. He's never fired a shot.",
         "window": [
           1125.0,
           1160.0
@@ -44,7 +44,7 @@
         "id": "n02",
         "seg": "hook",
         "source": "s1",
-        "text": "Cage hits a burning French beach with a locked rifle.",
+        "text": "Now he's on a French beach, and his rifle won't fire.",
         "window": [
           1231.0,
           1275.0
@@ -64,7 +64,7 @@
         "id": "n03",
         "seg": "hook",
         "source": "s1",
-        "text": "Alien blood rewinds his day upon death, but can dying repeatedly win this war?",
+        "text": "Then he dies, and wakes up yesterday. How many deaths will it take to win?",
         "window": [
           1485.0,
           1524.5
@@ -75,7 +75,7 @@
         "id": "n04",
         "seg": "sec1",
         "source": "s1",
-        "text": "Five years after an alien meteor strike, Mimics have crushed most of mainland Europe.",
+        "text": "Five years ago, an alien meteor hit Germany. Since then, creatures called Mimics have overrun Europe.",
         "window": [
           37.6,
           72.0
@@ -86,7 +86,7 @@
         "id": "n05",
         "seg": "sec1",
         "source": "s1",
-        "text": "One unexpected victory at Verdun turns Sergeant Rita Vrataski into humanity's brightest symbol.",
+        "text": "Humanity's only real win came at Verdun, thanks to one soldier, Rita Vrataski.",
         "window": [
           73.0,
           105.0
@@ -106,7 +106,7 @@
         "id": "n06",
         "seg": "sec1",
         "source": "s1",
-        "text": "Seventeen allied nations build mechanical Exosuit armor to launch Operation Downfall from Britain.",
+        "text": "Now seventeen nations launch Operation Downfall, and Cage is the man selling it on every channel.",
         "window": [
           124.0,
           155.5
@@ -117,7 +117,7 @@
         "id": "n07",
         "seg": "sec1",
         "source": "s1",
-        "text": "In London, supreme commander General Brigham summons Cage to assign his invasion role.",
+        "text": "Then General Brigham, the commander of the whole operation, calls Cage into his London office.",
         "window": [
           216.0,
           283.5
@@ -137,7 +137,7 @@
         "id": "n08",
         "seg": "sec1",
         "source": "s1",
-        "text": "Cage admits he only joined through college ROTC and faints at the sight of blood.",
+        "text": "Cage panics. He's a former ad man, not a soldier, and he can't even handle a paper cut.",
         "window": [
           319.0,
           383.0
@@ -148,7 +148,7 @@
         "id": "n09",
         "seg": "sec1",
         "source": "s1",
-        "text": "Brigham refuses to cancel the order, so Cage threatens to blame the general on television.",
+        "text": "So he tries blackmail, threatening to blame Brigham on air when the body bags come home.",
         "window": [
           408.0,
           444.0
@@ -168,7 +168,7 @@
         "id": "n10",
         "seg": "sec2",
         "source": "s1",
-        "text": "Brigham's guards arrest Cage in the hallway, and he wakes handcuffed inside locked-down Heathrow base.",
+        "text": "Cage bolts, gets taken down, and wakes up in handcuffs at a military base at Heathrow.",
         "window": [
           478.0,
           566.0
@@ -179,7 +179,7 @@
         "id": "n11",
         "seg": "sec2",
         "source": "s1",
-        "text": "Cage demands a phone call to Washington, so Master Sergeant Farell checks his transfer orders.",
+        "text": "He begs Master Sergeant Farell for one phone call, insisting it's all a mistake.",
         "window": [
           567.0,
           669.0
@@ -199,7 +199,7 @@
         "id": "n12",
         "seg": "sec2",
         "source": "s1",
-        "text": "Farell dumps Cage into J Squad under Skinner, Griff, Kimmel, Nance, and Ford.",
+        "text": "Farell dumps the new private on J Squad, a rowdy crew of misfits.",
         "window": [
           700.0,
           785.0
@@ -210,7 +210,7 @@
         "id": "n13",
         "seg": "sec2",
         "source": "s1",
-        "text": "The sergeant warns the crew to beat Cage senseless if he ever tries to run.",
+        "text": "Their orders: make him combat ready by morning, and beat him if he tries to run.",
         "window": [
           785.5,
           815.0
@@ -221,7 +221,7 @@
         "id": "n14",
         "seg": "sec2",
         "source": "s1",
-        "text": "Before dawn, the squad locks Cage inside a heavy Exosuit without teaching him basic controls.",
+        "text": "At dawn, J Squad straps Cage into a combat Exosuit, and he turns to Griff for help.",
         "window": [
           840.0,
           919.5
@@ -241,7 +241,7 @@
         "id": "n15",
         "seg": "sec3",
         "source": "s1",
-        "text": "Farell packs J Squad onto a dropship crossing the English Channel toward France.",
+        "text": "The fleet crosses the Channel, and Skinner, the squad's joker, has a message for the new guy.",
         "window": [
           965.0,
           1069.5
@@ -261,7 +261,7 @@
         "id": "n16",
         "seg": "sec3",
         "source": "s1",
-        "text": "Enemy flak tears the dropship apart mid-air, hurling Cage onto the coastal dunes.",
+        "text": "Before they even land, enemy fire rips the dropship open, and Cage tumbles onto the beach.",
         "window": [
           1161.0,
           1230.0
@@ -272,7 +272,7 @@
         "id": "n17",
         "seg": "sec3",
         "source": "s1",
-        "text": "Instead of light resistance, concentrated alien fire pins the invasion force across the sand.",
+        "text": "Soldiers drop all around him, so Cage does what he does best. He runs.",
         "window": [
           1276.0,
           1339.0
@@ -292,7 +292,7 @@
         "id": "n18",
         "seg": "sec3",
         "source": "s1",
-        "text": "Fast-moving Mimics tear through the dunes and cut down Farell's squadmates around Cage.",
+        "text": "Within minutes, the men around him are torn apart.",
         "window": [
           1380.0,
           1435.0
@@ -303,7 +303,7 @@
         "id": "n19",
         "seg": "sec3",
         "source": "s1",
-        "text": "He crawls into a crater and triggers a Claymore mine against a giant blue Mimic.",
+        "text": "Then a bigger, blue Mimic corners him, and Cage blasts it point-blank with a mine.",
         "window": [
           1436.0,
           1468.0
@@ -314,7 +314,7 @@
         "id": "n20",
         "seg": "sec3",
         "source": "s1",
-        "text": "Acidic blue blood pours over Cage's body and kills him within seconds.",
+        "text": "He kills it. But its blood pours over him, and Cage dies with it.",
         "window": [
           1468.5,
           1484.5
@@ -325,7 +325,7 @@
         "id": "n21",
         "seg": "sec4",
         "source": "s1",
-        "text": "Cage snaps awake back on Heathrow's tarmac as Farell repeats the exact same morning.",
+        "text": "And then he wakes up, handcuffed at Heathrow, a full day before the battle.",
         "window": [
           1525.0,
           1554.8
@@ -345,7 +345,7 @@
         "id": "n22",
         "seg": "sec4",
         "source": "s1",
-        "text": "Nobody heeds his warnings, and Cage soon bleeds out on the beach beside Rita Vrataski.",
+        "text": "Nobody believes him. Back on the beach, he goes down right beside Rita Vrataski.",
         "window": [
           1595.0,
           1795.0
@@ -365,7 +365,7 @@
         "id": "n23",
         "seg": "sec4",
         "source": "s1",
-        "text": "Over repeated loops, Cage tries proving his story to J Squad with private secrets.",
+        "text": "Loop after loop, he tries everything, even reciting J Squad's secrets to prove it.",
         "window": [
           1870.0,
           1934.0
@@ -376,7 +376,7 @@
         "id": "n24",
         "seg": "sec4",
         "source": "s1",
-        "text": "Farell only gags him during deployment, so Cage fights forward until he reaches Rita.",
+        "text": "All it earns him is tape over his mouth. But every death teaches him a little more.",
         "window": [
           1935.0,
           2005.0
@@ -387,7 +387,7 @@
         "id": "n25",
         "seg": "sec4",
         "source": "s1",
-        "text": "He clears the gunfire around her and warns her away from a burning dropship.",
+        "text": "Eventually, he knows the beach well enough to fight his way to Rita.",
         "window": [
           2018.0,
           2057.5
@@ -407,7 +407,7 @@
         "id": "n26",
         "seg": "sec5",
         "source": "s1",
-        "text": "Cage stops arguing on his next wake-up and picks the keys from Farell's pocket.",
+        "text": "So this time, Cage stops arguing. He plays along and lifts the keys from Farell's pocket.",
         "window": [
           2075.0,
           2145.0
@@ -418,7 +418,7 @@
         "id": "n27",
         "seg": "sec5",
         "source": "s1",
-        "text": "One botched escape ends beneath a truck, before Cage slips away to meet Rita.",
+        "text": "His first escape ends under a truck. Next time, he slips away to find Rita.",
         "window": [
           2155.0,
           2285.0
@@ -438,7 +438,7 @@
         "id": "n28",
         "seg": "sec5",
         "source": "s1",
-        "text": "Rita hides Cage from base doctors and reveals she held this power at Verdun.",
+        "text": "Rita swears him to secrecy. She had this power once, at Verdun, and she lost it.",
         "window": [
           2342.0,
           2400.0
@@ -449,7 +449,7 @@
         "id": "n29",
         "seg": "sec5",
         "source": "s1",
-        "text": "She brings him to disgraced scientist Dr. Carter to explain the alien hive mind.",
+        "text": "She takes him to Dr. Carter, a scientist demoted to mechanic for believing her.",
         "window": [
           2437.0,
           2515.0
@@ -460,7 +460,7 @@
         "id": "n30",
         "seg": "sec5",
         "source": "s1",
-        "text": "Whenever a rare Alpha dies, the central Omega brain resets time with total recall.",
+        "text": "Kill a rare Alpha, he explains, and the Mimics' brain, the Omega, resets the whole day.",
         "window": [
           2516.0,
           2568.0
@@ -480,7 +480,7 @@
         "id": "n31",
         "seg": "sec5",
         "source": "s1",
-        "text": "By absorbing Alpha blood, Cage hijacked that reset link away from the Omega.",
+        "text": "By soaking in Alpha blood, Cage stole that reset power for himself.",
         "window": [
           2584.0,
           2637.5
@@ -500,7 +500,7 @@
         "id": "n32",
         "seg": "sec6",
         "source": "s1",
-        "text": "Rita expects the hunting Omega to leak visions of its location during Cage's combat drills.",
+        "text": "The Omega will send him visions of its lair. Cage's job is to get Rita there alive.",
         "window": [
           2710.0,
           2785.0
@@ -511,7 +511,7 @@
         "id": "n33",
         "seg": "sec6",
         "source": "s1",
-        "text": "Cage shatters his back in training and asks why she refuses to treat his wounds.",
+        "text": "When Cage breaks his back in training, Rita gives him one rule: if you get hurt, make sure you die.",
         "window": [
           2800.0,
           2844.5
@@ -531,7 +531,7 @@
         "id": "n34",
         "seg": "sec6",
         "source": "s1",
-        "text": "Rita shoots Cage to force a fresh reset and trains him across dozens more deaths.",
+        "text": "So she shoots him, and they start over. Again, and again, and again.",
         "window": [
           2863.5,
           2935.0
@@ -542,7 +542,7 @@
         "id": "n35",
         "seg": "sec6",
         "source": "s1",
-        "text": "He begins seeing a mountain dam in German territory, though the beach still stops them.",
+        "text": "Finally, he sees a dam in the mountains. Now they just have to survive the beach.",
         "window": [
           2960.0,
           3075.0
@@ -553,7 +553,7 @@
         "id": "n36",
         "seg": "sec6",
         "source": "s1",
-        "text": "Countless defeats drain Cage completely, so he abandons the assault for a London pub.",
+        "text": "After endless failed runs, Cage skips the invasion and heads to a London pub.",
         "window": [
           3105.0,
           3312.0
@@ -573,7 +573,7 @@
         "id": "n37",
         "seg": "sec6",
         "source": "s1",
-        "text": "Mimics hit London while Carter locates Curnera Dam, leaving Cage convinced escape is hopeless.",
+        "text": "The Mimics hit London. Next loop, Carter finds the dam, but Cage has run out of hope.",
         "window": [
           3340.0,
           3433.8
@@ -593,7 +593,7 @@
         "id": "n38",
         "seg": "sec7",
         "source": "s1",
-        "text": "Master combat skills finally carry Cage and Rita past the dunes to a trailer park.",
+        "text": "And it shows. Next run, they finally fight their way off the beach together.",
         "window": [
           3464.0,
           3555.0
@@ -604,7 +604,7 @@
         "id": "n39",
         "seg": "sec7",
         "source": "s1",
-        "text": "Rita lures Mimics toward an SUV so Cage can escape in a camper-towed minivan.",
+        "text": "Rita draws the Mimics away, Cage steals a minivan, and they escape, trailer still attached.",
         "window": [
           3560.0,
           3630.0
@@ -615,7 +615,7 @@
         "id": "n40",
         "seg": "sec7",
         "source": "s1",
-        "text": "Along the French highway, Cage slips up and mentions a dead soldier named Hendricks.",
+        "text": "On the road, Cage shows he knows her too well, then mentions a soldier called Hendricks.",
         "window": [
           3673.0,
           3746.0
@@ -635,7 +635,7 @@
         "id": "n41",
         "seg": "sec7",
         "source": "s1",
-        "text": "At a quiet farmhouse, they find a grounded helicopter while Rita nurses a bleeding shoulder.",
+        "text": "Now he understands why she lets no one close. At a farmhouse, they find a helicopter.",
         "window": [
           3835.0,
           3960.0
@@ -646,7 +646,7 @@
         "id": "n42",
         "seg": "sec7",
         "source": "s1",
-        "text": "Cage stalls with three-sugar coffee until she catches on that he has lived this stop before.",
+        "text": "He stalls her with coffee, three sugars, just how she likes it. Rita realizes he's been here before.",
         "window": [
           3961.0,
           4050.0
@@ -657,7 +657,7 @@
         "id": "n43",
         "seg": "sec7",
         "source": "s1",
-        "text": "Cage warns her of a buried ambush outside, yet Rita refuses to hide inside the cellar.",
+        "text": "If she starts that helicopter, she dies. Cage begs her to hide in the cellar.",
         "window": [
           4051.0,
           4098.0
@@ -677,7 +677,7 @@
         "id": "n44",
         "seg": "sec7",
         "source": "s1",
-        "text": "Rita still starts the chopper, triggers the ambush, and whispers her middle name, Rose.",
+        "text": "She goes anyway. The ambush hits, and with her last breath, Rita tells him her middle name. Rose.",
         "window": [
           4125.0,
           4225.0
@@ -688,7 +688,7 @@
         "id": "n45",
         "seg": "sec8",
         "source": "s1",
-        "text": "Cage refuses to watch her die again, so he skips meeting Rita and deploys helmetless.",
+        "text": "Cage can't watch her die again. So this time, he leaves Rita out of it and goes alone.",
         "window": [
           4233.0,
           4331.0
@@ -699,7 +699,7 @@
         "id": "n46",
         "seg": "sec8",
         "source": "s1",
-        "text": "He flies solo to snowy Curnera Dam, where an Alpha pins him to drain his blood.",
+        "text": "He fights all the way to the dam by himself. Inside, an Alpha is waiting.",
         "window": [
           4359.0,
           4520.0
@@ -710,7 +710,7 @@
         "id": "n47",
         "seg": "sec8",
         "source": "s1",
-        "text": "After drowning to reset, Cage reports back to Carter that the dam was empty.",
+        "text": "Cage drowns himself to reset, and tells Carter the Omega wasn't there.",
         "window": [
           4521.0,
           4531.2
@@ -730,7 +730,7 @@
         "id": "n48",
         "seg": "sec8",
         "source": "s1",
-        "text": "Carter unveils a transponder inside Brigham's Whitehall safe that tracks the Omega through Cage.",
+        "text": "Carter's tracker could find the Omega through Cage. The catch: it's locked in Brigham's safe.",
         "window": [
           4558.0,
           4649.0
@@ -741,7 +741,7 @@
         "id": "n49",
         "seg": "sec8",
         "source": "s1",
-        "text": "Cage and Rita bluff into Whitehall so Cage can prove tomorrow's defeat to the general.",
+        "text": "So Cage and Rita walk straight back into the office where this nightmare began.",
         "window": [
           4650.0,
           4681.5
@@ -761,7 +761,7 @@
         "id": "n50",
         "seg": "sec8",
         "source": "s1",
-        "text": "Cage exposes private facts to secretary Iris as well, forcing Brigham to surrender the device.",
+        "text": "Cage reels off secrets nobody could know, until Brigham finally opens the safe.",
         "window": [
           4728.0,
           4882.0
@@ -772,7 +772,7 @@
         "id": "n51",
         "seg": "sec9",
         "source": "s1",
-        "text": "Guards chase them outside Whitehall, so Cage stabs the transponder straight into his thigh.",
+        "text": "Guards chase them out, and with no time left, Cage jams the tracker into his own leg.",
         "window": [
           4886.0,
           4935.5
@@ -792,7 +792,7 @@
         "id": "n52",
         "seg": "sec9",
         "source": "s1",
-        "text": "An armored truck smashes their car, and doctors treat unconscious Cage with fresh blood.",
+        "text": "Seconds later, a truck slams into their car. Cage wakes up in a hospital bed.",
         "window": [
           4960.0,
           5046.0
@@ -803,7 +803,7 @@
         "id": "n53",
         "seg": "sec9",
         "source": "s1",
-        "text": "Rita breaks free and storms his hospital room ready to reset him on the spot.",
+        "text": "Rita bursts in alive, and goes to reset him the only way she knows.",
         "window": [
           5072.0,
           5095.5
@@ -823,7 +823,7 @@
         "id": "n54",
         "seg": "sec9",
         "source": "s1",
-        "text": "With under three hours before Downfall launches, Cage exposes J Squad's secrets, yet they balk.",
+        "text": "One life, three hours left. Cage needs J Squad, but they won't follow a deserter.",
         "window": [
           5127.0,
           5238.5
@@ -843,7 +843,7 @@
         "id": "n55",
         "seg": "sec9",
         "source": "s1",
-        "text": "Cage warns the squad never to kill an Alpha during the raid toward Paris.",
+        "text": "They steal a dropship, and Cage gives one rule: whatever happens, do not kill an Alpha.",
         "window": [
           5278.0,
           5365.0
@@ -854,7 +854,7 @@
         "id": "n56",
         "seg": "sec9",
         "source": "s1",
-        "text": "Anti-aircraft beams rip the dropship over the city, killing Kimmel while Cage ejects Rita.",
+        "text": "Over Paris, enemy fire tears the ship apart, and Cage drops Rita out first.",
         "window": [
           5366.0,
           5412.0
@@ -865,7 +865,7 @@
         "id": "n57",
         "seg": "sec10",
         "source": "s1",
-        "text": "Cage, Rita, Ford, Skinner, and injured Griff regroup near the Louvre with almost no ammunition.",
+        "text": "Only Rita and three squadmates survive, almost out of ammo. And this time, Cage has no idea what happens next.",
         "window": [
           5425.0,
           5600.0
@@ -876,7 +876,7 @@
         "id": "n58",
         "seg": "sec10",
         "source": "s1",
-        "text": "Because Griff cannot keep up, he and Skinner hold the courtyard while the others hotwire a wrecked dropship.",
+        "text": "Their ride in is a wrecked dropship. But Griff is too hurt to make the run.",
         "window": [
           5605.0,
           5685.0
@@ -896,7 +896,7 @@
         "id": "n59",
         "seg": "sec10",
         "source": "s1",
-        "text": "Cage and Rita ram straight through the glass pyramid, ending up alone inside the flooded vault.",
+        "text": "Cage and Rita crash the dropship through the Louvre's glass pyramid, right into the Omega's flooded lair.",
         "window": [
           5705.0,
           5880.0
@@ -907,7 +907,7 @@
         "id": "n60",
         "seg": "sec10",
         "source": "s1",
-        "text": "Cage offers to lure away a guarding Alpha so Rita can destroy the Omega core.",
+        "text": "The Omega is right below them, but an Alpha stands guard. Cage offers to draw it away.",
         "window": [
           5905.0,
           5948.5
@@ -927,7 +927,7 @@
         "id": "n61",
         "seg": "sec10",
         "source": "s1",
-        "text": "Cage accepts her sacrifice, and they share one quiet farewell before she draws fire.",
+        "text": "Cage knows she's right. They share one last moment before she goes.",
         "window": [
           5965.0,
           5985.0
@@ -947,7 +947,7 @@
         "id": "n62",
         "seg": "sec10",
         "source": "s1",
-        "text": "Rita draws the Alpha away and falls while Cage dives underwater, detonating grenades inside the Omega.",
+        "text": "Rita lures the Alpha away. Cage dives for the Omega, takes a fatal hit, and lets the grenades go.",
         "window": [
           6010.0,
           6175.0
@@ -958,7 +958,7 @@
         "id": "n63",
         "seg": "sec10",
         "source": "s1",
-        "text": "Glowing blue Omega energy floods into Cage, snapping him awake in London one day earlier.",
+        "text": "The Omega's blood washes over him, and Cage wakes up in London, before he ever met Brigham.",
         "window": [
           6176.0,
           6225.0
@@ -969,7 +969,7 @@
         "id": "n64",
         "seg": "sec10",
         "source": "s1",
-        "text": "Live television broadcasts announce that an energy surge in Paris collapsed the Mimic army.",
+        "text": "The news says an energy surge in Paris has left the Mimics unable to fight.",
         "window": [
           6226.0,
           6264.0
@@ -980,7 +980,7 @@
         "id": "n65",
         "seg": "sec10",
         "source": "s1",
-        "text": "Cage passes a healthy J Squad on tarmac drills and seeks out Rita again.",
+        "text": "J Squad is alive and well. So Cage goes looking for Rita.",
         "window": [
           6265.0,
           6333.4
@@ -1000,7 +1000,7 @@
         "id": "n66",
         "seg": "sec10",
         "source": "s1",
-        "text": "For the first time, tomorrow belongs to them before she ever knows his name.",
+        "text": "She has no idea who he is. But he knows her middle name is Rose.",
         "window": [
           6346.5,
           6355.0
@@ -1013,269 +1013,267 @@
     "narration": [
       {
         "id": "n01",
-        "text": "Army spokesman Major William Cage drops into battle with zero combat training.",
-        "file": "media/vo/n01.wav",
-        "duration": 3.9203
+        "text": "Major William Cage sells this war on TV. He's never fired a shot."
       },
       {
         "id": "n02",
-        "text": "Cage hits a burning French beach with a locked rifle."
+        "text": "Now he's on a French beach, and his rifle won't fire."
       },
       {
         "id": "n03",
-        "text": "Alien blood rewinds his day upon death, but can dying repeatedly win this war?"
+        "text": "Then he dies, and wakes up yesterday. How many deaths will it take to win?"
       },
       {
         "id": "n04",
-        "text": "Five years after an alien meteor strike, Mimics have crushed most of mainland Europe."
+        "text": "Five years ago, an alien meteor hit Germany. Since then, creatures called Mimics have overrun Europe."
       },
       {
         "id": "n05",
-        "text": "One unexpected victory at Verdun turns Sergeant Rita Vrataski into humanity's brightest symbol."
+        "text": "Humanity's only real win came at Verdun, thanks to one soldier, Rita Vrataski."
       },
       {
         "id": "n06",
-        "text": "Seventeen allied nations build mechanical Exosuit armor to launch Operation Downfall from Britain."
+        "text": "Now seventeen nations launch Operation Downfall, and Cage is the man selling it on every channel."
       },
       {
         "id": "n07",
-        "text": "In London, supreme commander General Brigham summons Cage to assign his invasion role."
+        "text": "Then General Brigham, the commander of the whole operation, calls Cage into his London office."
       },
       {
         "id": "n08",
-        "text": "Cage admits he only joined through college ROTC and faints at the sight of blood."
+        "text": "Cage panics. He's a former ad man, not a soldier, and he can't even handle a paper cut."
       },
       {
         "id": "n09",
-        "text": "Brigham refuses to cancel the order, so Cage threatens to blame the general on television."
+        "text": "So he tries blackmail, threatening to blame Brigham on air when the body bags come home."
       },
       {
         "id": "n10",
-        "text": "Brigham's guards arrest Cage in the hallway, and he wakes handcuffed inside locked-down Heathrow base."
+        "text": "Cage bolts, gets taken down, and wakes up in handcuffs at a military base at Heathrow."
       },
       {
         "id": "n11",
-        "text": "Cage demands a phone call to Washington, so Master Sergeant Farell checks his transfer orders."
+        "text": "He begs Master Sergeant Farell for one phone call, insisting it's all a mistake."
       },
       {
         "id": "n12",
-        "text": "Farell dumps Cage into J Squad under Skinner, Griff, Kimmel, Nance, and Ford."
+        "text": "Farell dumps the new private on J Squad, a rowdy crew of misfits."
       },
       {
         "id": "n13",
-        "text": "The sergeant warns the crew to beat Cage senseless if he ever tries to run."
+        "text": "Their orders: make him combat ready by morning, and beat him if he tries to run."
       },
       {
         "id": "n14",
-        "text": "Before dawn, the squad locks Cage inside a heavy Exosuit without teaching him basic controls."
+        "text": "At dawn, J Squad straps Cage into a combat Exosuit, and he turns to Griff for help."
       },
       {
         "id": "n15",
-        "text": "Farell packs J Squad onto a dropship crossing the English Channel toward France."
+        "text": "The fleet crosses the Channel, and Skinner, the squad's joker, has a message for the new guy."
       },
       {
         "id": "n16",
-        "text": "Enemy flak tears the dropship apart mid-air, hurling Cage onto the coastal dunes."
+        "text": "Before they even land, enemy fire rips the dropship open, and Cage tumbles onto the beach."
       },
       {
         "id": "n17",
-        "text": "Instead of light resistance, concentrated alien fire pins the invasion force across the sand."
+        "text": "Soldiers drop all around him, so Cage does what he does best. He runs."
       },
       {
         "id": "n18",
-        "text": "Fast-moving Mimics tear through the dunes and cut down Farell's squadmates around Cage."
+        "text": "Within minutes, the men around him are torn apart."
       },
       {
         "id": "n19",
-        "text": "He crawls into a crater and triggers a Claymore mine against a giant blue Mimic."
+        "text": "Then a bigger, blue Mimic corners him, and Cage blasts it point-blank with a mine."
       },
       {
         "id": "n20",
-        "text": "Acidic blue blood pours over Cage's body and kills him within seconds."
+        "text": "He kills it. But its blood pours over him, and Cage dies with it."
       },
       {
         "id": "n21",
-        "text": "Cage snaps awake back on Heathrow's tarmac as Farell repeats the exact same morning."
+        "text": "And then he wakes up, handcuffed at Heathrow, a full day before the battle."
       },
       {
         "id": "n22",
-        "text": "Nobody heeds his warnings, and Cage soon bleeds out on the beach beside Rita Vrataski."
+        "text": "Nobody believes him. Back on the beach, he goes down right beside Rita Vrataski."
       },
       {
         "id": "n23",
-        "text": "Over repeated loops, Cage tries proving his story to J Squad with private secrets."
+        "text": "Loop after loop, he tries everything, even reciting J Squad's secrets to prove it."
       },
       {
         "id": "n24",
-        "text": "Farell only gags him during deployment, so Cage fights forward until he reaches Rita."
+        "text": "All it earns him is tape over his mouth. But every death teaches him a little more."
       },
       {
         "id": "n25",
-        "text": "He clears the gunfire around her and warns her away from a burning dropship."
+        "text": "Eventually, he knows the beach well enough to fight his way to Rita."
       },
       {
         "id": "n26",
-        "text": "Cage stops arguing on his next wake-up and picks the keys from Farell's pocket."
+        "text": "So this time, Cage stops arguing. He plays along and lifts the keys from Farell's pocket."
       },
       {
         "id": "n27",
-        "text": "One botched escape ends beneath a truck, before Cage slips away to meet Rita."
+        "text": "His first escape ends under a truck. Next time, he slips away to find Rita."
       },
       {
         "id": "n28",
-        "text": "Rita hides Cage from base doctors and reveals she held this power at Verdun."
+        "text": "Rita swears him to secrecy. She had this power once, at Verdun, and she lost it."
       },
       {
         "id": "n29",
-        "text": "She brings him to disgraced scientist Dr. Carter to explain the alien hive mind."
+        "text": "She takes him to Dr. Carter, a scientist demoted to mechanic for believing her."
       },
       {
         "id": "n30",
-        "text": "Whenever a rare Alpha dies, the central Omega brain resets time with total recall."
+        "text": "Kill a rare Alpha, he explains, and the Mimics' brain, the Omega, resets the whole day."
       },
       {
         "id": "n31",
-        "text": "By absorbing Alpha blood, Cage hijacked that reset link away from the Omega."
+        "text": "By soaking in Alpha blood, Cage stole that reset power for himself."
       },
       {
         "id": "n32",
-        "text": "Rita expects the hunting Omega to leak visions of its location during Cage's combat drills."
+        "text": "The Omega will send him visions of its lair. Cage's job is to get Rita there alive."
       },
       {
         "id": "n33",
-        "text": "Cage shatters his back in training and asks why she refuses to treat his wounds."
+        "text": "When Cage breaks his back in training, Rita gives him one rule: if you get hurt, make sure you die."
       },
       {
         "id": "n34",
-        "text": "Rita shoots Cage to force a fresh reset and trains him across dozens more deaths."
+        "text": "So she shoots him, and they start over. Again, and again, and again."
       },
       {
         "id": "n35",
-        "text": "He begins seeing a mountain dam in German territory, though the beach still stops them."
+        "text": "Finally, he sees a dam in the mountains. Now they just have to survive the beach."
       },
       {
         "id": "n36",
-        "text": "Countless defeats drain Cage completely, so he abandons the assault for a London pub."
+        "text": "After endless failed runs, Cage skips the invasion and heads to a London pub."
       },
       {
         "id": "n37",
-        "text": "Mimics hit London while Carter locates Curnera Dam, leaving Cage convinced escape is hopeless."
+        "text": "The Mimics hit London. Next loop, Carter finds the dam, but Cage has run out of hope."
       },
       {
         "id": "n38",
-        "text": "Master combat skills finally carry Cage and Rita past the dunes to a trailer park."
+        "text": "And it shows. Next run, they finally fight their way off the beach together."
       },
       {
         "id": "n39",
-        "text": "Rita lures Mimics toward an SUV so Cage can escape in a camper-towed minivan."
+        "text": "Rita draws the Mimics away, Cage steals a minivan, and they escape, trailer still attached."
       },
       {
         "id": "n40",
-        "text": "Along the French highway, Cage slips up and mentions a dead soldier named Hendricks."
+        "text": "On the road, Cage shows he knows her too well, then mentions a soldier called Hendricks."
       },
       {
         "id": "n41",
-        "text": "At a quiet farmhouse, they find a grounded helicopter while Rita nurses a bleeding shoulder."
+        "text": "Now he understands why she lets no one close. At a farmhouse, they find a helicopter."
       },
       {
         "id": "n42",
-        "text": "Cage stalls with three-sugar coffee until she catches on that he has lived this stop before."
+        "text": "He stalls her with coffee, three sugars, just how she likes it. Rita realizes he's been here before."
       },
       {
         "id": "n43",
-        "text": "Cage warns her of a buried ambush outside, yet Rita refuses to hide inside the cellar."
+        "text": "If she starts that helicopter, she dies. Cage begs her to hide in the cellar."
       },
       {
         "id": "n44",
-        "text": "Rita still starts the chopper, triggers the ambush, and whispers her middle name, Rose."
+        "text": "She goes anyway. The ambush hits, and with her last breath, Rita tells him her middle name. Rose."
       },
       {
         "id": "n45",
-        "text": "Cage refuses to watch her die again, so he skips meeting Rita and deploys helmetless."
+        "text": "Cage can't watch her die again. So this time, he leaves Rita out of it and goes alone."
       },
       {
         "id": "n46",
-        "text": "He flies solo to snowy Curnera Dam, where an Alpha pins him to drain his blood."
+        "text": "He fights all the way to the dam by himself. Inside, an Alpha is waiting."
       },
       {
         "id": "n47",
-        "text": "After drowning to reset, Cage reports back to Carter that the dam was empty."
+        "text": "Cage drowns himself to reset, and tells Carter the Omega wasn't there."
       },
       {
         "id": "n48",
-        "text": "Carter unveils a transponder inside Brigham's Whitehall safe that tracks the Omega through Cage."
+        "text": "Carter's tracker could find the Omega through Cage. The catch: it's locked in Brigham's safe."
       },
       {
         "id": "n49",
-        "text": "Cage and Rita bluff into Whitehall so Cage can prove tomorrow's defeat to the general."
+        "text": "So Cage and Rita walk straight back into the office where this nightmare began."
       },
       {
         "id": "n50",
-        "text": "Cage exposes private facts to secretary Iris as well, forcing Brigham to surrender the device."
+        "text": "Cage reels off secrets nobody could know, until Brigham finally opens the safe."
       },
       {
         "id": "n51",
-        "text": "Guards chase them outside Whitehall, so Cage stabs the transponder straight into his thigh."
+        "text": "Guards chase them out, and with no time left, Cage jams the tracker into his own leg."
       },
       {
         "id": "n52",
-        "text": "An armored truck smashes their car, and doctors treat unconscious Cage with fresh blood."
+        "text": "Seconds later, a truck slams into their car. Cage wakes up in a hospital bed."
       },
       {
         "id": "n53",
-        "text": "Rita breaks free and storms his hospital room ready to reset him on the spot."
+        "text": "Rita bursts in alive, and goes to reset him the only way she knows."
       },
       {
         "id": "n54",
-        "text": "With under three hours before Downfall launches, Cage exposes J Squad's secrets, yet they balk."
+        "text": "One life, three hours left. Cage needs J Squad, but they won't follow a deserter."
       },
       {
         "id": "n55",
-        "text": "Cage warns the squad never to kill an Alpha during the raid toward Paris."
+        "text": "They steal a dropship, and Cage gives one rule: whatever happens, do not kill an Alpha."
       },
       {
         "id": "n56",
-        "text": "Anti-aircraft beams rip the dropship over the city, killing Kimmel while Cage ejects Rita."
+        "text": "Over Paris, enemy fire tears the ship apart, and Cage drops Rita out first."
       },
       {
         "id": "n57",
-        "text": "Cage, Rita, Ford, Skinner, and injured Griff regroup near the Louvre with almost no ammunition."
+        "text": "Only Rita and three squadmates survive, almost out of ammo. And this time, Cage has no idea what happens next."
       },
       {
         "id": "n58",
-        "text": "Because Griff cannot keep up, he and Skinner hold the courtyard while the others hotwire a wrecked dropship."
+        "text": "Their ride in is a wrecked dropship. But Griff is too hurt to make the run."
       },
       {
         "id": "n59",
-        "text": "Cage and Rita ram straight through the glass pyramid, ending up alone inside the flooded vault."
+        "text": "Cage and Rita crash the dropship through the Louvre's glass pyramid, right into the Omega's flooded lair."
       },
       {
         "id": "n60",
-        "text": "Cage offers to lure away a guarding Alpha so Rita can destroy the Omega core."
+        "text": "The Omega is right below them, but an Alpha stands guard. Cage offers to draw it away."
       },
       {
         "id": "n61",
-        "text": "Cage accepts her sacrifice, and they share one quiet farewell before she draws fire."
+        "text": "Cage knows she's right. They share one last moment before she goes."
       },
       {
         "id": "n62",
-        "text": "Rita draws the Alpha away and falls while Cage dives underwater, detonating grenades inside the Omega."
+        "text": "Rita lures the Alpha away. Cage dives for the Omega, takes a fatal hit, and lets the grenades go."
       },
       {
         "id": "n63",
-        "text": "Glowing blue Omega energy floods into Cage, snapping him awake in London one day earlier."
+        "text": "The Omega's blood washes over him, and Cage wakes up in London, before he ever met Brigham."
       },
       {
         "id": "n64",
-        "text": "Live television broadcasts announce that an energy surge in Paris collapsed the Mimic army."
+        "text": "The news says an energy surge in Paris has left the Mimics unable to fight."
       },
       {
         "id": "n65",
-        "text": "Cage passes a healthy J Squad on tarmac drills and seeks out Rita again."
+        "text": "J Squad is alive and well. So Cage goes looking for Rita."
       },
       {
         "id": "n66",
-        "text": "For the first time, tomorrow belongs to them before she ever knows his name."
+        "text": "She has no idea who he is. But he knows her middle name is Rose."
       }
     ]
   }
