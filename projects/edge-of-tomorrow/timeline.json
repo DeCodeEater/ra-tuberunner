@@ -5,7 +5,7 @@
     "voice": {
       "engine": "fish",
       "voice_id": "45e8dcfa5c364f16af99cf8d823f5113",
-      "consent": "unknown"
+      "consent": "granted"
     }
   },
   "canvas": {
@@ -21,11 +21,11 @@
     }
   },
   "sources": {
-    "s1": "D:\\Movies\\Movies\\Edge Of Tomorrow 2014 1080p DS4K SDR BluRay x265 10bit H.mkv"
+    "s1": "media/source_vocals.mkv"
   },
   "recap": {
     "transcripts": {
-      "s1": "media/transcript.json"
+      "s1": "media/transcript_clean.json"
     },
     "items": [
       {
@@ -1006,7 +1006,8 @@
           6355.0
         ]
       }
-    ]
+    ],
+    "narration_gain": 0.4
   },
   "video": [],
   "audio": {
@@ -1015,398 +1016,479 @@
         "id": "n01",
         "text": "Major William Cage sells this war on TV. He's never fired a shot.",
         "file": "media/vo/n01.wav",
-        "duration": 3.6578
+        "duration": 3.6578,
+        "gain": 0.4
       },
       {
         "id": "n02",
         "text": "Now he's on a French beach, and his rifle won't fire.",
         "file": "media/vo/n02.wav",
-        "duration": 2.675
+        "duration": 2.675,
+        "gain": 0.4
       },
       {
         "id": "n03",
         "text": "Then he dies, and wakes up yesterday. How many deaths will it take to win?",
         "file": "media/vo/n03.wav",
-        "duration": 3.6222
+        "duration": 3.6222,
+        "gain": 0.4
       },
       {
         "id": "n04",
         "text": "Five years ago, an alien meteor hit Germany. Since then, creatures called Mimics have overrun Europe.",
         "file": "media/vo/n04.wav",
-        "duration": 5.16
+        "duration": 5.16,
+        "gain": 0.4
       },
       {
         "id": "n05",
         "text": "Humanity's only real win came at Verdun, thanks to one soldier, Rita Vrataski.",
         "file": "media/vo/n05.wav",
-        "duration": 4.5673
+        "duration": 4.5673,
+        "gain": 0.4
       },
       {
         "id": "n06",
         "text": "Now seventeen nations launch Operation Downfall, and Cage is the man selling it on every channel.",
         "file": "media/vo/n06.wav",
-        "duration": 4.8361
+        "duration": 4.8361,
+        "gain": 0.4
       },
       {
         "id": "n07",
         "text": "Then General Brigham, the commander of the whole operation, calls Cage into his London office.",
         "file": "media/vo/n07.wav",
-        "duration": 4.3731
+        "duration": 4.3731,
+        "gain": 0.4
       },
       {
         "id": "n08",
         "text": "Cage panics. He's a former ad man, not a soldier, and he can't even handle a paper cut.",
         "file": "media/vo/n08.wav",
-        "duration": 4.6102
+        "duration": 4.6102,
+        "gain": 0.4
       },
       {
         "id": "n09",
         "text": "So he tries blackmail, threatening to blame Brigham on air when the body bags come home.",
         "file": "media/vo/n09.wav",
-        "duration": 4.2343
+        "duration": 4.2343,
+        "gain": 0.4
       },
       {
         "id": "n10",
         "text": "Cage bolts, gets taken down, and wakes up in handcuffs at a military base at Heathrow.",
         "file": "media/vo/n10.wav",
-        "duration": 4.3259
+        "duration": 4.3259,
+        "gain": 0.4
       },
       {
         "id": "n11",
         "text": "He begs Master Sergeant Farell for one phone call, insisting it's all a mistake.",
         "file": "media/vo/n11.wav",
-        "duration": 4.0419
+        "duration": 4.0419,
+        "gain": 0.4
       },
       {
         "id": "n12",
         "text": "Farell dumps the new private on J Squad, a rowdy crew of misfits.",
         "file": "media/vo/n12.wav",
-        "duration": 3.6291
+        "duration": 3.6291,
+        "gain": 0.4
       },
       {
         "id": "n13",
         "text": "Their orders: make him combat ready by morning, and beat him if he tries to run.",
         "file": "media/vo/n13.wav",
-        "duration": 3.8242
+        "duration": 3.8242,
+        "gain": 0.4
       },
       {
         "id": "n14",
         "text": "At dawn, J Squad straps Cage into a combat Exosuit, and he turns to Griff for help.",
         "file": "media/vo/n14.wav",
-        "duration": 4.6085
+        "duration": 4.6085,
+        "gain": 0.4
       },
       {
         "id": "n15",
         "text": "The fleet crosses the Channel, and Skinner, the squad's joker, has a message for the new guy.",
         "file": "media/vo/n15.wav",
-        "duration": 4.348
+        "duration": 4.348,
+        "gain": 0.4
       },
       {
         "id": "n16",
         "text": "Before they even land, enemy fire rips the dropship open, and Cage tumbles onto the beach.",
         "file": "media/vo/n16.wav",
-        "duration": 4.6304
+        "duration": 4.6304,
+        "gain": 0.4
       },
       {
         "id": "n17",
         "text": "Soldiers drop all around him, so Cage does what he does best. He runs.",
         "file": "media/vo/n17.wav",
-        "duration": 4.0374
+        "duration": 4.0374,
+        "gain": 0.4
       },
       {
         "id": "n18",
         "text": "Within minutes, the men around him are torn apart.",
         "file": "media/vo/n18.wav",
-        "duration": 2.2811
+        "duration": 2.2811,
+        "gain": 0.4
       },
       {
         "id": "n19",
         "text": "Then a bigger, blue Mimic corners him, and Cage blasts it point-blank with a mine.",
         "file": "media/vo/n19.wav",
-        "duration": 3.8832
+        "duration": 3.8832,
+        "gain": 0.4
       },
       {
         "id": "n20",
         "text": "He kills it. But its blood pours over him, and Cage dies with it.",
         "file": "media/vo/n20.wav",
-        "duration": 3.4382
+        "duration": 3.4382,
+        "gain": 0.4
       },
       {
         "id": "n21",
         "text": "And then he wakes up, handcuffed at Heathrow, a full day before the battle.",
         "file": "media/vo/n21.wav",
-        "duration": 3.5706
+        "duration": 3.5706,
+        "gain": 0.4
       },
       {
         "id": "n22",
         "text": "Nobody believes him. Back on the beach, he goes down right beside Rita Vrataski.",
         "file": "media/vo/n22.wav",
-        "duration": 4.0014
+        "duration": 4.0014,
+        "gain": 0.4
       },
       {
         "id": "n23",
         "text": "Loop after loop, he tries everything, even reciting J Squad's secrets to prove it.",
         "file": "media/vo/n23.wav",
-        "duration": 4.2339
+        "duration": 4.2339,
+        "gain": 0.4
       },
       {
         "id": "n24",
         "text": "All it earns him is tape over his mouth. But every death teaches him a little more.",
         "file": "media/vo/n24.wav",
-        "duration": 3.7636
+        "duration": 3.7636,
+        "gain": 0.4
       },
       {
         "id": "n25",
         "text": "Eventually, he knows the beach well enough to fight his way to Rita.",
         "file": "media/vo/n25.wav",
-        "duration": 2.9084
+        "duration": 2.9084,
+        "gain": 0.4
       },
       {
         "id": "n26",
         "text": "So this time, Cage stops arguing. He plays along and lifts the keys from Farell's pocket.",
         "file": "media/vo/n26.wav",
-        "duration": 4.6347
+        "duration": 4.6347,
+        "gain": 0.4
       },
       {
         "id": "n27",
         "text": "His first escape ends under a truck. Next time, he slips away to find Rita.",
         "file": "media/vo/n27.wav",
-        "duration": 3.8244
+        "duration": 3.8244,
+        "gain": 0.4
       },
       {
         "id": "n28",
         "text": "Rita swears him to secrecy. She had this power once, at Verdun, and she lost it.",
         "file": "media/vo/n28.wav",
-        "duration": 4.3726
+        "duration": 4.3726,
+        "gain": 0.4
       },
       {
         "id": "n29",
         "text": "She takes him to Dr. Carter, a scientist demoted to mechanic for believing her.",
         "file": "media/vo/n29.wav",
-        "duration": 3.7829
+        "duration": 3.7829,
+        "gain": 0.4
       },
       {
         "id": "n30",
         "text": "Kill a rare Alpha, he explains, and the Mimics' brain, the Omega, resets the whole day.",
         "file": "media/vo/n30.wav",
-        "duration": 4.7659
+        "duration": 4.7659,
+        "gain": 0.4
       },
       {
         "id": "n31",
         "text": "By soaking in Alpha blood, Cage stole that reset power for himself.",
         "file": "media/vo/n31.wav",
-        "duration": 3.4518
+        "duration": 3.4518,
+        "gain": 0.4
       },
       {
         "id": "n32",
         "text": "The Omega will send him visions of its lair. Cage's job is to get Rita there alive.",
         "file": "media/vo/n32.wav",
-        "duration": 4.0545
+        "duration": 4.0545,
+        "gain": 0.4
       },
       {
         "id": "n33",
         "text": "When Cage breaks his back in training, Rita gives him one rule: if you get hurt, make sure you die.",
         "file": "media/vo/n33.wav",
-        "duration": 4.7794
+        "duration": 4.7794,
+        "gain": 0.4
       },
       {
         "id": "n34",
         "text": "So she shoots him, and they start over. Again, and again, and again.",
         "file": "media/vo/n34.wav",
-        "duration": 3.5821
+        "duration": 3.5821,
+        "gain": 0.4
       },
       {
         "id": "n35",
         "text": "Finally, he sees a dam in the mountains. Now they just have to survive the beach.",
         "file": "media/vo/n35.wav",
-        "duration": 3.7466
+        "duration": 3.7466,
+        "gain": 0.4
       },
       {
         "id": "n36",
         "text": "After endless failed runs, Cage skips the invasion and heads to a London pub.",
         "file": "media/vo/n36.wav",
-        "duration": 4.0893
+        "duration": 4.0893,
+        "gain": 0.4
       },
       {
         "id": "n37",
         "text": "The Mimics hit London. Next loop, Carter finds the dam, but Cage has run out of hope.",
         "file": "media/vo/n37.wav",
-        "duration": 4.4513
+        "duration": 4.4513,
+        "gain": 0.4
       },
       {
         "id": "n38",
         "text": "And it shows. Next run, they finally fight their way off the beach together.",
         "file": "media/vo/n38.wav",
-        "duration": 3.6685
+        "duration": 3.6685,
+        "gain": 0.4
       },
       {
         "id": "n39",
         "text": "Rita draws the Mimics away, Cage steals a minivan, and they escape, trailer still attached.",
         "file": "media/vo/n39.wav",
-        "duration": 4.9783
+        "duration": 4.9783,
+        "gain": 0.4
       },
       {
         "id": "n40",
         "text": "On the road, Cage shows he knows her too well, then mentions a soldier called Hendricks.",
         "file": "media/vo/n40.wav",
-        "duration": 4.2827
+        "duration": 4.2827,
+        "gain": 0.4
       },
       {
         "id": "n41",
         "text": "Now he understands why she lets no one close. At a farmhouse, they find a helicopter.",
         "file": "media/vo/n41.wav",
-        "duration": 4.4774
+        "duration": 4.4774,
+        "gain": 0.4
       },
       {
         "id": "n42",
         "text": "He stalls her with coffee, three sugars, just how she likes it. Rita realizes he's been here before.",
         "file": "media/vo/n42.wav",
-        "duration": 5.1157
+        "duration": 5.1157,
+        "gain": 0.4
       },
       {
         "id": "n43",
         "text": "If she starts that helicopter, she dies. Cage begs her to hide in the cellar.",
         "file": "media/vo/n43.wav",
-        "duration": 4.072
+        "duration": 4.072,
+        "gain": 0.4
       },
       {
         "id": "n44",
         "text": "She goes anyway. The ambush hits, and with her last breath, Rita tells him her middle name. Rose.",
         "file": "media/vo/n44.wav",
-        "duration": 5.4251
+        "duration": 5.4251,
+        "gain": 0.4
       },
       {
         "id": "n45",
         "text": "Cage can't watch her die again. So this time, he leaves Rita out of it and goes alone.",
         "file": "media/vo/n45.wav",
-        "duration": 4.1351
+        "duration": 4.1351,
+        "gain": 0.4
       },
       {
         "id": "n46",
         "text": "He fights all the way to the dam by himself. Inside, an Alpha is waiting.",
         "file": "media/vo/n46.wav",
-        "duration": 3.8537
+        "duration": 3.8537,
+        "gain": 0.4
       },
       {
         "id": "n47",
         "text": "Cage drowns himself to reset, and tells Carter the Omega wasn't there.",
         "file": "media/vo/n47.wav",
-        "duration": 3.4385
+        "duration": 3.4385,
+        "gain": 0.4
       },
       {
         "id": "n48",
         "text": "Carter's tracker could find the Omega through Cage. The catch: it's locked in Brigham's safe.",
         "file": "media/vo/n48.wav",
-        "duration": 4.375
+        "duration": 4.375,
+        "gain": 0.4
       },
       {
         "id": "n49",
         "text": "So Cage and Rita walk straight back into the office where this nightmare began.",
         "file": "media/vo/n49.wav",
-        "duration": 3.4133
+        "duration": 3.4133,
+        "gain": 0.4
       },
       {
         "id": "n50",
         "text": "Cage reels off secrets nobody could know, until Brigham finally opens the safe.",
         "file": "media/vo/n50.wav",
-        "duration": 4.0035
+        "duration": 4.0035,
+        "gain": 0.4
       },
       {
         "id": "n51",
         "text": "Guards chase them out, and with no time left, Cage jams the tracker into his own leg.",
         "file": "media/vo/n51.wav",
-        "duration": 4.3635
+        "duration": 4.3635,
+        "gain": 0.4
       },
       {
         "id": "n52",
         "text": "Seconds later, a truck slams into their car. Cage wakes up in a hospital bed.",
         "file": "media/vo/n52.wav",
-        "duration": 4.0941
+        "duration": 4.0941,
+        "gain": 0.4
       },
       {
         "id": "n53",
         "text": "Rita bursts in alive, and goes to reset him the only way she knows.",
         "file": "media/vo/n53.wav",
-        "duration": 3.5518
+        "duration": 3.5518,
+        "gain": 0.4
       },
       {
         "id": "n54",
         "text": "One life, three hours left. Cage needs J Squad, but they won't follow a deserter.",
         "file": "media/vo/n54.wav",
-        "duration": 4.6963
+        "duration": 4.6963,
+        "gain": 0.4
       },
       {
         "id": "n55",
         "text": "They steal a dropship, and Cage gives one rule: whatever happens, do not kill an Alpha.",
         "file": "media/vo/n55.wav",
-        "duration": 4.5999
+        "duration": 4.5999,
+        "gain": 0.4
       },
       {
         "id": "n56",
         "text": "Over Paris, enemy fire tears the ship apart, and Cage drops Rita out first.",
         "file": "media/vo/n56.wav",
-        "duration": 4.3757
+        "duration": 4.3757,
+        "gain": 0.4
       },
       {
         "id": "n57",
         "text": "Only Rita and three squadmates survive, almost out of ammo. And this time, Cage has no idea what happens next.",
         "file": "media/vo/n57.wav",
-        "duration": 5.7103
+        "duration": 5.7103,
+        "gain": 0.4
       },
       {
         "id": "n58",
         "text": "Their ride in is a wrecked dropship. But Griff is too hurt to make the run.",
         "file": "media/vo/n58.wav",
-        "duration": 3.6604
+        "duration": 3.6604,
+        "gain": 0.4
       },
       {
         "id": "n59",
         "text": "Cage and Rita crash the dropship through the Louvre's glass pyramid, right into the Omega's flooded lair.",
         "file": "media/vo/n59.wav",
-        "duration": 4.9738
+        "duration": 4.9738,
+        "gain": 0.4
       },
       {
         "id": "n60",
         "text": "The Omega is right below them, but an Alpha stands guard. Cage offers to draw it away.",
         "file": "media/vo/n60.wav",
-        "duration": 4.5657
+        "duration": 4.5657,
+        "gain": 0.4
       },
       {
         "id": "n61",
         "text": "Cage knows she's right. They share one last moment before she goes.",
         "file": "media/vo/n61.wav",
-        "duration": 3.5628
+        "duration": 3.5628,
+        "gain": 0.4
       },
       {
         "id": "n62",
         "text": "Rita lures the Alpha away. Cage dives for the Omega, takes a fatal hit, and lets the grenades go.",
         "file": "media/vo/n62.wav",
-        "duration": 5.1366
+        "duration": 5.1366,
+        "gain": 0.4
       },
       {
         "id": "n63",
         "text": "The Omega's blood washes over him, and Cage wakes up in London, before he ever met Brigham.",
         "file": "media/vo/n63.wav",
-        "duration": 4.4042
+        "duration": 4.4042,
+        "gain": 0.4
       },
       {
         "id": "n64",
         "text": "The news says an energy surge in Paris has left the Mimics unable to fight.",
         "file": "media/vo/n64.wav",
-        "duration": 3.4928
+        "duration": 3.4928,
+        "gain": 0.4
       },
       {
         "id": "n65",
         "text": "J Squad is alive and well. So Cage goes looking for Rita.",
         "file": "media/vo/n65.wav",
-        "duration": 3.1384
+        "duration": 3.1384,
+        "gain": 0.4
       },
       {
         "id": "n66",
         "text": "She has no idea who he is. But he knows her middle name is Rose.",
         "file": "media/vo/n66.wav",
-        "duration": 3.3827
+        "duration": 3.3827,
+        "gain": 0.4
       }
     ]
+  },
+  "subtitle_style": {
+    "font_name": "Segoe UI",
+    "font_size": 42,
+    "primary_color": "#FFFFFF",
+    "outline_color": "#000000",
+    "outline": 2.5,
+    "shadow": 1.0,
+    "glow": 0.0,
+    "max_chars": 26,
+    "safe_y": [
+      0.8,
+      0.93
+    ],
+    "strip_trailing_punct": true
   }
 }
