@@ -21,7 +21,7 @@
     }
   },
   "sources": {
-    "s1": "media/source_vocals.mkv"
+    "s1": "D:\\Movies\\Movies\\Edge Of Tomorrow 2014 1080p DS4K SDR BluRay x265 10bit H.mkv"
   },
   "recap": {
     "transcripts": {
@@ -1779,21 +1779,21 @@
       "source": "s1",
       "in": 1103.5531,
       "out": 1107.457,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n02c0",
       "source": "s1",
       "in": 1240.4409,
       "out": 1241.9091,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n02c1",
       "source": "s1",
       "in": 1252.2826,
       "out": 1253.7174,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o01p0",
@@ -1837,35 +1837,35 @@
       "source": "s1",
       "in": 1488.0329,
       "out": 1488.9671,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n03c1",
       "source": "s1",
       "in": 1495.5169,
       "out": 1498.4531,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n04c0",
       "source": "s1",
       "in": 43.3162,
       "out": 44.2838,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n04c1",
       "source": "s1",
       "in": 45.6492,
       "out": 47.2508,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n04c2",
       "source": "s1",
       "in": 62.38,
       "out": 65.12,
-      "audio": "mute",
+      "audio": "keep",
       "speed": 0.966093
     },
     {
@@ -1873,7 +1873,7 @@
       "source": "s1",
       "in": 97.72,
       "out": 99.62,
-      "audio": "mute",
+      "audio": "keep",
       "speed": 0.790876
     },
     {
@@ -1881,14 +1881,14 @@
       "source": "s1",
       "in": 100.136,
       "out": 101.404,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n05c2",
       "source": "s1",
       "in": 102.8228,
       "out": 103.9572,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o02p0",
@@ -1936,35 +1936,35 @@
       "source": "s1",
       "in": 148.7337,
       "out": 151.4364,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n06c1",
       "source": "s1",
       "in": 153.2355,
       "out": 155.6045,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n07c0",
       "source": "s1",
       "in": 231.9678,
       "out": 233.1022,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n07c1",
       "source": "s1",
       "in": 243.5859,
       "out": 245.1541,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n07c2",
       "source": "s1",
       "in": 256.2491,
       "out": 258.151,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o03p0",
@@ -2013,35 +2013,35 @@
       "source": "s1",
       "in": 318.7755,
       "out": 321.0445,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n08c1",
       "source": "s1",
       "in": 333.3362,
       "out": 334.2038,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n08c2",
       "source": "s1",
       "in": 346.2675,
       "out": 348.0025,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n09c0",
       "source": "s1",
       "in": 407.421,
       "out": 408.789,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n09c1",
       "source": "s1",
       "in": 418.1034,
       "out": 421.2065,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o04p0",
@@ -2103,35 +2103,35 @@
       "source": "s1",
       "in": 477.3629,
       "out": 478.1971,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n10c1",
       "source": "s1",
       "in": 481.5312,
       "out": 482.4988,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n10c2",
       "source": "s1",
       "in": 490.4053,
       "out": 493.1747,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n11c0",
       "source": "s1",
       "in": 574.3753,
       "out": 577.0447,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n11c1",
       "source": "s1",
       "in": 608.0242,
       "out": 609.6258,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o05p0",
@@ -2175,56 +2175,56 @@
       "source": "s1",
       "in": 730.1005,
       "out": 732.3695,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n12c1",
       "source": "s1",
       "in": 735.7192,
       "out": 737.3208,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n13c0",
       "source": "s1",
       "in": 787.7545,
       "out": 788.6554,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n13c1",
       "source": "s1",
       "in": 796.1075,
       "out": 797.7425,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n13c2",
       "source": "s1",
       "in": 806.1426,
       "out": 807.6774,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n14c0",
       "source": "s1",
       "in": 848.3646,
       "out": 849.0653,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n14c1",
       "source": "s1",
       "in": 901.1336,
       "out": 903.8364,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n14c2",
       "source": "s1",
       "in": 908.4259,
       "out": 909.8941,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o06p0",
@@ -2256,28 +2256,28 @@
       "source": "s1",
       "in": 1046.7276,
       "out": 1048.1624,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n15c1",
       "source": "s1",
       "in": 1053.4313,
       "out": 1054.0987,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n15c2",
       "source": "s1",
       "in": 1055.8228,
       "out": 1056.8572,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n15c3",
       "source": "s1",
       "in": 1057.68,
       "out": 1059.01,
-      "audio": "mute",
+      "audio": "keep",
       "speed": 0.905912
     },
     {
@@ -2318,35 +2318,35 @@
       "source": "s1",
       "in": 1162.8327,
       "out": 1164.0673,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n16c1",
       "source": "s1",
       "in": 1166.169,
       "out": 1168.071,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n16c2",
       "source": "s1",
       "in": 1200.2875,
       "out": 1202.0225,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n17c0",
       "source": "s1",
       "in": 1277.1442,
       "out": 1278.7458,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n17c1",
       "source": "s1",
       "in": 1312.8803,
       "out": 1315.5497,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o08p0",
@@ -2390,70 +2390,70 @@
       "source": "s1",
       "in": 1383.3362,
       "out": 1384.2038,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n18c1",
       "source": "s1",
       "in": 1397.0508,
       "out": 1398.7192,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n19c0",
       "source": "s1",
       "in": 1449.686,
       "out": 1450.954,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n19c1",
       "source": "s1",
       "in": 1457.208,
       "out": 1457.842,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n19c2",
       "source": "s1",
       "in": 1462.3622,
       "out": 1464.5978,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n20c0",
       "source": "s1",
       "in": 1474.1272,
       "out": 1476.4628,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n20c1",
       "source": "s1",
       "in": 1482.666,
       "out": 1484.034,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n21c0",
       "source": "s1",
       "in": 1525.9945,
       "out": 1527.0956,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n21c1",
       "source": "s1",
       "in": 1535.0027,
       "out": 1536.2373,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n21c2",
       "source": "s1",
       "in": 1540.3909,
       "out": 1541.8591,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o09p0",
@@ -2506,14 +2506,14 @@
       "source": "s1",
       "in": 1641.8923,
       "out": 1644.0277,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n22c1",
       "source": "s1",
       "in": 1787.4523,
       "out": 1789.5877,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o10p0",
@@ -2579,42 +2579,42 @@
       "source": "s1",
       "in": 1871.6079,
       "out": 1872.5421,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n23c1",
       "source": "s1",
       "in": 1887.5211,
       "out": 1888.6889,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n23c2",
       "source": "s1",
       "in": 1895.4105,
       "out": 1897.7795,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n24c0",
       "source": "s1",
       "in": 1931.598,
       "out": 1935.602,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n25c0",
       "source": "s1",
       "in": 2000.8213,
       "out": 2001.5887,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n25c1",
       "source": "s1",
       "in": 2054.01,
       "out": 2055.91,
-      "audio": "mute",
+      "audio": "keep",
       "speed": 0.790876
     },
     {
@@ -2659,21 +2659,21 @@
       "source": "s1",
       "in": 2097.7079,
       "out": 2098.5421,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n26c1",
       "source": "s1",
       "in": 2113.3463,
       "out": 2117.3837,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n27c0",
       "source": "s1",
       "in": 2227.2,
       "out": 2229.22,
-      "audio": "mute",
+      "audio": "keep",
       "speed": 0.786227
     },
     {
@@ -2681,7 +2681,7 @@
       "source": "s1",
       "in": 2277.4592,
       "out": 2278.9607,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o12p0",
@@ -2738,7 +2738,7 @@
       "source": "s1",
       "in": 2377.66,
       "out": 2380.0,
-      "audio": "mute",
+      "audio": "keep",
       "speed": 0.79693
     },
     {
@@ -2746,63 +2746,63 @@
       "source": "s1",
       "in": 2381.1146,
       "out": 2381.8153,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n28c2",
       "source": "s1",
       "in": 2385.5712,
       "out": 2386.5388,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n29c0",
       "source": "s1",
       "in": 2438.7926,
       "out": 2440.3274,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n29c1",
       "source": "s1",
       "in": 2497.2638,
       "out": 2499.7663,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n30c0",
       "source": "s1",
       "in": 2523.9928,
       "out": 2525.1272,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n30c1",
       "source": "s1",
       "in": 2529.6929,
       "out": 2530.5271,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n30c2",
       "source": "s1",
       "in": 2538.4711,
       "out": 2539.5389,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n30c3",
       "source": "s1",
       "in": 2541.8263,
       "out": 2542.4937,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n30c4",
       "source": "s1",
       "in": 2551.4027,
       "out": 2552.7373,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o13p0",
@@ -2838,14 +2838,14 @@
       "source": "s1",
       "in": 2616.2726,
       "out": 2617.7074,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n31c1",
       "source": "s1",
       "in": 2623.6405,
       "out": 2625.9095,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o14p0",
@@ -2903,14 +2903,14 @@
       "source": "s1",
       "in": 2773.0928,
       "out": 2777.3971,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n33c0",
       "source": "s1",
       "in": 2820.44,
       "out": 2821.87,
-      "audio": "mute",
+      "audio": "keep",
       "speed": 0.793651
     },
     {
@@ -2918,21 +2918,21 @@
       "source": "s1",
       "in": 2825.4977,
       "out": 2826.8323,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n33c2",
       "source": "s1",
       "in": 2838.1529,
       "out": 2838.9871,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n33c3",
       "source": "s1",
       "in": 2841.1461,
       "out": 2842.2139,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o15p0",
@@ -2972,56 +2972,56 @@
       "source": "s1",
       "in": 2863.7962,
       "out": 2864.7638,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n34c1",
       "source": "s1",
       "in": 2867.2526,
       "out": 2868.7874,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n34c2",
       "source": "s1",
       "in": 2895.8797,
       "out": 2896.4803,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n34c3",
       "source": "s1",
       "in": 2902.3396,
       "out": 2903.0403,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n35c0",
       "source": "s1",
       "in": 3018.383,
       "out": 3019.017,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n35c1",
       "source": "s1",
       "in": 3072.975,
       "out": 3076.345,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n36c0",
       "source": "s1",
       "in": 3128.2792,
       "out": 3129.8808,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n36c1",
       "source": "s1",
       "in": 3271.172,
       "out": 3273.908,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o16p0",
@@ -3083,21 +3083,21 @@
       "source": "s1",
       "in": 3354.1157,
       "out": 3355.9843,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n37c1",
       "source": "s1",
       "in": 3403.2327,
       "out": 3404.5673,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n37c2",
       "source": "s1",
       "in": 3413.2292,
       "out": 3414.7307,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o17p0",
@@ -3134,63 +3134,63 @@
       "source": "s1",
       "in": 3469.2529,
       "out": 3470.1871,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n38c1",
       "source": "s1",
       "in": 3511.4952,
       "out": 3514.4648,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n39c0",
       "source": "s1",
       "in": 3564.7142,
       "out": 3566.3158,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n39c1",
       "source": "s1",
       "in": 3569.0993,
       "out": 3570.5007,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n39c2",
       "source": "s1",
       "in": 3575.7046,
       "out": 3576.5054,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n39c3",
       "source": "s1",
       "in": 3600.7693,
       "out": 3602.1707,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n40c0",
       "source": "s1",
       "in": 3674.0263,
       "out": 3674.7937,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n40c1",
       "source": "s1",
       "in": 3695.6341,
       "out": 3697.3358,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n40c2",
       "source": "s1",
       "in": 3728.8923,
       "out": 3730.9277,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o18p0",
@@ -3231,49 +3231,49 @@
       "source": "s1",
       "in": 3847.9449,
       "out": 3851.4151,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n41c1",
       "source": "s1",
       "in": 3864.916,
       "out": 3866.184,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n42c0",
       "source": "s1",
       "in": 3972.371,
       "out": 3973.739,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n42c1",
       "source": "s1",
       "in": 3991.3596,
       "out": 3992.2605,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n42c2",
       "source": "s1",
       "in": 4024.2584,
       "out": 4027.3615,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n43c0",
       "source": "s1",
       "in": 4072.5875,
       "out": 4074.2225,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n43c1",
       "source": "s1",
       "in": 4093.11,
       "out": 4095.58,
-      "audio": "mute",
+      "audio": "keep",
       "speed": 0.913901
     },
     {
@@ -3336,63 +3336,63 @@
       "source": "s1",
       "in": 4162.8773,
       "out": 4165.0127,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n44c1",
       "source": "s1",
       "in": 4197.4594,
       "out": 4198.6606,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n44c2",
       "source": "s1",
       "in": 4210.1222,
       "out": 4212.4578,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n45c0",
       "source": "s1",
       "in": 4286.4872,
       "out": 4288.8228,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n45c1",
       "source": "s1",
       "in": 4313.0623,
       "out": 4315.0977,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n46c0",
       "source": "s1",
       "in": 4388.9019,
       "out": 4391.8381,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n46c1",
       "source": "s1",
       "in": 4498.8711,
       "out": 4500.0389,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n47c0",
       "source": "s1",
       "in": 4525.5408,
       "out": 4527.3092,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n47c1",
       "source": "s1",
       "in": 4528.9924,
       "out": 4530.9276,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o20p0",
@@ -3436,21 +3436,21 @@
       "source": "s1",
       "in": 4562.2401,
       "out": 4565.3099,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n48c1",
       "source": "s1",
       "in": 4579.7759,
       "out": 4581.3441,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n49c0",
       "source": "s1",
       "in": 4662.61,
       "out": 4666.21,
-      "audio": "mute",
+      "audio": "keep",
       "speed": 0.980837
     },
     {
@@ -3500,35 +3500,35 @@
       "source": "s1",
       "in": 4743.4922,
       "out": 4745.7278,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n50c1",
       "source": "s1",
       "in": 4847.209,
       "out": 4849.211,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n51c0",
       "source": "s1",
       "in": 4892.8227,
       "out": 4894.0573,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n51c1",
       "source": "s1",
       "in": 4904.4878,
       "out": 4905.6222,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n51c2",
       "source": "s1",
       "in": 4914.0472,
       "out": 4916.2828,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o22p0",
@@ -3577,28 +3577,28 @@
       "source": "s1",
       "in": 4980.1629,
       "out": 4981.0971,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n52c1",
       "source": "s1",
       "in": 4999.9516,
       "out": 5003.3884,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n53c0",
       "source": "s1",
       "in": 5071.5376,
       "out": 5072.9724,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n53c1",
       "source": "s1",
       "in": 5079.9255,
       "out": 5082.2945,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o23p0",
@@ -3643,21 +3643,21 @@
       "source": "s1",
       "in": 5128.7929,
       "out": 5129.6271,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n54c1",
       "source": "s1",
       "in": 5168.0321,
       "out": 5170.5679,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n54c2",
       "source": "s1",
       "in": 5225.6759,
       "out": 5227.2441,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o24p0",
@@ -3706,77 +3706,77 @@
       "source": "s1",
       "in": 5301.3427,
       "out": 5302.5773,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n55c1",
       "source": "s1",
       "in": 5311.556,
       "out": 5312.924,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n55c2",
       "source": "s1",
       "in": 5322.0012,
       "out": 5322.9688,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n55c3",
       "source": "s1",
       "in": 5327.676,
       "out": 5328.944,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n56c0",
       "source": "s1",
       "in": 5361.4412,
       "out": 5362.4088,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n56c1",
       "source": "s1",
       "in": 5385.7991,
       "out": 5387.6009,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n56c2",
       "source": "s1",
       "in": 5406.5057,
       "out": 5408.3743,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n57c0",
       "source": "s1",
       "in": 5562.3156,
       "out": 5564.4844,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n57c1",
       "source": "s1",
       "in": 5571.5491,
       "out": 5573.3509,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n57c2",
       "source": "s1",
       "in": 5595.119,
       "out": 5597.121,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n58c0",
       "source": "s1",
       "in": 5643.6231,
       "out": 5647.527,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o25p0",
@@ -3813,28 +3813,28 @@
       "source": "s1",
       "in": 5815.0817,
       "out": 5818.4183,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n59c1",
       "source": "s1",
       "in": 5854.6157,
       "out": 5856.4843,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n60c0",
       "source": "s1",
       "in": 5911.3159,
       "out": 5912.8841,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n60c1",
       "source": "s1",
       "in": 5942.6317,
       "out": 5945.8683,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o26p0",
@@ -3870,7 +3870,7 @@
       "source": "s1",
       "in": 5976.0981,
       "out": 5979.9019,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o27p0",
@@ -3911,56 +3911,56 @@
       "source": "s1",
       "in": 6053.8235,
       "out": 6056.8265,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n62c1",
       "source": "s1",
       "in": 6114.1828,
       "out": 6115.2172,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n62c2",
       "source": "s1",
       "in": 6121.0827,
       "out": 6122.4173,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n63c0",
       "source": "s1",
       "in": 6170.4824,
       "out": 6172.3176,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n63c1",
       "source": "s1",
       "in": 6184.6159,
       "out": 6186.0841,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n63c2",
       "source": "s1",
       "in": 6198.916,
       "out": 6200.284,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n64c0",
       "source": "s1",
       "in": 6245.6315,
       "out": 6249.3685,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "n65c0",
       "source": "s1",
       "in": 6290.0483,
       "out": 6293.4517,
-      "audio": "mute"
+      "audio": "keep"
     },
     {
       "id": "o28p0",
@@ -3997,7 +3997,7 @@
       "source": "s1",
       "in": 6326.4065,
       "out": 6330.0435,
-      "audio": "mute"
+      "audio": "keep"
     }
   ],
   "audio": {
@@ -6486,5 +6486,14 @@
       "text": "She has no idea who he is. But he knows her middle name is Rose",
       "style": "narration"
     }
-  ]
+  ],
+  "mix": {
+    "target_lufs": -14.0,
+    "true_peak_dbtp": -1.5,
+    "duck": {
+      "under_narration": 0.18,
+      "fade_s": 0.25,
+      "bridge_s": 0.5
+    }
+  }
 }

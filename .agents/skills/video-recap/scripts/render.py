@@ -94,8 +94,8 @@ def validate_timeline_physical(timeline: dict[str, Any], *, base_dir: Path | Non
         key = str(src_path)
         if key not in source_info:
             source_info[key] = probe_media(src_path)
-        if abs(span["speed"] - 1.0) > 1e-6 and str(span["clip"].get("audio") or "keep") != "mute":
-            raise ValueError(f"Clip {span['id']} sets speed {span['speed']}: only muted clips can change speed")
+        if span["speed"] <= 0:
+            raise ValueError(f"Clip {span['id']} sets invalid speed {span['speed']}: must be positive")
         if span["in"] < 0 or span["out"] > source_info[key]["duration_s"] + 0.15:
             raise ValueError(f"Clip {span['id']} [{span['in']}, {span['out']}] exceeds source duration {source_info[key]['duration_s']:.3f}s")
 
@@ -210,15 +210,36 @@ def _delay_bus(in_i: int, at_s: float, gain: float, total_dur: float, lbl: str) 
     return f"[{in_i}:a:0]aformat=sample_rates=48000:channel_layouts=stereo,volume={gain:.4f},adelay={ms}|{ms},apad=whole_dur={total_dur:.4f},atrim=0:{total_dur:.4f}{lbl}"
 
 
+def _atempo_chain(speed: float) -> list[str]:
+    """Decompose positive playback speed into ffmpeg `atempo` stages in [0.5, 2.0]."""
+    if speed <= 0:
+        raise ValueError(f"Audio speed must be positive, got {speed}")
+    filters: list[str] = []
+    rem = float(speed)
+    while rem < 0.5:
+        filters.append("atempo=0.5")
+        rem /= 0.5
+    while rem > 2.0:
+        filters.append("atempo=2.0")
+        rem /= 2.0
+    if abs(rem - 1.0) > 1e-6:
+        filters.append(f"atempo={rem:.6f}")
+    return filters
+
+
 def _clip_afilter(in_ref: str, out_lbl: str, spans: Sequence[dict[str, Any]], idx: int,
                   start_s: float, qd: float, sinfo: dict[str, Any]) -> tuple[str, bool]:
     span = spans[idx]
     gain = float(span["clip"].get("audio_gain", 1.0))
+    speed = float(span.get("speed", 1.0))
     if str(span["clip"].get("audio", "keep")) != "mute" and bool(sinfo.get("has_audio")) and gain > 0:
         fi = 0.0 if (idx > 0 and _continuous_join(spans[idx - 1], span)) else min(_EDGE_FADE_S, qd / 2)
         fo = 0.0 if (idx + 1 < len(spans) and _continuous_join(span, spans[idx + 1])) else min(_EDGE_FADE_S, qd / 2)
-        ch = [f"{in_ref}atrim=start={start_s:.6f}:end={start_s + qd:.6f}", "asetpts=PTS-STARTPTS",
-              "aformat=sample_rates=48000:channel_layouts=stereo", f"apad=whole_dur={qd:.6f}"]
+        trim_dur = max(0.001, float(span["out"]) - float(span["in"])) if abs(speed - 1.0) > 1e-6 else qd
+        ch = [f"{in_ref}atrim=start={start_s:.6f}:end={start_s + trim_dur:.6f}", "asetpts=PTS-STARTPTS"]
+        if abs(speed - 1.0) > 1e-6:
+            ch.extend(_atempo_chain(speed))
+        ch.extend(["aformat=sample_rates=48000:channel_layouts=stereo", f"apad=whole_dur={qd:.6f}", f"atrim=0:{qd:.6f}"])
         if fi > 0:
             ch.append(f"afade=t=in:st=0:d={fi:.4f}")
         if fo > 0:
@@ -325,10 +346,10 @@ def _render_chunked(timeline: dict[str, Any], out: Path, spans: Sequence[dict[st
                     base_dir: Path | None, canvas: dict[str, Any], size: tuple[int, int], fps_frac: Fraction, tmp: Path,
                     warnings: Sequence[str] = (), **kw: Any) -> dict[str, Any]:
     """Render clips in batches of `_CHUNK_CLIPS` (each clip its own input-seeked input), concat them losslessly into one
-    picture+original-audio intermediate, then hand that single clip back to `render_timeline` for narration, ducking,
-    overlays, subtitles and loudness."""
+    picture+original-audio (or audio-only WAV) intermediate, then hand that single clip back to `render_timeline`."""
     cw, ch = size
     fps_str = f"{fps_frac.numerator}/{fps_frac.denominator}"
+    audio_only = bool(kw.get("audio_only"))
     parts: list[Path] = []
     any_orig_audio = False
     for ci in range(0, len(spans), _CHUNK_CLIPS):
@@ -336,27 +357,36 @@ def _render_chunked(timeline: dict[str, Any], out: Path, spans: Sequence[dict[st
         for k, sp in enumerate(spans[ci:ci + _CHUNK_CLIPS]):
             path = str(resolve_source(timeline, sp["source"], base_dir))
             sinfo, qd = source_info[path], sp["timeline_end"] - sp["timeline_start"]
+            src_dur = max(qd, sp["out"] - sp["in"])
             s0 = max(0.0, sp["in"] - 1.0)
-            inputs += ["-ss", f"{s0:.4f}", "-t", f"{sp['in'] - s0 + qd + 0.5:.4f}", "-i", path]
+            inputs += ["-ss", f"{s0:.4f}", "-t", f"{sp['in'] - s0 + src_dur + 0.5:.4f}", "-i", path]
             local = {**sp, "in": sp["in"] - s0, "out": sp["out"] - s0}
-            vp.append(_clip_vfilter(f"[{k}:v:0]", f"[v{k}]", local, sinfo, cw, ch, fps_str, frame_count(sp["duration"], fps_frac),
-                                    canvas.get("backdrop") or {}, canvas.get("viewport")))
+            if not audio_only:
+                vp.append(_clip_vfilter(f"[{k}:v:0]", f"[v{k}]", local, sinfo, cw, ch, fps_str, frame_count(sp["duration"], fps_frac),
+                                        canvas.get("backdrop") or {}, canvas.get("viewport")))
             af, kept = _clip_afilter(f"[{k}:a:0]", f"[a{k}]", spans, ci + k, local["in"], qd, sinfo)
             any_orig_audio = any_orig_audio or kept
             ap.append(af)
-        n = len(vp)
-        fc = ";".join([*vp, *ap, "".join(f"[v{k}]" for k in range(n)) + f"concat=n={n}:v=1:a=0[vc]",
-                       "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[ac]"])
+        n = len(ap)
+        if audio_only:
+            fc = ";".join([*ap, "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[ac]"])
+            part_path = tmp / f"chunk_{len(parts):04d}.wav"
+            cmd_tail = ["-vn", "-map", "[ac]", "-c:a", "pcm_s16le", "-ar", "48000", "-ac", "2", str(part_path)]
+        else:
+            fc = ";".join([*vp, *ap, "".join(f"[v{k}]" for k in range(n)) + f"concat=n={n}:v=1:a=0[vc]",
+                           "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[ac]"])
+            part_path = tmp / f"chunk_{len(parts):04d}.mkv"
+            cmd_tail = ["-map", "[vc]", "-map", "[ac]", "-c:v", "libx264", "-preset", "veryfast",
+                        "-crf", "10", "-pix_fmt", "yuv420p", *color_tag_args(_BT709), "-c:a", "pcm_s16le", str(part_path)]
         f_args, f_script = filter_script_args("filter_complex", fc, tmp)
-        parts.append(tmp / f"chunk_{len(parts):04d}.mkv")
+        parts.append(part_path)
         try:
-            run_cmd(["ffmpeg", "-y", "-hide_banner", *inputs, *f_args, "-map", "[vc]", "-map", "[ac]", "-c:v", "libx264", "-preset", "veryfast",
-                     "-crf", "10", "-pix_fmt", "yuv420p", *color_tag_args(_BT709), "-c:a", "pcm_s16le", str(parts[-1])], check=True)
+            run_cmd(["ffmpeg", "-y", "-hide_banner", *inputs, *f_args, *cmd_tail], check=True)
         finally:
             if f_script is not None:
                 f_script.unlink(missing_ok=True)
     (tmp / "chunks.txt").write_text("".join(f"file '{p.name}'\n" for p in parts), encoding="utf-8")
-    cat = tmp / "chunks.mkv"
+    cat = tmp / ("chunks.wav" if audio_only else "chunks.mkv")
     run_cmd(["ffmpeg", "-y", "-hide_banner", "-f", "concat", "-safe", "0", "-i", str(tmp / "chunks.txt"), "-c", "copy", str(cat)], check=True)
     total = spans[-1]["timeline_end"]
     flat = {**timeline, "sources": {**(timeline.get("sources") or {}), "__chunks": str(cat)},
@@ -399,9 +429,9 @@ def render_timeline(
     with tempfile.TemporaryDirectory(prefix="vr_render_") as tmp_s:
         tmp = Path(work_dir) if work_dir else Path(tmp_s)
         tmp.mkdir(parents=True, exist_ok=True)
-        if len(spans) > _CHUNK_CLIPS and not audio_only:
+        if len(spans) > _CHUNK_CLIPS:
             return _render_chunked(timeline, out, spans, source_info, base_dir, canvas, (cw, ch), fps_frac, tmp,
-                                   warnings=pre["warnings"], preview=preview, time_range=time_range, out_srt=out_srt, strict=strict)
+                                   warnings=pre["warnings"], preview=preview, audio_only=audio_only, time_range=time_range, out_srt=out_srt, strict=strict)
 
         inputs: list[str] = []
         src_to_idx: dict[str, int] = {}
