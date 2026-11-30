@@ -43,7 +43,7 @@ def _decode_check(media: Path) -> dict[str, Any]:
 def _scan_visual(media: Path) -> tuple[list[dict[str, float]], list[dict[str, float]]]:
     if not has_tool("ffmpeg"):
         return [], []
-    res = run_cmd(["ffmpeg", "-hide_banner", "-i", str(media), "-vf", "blackdetect=d=0.5:pix_th=0.10,freezedetect=n=-60dB:d=2.0", "-f", "null", "-"], timeout=120)
+    res = run_cmd(["ffmpeg", "-hide_banner", "-an", "-i", str(media), "-vf", "blackdetect=d=0.5:pix_th=0.10,freezedetect=n=-60dB:d=2.0", "-f", "null", "-"], timeout=300)
     err = res.stderr or ""
     blacks = [{"start": round(float(m.group(1)), 3), "end": round(float(m.group(2)), 3), "duration": round(float(m.group(3)), 3)} for m in _BLACK_RE.finditer(err)]
     freezes, f_start = [], None
@@ -60,7 +60,7 @@ def _scan_visual(media: Path) -> tuple[list[dict[str, float]], list[dict[str, fl
 def _scan_dead_air(media: Path, min_s: float = 3.0) -> list[float]:
     if not has_tool("ffmpeg"):
         return []
-    res = run_cmd(["ffmpeg", "-hide_banner", "-i", str(media), "-af", f"silencedetect=noise=-55dB:d={min_s:.2f}", "-f", "null", "-"], timeout=120)
+    res = run_cmd(["ffmpeg", "-hide_banner", "-vn", "-i", str(media), "-af", f"silencedetect=noise=-55dB:d={min_s:.2f}", "-f", "null", "-"], timeout=300)
     return [round(float(m.group(1)), 3) for m in _SILENCE_DUR_RE.finditer(res.stderr or "")]
 
 
