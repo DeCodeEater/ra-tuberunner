@@ -18,7 +18,7 @@ from typing import Any, Sequence
 from _audio import measure_loudness
 from _common import has_tool, load_json, parse_fps, probe_media, run_cmd, save_json, timeline_video_spans
 
-__all__ = ["_check_copyright_cuts", "check_media", "main"]
+__all__ = ["_check_copyright_cuts", "_check_duplicate_clips", "check_media", "main"]
 
 _BLACK_RE = re.compile(r"black_start:(\d+(?:\.\d+)?)\s+black_end:(\d+(?:\.\d+)?)\s+black_duration:(\d+(?:\.\d+)?)")
 _FREEZE_START_RE = re.compile(r"freeze_start:\s*(\d+(?:\.\d+)?)")
@@ -167,6 +167,33 @@ def _check_copyright_cuts(
     return long_clips, contiguous_runs, stats
 
 
+def _check_duplicate_clips(
+    spans: Sequence[dict[str, Any]],
+    min_overlap_s: float = 0.15,
+) -> list[dict[str, Any]]:
+    """Detect any pair of spans sharing the same source with overlapping [in, out] intervals."""
+    duplicates: list[dict[str, Any]] = []
+    for i, a in enumerate(spans):
+        a_src = str(a.get("source", ""))
+        a_in, a_out = float(a["in"]), float(a["out"])
+        a_ts = float(a.get("timeline_start", 0.0))
+        for j in range(i + 1, len(spans)):
+            b = spans[j]
+            if str(b.get("source", "")) != a_src:
+                continue
+            overlap = min(a_out, float(b["out"])) - max(a_in, float(b["in"]))
+            if overlap > min_overlap_s:
+                duplicates.append({
+                    "a_id": str(a.get("id", "")),
+                    "b_id": str(b.get("id", "")),
+                    "source": a_src,
+                    "overlap_s": round(overlap, 3),
+                    "adjacent": j == i + 1,
+                    "gap_timeline_s": round(float(b.get("timeline_start", 0.0)) - a_ts, 2),
+                })
+    return duplicates
+
+
 def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = None, timeline_path: str | Path | None = None) -> dict[str, Any]:
     """Run all 7 physical-only checks and return check.json v1 payload."""
     media = Path(media_path)
@@ -183,7 +210,7 @@ def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = Non
     info: dict[str, Any] | None = None
     if not media.is_file() or media.stat().st_size == 0:
         checks["container_valid"] = _entry("fail", f"Missing or empty media file: {media}")
-        for key in ("decode_integrity", "geometry_and_cfr", "av_sync", "audio_health", "visual_health", "subtitle_and_timing", "copyright_cut_safety"):
+        for key in ("decode_integrity", "geometry_and_cfr", "av_sync", "audio_health", "visual_health", "subtitle_and_timing", "copyright_cut_safety", "duplicate_source_clips"):
             checks[key] = _entry("skip", "Skipped because container_valid failed")
         return {"schema_version": 1, "media": str(media), "timeline": str(timeline_path) if timeline_path else None, "ok": False, "checks": checks, "review_hints": review_hints, "telemetry": telemetry, "limitations": limitations}
 
@@ -333,6 +360,23 @@ def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = Non
                 f"max_clip={cut_stats['max_timeline_clip_s']}s, clips_gt_2_5s={cut_stats['clips_gt_2_5s']}, 0 violations",
                 cut_stats,
             )
+
+    # 9. duplicate_source_clips
+    if not timeline or not spans:
+        checks["duplicate_source_clips"] = _entry("skip", "No timeline video spans to audit")
+    else:
+        dups = _check_duplicate_clips(spans)
+        telemetry["duplicate_clip_count"] = len(dups)
+        for d in dups:
+            review_hints.append({"check": "duplicate_source_clips", "code": "duplicate_source_clip", **d})
+        if dups:
+            checks["duplicate_source_clips"] = _entry(
+                "fail",
+                f"{len(dups)} duplicate/overlapping source clip pair(s)",
+                {"duplicates": dups[:20]},
+            )
+        else:
+            checks["duplicate_source_clips"] = _entry("pass", "0 duplicate/overlapping source clip pairs")
 
     return {"schema_version": 1, "media": str(media), "timeline": str(timeline_path) if timeline_path else None, "ok": all(row["status"] != "fail" for row in checks.values()), "checks": checks, "review_hints": review_hints, "telemetry": telemetry, "limitations": limitations}
 

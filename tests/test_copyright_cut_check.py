@@ -8,10 +8,10 @@ _SCRIPTS_DIR = Path(__file__).resolve().parent.parent / ".agents" / "skills" / "
 if str(_SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS_DIR))
 
-from check import _check_copyright_cuts  # noqa: E402
+from check import _check_copyright_cuts, _check_duplicate_clips  # noqa: E402
 
 
-def _span(cid: str, src_in: float, src_out: float, source: str = "s1", speed: float = 1.0) -> dict:
+def _span(cid: str, src_in: float, src_out: float, source: str = "s1", speed: float = 1.0, ts: float = 0.0) -> dict:
     return {
         "id": cid,
         "source": source,
@@ -19,6 +19,7 @@ def _span(cid: str, src_in: float, src_out: float, source: str = "s1", speed: fl
         "out": src_out,
         "duration": (src_out - src_in) / speed,
         "speed": speed,
+        "timeline_start": ts,
     }
 
 
@@ -69,6 +70,26 @@ class CopyrightCutCheckTests(unittest.TestCase):
         self.assertEqual(len(contiguous_runs), 1)
         self.assertEqual(contiguous_runs[0]["ids"], ["o01p0a", "o01p0b"])
         self.assertEqual(stats["contiguous_runs_ge_5s"], 1)
+
+    def test_duplicate_clips_passes_when_disjoint(self) -> None:
+        spans = [
+            _span("n01c0", 10.0, 12.0, ts=0.0),
+            _span("n01c1", 20.0, 22.0, ts=2.0),
+            _span("o01p0", 13.0, 16.0, ts=4.0),
+        ]
+        self.assertEqual(_check_duplicate_clips(spans), [])
+
+    def test_duplicate_clips_detects_adjacent_and_distant_overlaps(self) -> None:
+        spans = [
+            _span("n01c0", 10.0, 12.0, ts=0.0),
+            _span("n01c1", 11.2, 13.0, ts=2.0),
+            _span("o01p0", 40.0, 42.0, ts=4.0),
+            _span("n50c0", 10.5, 12.5, ts=600.0),
+        ]
+        dups = _check_duplicate_clips(spans)
+        self.assertEqual(len(dups), 3)
+        self.assertTrue(any(d["a_id"] == "n01c0" and d["b_id"] == "n01c1" and d["adjacent"] for d in dups))
+        self.assertTrue(any(d["a_id"] == "n01c0" and d["b_id"] == "n50c0" and not d["adjacent"] for d in dups))
 
 
 if __name__ == "__main__":
