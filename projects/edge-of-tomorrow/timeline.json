@@ -47,7 +47,26 @@
           3158.0
         ],
         "cue": "Rita sprinting past beach fireballs, Mimic tentacles lunging at Cage across craters",
-        "text": "No safety net. No escape. Just one untrained soldier thrown into a brutal war against alien Mimics that anticipate every single move humanity makes."
+        "text": "No safety net, No escape, Just one untrained soldier thrown into a brutal war, against alien Mimics that anticipate every single move humanity makes.",
+        "source": "s1",
+        "shots": [
+          [
+            3157.62,
+            3159.1
+          ],
+          [
+            3143.44,
+            3144.0
+          ],
+          [
+            3155.25,
+            3157.56
+          ],
+          [
+            3151.31,
+            3155.19
+          ]
+        ]
       },
       {
         "id": "o02",
@@ -68,7 +87,18 @@
           3171.0
         ],
         "cue": "Artillery shattering the trench while Cage and Rita fight through Mimic swarms",
-        "text": "Every time he dies in battle, the clock snaps back to yesterday. How many brutal deaths will it take to survive tomorrow?"
+        "text": "Every time he dies in battle, the clock snaps back to yesterday. How many brutal deaths will it take to survive tomorrow?",
+        "source": "s1",
+        "shots": [
+          [
+            3169.0,
+            3170.97
+          ],
+          [
+            3160.89,
+            3166.84
+          ]
+        ]
       },
       {
         "id": "n03",
@@ -79,7 +109,22 @@
           72.9
         ],
         "cue": "News montage: Hamburg meteor impact, Mimics swarming Europe, casualty maps",
-        "text": "Five years ago, an alien meteor hit Germany. Since then, creatures called Mimics have overrun Europe."
+        "text": "Five years ago, an alien meteor hit Germany. Since then, creatures called Mimics have overrun Europe.",
+        "source": "s1",
+        "shots": [
+          [
+            42.88,
+            44.92
+          ],
+          [
+            44.98,
+            47.92
+          ],
+          [
+            62.33,
+            65.17
+          ]
+        ]
       },
       {
         "id": "n04",
@@ -90,7 +135,30 @@
           105.0
         ],
         "cue": "General Brigham warning on TV; Verdun battlefield news clips of Exosuit soldiers fighting Mimics",
-        "text": "After five years of slaughter, humanity finally wins a single battle at Verdun—thanks to new Exosuit armor and one soldier, Rita Vrataski."
+        "text": "After five years of slaughter, humanity finally wins a single battle at Verdun, thanks to new Exosuit armor, and one soldier, Rita Vrataski.",
+        "source": "s1",
+        "shots": [
+          [
+            74.84,
+            76.32
+          ],
+          [
+            97.66,
+            99.67
+          ],
+          [
+            99.73,
+            101.81
+          ],
+          [
+            89.02,
+            89.96
+          ],
+          [
+            102.34,
+            104.44
+          ]
+        ]
       },
       {
         "id": "o03",
@@ -111,7 +179,22 @@
           162.0
         ],
         "cue": "Exosuit spotlight display; Cage on CNN selling the war before monitor wall",
-        "text": "Now seventeen nations launch Operation Downfall, the largest mechanized invasion in history. And Major William Cage is the sleek PR officer selling it on every channel."
+        "text": "Now seventeen nations launch Operation Downfall, the largest mechanized invasion in history, And Major William Cage is the sleek PR officer selling it on every channel.",
+        "source": "s1",
+        "shots": [
+          [
+            147.78,
+            152.39
+          ],
+          [
+            125.53,
+            130.67
+          ],
+          [
+            152.45,
+            156.4
+          ]
+        ]
       },
       {
         "id": "n06",
@@ -122,7 +205,18 @@
           250.8
         ],
         "cue": "Helicopter flying past Big Ben into Trafalgar Square; Cage entering Brigham's tactical map room",
-        "text": "Cage steps off a helicopter in London expecting another press briefing. Instead, General Brigham pulls him into headquarters and admits thousands of soldiers are about to die."
+        "text": "Cage steps off a helicopter in London expecting another press briefing. Instead, General Brigham pulls him into headquarters and admits thousands of soldiers are about to die.",
+        "source": "s1",
+        "shots": [
+          [
+            178.14,
+            183.06
+          ],
+          [
+            242.81,
+            250.77
+          ]
+        ]
       },
       {
         "id": "o04",
@@ -143,7 +237,14 @@
           283.5
         ],
         "cue": "Cage smiling smoothly in Brigham's office, pitching a political career",
-        "text": "Cage offers to spin the carnage into a heroic career in politics. Brigham cuts him off cold."
+        "text": "Cage offers to spin the carnage into a heroic career in politics. Brigham cuts him off cold.",
+        "source": "s1",
+        "shots": [
+          [
+            271.87,
+            277.25
+          ]
+        ]
       },
       {
         "id": "o05",
@@ -164,7 +265,14 @@
           331.5
         ],
         "cue": "Cage nervously chuckling and admitting he only did college ROTC to keep his ad firm",
-        "text": "Cage tries to laugh it off. He joined ROTC in college and wound up in uniform only to avoid real combat."
+        "text": "Cage tries to laugh it off. He joined ROTC in college and wound up in uniform only to avoid real combat.",
+        "source": "s1",
+        "shots": [
+          [
+            317.98,
+            329.34
+          ]
+        ]
       },
       {
         "id": "o06",
@@ -185,7 +293,18 @@
           363.9
         ],
         "cue": "Cage awkwardly trying to name other officers to take his place",
-        "text": "He scrambles to recommend other officers for the job, but Brigham isn't asking."
+        "text": "He scrambles to recommend other officers for the job, but Brigham isn't asking.",
+        "source": "s1",
+        "shots": [
+          [
+            353.03,
+            358.47
+          ],
+          [
+            358.53,
+            363.87
+          ]
+        ]
       },
       {
         "id": "o07",
@@ -206,7 +325,18 @@
           414.2
         ],
         "cue": "Brigham dismissing Cage; Cage turning back at the door to remind Brigham of his TV reach",
-        "text": "Dismissed and cornered, Cage turns back at the door and reminds Brigham that he just inspired millions to enlist."
+        "text": "Dismissed and cornered, Cage turns back at the door and reminds Brigham that he just inspired millions to enlist.",
+        "source": "s1",
+        "shots": [
+          [
+            386.82,
+            390.33
+          ],
+          [
+            406.14,
+            414.17
+          ]
+        ]
       },
       {
         "id": "o08",
@@ -227,7 +357,14 @@
           456.0
         ],
         "cue": "Brigham staring coldly across his desk at Cage",
-        "text": "Cage thinks he just won the standoff. General Brigham doesn't even blink."
+        "text": "Cage thinks he just won the standoff. General Brigham doesn't even blink.",
+        "source": "s1",
+        "shots": [
+          [
+            449.88,
+            454.19
+          ]
+        ]
       },
       {
         "id": "o09",
@@ -248,7 +385,22 @@
           485.0
         ],
         "cue": "MPs grabbing at Cage in the Whitehall hall; Cage sprinting down the corridor",
-        "text": "Cage bolts down the Whitehall corridor, shoving past officers as military police sprint after him."
+        "text": "Cage bolts down the Whitehall corridor, shoving past officers, as military police sprint after him.",
+        "source": "s1",
+        "shots": [
+          [
+            480.88,
+            483.16
+          ],
+          [
+            477.08,
+            478.48
+          ],
+          [
+            483.23,
+            484.95
+          ]
+        ]
       },
       {
         "id": "n13",
@@ -259,7 +411,22 @@
           486.8
         ],
         "cue": "MP raising yellow-and-black taser in hallway; Cage getting tasered and knocked out",
-        "text": "An MP corners him in the hall, raises a taser, and drops Cage unconscious on the spot."
+        "text": "An MP corners him in the hall, raises a taser, and drops Cage unconscious on the spot.",
+        "source": "s1",
+        "shots": [
+          [
+            485.06,
+            486.88
+          ],
+          [
+            486.95,
+            487.95
+          ],
+          [
+            488.0,
+            490.5
+          ]
+        ]
       },
       {
         "id": "n14",
@@ -270,7 +437,18 @@
           505.0
         ],
         "cue": "Cage lying handcuffed on gray duffel bags at Heathrow tarmac, slowly blinking awake",
-        "text": "Hours later, Cage wakes up bruised and handcuffed on a pile of duffel bags at Heathrow."
+        "text": "Hours later, Cage wakes up bruised and handcuffed on a pile of duffel bags at Heathrow.",
+        "source": "s1",
+        "shots": [
+          [
+            489.6,
+            491.5
+          ],
+          [
+            496.0,
+            504.0
+          ]
+        ]
       },
       {
         "id": "o10",
@@ -291,7 +469,18 @@
           628.0
         ],
         "cue": "Farell walking Cage past rows of tilt-rotor dropships and yellow barracks trailers",
-        "text": "Farell marches him past rows of parked dropships, shrugging off Cage's demands for a phone call to Washington."
+        "text": "Farell marches him past rows of parked dropships, shrugging off Cage's demands for a phone call to Washington.",
+        "source": "s1",
+        "shots": [
+          [
+            573.74,
+            581.52
+          ],
+          [
+            581.58,
+            590.66
+          ]
+        ]
       },
       {
         "id": "n16",
@@ -302,7 +491,18 @@
           669.0
         ],
         "cue": "Farell inspecting Cage's yellow transfer card outside the barracks door",
-        "text": "Cage still assumes it's a paperwork mix-up, right until Farell stops outside the barracks and opens his file."
+        "text": "Cage still assumes it's a paperwork mix-up, right until Farell stops outside the barracks and opens his file.",
+        "source": "s1",
+        "shots": [
+          [
+            643.21,
+            646.65
+          ],
+          [
+            662.13,
+            668.17
+          ]
+        ]
       },
       {
         "id": "o11",
@@ -323,7 +523,18 @@
           767.5
         ],
         "cue": "Dim J Squad barracks interior; Farell introducing Private Cage to Kimmel, Nance, Griff, Skinner, and Ford",
-        "text": "Farell shoves the freshly demoted private inside and dumps him on J Squad, a loud, battle-hardened crew of misfits."
+        "text": "Farell shoves the freshly demoted private inside and dumps him on J Squad, a loud, battle-hardened crew of misfits.",
+        "source": "s1",
+        "shots": [
+          [
+            709.34,
+            725.93
+          ],
+          [
+            747.68,
+            752.93
+          ]
+        ]
       },
       {
         "id": "o12",
@@ -354,7 +565,26 @@
           900.0
         ],
         "cue": "Alarm wailing at dawn; soldiers strapping Cage into cramped yellow/black Exosuit rigging stall",
-        "text": "At dawn, there is no training. Soldiers simply clamp Cage into a heavy steel combat Exosuit and lock the harness."
+        "text": "At dawn, there is no training, Soldiers simply clamp Cage into a heavy steel combat Exosuit, and lock the harness.",
+        "source": "s1",
+        "shots": [
+          [
+            840.03,
+            846.95
+          ],
+          [
+            847.01,
+            853.73
+          ],
+          [
+            872.34,
+            875.25
+          ],
+          [
+            889.72,
+            891.4
+          ]
+        ]
       },
       {
         "id": "o14",
@@ -375,7 +605,26 @@
           985.0
         ],
         "cue": "Exosuit platoon marching across tarmac as Rita Vrataski strides past in red-striped armor",
-        "text": "As J Squad marches out, Rita Vrataski walks right past them in her red-striped armor. Farell tells Griff to look after Cage, muttering it won't take long."
+        "text": "As J Squad marches out, Rita Vrataski walks right past them in her red-striped armor, Farell tells Griff to look after Cage, muttering it won't take long.",
+        "source": "s1",
+        "shots": [
+          [
+            940.03,
+            943.78
+          ],
+          [
+            966.87,
+            971.81
+          ],
+          [
+            962.86,
+            966.81
+          ],
+          [
+            951.62,
+            960.5
+          ]
+        ]
       },
       {
         "id": "n20",
@@ -386,7 +635,22 @@
           1068.5
         ],
         "cue": "Armored troops boarding tilt-rotor dropships; fleet crossing White Cliffs of Dover; Farell briefing squad",
-        "text": "The invasion fleet lifts off and roars across the English Channel, as Farell reminds the troops that if they lose today, humanity won't get another chance."
+        "text": "The invasion fleet lifts off and roars across the English Channel, as Farell reminds the troops that if they lose today, humanity won't get another chance.",
+        "source": "s1",
+        "shots": [
+          [
+            1000.73,
+            1004.51
+          ],
+          [
+            1027.46,
+            1045.75
+          ],
+          [
+            1045.81,
+            1055.39
+          ]
+        ]
       },
       {
         "id": "o15",
@@ -407,7 +671,18 @@
           1126.0
         ],
         "cue": "Cage hanging in ceiling rack clutching orange release tab, panicking over weapon safety",
-        "text": "Suspended from the ceiling racks, Cage frantically asks Griff how to turn off his rifle's safety as warning sirens scream."
+        "text": "Suspended from the ceiling racks, Cage frantically asks Griff how to turn off his rifle's safety as warning sirens scream.",
+        "source": "s1",
+        "shots": [
+          [
+            1096.43,
+            1098.94
+          ],
+          [
+            1103.2,
+            1107.81
+          ]
+        ]
       },
       {
         "id": "n22",
@@ -418,7 +693,22 @@
           1143.8
         ],
         "cue": "Dropship wing and hull erupting in flames from anti-aircraft flak mid-air",
-        "text": "Before they even reach the sand, enemy fire rips the dropship open in a wall of flames."
+        "text": "Before they even reach the sand, enemy fire rips the dropship open, in a wall of flames.",
+        "source": "s1",
+        "shots": [
+          [
+            1132.03,
+            1135.5
+          ],
+          [
+            1135.6,
+            1139.5
+          ],
+          [
+            1139.6,
+            1143.77
+          ]
+        ]
       },
       {
         "id": "o16",
@@ -439,7 +729,18 @@
           1185.0
         ],
         "cue": "Cage and flaming dropship wreckage plummeting through the sky toward the smoky beach",
-        "text": "Cage tumbles helplessly through burning wreckage and flak, slamming hard onto the smoke-choked French sand."
+        "text": "Cage tumbles helplessly through burning wreckage and flak, slamming hard onto the smoke-choked French sand.",
+        "source": "s1",
+        "shots": [
+          [
+            1162.23,
+            1164.67
+          ],
+          [
+            1165.9,
+            1168.34
+          ]
+        ]
       },
       {
         "id": "n24",
@@ -450,7 +751,18 @@
           1230.0
         ],
         "cue": "Kimmel cheering on landing; Cage's wrist UI flashing Japanese 'Select language' after impact",
-        "text": "Kimmel cheers that they made it, while Cage's hard crash scrambles his suit computer into Japanese."
+        "text": "Kimmel cheers that they made it, while Cage's hard crash scrambles his suit computer into Japanese.",
+        "source": "s1",
+        "shots": [
+          [
+            1206.44,
+            1207.98
+          ],
+          [
+            1199.76,
+            1202.54
+          ]
+        ]
       },
       {
         "id": "n25",
@@ -461,7 +773,18 @@
           1265.0
         ],
         "cue": "Crashing dropships and explosions tossing Exosuit soldiers across the sand all around Cage",
-        "text": "Seconds later, dropships explode overhead and soldiers drop all around him across the beach."
+        "text": "Seconds later, dropships explode overhead and soldiers drop all around him across the beach.",
+        "source": "s1",
+        "shots": [
+          [
+            1240.2,
+            1242.15
+          ],
+          [
+            1251.75,
+            1257.16
+          ]
+        ]
       },
       {
         "id": "n26",
@@ -472,7 +795,30 @@
           1338.5
         ],
         "cue": "Mimics tearing through landing troops; soldiers blown into the air as Cage scrambles backward",
-        "text": "Artillery and Mimics shred the landing zone before the troops can even form a line. Panicking, Cage does the only thing he knows. He runs."
+        "text": "Artillery and Mimics shred the landing zone, before the troops can even form a line, Panicking, Cage does the only thing he knows, He runs.",
+        "source": "s1",
+        "shots": [
+          [
+            1312.04,
+            1316.39
+          ],
+          [
+            1329.29,
+            1333.67
+          ],
+          [
+            1299.53,
+            1300.84
+          ],
+          [
+            1316.45,
+            1318.89
+          ],
+          [
+            1326.89,
+            1329.23
+          ]
+        ]
       },
       {
         "id": "o17",
@@ -503,7 +849,18 @@
           1429.0
         ],
         "cue": "Rapid, tentacled Mimic Drones swarming over dunes and slaughtering J Squad soldiers",
-        "text": "Razor-limbed Drones burst out of the smoke from every angle, tearing the squad apart in seconds."
+        "text": "Razor-limbed Drones burst out of the smoke from every angle, tearing the squad apart in seconds.",
+        "source": "s1",
+        "shots": [
+          [
+            1384.48,
+            1388.59
+          ],
+          [
+            1396.8,
+            1398.97
+          ]
+        ]
       },
       {
         "id": "n28",
@@ -514,7 +871,22 @@
           1456.0
         ],
         "cue": "Cage blindly firing and blowing apart an incoming Drone, then getting thrown back into a crater",
-        "text": "Cage finally gets his gun firing, blasts a Drone to pieces, and gets hurled backward into a muddy bomb crater."
+        "text": "Cage finally gets his gun firing, blasts a Drone to pieces, and gets hurled backward into a muddy bomb crater.",
+        "source": "s1",
+        "shots": [
+          [
+            1448.51,
+            1450.8
+          ],
+          [
+            1446.35,
+            1448.45
+          ],
+          [
+            1451.0,
+            1455.63
+          ]
+        ]
       },
       {
         "id": "n29",
@@ -525,7 +897,22 @@
           1463.8
         ],
         "cue": "Bigger, glowing-blue Alpha Mimic stalking down into the crater toward trapped Cage",
-        "text": "Through the smoke, a much larger, glowing blue Mimic stalks down into the crater straight toward him."
+        "text": "Through the smoke, a much larger, glowing blue Mimic stalks down into the crater straight toward him.",
+        "source": "s1",
+        "shots": [
+          [
+            1455.68,
+            1457.5
+          ],
+          [
+            1457.55,
+            1459.35
+          ],
+          [
+            1459.42,
+            1462.2
+          ]
+        ]
       },
       {
         "id": "n30",
@@ -536,7 +923,26 @@
           1468.5
         ],
         "cue": "Cage aiming rifle; close-up of weapon display flashing Japanese Reload icon (empty)",
-        "text": "Cage levels his rifle and pulls the trigger. Nothing happens. His display flashes Reload—he's completely out of bullets."
+        "text": "Cage levels his rifle and pulls the trigger, Nothing happens, His display flashes Reload, he's completely out of bullets.",
+        "source": "s1",
+        "shots": [
+          [
+            1462.26,
+            1464.7
+          ],
+          [
+            1466.22,
+            1467.15
+          ],
+          [
+            1464.75,
+            1466.18
+          ],
+          [
+            1467.2,
+            1468.55
+          ]
+        ]
       },
       {
         "id": "n31",
@@ -547,7 +953,22 @@
           1474.0
         ],
         "cue": "Cage glancing beside a fallen soldier's helmet and spotting a Claymore mine ('FRONT TOWARD ENEMY')",
-        "text": "Scanning the dirt beside a dead soldier's helmet, Cage spots an unexploded Claymore mine."
+        "text": "Scanning the dirt, beside a dead soldier's helmet, Cage spots an unexploded Claymore mine.",
+        "source": "s1",
+        "shots": [
+          [
+            1468.6,
+            1469.84
+          ],
+          [
+            1471.06,
+            1472.58
+          ],
+          [
+            1473.75,
+            1475.48
+          ]
+        ]
       },
       {
         "id": "n32",
@@ -558,7 +979,22 @@
           1481.2
         ],
         "cue": "The blue Alpha turning, spotting Cage in the dirt, and lunging right at him",
-        "text": "Just as his hand reaches for it, the blue Alpha spots him and lunges straight at his throat."
+        "text": "Just as his hand reaches for it, the blue Alpha spots him, and lunges straight at his throat.",
+        "source": "s1",
+        "shots": [
+          [
+            1475.49,
+            1476.84
+          ],
+          [
+            1477.98,
+            1479.8
+          ],
+          [
+            1480.15,
+            1481.95
+          ]
+        ]
       },
       {
         "id": "n33",
@@ -569,7 +1005,26 @@
           1495.5
         ],
         "cue": "Point-blank Claymore blast shattering the Alpha; glowing blue blood burning over Cage's screaming face",
-        "text": "Cage snatches the mine and blasts it point-blank. The explosion kills the creature, but its glowing blue blood pours over Cage, burning into his skin as he screams and dies."
+        "text": "Cage snatches the mine and blasts it point-blank, The explosion kills the creature, but its glowing blue blood pours over Cage, burning into his skin as he screams and dies.",
+        "source": "s1",
+        "shots": [
+          [
+            1482.05,
+            1484.66
+          ],
+          [
+            1484.72,
+            1486.05
+          ],
+          [
+            1486.1,
+            1487.9
+          ],
+          [
+            1487.95,
+            1490.15
+          ]
+        ]
       },
       {
         "id": "n34",
@@ -580,7 +1035,18 @@
           1554.8
         ],
         "cue": "Cage snapping awake in cuffs at Heathrow tarmac; Sergeant yelling; Farell approaching",
-        "text": "Then Cage gasps awake—right back in handcuffs at Heathrow, twenty-four hours before the battle even starts."
+        "text": "Then Cage gasps awake—right back in handcuffs at Heathrow, twenty-four hours before the battle even starts.",
+        "source": "s1",
+        "shots": [
+          [
+            1518.65,
+            1525.0
+          ],
+          [
+            1533.99,
+            1537.24
+          ]
+        ]
       },
       {
         "id": "o19",
@@ -601,7 +1067,22 @@
           1795.0
         ],
         "cue": "Cage rattled in barracks and dropship, then back on the burning beach beside Rita",
-        "text": "Nobody listens. Hours later, Cage is back on the same beach—only this time, he gets cut down right beside Rita Vrataski."
+        "text": "Nobody listens. Hours later, Cage is back on the same beach—only this time, he gets cut down right beside Rita Vrataski.",
+        "source": "s1",
+        "shots": [
+          [
+            1667.73,
+            1672.41
+          ],
+          [
+            1756.49,
+            1758.93
+          ],
+          [
+            1790.52,
+            1793.5
+          ]
+        ]
       },
       {
         "id": "o20",
@@ -622,7 +1103,30 @@
           1839.8
         ],
         "cue": "Cage snapping awake on Heathrow tarmac again, immediately calling out to Farell",
-        "text": "Another blast, another reset. On his third loop, Cage tries to prove he's from tomorrow the second he wakes up."
+        "text": "Another blast, another reset, On his third loop, Cage tries to prove he's from tomorrow, the second he wakes up.",
+        "source": "s1",
+        "shots": [
+          [
+            1838.07,
+            1839.01
+          ],
+          [
+            1833.5,
+            1834.41
+          ],
+          [
+            1834.47,
+            1835.34
+          ],
+          [
+            1831.46,
+            1833.44
+          ],
+          [
+            1835.4,
+            1836.34
+          ]
+        ]
       },
       {
         "id": "o21",
@@ -643,7 +1147,18 @@
           1885.5
         ],
         "cue": "MPs restraining Cage inside J Squad barracks as squadmates stare in disbelief",
-        "text": "Thrown back into the barracks under armed guard, Cage tries to convince J Squad by spitting out names and secrets no stranger could know."
+        "text": "Thrown back into the barracks under armed guard, Cage tries to convince J Squad by spitting out names and secrets no stranger could know.",
+        "source": "s1",
+        "shots": [
+          [
+            1861.13,
+            1869.77
+          ],
+          [
+            1874.27,
+            1881.42
+          ]
+        ]
       },
       {
         "id": "o22",
@@ -664,7 +1179,18 @@
           2015.0
         ],
         "cue": "Cage strapped into dropship with silver duct tape over his mouth; fighting deeper onto the beach",
-        "text": "All his warnings earn him is silver duct tape slapped over his mouth. Loop after loop, he dies on the sand—until each death teaches him how to fight his way to Rita."
+        "text": "All his warnings earn him is silver duct tape slapped over his mouth. Loop after loop, he dies on the sand—until each death teaches him how to fight his way to Rita.",
+        "source": "s1",
+        "shots": [
+          [
+            1915.03,
+            1930.97
+          ],
+          [
+            1931.03,
+            1936.17
+          ]
+        ]
       },
       {
         "id": "o23",
@@ -685,7 +1211,26 @@
           2056.5
         ],
         "cue": "Cage firing from inside the wrecked hull at Mimics swarming the metal wreckage",
-        "text": "Pinned inside the shattered hull, Cage guns down Mimics crawling across the wreckage as the ship groans toward detonation."
+        "text": "Pinned inside the shattered hull, Cage guns down Mimics, crawling across the wreckage, as the ship groans toward detonation.",
+        "source": "s1",
+        "shots": [
+          [
+            2014.24,
+            2015.52
+          ],
+          [
+            2041.94,
+            2042.88
+          ],
+          [
+            2053.95,
+            2055.96
+          ],
+          [
+            2048.78,
+            2050.15
+          ]
+        ]
       },
       {
         "id": "o24",
@@ -706,7 +1251,18 @@
           2115.0
         ],
         "cue": "Cage standing calmly on Heathrow tarmac, smoothly greeting J Squad and lifting truck keys from Farell's pocket",
-        "text": "So on the next reset, Cage stops arguing. He plays along with Farell and smoothly lifts the truck keys straight out of his pocket."
+        "text": "So on the next reset, Cage stops arguing. He plays along with Farell and smoothly lifts the truck keys straight out of his pocket.",
+        "source": "s1",
+        "shots": [
+          [
+            2083.65,
+            2090.59
+          ],
+          [
+            2096.69,
+            2101.81
+          ]
+        ]
       },
       {
         "id": "o25",
@@ -727,7 +1283,22 @@
           2232.0
         ],
         "cue": "J Squad jogging PT; Cage triggering 50 push-ups, slipping away, and dying rolling under a moving military truck",
-        "text": "During morning drills, Cage tricks the platoon into fifty push-ups and slips away—only to get crushed under a passing military truck."
+        "text": "During morning drills, Cage tricks the platoon into fifty push-ups and slips away, only to get crushed under a passing military truck.",
+        "source": "s1",
+        "shots": [
+          [
+            2155.03,
+            2157.9
+          ],
+          [
+            2202.0,
+            2207.58
+          ],
+          [
+            2227.19,
+            2229.23
+          ]
+        ]
       },
       {
         "id": "n42",
@@ -738,7 +1309,18 @@
           2315.0
         ],
         "cue": "Next loop: Cage walking out of the hangar into the red-and-gray training gym toward Rita",
-        "text": "One reset later, he slips off base cleanly and tracks Rita down inside the training gym."
+        "text": "One reset later, he slips off base cleanly and tracks Rita down inside the training gym.",
+        "source": "s1",
+        "shots": [
+          [
+            2285.03,
+            2288.66
+          ],
+          [
+            2309.07,
+            2314.89
+          ]
+        ]
       },
       {
         "id": "o26",
@@ -759,7 +1341,26 @@
           2379.5
         ],
         "cue": "Rita grabbing Cage outside gym and warning him never to tell anyone else about the blue Mimic blood",
-        "text": "Rita pulls him out of sight and swears him to secrecy—warning him they'll lock him in a psych ward or dissect him if anyone finds out he absorbed Alpha blood."
+        "text": "Rita pulls him out of sight, and swears him to secrecy, warning him they'll lock him in a psych ward or dissect him, if anyone finds out he absorbed Alpha blood.",
+        "source": "s1",
+        "shots": [
+          [
+            2376.44,
+            2377.55
+          ],
+          [
+            2377.61,
+            2380.05
+          ],
+          [
+            2399.33,
+            2402.5
+          ],
+          [
+            2402.55,
+            2405.44
+          ]
+        ]
       },
       {
         "id": "o27",
@@ -780,7 +1381,14 @@
           2455.5
         ],
         "cue": "Cage and Rita walking past airfield missile racks to 'WEAPONS REPAIR' door and meeting Dr. Carter",
-        "text": "She marches him across the airfield to a dusty weapons repair bay and introduces him to Dr. Carter—the only scientist on Earth who believed her."
+        "text": "She marches him across the airfield to a dusty weapons repair bay and introduces him to Dr. Carter—the only scientist on Earth who believed her.",
+        "source": "s1",
+        "shots": [
+          [
+            2444.44,
+            2452.02
+          ]
+        ]
       },
       {
         "id": "o28",
@@ -801,7 +1409,18 @@
           2514.5
         ],
         "cue": "Dr. Carter in coveralls showing his workshop; 3D holographic Mimic projection powering up",
-        "text": "Demoted from Whitehall for backing Rita, Carter powers up a 3D hologram and reveals the terrifying truth about the enemy."
+        "text": "Demoted from Whitehall for backing Rita, Carter powers up a 3D hologram and reveals the terrifying truth about the enemy.",
+        "source": "s1",
+        "shots": [
+          [
+            2495.66,
+            2501.37
+          ],
+          [
+            2507.3,
+            2514.47
+          ]
+        ]
       },
       {
         "id": "o29",
@@ -822,7 +1441,18 @@
           2566.5
         ],
         "cue": "Hologram showing Omega resetting the day when an Alpha dies; Cage listening in shock",
-        "text": "Every time an Alpha dies, the Omega automatically rewinds the day by twenty-four hours—remembering everything humanity tried."
+        "text": "Every time an Alpha dies, the Omega automatically rewinds the day by twenty-four hours—remembering everything humanity tried.",
+        "source": "s1",
+        "shots": [
+          [
+            2542.03,
+            2546.32
+          ],
+          [
+            2546.38,
+            2557.76
+          ]
+        ]
       },
       {
         "id": "o30",
@@ -843,7 +1473,14 @@
           2637.6
         ],
         "cue": "Hologram showing cosmic viral asteroids and Alpha blood hijacking the Omega's neural link",
-        "text": "Carter compares the Mimics to a cosmic virus conquering worlds—and explains that absorbing the Alpha's blood let Cage hijack the Omega's time reset."
+        "text": "Carter compares the Mimics to a cosmic virus conquering worlds—and explains that absorbing the Alpha's blood let Cage hijack the Omega's time reset.",
+        "source": "s1",
+        "shots": [
+          [
+            2626.72,
+            2634.87
+          ]
+        ]
       },
       {
         "id": "o31",
@@ -864,7 +1501,22 @@
           2790.0
         ],
         "cue": "Cage suiting up in the striped gym while Rita prepares the multi-bladed Mimic combat simulator",
-        "text": "Because Cage entered its nervous system, the Omega will send him visions of its hiding place. Until then, Rita puts him through combat hell."
+        "text": "Because Cage entered its nervous system, the Omega will send him visions of its hiding place. Until then, Rita puts him through combat hell.",
+        "source": "s1",
+        "shots": [
+          [
+            2712.21,
+            2717.82
+          ],
+          [
+            2733.66,
+            2742.85
+          ],
+          [
+            2761.56,
+            2772.14
+          ]
+        ]
       },
       {
         "id": "n49",
@@ -875,7 +1527,22 @@
           2844.5
         ],
         "cue": "Spinning mechanical Mimic simulator slamming Cage across the gym floor and snapping his back",
-        "text": "She throws him against a spinning mechanical Mimic rig that batters him nonstop—until a brutal strike snaps his spine, and Rita warns him never to survive a field injury."
+        "text": "She throws him against a spinning mechanical Mimic rig that batters him nonstop, until a brutal strike snaps his spine, and Rita warns him never to survive a field injury.",
+        "source": "s1",
+        "shots": [
+          [
+            2824.59,
+            2836.91
+          ],
+          [
+            2821.98,
+            2824.53
+          ],
+          [
+            2836.97,
+            2843.28
+          ]
+        ]
       },
       {
         "id": "o32",
@@ -896,7 +1563,26 @@
           2935.0
         ],
         "cue": "Rapid montage: Cage waking in cuffs, dodging simulator blades, getting shot again and again",
-        "text": "Again and again, Cage wakes at Heathrow, trains until he drops, and takes a bullet whenever a loop goes wrong."
+        "text": "Again and again, Cage wakes at Heathrow, trains until he drops, and takes a bullet whenever a loop goes wrong.",
+        "source": "s1",
+        "shots": [
+          [
+            2869.33,
+            2871.38
+          ],
+          [
+            2871.44,
+            2883.15
+          ],
+          [
+            2894.73,
+            2897.63
+          ],
+          [
+            2913.41,
+            2919.52
+          ]
+        ]
       },
       {
         "id": "o33",
@@ -917,7 +1603,18 @@
           3035.0
         ],
         "cue": "Cage fighting harder against simulator, breaking his leg, then getting a dark water-corridor vision",
-        "text": "Dozens of resets later, a flash of dark flooded concrete hits Cage's mind—a vision straight from the Omega."
+        "text": "Dozens of resets later, a flash of dark flooded concrete hits Cage's mind—a vision straight from the Omega.",
+        "source": "s1",
+        "shots": [
+          [
+            2997.09,
+            3000.9
+          ],
+          [
+            3017.11,
+            3023.36
+          ]
+        ]
       },
       {
         "id": "o34",
@@ -938,7 +1635,18 @@
           3134.5
         ],
         "cue": "Rita ordering Cage off the beach; Cage and Rita dying repeatedly across the sand mapping steps left and right",
-        "text": "Rita orders him to find a way off the beach. Loop after loop, Cage maps the landing zone step by deadly step—ducking rockets and dropping Mimics before dying a little further inland."
+        "text": "Rita orders him to find a way off the beach. Loop after loop, Cage maps the landing zone step by deadly step—ducking rockets and dropping Mimics before dying a little further inland.",
+        "source": "s1",
+        "shots": [
+          [
+            3078.21,
+            3086.76
+          ],
+          [
+            3090.49,
+            3099.77
+          ]
+        ]
       },
       {
         "id": "n53",
@@ -949,7 +1657,18 @@
           3224.0
         ],
         "cue": "Cage and Rita dodging explosions in the trench; J Squad cornering Cage in barracks",
-        "text": "Every failure sends him back to J Squad, until he knows his squadmates' moves better than they do."
+        "text": "Every failure sends him back to J Squad, until he knows his squadmates' moves better than they do.",
+        "source": "s1",
+        "shots": [
+          [
+            3172.47,
+            3175.85
+          ],
+          [
+            3201.3,
+            3211.71
+          ]
+        ]
       },
       {
         "id": "o35",
@@ -970,7 +1689,18 @@
           3312.0
         ],
         "cue": "Cage walking past Heathrow transport and sitting alone in a dimly lit London pub",
-        "text": "After endless brutal deaths on the sand, Cage finally snaps. He skips the invasion entirely and walks into a London pub for one quiet drink."
+        "text": "After endless brutal deaths on the sand, Cage finally snaps. He skips the invasion entirely and walks into a London pub for one quiet drink.",
+        "source": "s1",
+        "shots": [
+          [
+            3252.31,
+            3259.26
+          ],
+          [
+            3304.9,
+            3311.97
+          ]
+        ]
       },
       {
         "id": "o36",
@@ -991,7 +1721,22 @@
           3359.8
         ],
         "cue": "Air-raid sirens, panicked Londoners screaming in streets, Cage sprinting onto Westminster Bridge",
-        "text": "Sirens tear across the city as panic erupts in the streets. Cage sprints out onto Westminster Bridge just in time to watch the River Thames explode into chaos."
+        "text": "Sirens tear across the city as panic erupts in the streets, Cage sprints out onto Westminster Bridge, just in time to watch the River Thames explode into chaos.",
+        "source": "s1",
+        "shots": [
+          [
+            3335.5,
+            3339.28
+          ],
+          [
+            3353.75,
+            3356.36
+          ],
+          [
+            3356.42,
+            3359.4
+          ]
+        ]
       },
       {
         "id": "o37",
@@ -1012,7 +1757,26 @@
           3401.5
         ],
         "cue": "Cage striding back into the gym next loop, effortlessly smashing the spinning Mimic rig, then entering Carter's bay",
-        "text": "Swallowed by London's fall, Cage resets and channels everything into the next loop—ripping through the combat simulator before heading straight to Carter."
+        "text": "Swallowed by London's fall, Cage resets and channels everything into the next loop, ripping through the combat simulator, before heading straight to Carter.",
+        "source": "s1",
+        "shots": [
+          [
+            3369.03,
+            3371.5
+          ],
+          [
+            3371.6,
+            3377.58
+          ],
+          [
+            3386.95,
+            3388.39
+          ],
+          [
+            3377.64,
+            3380.55
+          ]
+        ]
       },
       {
         "id": "o38",
@@ -1043,7 +1807,18 @@
           3446.5
         ],
         "cue": "Cage in his Exosuit smashing and flattening the spinning training dummy in one brutal punch",
-        "text": "And it shows. Cage drops the training dummy in a single crushing punch."
+        "text": "And it shows, Cage drops the training dummy in a single crushing punch.",
+        "source": "s1",
+        "shots": [
+          [
+            3445.1,
+            3445.95
+          ],
+          [
+            3392.29,
+            3395.9
+          ]
+        ]
       },
       {
         "id": "n58",
@@ -1054,7 +1829,26 @@
           3484.0
         ],
         "cue": "Cage and Rita tearing across the beach, firing cleanly and gunning down charging Mimics side by side",
-        "text": "Back on the beach, he moves like a machine—gunning down charging Mimics alongside Rita until they finally clear the killing zone."
+        "text": "Back on the beach, he moves like a machine, gunning down charging Mimics alongside Rita, until they finally clear the killing zone.",
+        "source": "s1",
+        "shots": [
+          [
+            3463.03,
+            3464.0
+          ],
+          [
+            3467.53,
+            3468.64
+          ],
+          [
+            3468.7,
+            3470.74
+          ],
+          [
+            3473.04,
+            3474.64
+          ]
+        ]
       },
       {
         "id": "n59",
@@ -1065,7 +1859,18 @@
           3507.0
         ],
         "cue": "Cage and Rita sprinting up the hill past bewildered J Squad soldiers toward coastal trailer park",
-        "text": "Leaving a stunned J Squad behind, they push up the ridge into an abandoned coastal trailer park."
+        "text": "Leaving a stunned J Squad behind, they push up the ridge into an abandoned coastal trailer park.",
+        "source": "s1",
+        "shots": [
+          [
+            3494.06,
+            3496.73
+          ],
+          [
+            3503.6,
+            3506.97
+          ]
+        ]
       },
       {
         "id": "o40",
@@ -1086,7 +1891,26 @@
           3624.5
         ],
         "cue": "Cage hotwiring minivan, crashing through barrier, dodging leaping Mimic with white trailer still bouncing behind",
-        "text": "Rita lures the Mimics away while Cage fires up the minivan and smashes through the gate—dodging a leaping Mimic with the whole white caravan still hooked to the back."
+        "text": "Rita lures the Mimics away while Cage fires up the minivan, and smashes through the gate, dodging a leaping Mimic, with the whole white caravan still hooked to the back.",
+        "source": "s1",
+        "shots": [
+          [
+            3567.2,
+            3572.41
+          ],
+          [
+            3573.74,
+            3575.31
+          ],
+          [
+            3575.37,
+            3576.85
+          ],
+          [
+            3599.5,
+            3603.44
+          ]
+        ]
       },
       {
         "id": "o41",
@@ -1107,7 +1931,26 @@
           3746.0
         ],
         "cue": "Cage and Rita driving through quiet French countryside in the roof-torn minivan; Cage teasing personal details",
-        "text": "With the beach finally behind them, they drive inland. Cage slips out tiny details from past loops—about Lyons, her family, and a soldier named Hendricks."
+        "text": "With the beach finally behind them, they drive inland. Cage slips out tiny details from past loops—about Lyons, her family, and a soldier named Hendricks.",
+        "source": "s1",
+        "shots": [
+          [
+            3673.03,
+            3685.0
+          ],
+          [
+            3685.1,
+            3705.0
+          ],
+          [
+            3721.45,
+            3735.0
+          ],
+          [
+            3735.06,
+            3745.97
+          ]
+        ]
       },
       {
         "id": "o42",
@@ -1128,7 +1971,22 @@
           3937.0
         ],
         "cue": "Sunlit French farmhouse and barn; Gazelle helicopter; Cage tending Rita's wounded shoulder",
-        "text": "Now Cage understands why she keeps everyone at arm's length. At an abandoned farmhouse, they find a parked helicopter, and Cage notices Rita bleeding from a bad shoulder wound."
+        "text": "Now Cage understands why she keeps everyone at arm's length. At an abandoned farmhouse, they find a parked helicopter, and Cage notices Rita bleeding from a bad shoulder wound.",
+        "source": "s1",
+        "shots": [
+          [
+            3835.03,
+            3842.51
+          ],
+          [
+            3858.59,
+            3862.56
+          ],
+          [
+            3890.32,
+            3896.5
+          ]
+        ]
       },
       {
         "id": "n63",
@@ -1139,7 +1997,26 @@
           4044.5
         ],
         "cue": "Cage brewing coffee on camp stove, dropping three sugar cubes in Rita's mug; Rita freezing in realization",
-        "text": "Rita wants to reset, but Cage stalls her with hot coffee—dropping in three sugar cubes without asking. One glance tells Rita they've lived this exact stop before."
+        "text": "Rita wants to reset, but Cage stalls her with hot coffee, dropping in three sugar cubes without asking, One glance tells Rita they've lived this exact stop before.",
+        "source": "s1",
+        "shots": [
+          [
+            3940.7,
+            3945.71
+          ],
+          [
+            3960.96,
+            3967.3
+          ],
+          [
+            3989.79,
+            3993.83
+          ],
+          [
+            4038.43,
+            4044.47
+          ]
+        ]
       },
       {
         "id": "o43",
@@ -1160,7 +2037,18 @@
           4096.5
         ],
         "cue": "Cage begging Rita to hide in the farmhouse cellar while she refuses to walk away",
-        "text": "Cage begs her to hide in the cellar and let him go on alone, but Rita refuses to abandon the fight."
+        "text": "Cage begs her to hide in the cellar and let him go on alone, but Rita refuses to abandon the fight.",
+        "source": "s1",
+        "shots": [
+          [
+            4082.54,
+            4085.19
+          ],
+          [
+            4093.06,
+            4095.63
+          ]
+        ]
       },
       {
         "id": "o44",
@@ -1181,7 +2069,26 @@
           4226.0
         ],
         "cue": "Buried Mimic erupting through barn timber; Cage blasting wreckage; Rita whispering 'Rose' before dying and resetting",
-        "text": "Rita marches toward the helicopter anyway. Seconds later, a buried Mimic erupts through the barn, fatally wounding her—and with her last breath, she whispers her middle name, Rose."
+        "text": "Rita marches toward the helicopter anyway. Seconds later, a buried Mimic erupts through the barn, fatally wounding her—and with her last breath, she whispers her middle name, Rose.",
+        "source": "s1",
+        "shots": [
+          [
+            4157.22,
+            4160.0
+          ],
+          [
+            4161.22,
+            4166.67
+          ],
+          [
+            4203.5,
+            4215.99
+          ],
+          [
+            4216.05,
+            4223.12
+          ]
+        ]
       },
       {
         "id": "n66",
@@ -1192,7 +2099,18 @@
           4267.5
         ],
         "cue": "Cage waking on Heathrow tarmac and walking into the gym",
-        "text": "Cage can't stomach watching her die one more time. Next loop, he walks into the gym alone."
+        "text": "Cage can't stomach watching her die one more time. Next loop, he walks into the gym alone.",
+        "source": "s1",
+        "shots": [
+          [
+            4234.53,
+            4247.82
+          ],
+          [
+            4262.49,
+            4266.97
+          ]
+        ]
       },
       {
         "id": "o45",
@@ -1223,7 +2141,18 @@
           4430.0
         ],
         "cue": "Cage blitzing the French beach alone, then trekking up snowy Curnera Dam in the mountains",
-        "text": "Fighting off the beach completely solo, Cage makes it all the way to the snowy walls of Curnera Dam in Germany."
+        "text": "Fighting off the beach completely solo, Cage makes it all the way to the snowy walls of Curnera Dam in Germany.",
+        "source": "s1",
+        "shots": [
+          [
+            4356.92,
+            4364.9
+          ],
+          [
+            4409.97,
+            4419.42
+          ]
+        ]
       },
       {
         "id": "n68",
@@ -1234,7 +2163,26 @@
           4528.0
         ],
         "cue": "Flooded cavern under the dam; glowing cyan mist; Alpha Mimic pinning Cage underwater instead of killing him fast",
-        "text": "Inside the flooded cavern below, the Omega isn't there—just an Alpha waiting in the dark. Instead of killing him, it pins Cage down to bleed him dry, forcing him to drown himself just to reset."
+        "text": "Inside the flooded cavern below, the Omega isn't there—just an Alpha waiting in the dark. Instead of killing him, it pins Cage down to bleed him dry, forcing him to drown himself just to reset.",
+        "source": "s1",
+        "shots": [
+          [
+            4431.03,
+            4434.37
+          ],
+          [
+            4434.43,
+            4460.0
+          ],
+          [
+            4460.1,
+            4497.7
+          ],
+          [
+            4497.76,
+            4524.19
+          ]
+        ]
       },
       {
         "id": "o47",
@@ -1255,7 +2203,22 @@
           4564.0
         ],
         "cue": "Carter pulling metallic transponder prototype onto his workbench",
-        "text": "With the dam a dead end, Carter pulls out an old transponder prototype built to track the Omega's signal."
+        "text": "With the dam a dead end, Carter pulls out an old transponder prototype, built to track the Omega's signal.",
+        "source": "s1",
+        "shots": [
+          [
+            4554.05,
+            4556.26
+          ],
+          [
+            4551.03,
+            4553.99
+          ],
+          [
+            4561.49,
+            4564.08
+          ]
+        ]
       },
       {
         "id": "o48",
@@ -1276,7 +2239,22 @@
           4681.8
         ],
         "cue": "Cage volunteering as live Alpha, striding past Whitehall security with Rita, and entering Brigham's office",
-        "text": "Cage has Alpha blood inside him, so he's the live trigger. Memorizing every guard's step to the second, Cage and Rita walk straight into General Brigham's office."
+        "text": "Cage has Alpha blood inside him, so he's the live trigger. Memorizing every guard's step to the second, Cage and Rita walk straight into General Brigham's office.",
+        "source": "s1",
+        "shots": [
+          [
+            4599.26,
+            4603.5
+          ],
+          [
+            4626.46,
+            4631.63
+          ],
+          [
+            4668.16,
+            4677.38
+          ]
+        ]
       },
       {
         "id": "o49",
@@ -1297,7 +2275,14 @@
           4760.0
         ],
         "cue": "Cage naming Secretary Iris's birthday, son in Australia, and forgotten Greenwich fuel orders",
-        "text": "Cage rattles off classified orders and Secretary Iris's private secrets until Brigham runs out of excuses."
+        "text": "Cage rattles off classified orders and Secretary Iris's private secrets until Brigham runs out of excuses.",
+        "source": "s1",
+        "shots": [
+          [
+            4711.97,
+            4718.22
+          ]
+        ]
       },
       {
         "id": "o50",
@@ -1318,7 +2303,22 @@
           4882.0
         ],
         "cue": "Brigham handing over the metallic transponder; Cage and Rita walking out into the hall",
-        "text": "Brigham hands over the working transponder, and for the first time, Cage admits he has no idea what happens next."
+        "text": "Brigham hands over the working transponder, and for the first time, Cage admits he has no idea what happens next.",
+        "source": "s1",
+        "shots": [
+          [
+            4864.26,
+            4867.94
+          ],
+          [
+            4869.36,
+            4872.44
+          ],
+          [
+            4872.5,
+            4880.65
+          ]
+        ]
       },
       {
         "id": "n73",
@@ -1329,7 +2329,18 @@
           4935.5
         ],
         "cue": "MPs swarming Whitehall courtyard; Cage and Rita stealing a sedan; Cage stabbing transponder prongs into his thigh",
-        "text": "Alarms blare as guards swarm the courtyard. Stealing a sedan, Cage jams the transponder straight into his own thigh to trigger a vision."
+        "text": "Alarms blare as guards swarm the courtyard. Stealing a sedan, Cage jams the transponder straight into his own thigh to trigger a vision.",
+        "source": "s1",
+        "shots": [
+          [
+            4913.47,
+            4923.42
+          ],
+          [
+            4929.66,
+            4932.77
+          ]
+        ]
       },
       {
         "id": "o51",
@@ -1350,7 +2361,30 @@
           4978.0
         ],
         "cue": "Black-armored Exosuit soldier chasing the sedan, leaping onto it, and slamming/flipping the car violently",
-        "text": "Seconds later, an armored soldier in a combat Exosuit tears down the street, slams straight into their car, and flips it across the pavement."
+        "text": "Seconds later, an armored soldier in a combat Exosuit, tears down the street, slams straight into their car, and flips it across the pavement.",
+        "source": "s1",
+        "shots": [
+          [
+            4958.12,
+            4959.39
+          ],
+          [
+            4963.9,
+            4966.5
+          ],
+          [
+            4966.6,
+            4968.5
+          ],
+          [
+            4968.6,
+            4971.5
+          ],
+          [
+            4971.6,
+            4976.5
+          ]
+        ]
       },
       {
         "id": "n75",
@@ -1361,7 +2395,18 @@
           5045.8
         ],
         "cue": "Cage waking in a military hospital bed beneath a red IV blood bag, panicking as the nurse speaks",
-        "text": "Cage wakes up strapped to a hospital bed with a red IV drip hanging above him. He begs for news of Rita, only for the nurse to admit they gave him blood."
+        "text": "Cage wakes up strapped to a hospital bed with a red IV drip hanging above him. He begs for news of Rita, only for the nurse to admit they gave him blood.",
+        "source": "s1",
+        "shots": [
+          [
+            4990.03,
+            5003.54
+          ],
+          [
+            5035.3,
+            5040.54
+          ]
+        ]
       },
       {
         "id": "n76",
@@ -1372,7 +2417,18 @@
           5095.5
         ],
         "cue": "Rita storming through the hospital doors alive and raising a pistol to reset Cage",
-        "text": "Moments later, Rita kicks the hospital door open alive—and immediately raises a gun to send him back."
+        "text": "Moments later, Rita kicks the hospital door open alive—and immediately raises a gun to send him back.",
+        "source": "s1",
+        "shots": [
+          [
+            5072.03,
+            5074.74
+          ],
+          [
+            5078.81,
+            5083.42
+          ]
+        ]
       },
       {
         "id": "o52",
@@ -1403,7 +2459,18 @@
           5216.5
         ],
         "cue": "Cage walking into J Squad barracks and rattling off deeply personal secrets about Kimmel and Ford",
-        "text": "With one life left, Cage marches into J Squad's barracks and proves he knows everything about them—even Ford sending his paychecks to a dead friend's family."
+        "text": "With one life left, Cage marches into J Squad's barracks and proves he knows everything about them—even Ford sending his paychecks to a dead friend's family.",
+        "source": "s1",
+        "shots": [
+          [
+            5166.8,
+            5171.81
+          ],
+          [
+            5202.7,
+            5213.58
+          ]
+        ]
       },
       {
         "id": "o54",
@@ -1424,7 +2491,18 @@
           5321.0
         ],
         "cue": "Farell walking into the empty barracks; J Squad armored up in red-lit night dropship over Paris",
-        "text": "Leaving Farell staring at an empty barracks, the crew steals a dropship and blasts into the night sky toward Paris."
+        "text": "Leaving Farell staring at an empty barracks, the crew steals a dropship and blasts into the night sky toward Paris.",
+        "source": "s1",
+        "shots": [
+          [
+            5278.03,
+            5292.63
+          ],
+          [
+            5300.19,
+            5320.86
+          ]
+        ]
       },
       {
         "id": "o55",
@@ -1445,7 +2523,26 @@
           5412.0
         ],
         "cue": "Green Mimic plasma flak ripping open the night dropship; Kimmel lost; Cage unhooking Rita while staying aboard",
-        "text": "Over Paris, Mimic flak tears the dropship in half. Kimmel is blown out into the dark, Ford leaps, and Cage unhooks Rita's drop line while staying inside the burning wreck."
+        "text": "Over Paris, Mimic flak tears the dropship in half. Kimmel is blown out into the dark, Ford leaps, and Cage unhooks Rita's drop line while staying inside the burning wreck.",
+        "source": "s1",
+        "shots": [
+          [
+            5366.93,
+            5369.2
+          ],
+          [
+            5384.95,
+            5388.46
+          ],
+          [
+            5395.09,
+            5396.4
+          ],
+          [
+            5404.97,
+            5409.91
+          ]
+        ]
       },
       {
         "id": "n80",
@@ -1456,7 +2553,26 @@
           5558.0
         ],
         "cue": "Flooded Paris streets and Louvre courtyard; Cage crawling out of water and regrouping with Rita, Ford, Skinner, and injured Griff",
-        "text": "Down in the flooded streets outside the Louvre, only four squad members crawl out alive. Cage regroups with Rita, Ford, Skinner, and a badly injured Griff."
+        "text": "Down in the flooded streets outside the Louvre, only four squad members crawl out alive. Cage regroups with Rita, Ford, Skinner, and a badly injured Griff.",
+        "source": "s1",
+        "shots": [
+          [
+            5425.03,
+            5459.09
+          ],
+          [
+            5459.15,
+            5504.64
+          ],
+          [
+            5528.72,
+            5531.5
+          ],
+          [
+            5531.56,
+            5557.97
+          ]
+        ]
       },
       {
         "id": "o56",
@@ -1477,7 +2593,14 @@
           5644.5
         ],
         "cue": "Skinner firing to clear a path while Cage and Rita sprint into the downed dropship cockpit and flip switches",
-        "text": "Skinner lays down cover fire while Cage and Rita climb into the battered cockpit and fight to spark the dead engines back to life."
+        "text": "Skinner lays down cover fire while Cage and Rita climb into the battered cockpit and fight to spark the dead engines back to life.",
+        "source": "s1",
+        "shots": [
+          [
+            5631.33,
+            5644.47
+          ]
+        ]
       },
       {
         "id": "o57",
@@ -1498,7 +2621,18 @@
           5685.0
         ],
         "cue": "Engines roaring; Ford realizing Griff and Skinner are staying behind at the back of the ship",
-        "text": "The engines catch, and Ford yells for them to climb aboard—only to realize neither Griff nor Skinner is coming."
+        "text": "The engines catch, and Ford yells for them to climb aboard—only to realize neither Griff nor Skinner is coming.",
+        "source": "s1",
+        "shots": [
+          [
+            5654.03,
+            5655.46
+          ],
+          [
+            5655.52,
+            5670.3
+          ]
+        ]
       },
       {
         "id": "o58",
@@ -1519,7 +2653,18 @@
           5717.4
         ],
         "cue": "Dropship skidding away across flooded pavement as Griff and Skinner brace against oncoming Mimic horde",
-        "text": "As the dropship blasts across the flooded courtyard, Griff and Skinner plant their boots in the water to hold back an ocean of Mimics."
+        "text": "As the dropship blasts across the flooded courtyard, Griff and Skinner plant their boots in the water to hold back an ocean of Mimics.",
+        "source": "s1",
+        "shots": [
+          [
+            5698.03,
+            5700.77
+          ],
+          [
+            5705.73,
+            5708.88
+          ]
+        ]
       },
       {
         "id": "o59",
@@ -1540,7 +2685,26 @@
           5869.0
         ],
         "cue": "Mimics slamming onto dropship windshield; Ford hit in cabin; Cage and Rita crashing straight through the Louvre glass pyramid",
-        "text": "Their sacrifice buys the final seconds. Mimics swarm the windshield and take out Ford in the back before Cage and Rita slam the ship straight through the Louvre's glass pyramid."
+        "text": "Their sacrifice buys the final seconds, Mimics swarm the windshield, and take out Ford in the back, before Cage and Rita slam the ship straight through the Louvre's glass pyramid.",
+        "source": "s1",
+        "shots": [
+          [
+            5741.77,
+            5745.05
+          ],
+          [
+            5745.11,
+            5747.08
+          ],
+          [
+            5747.27,
+            5748.82
+          ],
+          [
+            5847.38,
+            5850.82
+          ]
+        ]
       },
       {
         "id": "n85",
@@ -1551,7 +2715,18 @@
           5948.5
         ],
         "cue": "Flooded subterranean vault; bioluminescent Omega glowing beneath water guarded by an Alpha Mimic",
-        "text": "Sinking into the flooded vault beneath the museum, they spot the glowing Omega below—guarded by a towering Alpha."
+        "text": "Sinking into the flooded vault beneath the museum, they spot the glowing Omega below—guarded by a towering Alpha.",
+        "source": "s1",
+        "shots": [
+          [
+            5905.03,
+            5925.0
+          ],
+          [
+            5925.1,
+            5948.47
+          ]
+        ]
       },
       {
         "id": "o60",
@@ -1572,7 +2747,22 @@
           5985.0
         ],
         "cue": "Rita leaning close over tearful Cage in dim firelight for a quiet goodbye kiss",
-        "text": "Cage knows she's right. In the dim firelight, they share one final, quiet goodbye."
+        "text": "Cage knows she's right. In the dim firelight, they share one final, quiet goodbye.",
+        "source": "s1",
+        "shots": [
+          [
+            5964.03,
+            5971.0
+          ],
+          [
+            5971.1,
+            5978.0
+          ],
+          [
+            5978.1,
+            5984.97
+          ]
+        ]
       },
       {
         "id": "o61",
@@ -1593,7 +2783,22 @@
           6175.0
         ],
         "cue": "Rita luring Alpha across hall; Cage pulling grenade pins, diving underwater, getting impaled as grenade belt detonates and destroys Omega",
-        "text": "Rita charges into the dark to draw the Alpha away. Cage dives into the deep water, pulls the pins on his grenade belt, and drops them straight onto the Omega as the Alpha impales him—blasting the alien brain to ashes."
+        "text": "Rita charges into the dark to draw the Alpha away. Cage dives into the deep water, pulls the pins on his grenade belt, and drops them straight onto the Omega as the Alpha impales him—blasting the alien brain to ashes.",
+        "source": "s1",
+        "shots": [
+          [
+            6005.03,
+            6053.69
+          ],
+          [
+            6095.32,
+            6099.63
+          ],
+          [
+            6150.54,
+            6173.54
+          ]
+        ]
       },
       {
         "id": "n88",
@@ -1604,7 +2809,18 @@
           6229.0
         ],
         "cue": "Omega energy washing over Cage; Cage gasping awake in London VIP helicopter landing at Trafalgar Square",
-        "text": "Dying bathed in the Omega's blue energy, Cage triggers one last reset—gasping awake on the helicopter landing in London before he ever met Brigham."
+        "text": "Dying bathed in the Omega's blue energy, Cage triggers one last reset—gasping awake on the helicopter landing in London before he ever met Brigham.",
+        "source": "s1",
+        "shots": [
+          [
+            6178.27,
+            6183.48
+          ],
+          [
+            6191.32,
+            6197.1
+          ]
+        ]
       },
       {
         "id": "o62",
@@ -1625,7 +2841,22 @@
           6333.4
         ],
         "cue": "J Squad jogging alive and laughing at Heathrow; Cage walking in officer dress uniform into the gym",
-        "text": "At Heathrow, all of J Squad is alive and well. Restored to his rank, Cage heads straight for the gym to find Rita."
+        "text": "At Heathrow, all of J Squad is alive and well. Restored to his rank, Cage heads straight for the gym to find Rita.",
+        "source": "s1",
+        "shots": [
+          [
+            6287.05,
+            6296.7
+          ],
+          [
+            6299.49,
+            6326.23
+          ],
+          [
+            6326.29,
+            6329.8
+          ]
+        ]
       },
       {
         "id": "o63",
@@ -1646,643 +2877,5015 @@
           6346.5
         ],
         "cue": "Final frame on Cage's knowing smile as screen cuts to black",
-        "text": "She has no idea who he is. But he knows her middle name is Rose."
+        "text": "She has no idea who he is, But he knows her middle name is Rose.",
+        "source": "s1",
+        "shots": [
+          [
+            6329.9,
+            6333.37
+          ],
+          [
+            6346.24,
+            6349.65
+          ]
+        ]
       }
     ],
     "narration_gain": 0.4
   },
-  "video": [],
+  "video": [
+    {
+      "id": "o01p0",
+      "source": "s1",
+      "in": 3135.769,
+      "out": 3142.776,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3138.88,
+          3140.559
+        ],
+        [
+          3140.56,
+          3143.479
+        ]
+      ]
+    },
+    {
+      "id": "n01c0",
+      "source": "s1",
+      "in": 3157.8261,
+      "out": 3158.8939,
+      "audio": "keep"
+    },
+    {
+      "id": "n01c1",
+      "source": "s1",
+      "in": 3143.44,
+      "out": 3144.0,
+      "audio": "keep",
+      "speed": 0.839161
+    },
+    {
+      "id": "n01c2",
+      "source": "s1",
+      "in": 3155.5875,
+      "out": 3157.2225,
+      "audio": "keep"
+    },
+    {
+      "id": "n01c3",
+      "source": "s1",
+      "in": 3151.31,
+      "out": 3155.19,
+      "audio": "keep",
+      "speed": 0.801957
+    },
+    {
+      "id": "o02p0",
+      "source": "s1",
+      "in": 3446.646,
+      "out": 3457.3567,
+      "audio": "keep",
+      "keep_windows": []
+    },
+    {
+      "id": "n02c0",
+      "source": "s1",
+      "in": 3169.2342,
+      "out": 3170.7357,
+      "audio": "keep"
+    },
+    {
+      "id": "n02c1",
+      "source": "s1",
+      "in": 3161.6795,
+      "out": 3166.0505,
+      "audio": "keep"
+    },
+    {
+      "id": "n03c0",
+      "source": "s1",
+      "in": 43.3828,
+      "out": 44.4172,
+      "audio": "keep"
+    },
+    {
+      "id": "n03c1",
+      "source": "s1",
+      "in": 45.6158,
+      "out": 47.2842,
+      "audio": "keep"
+    },
+    {
+      "id": "n03c2",
+      "source": "s1",
+      "in": 62.33,
+      "out": 65.17,
+      "audio": "keep",
+      "speed": 0.978332
+    },
+    {
+      "id": "n04c0",
+      "source": "s1",
+      "in": 74.84,
+      "out": 76.32,
+      "audio": "keep",
+      "speed": 0.964253
+    },
+    {
+      "id": "n04c1",
+      "source": "s1",
+      "in": 97.66,
+      "out": 99.67,
+      "audio": "keep",
+      "speed": 0.782335
+    },
+    {
+      "id": "n04c2",
+      "source": "s1",
+      "in": 99.9859,
+      "out": 101.5541,
+      "audio": "keep"
+    },
+    {
+      "id": "n04c3",
+      "source": "s1",
+      "in": 89.0229,
+      "out": 89.9571,
+      "audio": "keep"
+    },
+    {
+      "id": "n04c4",
+      "source": "s1",
+      "in": 102.8561,
+      "out": 103.9239,
+      "audio": "keep"
+    },
+    {
+      "id": "o03p0",
+      "source": "s1",
+      "in": 105.209,
+      "out": 123.1936,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          105.2,
+          107.599
+        ],
+        [
+          107.6,
+          110.319
+        ],
+        [
+          110.32,
+          112.839
+        ],
+        [
+          112.84,
+          114.279
+        ],
+        [
+          114.28,
+          116.759
+        ],
+        [
+          116.76,
+          118.999
+        ],
+        [
+          119.0,
+          121.039
+        ],
+        [
+          121.04,
+          123.279
+        ]
+      ]
+    },
+    {
+      "id": "n05c0",
+      "source": "s1",
+      "in": 148.717,
+      "out": 151.453,
+      "audio": "keep"
+    },
+    {
+      "id": "n05c1",
+      "source": "s1",
+      "in": 127.0489,
+      "out": 129.151,
+      "audio": "keep"
+    },
+    {
+      "id": "n05c2",
+      "source": "s1",
+      "in": 152.45,
+      "out": 156.4,
+      "audio": "keep",
+      "speed": 0.994804
+    },
+    {
+      "id": "n06c0",
+      "source": "s1",
+      "in": 178.6147,
+      "out": 182.5853,
+      "audio": "keep"
+    },
+    {
+      "id": "n06c1",
+      "source": "s1",
+      "in": 244.6712,
+      "out": 248.9088,
+      "audio": "keep"
+    },
+    {
+      "id": "o04p0",
+      "source": "s1",
+      "in": 250.943,
+      "out": 262.7882,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          250.96,
+          253.479
+        ],
+        [
+          253.48,
+          255.079
+        ],
+        [
+          255.08,
+          257.719
+        ],
+        [
+          257.72,
+          259.599
+        ],
+        [
+          259.6,
+          262.799
+        ]
+      ]
+    },
+    {
+      "id": "n07c0",
+      "source": "s1",
+      "in": 272.0408,
+      "out": 277.0792,
+      "audio": "keep"
+    },
+    {
+      "id": "o05p0",
+      "source": "s1",
+      "in": 283.76,
+      "out": 295.6719,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          283.76,
+          288.039
+        ],
+        [
+          288.04,
+          289.199
+        ],
+        [
+          289.2,
+          292.679
+        ],
+        [
+          292.68,
+          295.403
+        ]
+      ]
+    },
+    {
+      "id": "o05p1",
+      "source": "s1",
+      "in": 296.77,
+      "out": 302.776,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          297.08,
+          301.199
+        ],
+        [
+          301.2,
+          302.799
+        ]
+      ]
+    },
+    {
+      "id": "n08c0",
+      "source": "s1",
+      "in": 320.6069,
+      "out": 326.7131,
+      "audio": "keep"
+    },
+    {
+      "id": "o06p0",
+      "source": "s1",
+      "in": 331.84,
+      "out": 347.6892,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          331.84,
+          335.883
+        ],
+        [
+          336.28,
+          337.639
+        ],
+        [
+          337.64,
+          341.046
+        ],
+        [
+          341.28,
+          344.639
+        ],
+        [
+          344.64,
+          347.719
+        ]
+      ]
+    },
+    {
+      "id": "n09c0",
+      "source": "s1",
+      "in": 354.4654,
+      "out": 357.0346,
+      "audio": "keep"
+    },
+    {
+      "id": "n09c1",
+      "source": "s1",
+      "in": 360.5327,
+      "out": 361.8673,
+      "audio": "keep"
+    },
+    {
+      "id": "o07p0",
+      "source": "s1",
+      "in": 363.96,
+      "out": 367.0631,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          363.96,
+          366.808
+        ]
+      ]
+    },
+    {
+      "id": "o07p1",
+      "source": "s1",
+      "in": 367.69,
+      "out": 383.0053,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          368.04,
+          371.959
+        ],
+        [
+          371.96,
+          375.279
+        ],
+        [
+          375.28,
+          377.491
+        ],
+        [
+          377.68,
+          380.879
+        ],
+        [
+          380.88,
+          383.011
+        ]
+      ]
+    },
+    {
+      "id": "n10c0",
+      "source": "s1",
+      "in": 387.941,
+      "out": 389.209,
+      "audio": "keep"
+    },
+    {
+      "id": "n10c1",
+      "source": "s1",
+      "in": 407.9528,
+      "out": 412.3572,
+      "audio": "keep"
+    },
+    {
+      "id": "o08p0",
+      "source": "s1",
+      "in": 414.35,
+      "out": 430.4995,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          414.36,
+          417.839
+        ],
+        [
+          417.84,
+          421.599
+        ],
+        [
+          421.6,
+          425.483
+        ],
+        [
+          426.08,
+          430.485
+        ]
+      ]
+    },
+    {
+      "id": "o08p1",
+      "source": "s1",
+      "in": 433.369,
+      "out": 443.1454,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          433.44,
+          435.765
+        ],
+        [
+          436.32,
+          438.359
+        ],
+        [
+          438.36,
+          443.165
+        ]
+      ]
+    },
+    {
+      "id": "n11c0",
+      "source": "s1",
+      "in": 450.0997,
+      "out": 453.9703,
+      "audio": "keep"
+    },
+    {
+      "id": "o09p0",
+      "source": "s1",
+      "in": 456.07,
+      "out": 458.3723,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          456.08,
+          458.211
+        ]
+      ]
+    },
+    {
+      "id": "o09p1",
+      "source": "s1",
+      "in": 459.69,
+      "out": 465.0954,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          460.0,
+          462.279
+        ],
+        [
+          462.28,
+          464.809
+        ]
+      ]
+    },
+    {
+      "id": "o09p2",
+      "source": "s1",
+      "in": 468.85,
+      "out": 476.1239,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          469.16,
+          470.319
+        ],
+        [
+          470.32,
+          472.039
+        ],
+        [
+          472.04,
+          473.966
+        ],
+        [
+          474.48,
+          476.088
+        ]
+      ]
+    },
+    {
+      "id": "n12c0",
+      "source": "s1",
+      "in": 481.0691,
+      "out": 482.971,
+      "audio": "keep"
+    },
+    {
+      "id": "n12c1",
+      "source": "s1",
+      "in": 477.2128,
+      "out": 478.3472,
+      "audio": "keep"
+    },
+    {
+      "id": "n12c2",
+      "source": "s1",
+      "in": 483.23,
+      "out": 484.95,
+      "audio": "keep",
+      "speed": 0.888766
+    },
+    {
+      "id": "n13c0",
+      "source": "s1",
+      "in": 485.1192,
+      "out": 486.8209,
+      "audio": "keep"
+    },
+    {
+      "id": "n13c1",
+      "source": "s1",
+      "in": 486.9662,
+      "out": 487.9338,
+      "audio": "keep"
+    },
+    {
+      "id": "n13c2",
+      "source": "s1",
+      "in": 488.2156,
+      "out": 490.2844,
+      "audio": "keep"
+    },
+    {
+      "id": "n14c0",
+      "source": "s1",
+      "in": 490.1329,
+      "out": 490.9671,
+      "audio": "keep"
+    },
+    {
+      "id": "n14c1",
+      "source": "s1",
+      "in": 498.2149,
+      "out": 501.7851,
+      "audio": "keep"
+    },
+    {
+      "id": "o10p0",
+      "source": "s1",
+      "in": 541.577,
+      "out": 566.4352,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          541.56,
+          543.885
+        ],
+        [
+          544.8,
+          546.965
+        ],
+        [
+          547.8,
+          549.439
+        ],
+        [
+          549.44,
+          551.239
+        ],
+        [
+          551.24,
+          553.769
+        ],
+        [
+          553.77,
+          555.951
+        ],
+        [
+          556.64,
+          558.039
+        ],
+        [
+          558.04,
+          559.559
+        ],
+        [
+          559.56,
+          561.439
+        ],
+        [
+          561.44,
+          563.519
+        ],
+        [
+          563.52,
+          566.448
+        ]
+      ]
+    },
+    {
+      "id": "n15c0",
+      "source": "s1",
+      "in": 576.3621,
+      "out": 578.8979,
+      "audio": "keep"
+    },
+    {
+      "id": "n15c1",
+      "source": "s1",
+      "in": 584.5351,
+      "out": 587.7049,
+      "audio": "keep"
+    },
+    {
+      "id": "n16c0",
+      "source": "s1",
+      "in": 643.879,
+      "out": 645.981,
+      "audio": "keep"
+    },
+    {
+      "id": "n16c1",
+      "source": "s1",
+      "in": 663.4316,
+      "out": 666.8684,
+      "audio": "keep"
+    },
+    {
+      "id": "o11p0",
+      "source": "s1",
+      "in": 670.13,
+      "out": 688.782,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          670.16,
+          672.291
+        ],
+        [
+          672.48,
+          676.039
+        ],
+        [
+          676.04,
+          680.079
+        ],
+        [
+          680.08,
+          682.839
+        ],
+        [
+          682.84,
+          685.079
+        ],
+        [
+          685.08,
+          686.439
+        ],
+        [
+          686.44,
+          688.73
+        ]
+      ]
+    },
+    {
+      "id": "n17c0",
+      "source": "s1",
+      "in": 715.683,
+      "out": 719.587,
+      "audio": "keep"
+    },
+    {
+      "id": "n17c1",
+      "source": "s1",
+      "in": 749.1872,
+      "out": 751.4228,
+      "audio": "keep"
+    },
+    {
+      "id": "o12p0",
+      "source": "s1",
+      "in": 768.04,
+      "out": 783.9893,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          768.04,
+          771.999
+        ],
+        [
+          772.0,
+          776.282
+        ],
+        [
+          777.4,
+          780.439
+        ],
+        [
+          780.44,
+          784.05
+        ]
+      ]
+    },
+    {
+      "id": "o13p0",
+      "source": "s1",
+      "in": 785.57,
+      "out": 804.8893,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          785.6,
+          788.084
+        ],
+        [
+          789.0,
+          792.839
+        ],
+        [
+          792.84,
+          795.319
+        ],
+        [
+          795.32,
+          796.319
+        ],
+        [
+          796.32,
+          798.239
+        ],
+        [
+          798.24,
+          801.079
+        ],
+        [
+          801.08,
+          804.959
+        ]
+      ]
+    },
+    {
+      "id": "n18c0",
+      "source": "s1",
+      "in": 843.1396,
+      "out": 843.8403,
+      "audio": "keep"
+    },
+    {
+      "id": "n18c1",
+      "source": "s1",
+      "in": 849.8695,
+      "out": 850.8705,
+      "audio": "keep"
+    },
+    {
+      "id": "n18c2",
+      "source": "s1",
+      "in": 872.34,
+      "out": 875.25,
+      "audio": "keep",
+      "speed": 0.855027
+    },
+    {
+      "id": "n18c3",
+      "source": "s1",
+      "in": 889.9928,
+      "out": 891.1272,
+      "audio": "keep"
+    },
+    {
+      "id": "o14p0",
+      "source": "s1",
+      "in": 919.96,
+      "out": 932.2056,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          919.96,
+          924.159
+        ],
+        [
+          924.16,
+          926.325
+        ],
+        [
+          927.04,
+          928.719
+        ],
+        [
+          928.72,
+          932.126
+        ]
+      ]
+    },
+    {
+      "id": "n19c0",
+      "source": "s1",
+      "in": 941.1376,
+      "out": 942.6724,
+      "audio": "keep"
+    },
+    {
+      "id": "n19c1",
+      "source": "s1",
+      "in": 967.8051,
+      "out": 970.8749,
+      "audio": "keep"
+    },
+    {
+      "id": "n19c2",
+      "source": "s1",
+      "in": 963.8173,
+      "out": 965.8527,
+      "audio": "keep"
+    },
+    {
+      "id": "n19c3",
+      "source": "s1",
+      "in": 955.3426,
+      "out": 956.7774,
+      "audio": "keep"
+    },
+    {
+      "id": "n20c0",
+      "source": "s1",
+      "in": 1000.985,
+      "out": 1004.255,
+      "audio": "keep"
+    },
+    {
+      "id": "n20c1",
+      "source": "s1",
+      "in": 1035.4539,
+      "out": 1037.7562,
+      "audio": "keep"
+    },
+    {
+      "id": "n20c2",
+      "source": "s1",
+      "in": 1049.6824,
+      "out": 1051.5176,
+      "audio": "keep"
+    },
+    {
+      "id": "o15p0",
+      "source": "s1",
+      "in": 1070.105,
+      "out": 1085.4537,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1070.12,
+          1071.719
+        ],
+        [
+          1071.72,
+          1075.479
+        ],
+        [
+          1075.48,
+          1078.159
+        ],
+        [
+          1078.16,
+          1080.119
+        ],
+        [
+          1080.12,
+          1083.439
+        ],
+        [
+          1083.44,
+          1085.48
+        ]
+      ]
+    },
+    {
+      "id": "n21c0",
+      "source": "s1",
+      "in": 1096.8341,
+      "out": 1098.5358,
+      "audio": "keep"
+    },
+    {
+      "id": "n21c1",
+      "source": "s1",
+      "in": 1103.3028,
+      "out": 1107.7072,
+      "audio": "keep"
+    },
+    {
+      "id": "n22c0",
+      "source": "s1",
+      "in": 1132.9308,
+      "out": 1134.5992,
+      "audio": "keep"
+    },
+    {
+      "id": "n22c1",
+      "source": "s1",
+      "in": 1136.5824,
+      "out": 1138.5176,
+      "audio": "keep"
+    },
+    {
+      "id": "n22c2",
+      "source": "s1",
+      "in": 1141.0844,
+      "out": 1142.2856,
+      "audio": "keep"
+    },
+    {
+      "id": "o16p0",
+      "source": "s1",
+      "in": 1144.013,
+      "out": 1148.651,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1146.28,
+          1148.445
+        ]
+      ]
+    },
+    {
+      "id": "o16p1",
+      "source": "s1",
+      "in": 1156.692,
+      "out": 1159.8618,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1156.96,
+          1159.33
+        ]
+      ]
+    },
+    {
+      "id": "n23c0",
+      "source": "s1",
+      "in": 1162.23,
+      "out": 1164.67,
+      "audio": "keep",
+      "speed": 0.881047
+    },
+    {
+      "id": "n23c1",
+      "source": "s1",
+      "in": 1165.9,
+      "out": 1168.34,
+      "audio": "keep",
+      "speed": 0.962196
+    },
+    {
+      "id": "n24c0",
+      "source": "s1",
+      "in": 1206.5093,
+      "out": 1207.9107,
+      "audio": "keep"
+    },
+    {
+      "id": "n24c1",
+      "source": "s1",
+      "in": 1199.76,
+      "out": 1202.54,
+      "audio": "keep",
+      "speed": 0.81683
+    },
+    {
+      "id": "n25c0",
+      "source": "s1",
+      "in": 1240.7246,
+      "out": 1241.6255,
+      "audio": "keep"
+    },
+    {
+      "id": "n25c1",
+      "source": "s1",
+      "in": 1252.453,
+      "out": 1256.457,
+      "audio": "keep"
+    },
+    {
+      "id": "n26c0",
+      "source": "s1",
+      "in": 1312.9971,
+      "out": 1315.4329,
+      "audio": "keep"
+    },
+    {
+      "id": "n26c1",
+      "source": "s1",
+      "in": 1330.4623,
+      "out": 1332.4977,
+      "audio": "keep"
+    },
+    {
+      "id": "n26c2",
+      "source": "s1",
+      "in": 1299.9014,
+      "out": 1300.4686,
+      "audio": "keep"
+    },
+    {
+      "id": "n26c3",
+      "source": "s1",
+      "in": 1317.0194,
+      "out": 1318.3207,
+      "audio": "keep"
+    },
+    {
+      "id": "n26c4",
+      "source": "s1",
+      "in": 1327.6262,
+      "out": 1328.4938,
+      "audio": "keep"
+    },
+    {
+      "id": "o17p0",
+      "source": "s1",
+      "in": 1339.374,
+      "out": 1352.7207,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1339.28,
+          1340.999
+        ],
+        [
+          1341.0,
+          1342.599
+        ],
+        [
+          1342.6,
+          1345.039
+        ],
+        [
+          1345.04,
+          1346.959
+        ],
+        [
+          1346.96,
+          1349.239
+        ],
+        [
+          1349.24,
+          1351.239
+        ],
+        [
+          1351.24,
+          1352.848
+        ]
+      ]
+    },
+    {
+      "id": "o18p0",
+      "source": "s1",
+      "in": 1353.27,
+      "out": 1380.7308,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1353.32,
+          1354.719
+        ],
+        [
+          1354.72,
+          1357.17
+        ],
+        [
+          1357.36,
+          1358.719
+        ],
+        [
+          1358.72,
+          1360.439
+        ],
+        [
+          1360.44,
+          1363.479
+        ],
+        [
+          1363.48,
+          1367.648
+        ],
+        [
+          1368.72,
+          1370.559
+        ],
+        [
+          1370.56,
+          1372.919
+        ],
+        [
+          1372.92,
+          1374.439
+        ],
+        [
+          1374.44,
+          1376.279
+        ],
+        [
+          1376.28,
+          1379.039
+        ],
+        [
+          1379.04,
+          1380.799
+        ]
+      ]
+    },
+    {
+      "id": "n27c0",
+      "source": "s1",
+      "in": 1385.0168,
+      "out": 1388.0532,
+      "audio": "keep"
+    },
+    {
+      "id": "n27c1",
+      "source": "s1",
+      "in": 1396.9341,
+      "out": 1398.836,
+      "audio": "keep"
+    },
+    {
+      "id": "n28c0",
+      "source": "s1",
+      "in": 1448.7041,
+      "out": 1450.606,
+      "audio": "keep"
+    },
+    {
+      "id": "n28c1",
+      "source": "s1",
+      "in": 1446.6659,
+      "out": 1448.1341,
+      "audio": "keep"
+    },
+    {
+      "id": "n28c2",
+      "source": "s1",
+      "in": 1452.0971,
+      "out": 1454.5329,
+      "audio": "keep"
+    },
+    {
+      "id": "n29c0",
+      "source": "s1",
+      "in": 1456.1562,
+      "out": 1457.0238,
+      "audio": "keep"
+    },
+    {
+      "id": "n29c1",
+      "source": "s1",
+      "in": 1458.1497,
+      "out": 1458.7503,
+      "audio": "keep"
+    },
+    {
+      "id": "n29c2",
+      "source": "s1",
+      "in": 1459.42,
+      "out": 1462.2,
+      "audio": "keep",
+      "speed": 0.85017
+    },
+    {
+      "id": "n30c0",
+      "source": "s1",
+      "in": 1462.3289,
+      "out": 1464.6312,
+      "audio": "keep"
+    },
+    {
+      "id": "n30c1",
+      "source": "s1",
+      "in": 1466.22,
+      "out": 1467.15,
+      "audio": "keep",
+      "speed": 0.929071
+    },
+    {
+      "id": "n30c2",
+      "source": "s1",
+      "in": 1464.75,
+      "out": 1466.18,
+      "audio": "keep",
+      "speed": 0.892857
+    },
+    {
+      "id": "n30c3",
+      "source": "s1",
+      "in": 1467.2,
+      "out": 1468.55,
+      "audio": "keep",
+      "speed": 0.879555
+    },
+    {
+      "id": "n31c0",
+      "source": "s1",
+      "in": 1468.8029,
+      "out": 1469.6371,
+      "audio": "keep"
+    },
+    {
+      "id": "n31c1",
+      "source": "s1",
+      "in": 1471.0859,
+      "out": 1472.5541,
+      "audio": "keep"
+    },
+    {
+      "id": "n31c2",
+      "source": "s1",
+      "in": 1473.75,
+      "out": 1475.48,
+      "audio": "keep",
+      "speed": 0.762473
+    },
+    {
+      "id": "n32c0",
+      "source": "s1",
+      "in": 1475.49,
+      "out": 1476.84,
+      "audio": "keep",
+      "speed": 0.825705
+    },
+    {
+      "id": "n32c1",
+      "source": "s1",
+      "in": 1478.2227,
+      "out": 1479.5573,
+      "audio": "keep"
+    },
+    {
+      "id": "n32c2",
+      "source": "s1",
+      "in": 1480.2492,
+      "out": 1481.8508,
+      "audio": "keep"
+    },
+    {
+      "id": "n33c0",
+      "source": "s1",
+      "in": 1482.05,
+      "out": 1484.66,
+      "audio": "keep",
+      "speed": 0.977772
+    },
+    {
+      "id": "n33c1",
+      "source": "s1",
+      "in": 1484.72,
+      "out": 1486.05,
+      "audio": "keep",
+      "speed": 0.848088
+    },
+    {
+      "id": "n33c2",
+      "source": "s1",
+      "in": 1486.1,
+      "out": 1487.9,
+      "audio": "keep",
+      "speed": 0.829939
+    },
+    {
+      "id": "n33c3",
+      "source": "s1",
+      "in": 1487.95,
+      "out": 1490.15,
+      "audio": "keep",
+      "speed": 0.941915
+    },
+    {
+      "id": "n34c0",
+      "source": "s1",
+      "in": 1520.1567,
+      "out": 1523.4933,
+      "audio": "keep"
+    },
+    {
+      "id": "n34c1",
+      "source": "s1",
+      "in": 1534.4305,
+      "out": 1536.7995,
+      "audio": "keep"
+    },
+    {
+      "id": "o19p0",
+      "source": "s1",
+      "in": 1554.96,
+      "out": 1566.1045,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1554.96,
+          1557.079
+        ],
+        [
+          1557.08,
+          1558.759
+        ],
+        [
+          1558.76,
+          1562.761
+        ],
+        [
+          1562.92,
+          1565.848
+        ]
+      ]
+    },
+    {
+      "id": "o19p1",
+      "source": "s1",
+      "in": 1569.57,
+      "out": 1577.2777,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1569.88,
+          1571.761
+        ],
+        [
+          1572.56,
+          1575.479
+        ],
+        [
+          1575.48,
+          1577.247
+        ]
+      ]
+    },
+    {
+      "id": "n35c0",
+      "source": "s1",
+      "in": 1669.019,
+      "out": 1671.1211,
+      "audio": "keep"
+    },
+    {
+      "id": "n35c1",
+      "source": "s1",
+      "in": 1756.49,
+      "out": 1758.93,
+      "audio": "keep",
+      "speed": 0.925657
+    },
+    {
+      "id": "n35c2",
+      "source": "s1",
+      "in": 1790.8255,
+      "out": 1793.1945,
+      "audio": "keep"
+    },
+    {
+      "id": "o20p0",
+      "source": "s1",
+      "in": 1797.43,
+      "out": 1813.3459,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1797.44,
+          1798.559
+        ],
+        [
+          1798.56,
+          1799.849
+        ],
+        [
+          1800.96,
+          1802.727
+        ],
+        [
+          1803.52,
+          1806.926
+        ],
+        [
+          1807.44,
+          1810.322
+        ],
+        [
+          1810.56,
+          1811.519
+        ],
+        [
+          1811.52,
+          1813.321
+        ]
+      ]
+    },
+    {
+      "id": "o20p1",
+      "source": "s1",
+      "in": 1817.51,
+      "out": 1822.3482,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1817.8,
+          1820.279
+        ],
+        [
+          1820.28,
+          1822.161
+        ]
+      ]
+    },
+    {
+      "id": "o20p2",
+      "source": "s1",
+      "in": 1824.73,
+      "out": 1829.4347,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1825.04,
+          1827.319
+        ],
+        [
+          1827.32,
+          1829.326
+        ]
+      ]
+    },
+    {
+      "id": "n36c0",
+      "source": "s1",
+      "in": 1838.07,
+      "out": 1839.01,
+      "audio": "keep",
+      "speed": 0.939061
+    },
+    {
+      "id": "n36c1",
+      "source": "s1",
+      "in": 1833.5,
+      "out": 1834.41,
+      "audio": "keep",
+      "speed": 0.940439
+    },
+    {
+      "id": "n36c2",
+      "source": "s1",
+      "in": 1834.4879,
+      "out": 1835.3221,
+      "audio": "keep"
+    },
+    {
+      "id": "n36c3",
+      "source": "s1",
+      "in": 1831.5491,
+      "out": 1833.3509,
+      "audio": "keep"
+    },
+    {
+      "id": "n36c4",
+      "source": "s1",
+      "in": 1835.4,
+      "out": 1836.34,
+      "audio": "keep",
+      "speed": 0.782551
+    },
+    {
+      "id": "o21p0",
+      "source": "s1",
+      "in": 1840.208,
+      "out": 1859.9944,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1840.08,
+          1843.079
+        ],
+        [
+          1843.08,
+          1844.799
+        ],
+        [
+          1844.8,
+          1848.479
+        ],
+        [
+          1848.48,
+          1850.159
+        ],
+        [
+          1850.16,
+          1852.879
+        ],
+        [
+          1852.88,
+          1855.78
+        ],
+        [
+          1855.781,
+          1859.891
+        ]
+      ]
+    },
+    {
+      "id": "n37c0",
+      "source": "s1",
+      "in": 1864.4156,
+      "out": 1866.4844,
+      "audio": "keep"
+    },
+    {
+      "id": "n37c1",
+      "source": "s1",
+      "in": 1875.6428,
+      "out": 1880.0472,
+      "audio": "keep"
+    },
+    {
+      "id": "o22p0",
+      "source": "s1",
+      "in": 1885.76,
+      "out": 1905.0126,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1885.76,
+          1887.119
+        ],
+        [
+          1887.12,
+          1891.119
+        ],
+        [
+          1891.12,
+          1893.679
+        ],
+        [
+          1893.68,
+          1895.527
+        ],
+        [
+          1896.36,
+          1897.919
+        ],
+        [
+          1897.92,
+          1900.499
+        ],
+        [
+          1900.5,
+          1904.928
+        ]
+      ]
+    },
+    {
+      "id": "o22p1",
+      "source": "s1",
+      "in": 1906.05,
+      "out": 1910.5879,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          1906.36,
+          1908.319
+        ],
+        [
+          1908.32,
+          1910.61
+        ]
+      ]
+    },
+    {
+      "id": "n38c0",
+      "source": "s1",
+      "in": 1920.8479,
+      "out": 1925.1522,
+      "audio": "keep"
+    },
+    {
+      "id": "n38c1",
+      "source": "s1",
+      "in": 1931.6147,
+      "out": 1935.5853,
+      "audio": "keep"
+    },
+    {
+      "id": "o23p0",
+      "source": "s1",
+      "in": 2016.384,
+      "out": 2023.391,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2018.16,
+          2019.519
+        ],
+        [
+          2019.52,
+          2023.124
+        ]
+      ]
+    },
+    {
+      "id": "o23p1",
+      "source": "s1",
+      "in": 2028.162,
+      "out": 2035.2357,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2028.24,
+          2031.639
+        ],
+        [
+          2031.64,
+          2033.599
+        ],
+        [
+          2033.6,
+          2035.367
+        ]
+      ]
+    },
+    {
+      "id": "n39c0",
+      "source": "s1",
+      "in": 2014.24,
+      "out": 2015.52,
+      "audio": "keep",
+      "speed": 0.852481
+    },
+    {
+      "id": "n39c1",
+      "source": "s1",
+      "in": 2041.94,
+      "out": 2042.88,
+      "audio": "keep",
+      "speed": 0.939061
+    },
+    {
+      "id": "n39c2",
+      "source": "s1",
+      "in": 2054.0708,
+      "out": 2055.8392,
+      "audio": "keep"
+    },
+    {
+      "id": "n39c3",
+      "source": "s1",
+      "in": 2048.78,
+      "out": 2050.15,
+      "audio": "keep",
+      "speed": 0.954859
+    },
+    {
+      "id": "o24p0",
+      "source": "s1",
+      "in": 2057.759,
+      "out": 2071.9398,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2057.72,
+          2058.959
+        ],
+        [
+          2058.96,
+          2061.171
+        ],
+        [
+          2061.96,
+          2063.682
+        ],
+        [
+          2063.76,
+          2065.925
+        ],
+        [
+          2066.16,
+          2066.999
+        ],
+        [
+          2067.0,
+          2068.926
+        ],
+        [
+          2070.08,
+          2071.959
+        ]
+      ]
+    },
+    {
+      "id": "n40c0",
+      "source": "s1",
+      "in": 2086.5194,
+      "out": 2087.7206,
+      "audio": "keep"
+    },
+    {
+      "id": "n40c1",
+      "source": "s1",
+      "in": 2096.69,
+      "out": 2101.81,
+      "audio": "keep",
+      "speed": 0.989978
+    },
+    {
+      "id": "o25p0",
+      "source": "s1",
+      "in": 2127.495,
+      "out": 2141.3088,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2127.44,
+          2130.279
+        ],
+        [
+          2130.28,
+          2132.159
+        ],
+        [
+          2132.16,
+          2136.487
+        ],
+        [
+          2136.72,
+          2138.879
+        ],
+        [
+          2138.88,
+          2141.25
+        ]
+      ]
+    },
+    {
+      "id": "n41c0",
+      "source": "s1",
+      "in": 2155.8477,
+      "out": 2157.0823,
+      "audio": "keep"
+    },
+    {
+      "id": "n41c1",
+      "source": "s1",
+      "in": 2203.2384,
+      "out": 2206.3415,
+      "audio": "keep"
+    },
+    {
+      "id": "n41c2",
+      "source": "s1",
+      "in": 2227.19,
+      "out": 2229.23,
+      "audio": "keep",
+      "speed": 0.794011
+    },
+    {
+      "id": "n42c0",
+      "source": "s1",
+      "in": 2286.2778,
+      "out": 2287.4122,
+      "audio": "keep"
+    },
+    {
+      "id": "n42c1",
+      "source": "s1",
+      "in": 2310.1615,
+      "out": 2313.7985,
+      "audio": "keep"
+    },
+    {
+      "id": "o26p0",
+      "source": "s1",
+      "in": 2315.51,
+      "out": 2319.0469,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2315.48,
+          2316.559
+        ],
+        [
+          2316.56,
+          2318.771
+        ]
+      ]
+    },
+    {
+      "id": "o26p1",
+      "source": "s1",
+      "in": 2319.954,
+      "out": 2334.6687,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2320.04,
+          2321.919
+        ],
+        [
+          2321.92,
+          2323.799
+        ],
+        [
+          2323.8,
+          2325.839
+        ],
+        [
+          2325.84,
+          2328.404
+        ],
+        [
+          2329.12,
+          2330.762
+        ],
+        [
+          2330.92,
+          2334.371
+        ]
+      ]
+    },
+    {
+      "id": "o26p2",
+      "source": "s1",
+      "in": 2336.29,
+      "out": 2342.5296,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2336.72,
+          2339.159
+        ],
+        [
+          2339.16,
+          2341.199
+        ],
+        [
+          2341.2,
+          2342.679
+        ]
+      ]
+    },
+    {
+      "id": "n43c0",
+      "source": "s1",
+      "in": 2376.44,
+      "out": 2377.55,
+      "audio": "keep",
+      "speed": 0.811384
+    },
+    {
+      "id": "n43c1",
+      "source": "s1",
+      "in": 2378.196,
+      "out": 2379.464,
+      "audio": "keep"
+    },
+    {
+      "id": "n43c2",
+      "source": "s1",
+      "in": 2399.7472,
+      "out": 2402.0828,
+      "audio": "keep"
+    },
+    {
+      "id": "n43c3",
+      "source": "s1",
+      "in": 2402.8605,
+      "out": 2405.1295,
+      "audio": "keep"
+    },
+    {
+      "id": "o27p0",
+      "source": "s1",
+      "in": 2380.12,
+      "out": 2397.7376,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2380.12,
+          2383.239
+        ],
+        [
+          2383.24,
+          2385.679
+        ],
+        [
+          2385.68,
+          2388.079
+        ],
+        [
+          2388.08,
+          2390.839
+        ],
+        [
+          2390.84,
+          2392.479
+        ],
+        [
+          2392.48,
+          2395.601
+        ],
+        [
+          2395.72,
+          2397.919
+        ]
+      ]
+    },
+    {
+      "id": "n44c0",
+      "source": "s1",
+      "in": 2444.6264,
+      "out": 2451.8336,
+      "audio": "keep"
+    },
+    {
+      "id": "o28p0",
+      "source": "s1",
+      "in": 2455.69,
+      "out": 2459.0267,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2455.68,
+          2456.959
+        ],
+        [
+          2456.96,
+          2458.727
+        ]
+      ]
+    },
+    {
+      "id": "o28p1",
+      "source": "s1",
+      "in": 2460.33,
+      "out": 2475.2783,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2460.6,
+          2462.959
+        ],
+        [
+          2462.96,
+          2465.091
+        ],
+        [
+          2465.8,
+          2466.719
+        ],
+        [
+          2466.72,
+          2470.719
+        ],
+        [
+          2470.72,
+          2473.159
+        ],
+        [
+          2473.16,
+          2475.291
+        ]
+      ]
+    },
+    {
+      "id": "n45c0",
+      "source": "s1",
+      "in": 2497.4639,
+      "out": 2499.566,
+      "audio": "keep"
+    },
+    {
+      "id": "n45c1",
+      "source": "s1",
+      "in": 2508.7329,
+      "out": 2513.0372,
+      "audio": "keep"
+    },
+    {
+      "id": "o29p0",
+      "source": "s1",
+      "in": 2514.72,
+      "out": 2541.6469,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2514.72,
+          2515.999
+        ],
+        [
+          2516.0,
+          2519.999
+        ],
+        [
+          2520.0,
+          2523.039
+        ],
+        [
+          2523.04,
+          2527.079
+        ],
+        [
+          2527.08,
+          2528.479
+        ],
+        [
+          2528.48,
+          2530.159
+        ],
+        [
+          2530.16,
+          2531.879
+        ],
+        [
+          2531.88,
+          2533.639
+        ],
+        [
+          2533.64,
+          2535.439
+        ],
+        [
+          2535.44,
+          2537.479
+        ],
+        [
+          2537.48,
+          2541.679
+        ]
+      ]
+    },
+    {
+      "id": "n46c0",
+      "source": "s1",
+      "in": 2543.4076,
+      "out": 2544.9424,
+      "audio": "keep"
+    },
+    {
+      "id": "n46c1",
+      "source": "s1",
+      "in": 2549.5175,
+      "out": 2554.6226,
+      "audio": "keep"
+    },
+    {
+      "id": "o30p0",
+      "source": "s1",
+      "in": 2568.29,
+      "out": 2583.8389,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2568.28,
+          2570.399
+        ],
+        [
+          2570.4,
+          2572.559
+        ],
+        [
+          2572.56,
+          2575.599
+        ],
+        [
+          2575.6,
+          2578.919
+        ],
+        [
+          2578.92,
+          2583.919
+        ]
+      ]
+    },
+    {
+      "id": "n47c0",
+      "source": "s1",
+      "in": 2627.0913,
+      "out": 2634.4987,
+      "audio": "keep"
+    },
+    {
+      "id": "o31p0",
+      "source": "s1",
+      "in": 2637.68,
+      "out": 2640.049,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2637.68,
+          2639.72
+        ]
+      ]
+    },
+    {
+      "id": "o31p1",
+      "source": "s1",
+      "in": 2641.39,
+      "out": 2645.8945,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2641.68,
+          2643.686
+        ],
+        [
+          2643.8,
+          2645.601
+        ]
+      ]
+    },
+    {
+      "id": "o31p2",
+      "source": "s1",
+      "in": 2647.79,
+      "out": 2654.9972,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2648.08,
+          2650.519
+        ],
+        [
+          2650.52,
+          2652.039
+        ],
+        [
+          2652.04,
+          2654.842
+        ]
+      ]
+    },
+    {
+      "id": "n48c0",
+      "source": "s1",
+      "in": 2714.0641,
+      "out": 2715.966,
+      "audio": "keep"
+    },
+    {
+      "id": "n48c1",
+      "source": "s1",
+      "in": 2736.6868,
+      "out": 2739.8232,
+      "audio": "keep"
+    },
+    {
+      "id": "n48c2",
+      "source": "s1",
+      "in": 2766.0158,
+      "out": 2767.6842,
+      "audio": "keep"
+    },
+    {
+      "id": "n49c0",
+      "source": "s1",
+      "in": 2828.7814,
+      "out": 2832.7186,
+      "audio": "keep"
+    },
+    {
+      "id": "n49c1",
+      "source": "s1",
+      "in": 2822.2206,
+      "out": 2824.2894,
+      "audio": "keep"
+    },
+    {
+      "id": "n49c2",
+      "source": "s1",
+      "in": 2838.8571,
+      "out": 2841.3929,
+      "audio": "keep"
+    },
+    {
+      "id": "o32p0",
+      "source": "s1",
+      "in": 2845.12,
+      "out": 2867.9428,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2845.12,
+          2847.239
+        ],
+        [
+          2847.24,
+          2848.919
+        ],
+        [
+          2848.92,
+          2852.519
+        ],
+        [
+          2852.52,
+          2853.999
+        ],
+        [
+          2854.0,
+          2858.282
+        ],
+        [
+          2858.48,
+          2862.239
+        ],
+        [
+          2862.24,
+          2863.719
+        ],
+        [
+          2863.72,
+          2865.487
+        ],
+        [
+          2866.0,
+          2867.961
+        ]
+      ]
+    },
+    {
+      "id": "n50c0",
+      "source": "s1",
+      "in": 2869.8879,
+      "out": 2870.8221,
+      "audio": "keep"
+    },
+    {
+      "id": "n50c1",
+      "source": "s1",
+      "in": 2876.661,
+      "out": 2877.929,
+      "audio": "keep"
+    },
+    {
+      "id": "n50c2",
+      "source": "s1",
+      "in": 2895.6628,
+      "out": 2896.6972,
+      "audio": "keep"
+    },
+    {
+      "id": "n50c3",
+      "source": "s1",
+      "in": 2915.2638,
+      "out": 2917.6662,
+      "audio": "keep"
+    },
+    {
+      "id": "o33p0",
+      "source": "s1",
+      "in": 2935.586,
+      "out": 2960.978,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          2935.6,
+          2937.439
+        ],
+        [
+          2937.44,
+          2940.971
+        ],
+        [
+          2941.0,
+          2945.079
+        ],
+        [
+          2945.08,
+          2947.319
+        ],
+        [
+          2947.32,
+          2949.679
+        ],
+        [
+          2949.68,
+          2951.481
+        ],
+        [
+          2952.28,
+          2955.119
+        ],
+        [
+          2955.12,
+          2957.922
+        ],
+        [
+          2958.36,
+          2959.439
+        ],
+        [
+          2959.44,
+          2961.048
+        ]
+      ]
+    },
+    {
+      "id": "n51c0",
+      "source": "s1",
+      "in": 2998.2609,
+      "out": 2999.7291,
+      "audio": "keep"
+    },
+    {
+      "id": "n51c1",
+      "source": "s1",
+      "in": 3018.0829,
+      "out": 3022.3872,
+      "audio": "keep"
+    },
+    {
+      "id": "o34p0",
+      "source": "s1",
+      "in": 3040.88,
+      "out": 3048.9881,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3040.88,
+          3042.239
+        ],
+        [
+          3042.24,
+          3044.919
+        ],
+        [
+          3044.92,
+          3046.759
+        ],
+        [
+          3046.76,
+          3048.686
+        ]
+      ]
+    },
+    {
+      "id": "o34p1",
+      "source": "s1",
+      "in": 3051.418,
+      "out": 3068.2682,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3051.48,
+          3053.008
+        ],
+        [
+          3053.92,
+          3056.759
+        ],
+        [
+          3056.76,
+          3058.766
+        ],
+        [
+          3059.4,
+          3061.929
+        ],
+        [
+          3062.32,
+          3064.279
+        ],
+        [
+          3064.28,
+          3066.239
+        ],
+        [
+          3066.24,
+          3068.279
+        ]
+      ]
+    },
+    {
+      "id": "n52c0",
+      "source": "s1",
+      "in": 3080.8334,
+      "out": 3084.1367,
+      "audio": "keep"
+    },
+    {
+      "id": "n52c1",
+      "source": "s1",
+      "in": 3091.9769,
+      "out": 3098.2832,
+      "audio": "keep"
+    },
+    {
+      "id": "n53c0",
+      "source": "s1",
+      "in": 3173.0923,
+      "out": 3175.2277,
+      "audio": "keep"
+    },
+    {
+      "id": "n53c1",
+      "source": "s1",
+      "in": 3205.2371,
+      "out": 3207.7729,
+      "audio": "keep"
+    },
+    {
+      "id": "o35p0",
+      "source": "s1",
+      "in": 3225.19,
+      "out": 3233.9321,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3225.2,
+          3227.49
+        ],
+        [
+          3228.44,
+          3230.439
+        ],
+        [
+          3230.44,
+          3232.079
+        ],
+        [
+          3232.08,
+          3233.722
+        ]
+      ]
+    },
+    {
+      "id": "o35p1",
+      "source": "s1",
+      "in": 3236.37,
+      "out": 3242.1424,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3236.68,
+          3239.479
+        ],
+        [
+          3239.48,
+          3242.169
+        ]
+      ]
+    },
+    {
+      "id": "n54c0",
+      "source": "s1",
+      "in": 3254.7173,
+      "out": 3256.8527,
+      "audio": "keep"
+    },
+    {
+      "id": "n54c1",
+      "source": "s1",
+      "in": 3305.7323,
+      "out": 3311.1377,
+      "audio": "keep"
+    },
+    {
+      "id": "o36p0",
+      "source": "s1",
+      "in": 3312.32,
+      "out": 3324.8325,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3312.32,
+          3315.241
+        ],
+        [
+          3315.32,
+          3317.167
+        ],
+        [
+          3317.28,
+          3319.719
+        ],
+        [
+          3319.72,
+          3324.525
+        ]
+      ]
+    },
+    {
+      "id": "o36p1",
+      "source": "s1",
+      "in": 3326.09,
+      "out": 3328.6259,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3326.4,
+          3328.281
+        ]
+      ]
+    },
+    {
+      "id": "o36p2",
+      "source": "s1",
+      "in": 3330.51,
+      "out": 3334.2804,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3330.8,
+          3332.199
+        ],
+        [
+          3332.2,
+          3334.24
+        ]
+      ]
+    },
+    {
+      "id": "n55c0",
+      "source": "s1",
+      "in": 3335.9219,
+      "out": 3338.8581,
+      "audio": "keep"
+    },
+    {
+      "id": "n55c1",
+      "source": "s1",
+      "in": 3353.8538,
+      "out": 3356.2562,
+      "audio": "keep"
+    },
+    {
+      "id": "n55c2",
+      "source": "s1",
+      "in": 3356.4252,
+      "out": 3359.3948,
+      "audio": "keep"
+    },
+    {
+      "id": "o37p0",
+      "source": "s1",
+      "in": 3360.0,
+      "out": 3368.7087,
+      "audio": "keep",
+      "keep_windows": []
+    },
+    {
+      "id": "n56c0",
+      "source": "s1",
+      "in": 3369.4809,
+      "out": 3371.0491,
+      "audio": "keep"
+    },
+    {
+      "id": "n56c1",
+      "source": "s1",
+      "in": 3373.3054,
+      "out": 3375.8746,
+      "audio": "keep"
+    },
+    {
+      "id": "n56c2",
+      "source": "s1",
+      "in": 3386.95,
+      "out": 3388.39,
+      "audio": "keep",
+      "speed": 0.799201
+    },
+    {
+      "id": "n56c3",
+      "source": "s1",
+      "in": 3378.3276,
+      "out": 3379.8624,
+      "audio": "keep"
+    },
+    {
+      "id": "o38p0",
+      "source": "s1",
+      "in": 3401.73,
+      "out": 3424.4527,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3401.72,
+          3403.159
+        ],
+        [
+          3403.16,
+          3406.199
+        ],
+        [
+          3406.2,
+          3409.399
+        ],
+        [
+          3409.4,
+          3411.159
+        ],
+        [
+          3411.16,
+          3413.279
+        ],
+        [
+          3413.28,
+          3415.73
+        ],
+        [
+          3416.16,
+          3418.121
+        ],
+        [
+          3418.4,
+          3421.646
+        ],
+        [
+          3421.72,
+          3424.522
+        ]
+      ]
+    },
+    {
+      "id": "o39p0",
+      "source": "s1",
+      "in": 3434.03,
+      "out": 3441.2372,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3434.12,
+          3436.799
+        ],
+        [
+          3436.8,
+          3440.968
+        ]
+      ]
+    },
+    {
+      "id": "o39p1",
+      "source": "s1",
+      "in": 3442.69,
+      "out": 3445.2259,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3443.0,
+          3445.245
+        ]
+      ]
+    },
+    {
+      "id": "n57c0",
+      "source": "s1",
+      "in": 3445.1,
+      "out": 3445.95,
+      "audio": "keep",
+      "speed": 0.909804
+    },
+    {
+      "id": "n57c1",
+      "source": "s1",
+      "in": 3392.6769,
+      "out": 3395.5131,
+      "audio": "keep"
+    },
+    {
+      "id": "n58c0",
+      "source": "s1",
+      "in": 3463.0312,
+      "out": 3463.9988,
+      "audio": "keep"
+    },
+    {
+      "id": "n58c1",
+      "source": "s1",
+      "in": 3467.53,
+      "out": 3468.64,
+      "audio": "keep",
+      "speed": 0.950478
+    },
+    {
+      "id": "n58c2",
+      "source": "s1",
+      "in": 3468.7,
+      "out": 3470.74,
+      "audio": "keep",
+      "speed": 0.873412
+    },
+    {
+      "id": "n58c3",
+      "source": "s1",
+      "in": 3473.04,
+      "out": 3474.64,
+      "audio": "keep",
+      "speed": 0.826759
+    },
+    {
+      "id": "n59c0",
+      "source": "s1",
+      "in": 3494.4774,
+      "out": 3496.3126,
+      "audio": "keep"
+    },
+    {
+      "id": "n59c1",
+      "source": "s1",
+      "in": 3503.8502,
+      "out": 3506.7198,
+      "audio": "keep"
+    },
+    {
+      "id": "o40p0",
+      "source": "s1",
+      "in": 3517.92,
+      "out": 3538.5406,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3517.92,
+          3519.359
+        ],
+        [
+          3519.36,
+          3522.519
+        ],
+        [
+          3522.52,
+          3525.679
+        ],
+        [
+          3525.68,
+          3528.759
+        ],
+        [
+          3528.76,
+          3530.119
+        ],
+        [
+          3530.12,
+          3534.198
+        ],
+        [
+          3534.199,
+          3538.731
+        ]
+      ]
+    },
+    {
+      "id": "n60c0",
+      "source": "s1",
+      "in": 3568.3035,
+      "out": 3571.3065,
+      "audio": "keep"
+    },
+    {
+      "id": "n60c1",
+      "source": "s1",
+      "in": 3573.891,
+      "out": 3575.159,
+      "audio": "keep"
+    },
+    {
+      "id": "n60c2",
+      "source": "s1",
+      "in": 3575.5261,
+      "out": 3576.6939,
+      "audio": "keep"
+    },
+    {
+      "id": "n60c3",
+      "source": "s1",
+      "in": 3600.3355,
+      "out": 3602.6045,
+      "audio": "keep"
+    },
+    {
+      "id": "o41p0",
+      "source": "s1",
+      "in": 3624.69,
+      "out": 3628.06,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3624.68,
+          3625.999
+        ],
+        [
+          3626.0,
+          3628.086
+        ]
+      ]
+    },
+    {
+      "id": "n61c0",
+      "source": "s1",
+      "in": 3678.2476,
+      "out": 3679.7824,
+      "audio": "keep"
+    },
+    {
+      "id": "n61c1",
+      "source": "s1",
+      "in": 3692.8144,
+      "out": 3697.2856,
+      "audio": "keep"
+    },
+    {
+      "id": "n61c2",
+      "source": "s1",
+      "in": 3727.8746,
+      "out": 3728.5753,
+      "audio": "keep"
+    },
+    {
+      "id": "n61c3",
+      "source": "s1",
+      "in": 3739.7642,
+      "out": 3741.2657,
+      "audio": "keep"
+    },
+    {
+      "id": "o42p0",
+      "source": "s1",
+      "in": 3746.25,
+      "out": 3753.8576,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3746.24,
+          3749.361
+        ],
+        [
+          3749.84,
+          3753.565
+        ]
+      ]
+    },
+    {
+      "id": "o42p1",
+      "source": "s1",
+      "in": 3755.79,
+      "out": 3765.166,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3756.08,
+          3761.039
+        ],
+        [
+          3761.04,
+          3764.923
+        ]
+      ]
+    },
+    {
+      "id": "o42p2",
+      "source": "s1",
+      "in": 3769.11,
+      "out": 3773.3142,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          3769.4,
+          3770.879
+        ],
+        [
+          3770.88,
+          3773.33
+        ]
+      ]
+    },
+    {
+      "id": "n62c0",
+      "source": "s1",
+      "in": 3836.6179,
+      "out": 3840.9222,
+      "audio": "keep"
+    },
+    {
+      "id": "n62c1",
+      "source": "s1",
+      "in": 3859.8576,
+      "out": 3861.2924,
+      "audio": "keep"
+    },
+    {
+      "id": "n62c2",
+      "source": "s1",
+      "in": 3891.9752,
+      "out": 3894.8448,
+      "audio": "keep"
+    },
+    {
+      "id": "n63c0",
+      "source": "s1",
+      "in": 3942.521,
+      "out": 3943.889,
+      "audio": "keep"
+    },
+    {
+      "id": "n63c1",
+      "source": "s1",
+      "in": 3963.2291,
+      "out": 3965.0309,
+      "audio": "keep"
+    },
+    {
+      "id": "n63c2",
+      "source": "s1",
+      "in": 3990.6922,
+      "out": 3992.9278,
+      "audio": "keep"
+    },
+    {
+      "id": "n63c3",
+      "source": "s1",
+      "in": 4039.8484,
+      "out": 4043.0516,
+      "audio": "keep"
+    },
+    {
+      "id": "o43p0",
+      "source": "s1",
+      "in": 4044.8,
+      "out": 4048.2701,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4044.8,
+          4047.967
+        ]
+      ]
+    },
+    {
+      "id": "o43p1",
+      "source": "s1",
+      "in": 4051.01,
+      "out": 4059.1848,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4051.32,
+          4053.399
+        ],
+        [
+          4053.4,
+          4055.565
+        ],
+        [
+          4055.92,
+          4058.882
+        ]
+      ]
+    },
+    {
+      "id": "o43p2",
+      "source": "s1",
+      "in": 4065.598,
+      "out": 4071.9377,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4065.88,
+          4069.439
+        ],
+        [
+          4069.44,
+          4071.969
+        ]
+      ]
+    },
+    {
+      "id": "n64c0",
+      "source": "s1",
+      "in": 4082.54,
+      "out": 4085.19,
+      "audio": "keep",
+      "speed": 0.872754
+    },
+    {
+      "id": "n64c1",
+      "source": "s1",
+      "in": 4093.294,
+      "out": 4095.3961,
+      "audio": "keep"
+    },
+    {
+      "id": "o44p0",
+      "source": "s1",
+      "in": 4098.31,
+      "out": 4107.7194,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4098.32,
+          4099.479
+        ],
+        [
+          4099.48,
+          4103.079
+        ],
+        [
+          4103.08,
+          4104.359
+        ],
+        [
+          4104.36,
+          4107.606
+        ]
+      ]
+    },
+    {
+      "id": "o44p1",
+      "source": "s1",
+      "in": 4110.13,
+      "out": 4114.768,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4110.44,
+          4112.241
+        ],
+        [
+          4112.36,
+          4114.491
+        ]
+      ]
+    },
+    {
+      "id": "o44p2",
+      "source": "s1",
+      "in": 4115.65,
+      "out": 4118.0858,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4115.96,
+          4118.091
+        ]
+      ]
+    },
+    {
+      "id": "n65c0",
+      "source": "s1",
+      "in": 4157.22,
+      "out": 4160.0,
+      "audio": "keep",
+      "speed": 0.905616
+    },
+    {
+      "id": "n65c1",
+      "source": "s1",
+      "in": 4163.0274,
+      "out": 4164.8626,
+      "audio": "keep"
+    },
+    {
+      "id": "n65c2",
+      "source": "s1",
+      "in": 4208.6105,
+      "out": 4210.8795,
+      "audio": "keep"
+    },
+    {
+      "id": "n65c3",
+      "source": "s1",
+      "in": 4218.5506,
+      "out": 4220.6194,
+      "audio": "keep"
+    },
+    {
+      "id": "n66c0",
+      "source": "s1",
+      "in": 4239.5567,
+      "out": 4242.7933,
+      "audio": "keep"
+    },
+    {
+      "id": "n66c1",
+      "source": "s1",
+      "in": 4263.9792,
+      "out": 4265.4807,
+      "audio": "keep"
+    },
+    {
+      "id": "o45p0",
+      "source": "s1",
+      "in": 4267.8,
+      "out": 4272.9385,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4267.76,
+          4269.561
+        ],
+        [
+          4270.04,
+          4272.683
+        ]
+      ]
+    },
+    {
+      "id": "o45p1",
+      "source": "s1",
+      "in": 4275.407,
+      "out": 4278.7103,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4275.48,
+          4278.487
+        ]
+      ]
+    },
+    {
+      "id": "o45p2",
+      "source": "s1",
+      "in": 4280.99,
+      "out": 4283.8262,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4281.28,
+          4283.809
+        ]
+      ]
+    },
+    {
+      "id": "o46p0",
+      "source": "s1",
+      "in": 4310.31,
+      "out": 4312.3787,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4310.32,
+          4312.121
+        ]
+      ]
+    },
+    {
+      "id": "o46p1",
+      "source": "s1",
+      "in": 4313.21,
+      "out": 4317.6478,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4313.52,
+          4317.369
+        ]
+      ]
+    },
+    {
+      "id": "o46p2",
+      "source": "s1",
+      "in": 4318.77,
+      "out": 4326.5778,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4319.08,
+          4320.359
+        ],
+        [
+          4320.36,
+          4322.599
+        ],
+        [
+          4322.6,
+          4326.29
+        ]
+      ]
+    },
+    {
+      "id": "o46p3",
+      "source": "s1",
+      "in": 4328.85,
+      "out": 4330.9521,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4329.16,
+          4330.961
+        ]
+      ]
+    },
+    {
+      "id": "n67c0",
+      "source": "s1",
+      "in": 4359.9424,
+      "out": 4361.8776,
+      "audio": "keep"
+    },
+    {
+      "id": "n67c1",
+      "source": "s1",
+      "in": 4413.01,
+      "out": 4416.38,
+      "audio": "keep"
+    },
+    {
+      "id": "n68c0",
+      "source": "s1",
+      "in": 4431.8492,
+      "out": 4433.5508,
+      "audio": "keep"
+    },
+    {
+      "id": "n68c1",
+      "source": "s1",
+      "in": 4445.2297,
+      "out": 4449.2003,
+      "audio": "keep"
+    },
+    {
+      "id": "n68c2",
+      "source": "s1",
+      "in": 4477.949,
+      "out": 4479.8509,
+      "audio": "keep"
+    },
+    {
+      "id": "n68c3",
+      "source": "s1",
+      "in": 4509.8405,
+      "out": 4512.1095,
+      "audio": "keep"
+    },
+    {
+      "id": "o47p0",
+      "source": "s1",
+      "in": 4529.29,
+      "out": 4550.6447,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4529.28,
+          4531.359
+        ],
+        [
+          4531.36,
+          4533.279
+        ],
+        [
+          4533.28,
+          4535.959
+        ],
+        [
+          4535.96,
+          4538.25
+        ],
+        [
+          4538.96,
+          4542.047
+        ],
+        [
+          4542.68,
+          4545.479
+        ],
+        [
+          4545.48,
+          4548.487
+        ],
+        [
+          4549.08,
+          4550.719
+        ]
+      ]
+    },
+    {
+      "id": "n69c0",
+      "source": "s1",
+      "in": 4554.5044,
+      "out": 4555.8057,
+      "audio": "keep"
+    },
+    {
+      "id": "n69c1",
+      "source": "s1",
+      "in": 4551.3589,
+      "out": 4553.6612,
+      "audio": "keep"
+    },
+    {
+      "id": "n69c2",
+      "source": "s1",
+      "in": 4561.9342,
+      "out": 4563.6358,
+      "audio": "keep"
+    },
+    {
+      "id": "o48p0",
+      "source": "s1",
+      "in": 4564.12,
+      "out": 4575.0309,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4564.12,
+          4566.159
+        ],
+        [
+          4566.16,
+          4569.399
+        ],
+        [
+          4569.4,
+          4571.439
+        ],
+        [
+          4571.44,
+          4574.72
+        ]
+      ]
+    },
+    {
+      "id": "o48p1",
+      "source": "s1",
+      "in": 4576.51,
+      "out": 4589.5897,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4576.8,
+          4578.359
+        ],
+        [
+          4578.36,
+          4581.159
+        ],
+        [
+          4581.16,
+          4582.879
+        ],
+        [
+          4582.88,
+          4585.439
+        ],
+        [
+          4585.44,
+          4587.399
+        ],
+        [
+          4587.4,
+          4589.599
+        ]
+      ]
+    },
+    {
+      "id": "n70c0",
+      "source": "s1",
+      "in": 4600.4958,
+      "out": 4602.2642,
+      "audio": "keep"
+    },
+    {
+      "id": "n70c1",
+      "source": "s1",
+      "in": 4627.2599,
+      "out": 4630.8301,
+      "audio": "keep"
+    },
+    {
+      "id": "n70c2",
+      "source": "s1",
+      "in": 4671.3519,
+      "out": 4674.1881,
+      "audio": "keep"
+    },
+    {
+      "id": "o49p0",
+      "source": "s1",
+      "in": 4681.96,
+      "out": 4692.3037,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4681.96,
+          4682.839
+        ],
+        [
+          4682.84,
+          4684.079
+        ],
+        [
+          4684.08,
+          4685.879
+        ],
+        [
+          4685.88,
+          4689.968
+        ],
+        [
+          4690.28,
+          4692.161
+        ]
+      ]
+    },
+    {
+      "id": "o49p1",
+      "source": "s1",
+      "in": 4694.13,
+      "out": 4697.3666,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4694.44,
+          4697.368
+        ]
+      ]
+    },
+    {
+      "id": "n71c0",
+      "source": "s1",
+      "in": 4712.2422,
+      "out": 4717.9479,
+      "audio": "keep"
+    },
+    {
+      "id": "o50p0",
+      "source": "s1",
+      "in": 4844.05,
+      "out": 4859.5989,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4844.04,
+          4846.759
+        ],
+        [
+          4846.76,
+          4850.769
+        ],
+        [
+          4851.44,
+          4853.719
+        ],
+        [
+          4853.72,
+          4855.039
+        ],
+        [
+          4855.04,
+          4859.606
+        ]
+      ]
+    },
+    {
+      "id": "n72c0",
+      "source": "s1",
+      "in": 4865.0156,
+      "out": 4867.1844,
+      "audio": "keep"
+    },
+    {
+      "id": "n72c1",
+      "source": "s1",
+      "in": 4870.3494,
+      "out": 4871.4505,
+      "audio": "keep"
+    },
+    {
+      "id": "n72c2",
+      "source": "s1",
+      "in": 4875.3071,
+      "out": 4877.8429,
+      "audio": "keep"
+    },
+    {
+      "id": "n73c0",
+      "source": "s1",
+      "in": 4916.6766,
+      "out": 4920.2134,
+      "audio": "keep"
+    },
+    {
+      "id": "n73c1",
+      "source": "s1",
+      "in": 4929.66,
+      "out": 4932.77,
+      "audio": "keep",
+      "speed": 0.839701
+    },
+    {
+      "id": "o51p0",
+      "source": "s1",
+      "in": 4935.69,
+      "out": 4948.7364,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4935.68,
+          4937.279
+        ],
+        [
+          4937.28,
+          4939.119
+        ],
+        [
+          4939.12,
+          4941.888
+        ],
+        [
+          4942.44,
+          4946.159
+        ],
+        [
+          4946.16,
+          4948.45
+        ]
+      ]
+    },
+    {
+      "id": "o51p1",
+      "source": "s1",
+      "in": 4953.77,
+      "out": 4955.6052,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          4954.08,
+          4955.802
+        ]
+      ]
+    },
+    {
+      "id": "n74c0",
+      "source": "s1",
+      "in": 4958.2879,
+      "out": 4959.2221,
+      "audio": "keep"
+    },
+    {
+      "id": "n74c1",
+      "source": "s1",
+      "in": 4964.1323,
+      "out": 4966.2677,
+      "audio": "keep"
+    },
+    {
+      "id": "n74c2",
+      "source": "s1",
+      "in": 4966.9995,
+      "out": 4968.1006,
+      "audio": "keep"
+    },
+    {
+      "id": "n74c3",
+      "source": "s1",
+      "in": 4969.3326,
+      "out": 4970.7674,
+      "audio": "keep"
+    },
+    {
+      "id": "n74c4",
+      "source": "s1",
+      "in": 4973.2659,
+      "out": 4974.8341,
+      "audio": "keep"
+    },
+    {
+      "id": "n75c0",
+      "source": "s1",
+      "in": 4994.1323,
+      "out": 4999.4376,
+      "audio": "keep"
+    },
+    {
+      "id": "n75c1",
+      "source": "s1",
+      "in": 5036.8356,
+      "out": 5039.0044,
+      "audio": "keep"
+    },
+    {
+      "id": "n76c0",
+      "source": "s1",
+      "in": 5072.9179,
+      "out": 5073.8521,
+      "audio": "keep"
+    },
+    {
+      "id": "n76c1",
+      "source": "s1",
+      "in": 5078.9795,
+      "out": 5083.2505,
+      "audio": "keep"
+    },
+    {
+      "id": "o52p0",
+      "source": "s1",
+      "in": 5095.76,
+      "out": 5101.8327,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5095.64,
+          5097.799
+        ],
+        [
+          5097.8,
+          5101.565
+        ]
+      ]
+    },
+    {
+      "id": "o52p1",
+      "source": "s1",
+      "in": 5104.69,
+      "out": 5113.2986,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5105.04,
+          5107.251
+        ],
+        [
+          5108.4,
+          5110.486
+        ],
+        [
+          5110.52,
+          5113.322
+        ]
+      ]
+    },
+    {
+      "id": "o53p0",
+      "source": "s1",
+      "in": 5127.67,
+      "out": 5143.5192,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5127.68,
+          5131.963
+        ],
+        [
+          5132.16,
+          5134.919
+        ],
+        [
+          5134.92,
+          5138.326
+        ],
+        [
+          5138.36,
+          5140.479
+        ],
+        [
+          5140.48,
+          5143.521
+        ]
+      ]
+    },
+    {
+      "id": "n77c0",
+      "source": "s1",
+      "in": 5168.7211,
+      "out": 5169.8889,
+      "audio": "keep"
+    },
+    {
+      "id": "n77c1",
+      "source": "s1",
+      "in": 5204.8701,
+      "out": 5211.4099,
+      "audio": "keep"
+    },
+    {
+      "id": "o54p0",
+      "source": "s1",
+      "in": 5232.13,
+      "out": 5234.3656,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5232.2,
+          5234.081
+        ]
+      ]
+    },
+    {
+      "id": "o54p1",
+      "source": "s1",
+      "in": 5238.69,
+      "out": 5244.3623,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5239.0,
+          5241.439
+        ],
+        [
+          5241.44,
+          5244.083
+        ]
+      ]
+    },
+    {
+      "id": "o54p2",
+      "source": "s1",
+      "in": 5247.17,
+      "out": 5258.4146,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5247.48,
+          5249.884
+        ],
+        [
+          5250.76,
+          5252.879
+        ],
+        [
+          5252.88,
+          5255.648
+        ],
+        [
+          5255.72,
+          5258.488
+        ]
+      ]
+    },
+    {
+      "id": "n78c0",
+      "source": "s1",
+      "in": 5284.2456,
+      "out": 5286.4144,
+      "audio": "keep"
+    },
+    {
+      "id": "n78c1",
+      "source": "s1",
+      "in": 5308.6731,
+      "out": 5312.3768,
+      "audio": "keep"
+    },
+    {
+      "id": "o55p0",
+      "source": "s1",
+      "in": 5321.32,
+      "out": 5341.8405,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5321.32,
+          5324.159
+        ],
+        [
+          5324.16,
+          5325.239
+        ],
+        [
+          5325.24,
+          5326.239
+        ],
+        [
+          5326.24,
+          5327.879
+        ],
+        [
+          5327.88,
+          5329.479
+        ],
+        [
+          5329.48,
+          5332.408
+        ],
+        [
+          5332.72,
+          5334.519
+        ],
+        [
+          5334.52,
+          5336.599
+        ],
+        [
+          5336.6,
+          5339.319
+        ],
+        [
+          5339.32,
+          5341.804
+        ]
+      ]
+    },
+    {
+      "id": "n79c0",
+      "source": "s1",
+      "in": 5367.6312,
+      "out": 5368.4988,
+      "audio": "keep"
+    },
+    {
+      "id": "n79c1",
+      "source": "s1",
+      "in": 5384.95,
+      "out": 5388.46,
+      "audio": "keep",
+      "speed": 0.974026
+    },
+    {
+      "id": "n79c2",
+      "source": "s1",
+      "in": 5395.378,
+      "out": 5396.112,
+      "audio": "keep"
+    },
+    {
+      "id": "n79c3",
+      "source": "s1",
+      "in": 5405.5715,
+      "out": 5409.3085,
+      "audio": "keep"
+    },
+    {
+      "id": "n80c0",
+      "source": "s1",
+      "in": 5440.9756,
+      "out": 5443.1444,
+      "audio": "keep"
+    },
+    {
+      "id": "n80c1",
+      "source": "s1",
+      "in": 5480.0765,
+      "out": 5483.7135,
+      "audio": "keep"
+    },
+    {
+      "id": "n80c2",
+      "source": "s1",
+      "in": 5529.5595,
+      "out": 5530.6606,
+      "audio": "keep"
+    },
+    {
+      "id": "n80c3",
+      "source": "s1",
+      "in": 5544.0476,
+      "out": 5545.4824,
+      "audio": "keep"
+    },
+    {
+      "id": "o56p0",
+      "source": "s1",
+      "in": 5585.6,
+      "out": 5600.1479,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5585.6,
+          5588.199
+        ],
+        [
+          5588.2,
+          5590.479
+        ],
+        [
+          5590.48,
+          5593.239
+        ],
+        [
+          5593.24,
+          5595.159
+        ],
+        [
+          5595.16,
+          5597.041
+        ],
+        [
+          5598.08,
+          5599.881
+        ]
+      ]
+    },
+    {
+      "id": "o56p1",
+      "source": "s1",
+      "in": 5601.17,
+      "out": 5618.3872,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5601.4,
+          5603.69
+        ],
+        [
+          5603.76,
+          5605.919
+        ],
+        [
+          5605.92,
+          5609.439
+        ],
+        [
+          5609.44,
+          5614.29
+        ],
+        [
+          5614.8,
+          5618.401
+        ]
+      ]
+    },
+    {
+      "id": "n81c0",
+      "source": "s1",
+      "in": 5634.8303,
+      "out": 5640.9697,
+      "audio": "keep"
+    },
+    {
+      "id": "o57p0",
+      "source": "s1",
+      "in": 5644.77,
+      "out": 5650.9428,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5644.76,
+          5647.642
+        ],
+        [
+          5648.04,
+          5650.33
+        ]
+      ]
+    },
+    {
+      "id": "n82c0",
+      "source": "s1",
+      "in": 5654.2445,
+      "out": 5655.2455,
+      "audio": "keep"
+    },
+    {
+      "id": "n82c1",
+      "source": "s1",
+      "in": 5660.6911,
+      "out": 5665.1289,
+      "audio": "keep"
+    },
+    {
+      "id": "o58p0",
+      "source": "s1",
+      "in": 5685.35,
+      "out": 5691.3226,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5685.36,
+          5688.367
+        ],
+        [
+          5688.72,
+          5691.045
+        ]
+      ]
+    },
+    {
+      "id": "o58p1",
+      "source": "s1",
+      "in": 5694.57,
+      "out": 5697.0058,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5694.88,
+          5696.886
+        ]
+      ]
+    },
+    {
+      "id": "n83c0",
+      "source": "s1",
+      "in": 5698.0987,
+      "out": 5700.7013,
+      "audio": "keep"
+    },
+    {
+      "id": "n83c1",
+      "source": "s1",
+      "in": 5705.73,
+      "out": 5708.88,
+      "audio": "keep",
+      "speed": 0.874126
+    },
+    {
+      "id": "o59p0",
+      "source": "s1",
+      "in": 5717.49,
+      "out": 5733.4726,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5718.12,
+          5721.519
+        ],
+        [
+          5721.52,
+          5722.879
+        ],
+        [
+          5722.88,
+          5725.364
+        ]
+      ]
+    },
+    {
+      "id": "n84c0",
+      "source": "s1",
+      "in": 5742.2755,
+      "out": 5744.5445,
+      "audio": "keep"
+    },
+    {
+      "id": "n84c1",
+      "source": "s1",
+      "in": 5745.3609,
+      "out": 5746.8291,
+      "audio": "keep"
+    },
+    {
+      "id": "n84c2",
+      "source": "s1",
+      "in": 5747.411,
+      "out": 5748.679,
+      "audio": "keep"
+    },
+    {
+      "id": "n84c3",
+      "source": "s1",
+      "in": 5847.38,
+      "out": 5850.82,
+      "audio": "keep",
+      "speed": 0.937245
+    },
+    {
+      "id": "n85c0",
+      "source": "s1",
+      "in": 5913.7471,
+      "out": 5916.2829,
+      "audio": "keep"
+    },
+    {
+      "id": "n85c1",
+      "source": "s1",
+      "in": 5935.2668,
+      "out": 5938.3032,
+      "audio": "keep"
+    },
+    {
+      "id": "o60p0",
+      "source": "s1",
+      "in": 5948.64,
+      "out": 5963.1879,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5948.64,
+          5953.359
+        ],
+        [
+          5953.36,
+          5954.999
+        ],
+        [
+          5955.0,
+          5956.159
+        ],
+        [
+          5956.16,
+          5959.719
+        ],
+        [
+          5959.72,
+          5963.126
+        ]
+      ]
+    },
+    {
+      "id": "n86c0",
+      "source": "s1",
+      "in": 5966.3138,
+      "out": 5968.7162,
+      "audio": "keep"
+    },
+    {
+      "id": "n86c1",
+      "source": "s1",
+      "in": 5973.9494,
+      "out": 5975.1506,
+      "audio": "keep"
+    },
+    {
+      "id": "n86c2",
+      "source": "s1",
+      "in": 5981.0178,
+      "out": 5982.0522,
+      "audio": "keep"
+    },
+    {
+      "id": "o61p0",
+      "source": "s1",
+      "in": 5985.37,
+      "out": 5990.6419,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5985.36,
+          5987.491
+        ],
+        [
+          5987.76,
+          5990.403
+        ]
+      ]
+    },
+    {
+      "id": "o61p1",
+      "source": "s1",
+      "in": 5994.49,
+      "out": 6001.2634,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          5994.8,
+          5997.364
+        ],
+        [
+          5998.48,
+          6001.248
+        ]
+      ]
+    },
+    {
+      "id": "n87c0",
+      "source": "s1",
+      "in": 6027.2412,
+      "out": 6031.4788,
+      "audio": "keep"
+    },
+    {
+      "id": "n87c1",
+      "source": "s1",
+      "in": 6096.6742,
+      "out": 6098.2758,
+      "audio": "keep"
+    },
+    {
+      "id": "n87c2",
+      "source": "s1",
+      "in": 6159.5709,
+      "out": 6164.5091,
+      "audio": "keep"
+    },
+    {
+      "id": "n88c0",
+      "source": "s1",
+      "in": 6179.8073,
+      "out": 6181.9427,
+      "audio": "keep"
+    },
+    {
+      "id": "n88c1",
+      "source": "s1",
+      "in": 6191.4739,
+      "out": 6196.9461,
+      "audio": "keep"
+    },
+    {
+      "id": "o62p0",
+      "source": "s1",
+      "in": 6230.81,
+      "out": 6250.9968,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          6230.92,
+          6233.399
+        ],
+        [
+          6233.4,
+          6237.17
+        ],
+        [
+          6237.24,
+          6240.279
+        ],
+        [
+          6240.28,
+          6245.73
+        ],
+        [
+          6246.2,
+          6251.005
+        ]
+      ]
+    },
+    {
+      "id": "n89c0",
+      "source": "s1",
+      "in": 6291.4746,
+      "out": 6292.2754,
+      "audio": "keep"
+    },
+    {
+      "id": "n89c1",
+      "source": "s1",
+      "in": 6311.3418,
+      "out": 6314.3782,
+      "audio": "keep"
+    },
+    {
+      "id": "n89c2",
+      "source": "s1",
+      "in": 6326.9606,
+      "out": 6329.1294,
+      "audio": "keep"
+    },
+    {
+      "id": "o63p0",
+      "source": "s1",
+      "in": 6333.47,
+      "out": 6342.5457,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          6338.8,
+          6340.439
+        ],
+        [
+          6340.44,
+          6342.287
+        ]
+      ]
+    },
+    {
+      "id": "o63p1",
+      "source": "s1",
+      "in": 6344.89,
+      "out": 6346.1913,
+      "audio": "keep",
+      "keep_windows": [
+        [
+          6345.2,
+          6346.842
+        ]
+      ]
+    },
+    {
+      "id": "n90c0",
+      "source": "s1",
+      "in": 6330.7675,
+      "out": 6332.5025,
+      "audio": "keep"
+    },
+    {
+      "id": "n90c1",
+      "source": "s1",
+      "in": 6346.994,
+      "out": 6348.8959,
+      "audio": "keep"
+    }
+  ],
   "audio": {
     "narration": [
       {
         "id": "n01",
-        "text": "No safety net. No escape. Just one untrained soldier thrown into a brutal war against alien Mimics that anticipate every single move humanity makes.",
+        "text": "No safety net, No escape, Just one untrained soldier thrown into a brutal war, against alien Mimics that anticipate every single move humanity makes.",
         "gain": 0.4,
         "file": "media/vo_v3/n01.wav",
-        "duration": 7.9635
+        "duration": 7.9635,
+        "at": 7.107
       },
       {
         "id": "n02",
         "text": "Every time he dies in battle, the clock snaps back to yesterday. How many brutal deaths will it take to survive tomorrow?",
         "gain": 0.4,
         "file": "media/vo_v3/n02.wav",
-        "duration": 5.6239
+        "duration": 5.6239,
+        "at": 26.0259
       },
       {
         "id": "n03",
         "text": "Five years ago, an alien meteor hit Germany. Since then, creatures called Mimics have overrun Europe.",
         "gain": 0.4,
         "file": "media/vo_v3/n03.wav",
-        "duration": 5.3436
+        "duration": 5.3436,
+        "at": 31.8984
       },
       {
         "id": "n04",
-        "text": "After five years of slaughter, humanity finally wins a single battle at Verdun—thanks to new Exosuit armor and one soldier, Rita Vrataski.",
+        "text": "After five years of slaughter, humanity finally wins a single battle at Verdun, thanks to new Exosuit armor, and one soldier, Rita Vrataski.",
         "gain": 0.4,
         "file": "media/vo_v3/n04.wav",
-        "duration": 7.3974
+        "duration": 7.3974,
+        "at": 37.504
       },
       {
         "id": "n05",
-        "text": "Now seventeen nations launch Operation Downfall, the largest mechanized invasion in history. And Major William Cage is the sleek PR officer selling it on every channel.",
+        "text": "Now seventeen nations launch Operation Downfall, the largest mechanized invasion in history, And Major William Cage is the sleek PR officer selling it on every channel.",
         "gain": 0.4,
         "file": "media/vo_v3/n05.wav",
-        "duration": 8.5489
+        "duration": 8.5489,
+        "at": 63.163
       },
       {
         "id": "n06",
         "text": "Cage steps off a helicopter in London expecting another press briefing. Instead, General Brigham pulls him into headquarters and admits thousands of soldiers are about to die.",
         "gain": 0.4,
         "file": "media/vo_v3/n06.wav",
-        "duration": 7.943
+        "duration": 7.943,
+        "at": 71.9718
       },
       {
         "id": "n07",
         "text": "Cage offers to spin the carnage into a heroic career in politics. Brigham cuts him off cold.",
         "gain": 0.4,
         "file": "media/vo_v3/n07.wav",
-        "duration": 4.7961
+        "duration": 4.7961,
+        "at": 92.0252
       },
       {
         "id": "n08",
         "text": "Cage tries to laugh it off. He joined ROTC in college and wound up in uniform only to avoid real combat.",
         "gain": 0.4,
         "file": "media/vo_v3/n08.wav",
-        "duration": 5.8463
+        "duration": 5.8463,
+        "at": 114.9814
       },
       {
         "id": "n09",
         "text": "He scrambles to recommend other officers for the job, but Brigham isn't asking.",
         "gain": 0.4,
         "file": "media/vo_v3/n09.wav",
-        "duration": 3.6741
+        "duration": 3.6741,
+        "at": 136.9367
       },
       {
         "id": "n10",
         "text": "Dismissed and cornered, Cage turns back at the door and reminds Brigham that he just inspired millions to enlist.",
         "gain": 0.4,
         "file": "media/vo_v3/n10.wav",
-        "duration": 5.4037
+        "duration": 5.4037,
+        "at": 159.259
       },
       {
         "id": "n11",
         "text": "Cage thinks he just won the standoff. General Brigham doesn't even blink.",
         "gain": 0.4,
         "file": "media/vo_v3/n11.wav",
-        "duration": 3.6074
+        "duration": 3.6074,
+        "at": 190.8572
       },
       {
         "id": "n12",
-        "text": "Cage bolts down the Whitehall corridor, shoving past officers as military police sprint after him.",
+        "text": "Cage bolts down the Whitehall corridor, shoving past officers, as military police sprint after him.",
         "gain": 0.4,
         "file": "media/vo_v3/n12.wav",
-        "duration": 4.7367
+        "duration": 4.7367,
+        "at": 209.7094
       },
       {
         "id": "n13",
         "text": "An MP corners him in the hall, raises a taser, and drops Cage unconscious on the spot.",
         "gain": 0.4,
         "file": "media/vo_v3/n13.wav",
-        "duration": 4.4874
+        "duration": 4.4874,
+        "at": 214.681
       },
       {
         "id": "n14",
         "text": "Hours later, Cage wakes up bruised and handcuffed on a pile of duffel bags at Heathrow.",
         "gain": 0.4,
         "file": "media/vo_v3/n14.wav",
-        "duration": 4.1292
+        "duration": 4.1292,
+        "at": 219.4191
       },
       {
         "id": "n15",
         "text": "Farell marches him past rows of parked dropships, shrugging off Cage's demands for a phone call to Washington.",
         "gain": 0.4,
         "file": "media/vo_v3/n15.wav",
-        "duration": 5.4405
+        "duration": 5.4405,
+        "at": 248.6817
       },
       {
         "id": "n16",
         "text": "Cage still assumes it's a paperwork mix-up, right until Farell stops outside the barracks and opens his file.",
         "gain": 0.4,
         "file": "media/vo_v3/n16.wav",
-        "duration": 5.2748
+        "duration": 5.2748,
+        "at": 254.3874
       },
       {
         "id": "n17",
         "text": "Farell shoves the freshly demoted private inside and dumps him on J Squad, a loud, battle-hardened crew of misfits.",
         "gain": 0.4,
         "file": "media/vo_v3/n17.wav",
-        "duration": 5.9088
+        "duration": 5.9088,
+        "at": 278.5782
       },
       {
         "id": "n18",
-        "text": "At dawn, there is no training. Soldiers simply clamp Cage into a heavy steel combat Exosuit and lock the harness.",
+        "text": "At dawn, there is no training, Soldiers simply clamp Cage into a heavy steel combat Exosuit, and lock the harness.",
         "gain": 0.4,
         "file": "media/vo_v3/n18.wav",
-        "duration": 5.9832
+        "duration": 5.9832,
+        "at": 319.9862
       },
       {
         "id": "n19",
-        "text": "As J Squad marches out, Rita Vrataski walks right past them in her red-striped armor. Farell tells Griff to look after Cage, muttering it won't take long.",
+        "text": "As J Squad marches out, Rita Vrataski walks right past them in her red-striped armor, Farell tells Griff to look after Cage, muttering it won't take long.",
         "gain": 0.4,
         "file": "media/vo_v3/n19.wav",
-        "duration": 7.8327
+        "duration": 7.8327,
+        "at": 338.4714
       },
       {
         "id": "n20",
         "text": "The invasion fleet lifts off and roars across the English Channel, as Farell reminds the troops that if they lose today, humanity won't get another chance.",
         "gain": 0.4,
         "file": "media/vo_v3/n20.wav",
-        "duration": 7.1605
+        "duration": 7.1605,
+        "at": 346.5461
       },
       {
         "id": "n21",
         "text": "Suspended from the ceiling racks, Cage frantically asks Griff how to turn off his rifle's safety as warning sirens scream.",
         "gain": 0.4,
         "file": "media/vo_v3/n21.wav",
-        "duration": 5.8529
+        "duration": 5.8529,
+        "at": 369.3022
       },
       {
         "id": "n22",
-        "text": "Before they even reach the sand, enemy fire rips the dropship open in a wall of flames.",
+        "text": "Before they even reach the sand, enemy fire rips the dropship open, in a wall of flames.",
         "gain": 0.4,
         "file": "media/vo_v3/n22.wav",
-        "duration": 4.5349
+        "duration": 4.5349,
+        "at": 375.4083
       },
       {
         "id": "n23",
         "text": "Cage tumbles helplessly through burning wreckage and flak, slamming hard onto the smoke-choked French sand.",
         "gain": 0.4,
         "file": "media/vo_v3/n23.wav",
-        "duration": 5.0404
+        "duration": 5.0404,
+        "at": 388.0209
       },
       {
         "id": "n24",
         "text": "Kimmel cheers that they made it, while Cage's hard crash scrambles his suit computer into Japanese.",
         "gain": 0.4,
         "file": "media/vo_v3/n24.wav",
-        "duration": 4.5648
+        "duration": 4.5648,
+        "at": 393.3262
       },
       {
         "id": "n25",
         "text": "Seconds later, dropships explode overhead and soldiers drop all around him across the beach.",
         "gain": 0.4,
         "file": "media/vo_v3/n25.wav",
-        "duration": 4.6547
+        "duration": 4.6547,
+        "at": 398.131
       },
       {
         "id": "n26",
-        "text": "Artillery and Mimics shred the landing zone before the troops can even form a line. Panicking, Cage does the only thing he knows. He runs.",
+        "text": "Artillery and Mimics shred the landing zone, before the troops can even form a line, Panicking, Cage does the only thing he knows, He runs.",
         "gain": 0.4,
         "file": "media/vo_v3/n26.wav",
-        "duration": 6.9508
+        "duration": 6.9508,
+        "at": 403.0359
       },
       {
         "id": "n27",
         "text": "Razor-limbed Drones burst out of the smoke from every angle, tearing the squad apart in seconds.",
         "gain": 0.4,
         "file": "media/vo_v3/n27.wav",
-        "duration": 4.709
+        "duration": 4.709,
+        "at": 451.0505
       },
       {
         "id": "n28",
         "text": "Cage finally gets his gun firing, blasts a Drone to pieces, and gets hurled backward into a muddy bomb crater.",
         "gain": 0.4,
         "file": "media/vo_v3/n28.wav",
-        "duration": 5.5609
+        "duration": 5.5609,
+        "at": 455.9888
       },
       {
         "id": "n29",
         "text": "Through the smoke, a much larger, glowing blue Mimic stalks down into the crater straight toward him.",
         "gain": 0.4,
         "file": "media/vo_v3/n29.wav",
-        "duration": 4.4785
+        "duration": 4.4785,
+        "at": 461.7946
       },
       {
         "id": "n30",
-        "text": "Cage levels his rifle and pulls the trigger. Nothing happens. His display flashes Reload—he's completely out of bullets.",
+        "text": "Cage levels his rifle and pulls the trigger, Nothing happens, His display flashes Reload, he's completely out of bullets.",
         "gain": 0.4,
         "file": "media/vo_v3/n30.wav",
-        "duration": 6.1658
+        "duration": 6.1658,
+        "at": 466.5326
       },
       {
         "id": "n31",
-        "text": "Scanning the dirt beside a dead soldier's helmet, Cage spots an unexploded Claymore mine.",
+        "text": "Scanning the dirt, beside a dead soldier's helmet, Cage spots an unexploded Claymore mine.",
         "gain": 0.4,
         "file": "media/vo_v3/n31.wav",
-        "duration": 4.3173
+        "duration": 4.3173,
+        "at": 472.9724
       },
       {
         "id": "n32",
-        "text": "Just as his hand reaches for it, the blue Alpha spots him and lunges straight at his throat.",
+        "text": "Just as his hand reaches for it, the blue Alpha spots him, and lunges straight at his throat.",
         "gain": 0.4,
         "file": "media/vo_v3/n32.wav",
-        "duration": 4.3367
+        "duration": 4.3367,
+        "at": 477.5436
       },
       {
         "id": "n33",
-        "text": "Cage snatches the mine and blasts it point-blank. The explosion kills the creature, but its glowing blue blood pours over Cage, burning into his skin as he screams and dies.",
+        "text": "Cage snatches the mine and blasts it point-blank, The explosion kills the creature, but its glowing blue blood pours over Cage, burning into his skin as he screams and dies.",
         "gain": 0.4,
         "file": "media/vo_v3/n33.wav",
-        "duration": 8.504
+        "duration": 8.504,
+        "at": 482.1149
       },
       {
         "id": "n34",
         "text": "Then Cage gasps awake—right back in handcuffs at Heathrow, twenty-four hours before the battle even starts.",
         "gain": 0.4,
         "file": "media/vo_v3/n34.wav",
-        "duration": 5.4422
+        "duration": 5.4422,
+        "at": 490.8569
       },
       {
         "id": "n35",
         "text": "Nobody listens. Hours later, Cage is back on the same beach—only this time, he gets cut down right beside Rita Vrataski.",
         "gain": 0.4,
         "file": "media/vo_v3/n35.wav",
-        "duration": 6.8546
+        "duration": 6.8546,
+        "at": 515.4148
       },
       {
         "id": "n36",
-        "text": "Another blast, another reset. On his third loop, Cage tries to prove he's from tomorrow the second he wakes up.",
+        "text": "Another blast, another reset, On his third loop, Cage tries to prove he's from tomorrow, the second he wakes up.",
         "gain": 0.4,
         "file": "media/vo_v3/n36.wav",
-        "duration": 5.5775
+        "duration": 5.5775,
+        "at": 547.9807
       },
       {
         "id": "n37",
         "text": "Thrown back into the barracks under armed guard, Cage tries to convince J Squad by spitting out names and secrets no stranger could know.",
         "gain": 0.4,
         "file": "media/vo_v3/n37.wav",
-        "duration": 6.2325
+        "duration": 6.2325,
+        "at": 573.5729
       },
       {
         "id": "n38",
         "text": "All his warnings earn him is silver duct tape slapped over his mouth. Loop after loop, he dies on the sand—until each death teaches him how to fight his way to Rita.",
         "gain": 0.4,
         "file": "media/vo_v3/n38.wav",
-        "duration": 8.0289
+        "duration": 8.0289,
+        "at": 603.8365
       },
       {
         "id": "n39",
-        "text": "Pinned inside the shattered hull, Cage guns down Mimics crawling across the wreckage as the ship groans toward detonation.",
+        "text": "Pinned inside the shattered hull, Cage guns down Mimics, crawling across the wreckage, as the ship groans toward detonation.",
         "gain": 0.4,
         "file": "media/vo_v3/n39.wav",
-        "duration": 5.4594
+        "duration": 5.4594,
+        "at": 626.1921
       },
       {
         "id": "n40",
         "text": "So on the next reset, Cage stops arguing. He plays along with Farell and smoothly lifts the truck keys straight out of his pocket.",
         "gain": 0.4,
         "file": "media/vo_v3/n40.wav",
-        "duration": 6.1437
+        "duration": 6.1437,
+        "at": 646.0787
       },
       {
         "id": "n41",
-        "text": "During morning drills, Cage tricks the platoon into fifty push-ups and slips away—only to get crushed under a passing military truck.",
+        "text": "During morning drills, Cage tricks the platoon into fifty push-ups and slips away, only to get crushed under a passing military truck.",
         "gain": 0.4,
         "file": "media/vo_v3/n41.wav",
-        "duration": 6.6523
+        "duration": 6.6523,
+        "at": 666.2655
       },
       {
         "id": "n42",
         "text": "One reset later, he slips off base cleanly and tracks Rita down inside the training gym.",
         "gain": 0.4,
         "file": "media/vo_v3/n42.wav",
-        "duration": 4.5276
+        "duration": 4.5276,
+        "at": 673.1724
       },
       {
         "id": "n43",
-        "text": "Rita pulls him out of sight and swears him to secrecy—warning him they'll lock him in a psych ward or dissect him if anyone finds out he absorbed Alpha blood.",
+        "text": "Rita pulls him out of sight, and swears him to secrecy, warning him they'll lock him in a psych ward or dissect him, if anyone finds out he absorbed Alpha blood.",
         "gain": 0.4,
         "file": "media/vo_v3/n43.wav",
-        "duration": 7.0178
+        "duration": 7.0178,
+        "at": 702.435
       },
       {
         "id": "n44",
         "text": "She marches him across the airfield to a dusty weapons repair bay and introduces him to Dr. Carter—the only scientist on Earth who believed her.",
         "gain": 0.4,
         "file": "media/vo_v3/n44.wav",
-        "duration": 6.9684
+        "duration": 6.9684,
+        "at": 727.2931
       },
       {
         "id": "n45",
         "text": "Demoted from Whitehall for backing Rita, Carter powers up a 3D hologram and reveals the terrifying truth about the enemy.",
         "gain": 0.4,
         "file": "media/vo_v3/n45.wav",
-        "duration": 6.1384
+        "duration": 6.1384,
+        "at": 752.7853
       },
       {
         "id": "n46",
         "text": "Every time an Alpha dies, the Omega automatically rewinds the day by twenty-four hours—remembering everything humanity tried.",
         "gain": 0.4,
         "file": "media/vo_v3/n46.wav",
-        "duration": 6.3778
+        "duration": 6.3778,
+        "at": 786.1186
       },
       {
         "id": "n47",
         "text": "Carter compares the Mimics to a cosmic virus conquering worlds—and explains that absorbing the Alpha's blood let Cage hijack the Omega's time reset.",
         "gain": 0.4,
         "file": "media/vo_v3/n47.wav",
-        "duration": 7.1609
+        "duration": 7.1609,
+        "at": 808.3074
       },
       {
         "id": "n48",
         "text": "Because Cage entered its nervous system, the Omega will send him visions of its hiding place. Until then, Rita puts him through combat hell.",
         "gain": 0.4,
         "file": "media/vo_v3/n48.wav",
-        "duration": 6.4285
+        "duration": 6.4285,
+        "at": 829.7955
       },
       {
         "id": "n49",
-        "text": "She throws him against a spinning mechanical Mimic rig that batters him nonstop—until a brutal strike snaps his spine, and Rita warns him never to survive a field injury.",
+        "text": "She throws him against a spinning mechanical Mimic rig that batters him nonstop, until a brutal strike snaps his spine, and Rita warns him never to survive a field injury.",
         "gain": 0.4,
         "file": "media/vo_v3/n49.wav",
-        "duration": 8.2931
+        "duration": 8.2931,
+        "at": 836.5022
       },
       {
         "id": "n50",
         "text": "Again and again, Cage wakes at Heathrow, trains until he drops, and takes a bullet whenever a loop goes wrong.",
         "gain": 0.4,
         "file": "media/vo_v3/n50.wav",
-        "duration": 5.4075
+        "duration": 5.4075,
+        "at": 867.8669
       },
       {
         "id": "n51",
         "text": "Dozens of resets later, a flash of dark flooded concrete hits Cage's mind—a vision straight from the Omega.",
         "gain": 0.4,
         "file": "media/vo_v3/n51.wav",
-        "duration": 5.5346
+        "duration": 5.5346,
+        "at": 898.8979
       },
       {
         "id": "n52",
         "text": "Rita orders him to find a way off the beach. Loop after loop, Cage maps the landing zone step by deadly step—ducking rockets and dropping Mimics before dying a little further inland.",
         "gain": 0.4,
         "file": "media/vo_v3/n52.wav",
-        "duration": 9.3733
+        "duration": 9.3733,
+        "at": 929.6286
       },
       {
         "id": "n53",
         "text": "Every failure sends him back to J Squad, until he knows his squadmates' moves better than they do.",
         "gain": 0.4,
         "file": "media/vo_v3/n53.wav",
-        "duration": 4.4005
+        "duration": 4.4005,
+        "at": 939.2382
       },
       {
         "id": "n54",
         "text": "After endless brutal deaths on the sand, Cage finally snaps. He skips the invasion entirely and walks into a London pub for one quiet drink.",
         "gain": 0.4,
         "file": "media/vo_v3/n54.wav",
-        "duration": 7.3
+        "duration": 7.3,
+        "at": 958.424
       },
       {
         "id": "n55",
-        "text": "Sirens tear across the city as panic erupts in the streets. Cage sprints out onto Westminster Bridge just in time to watch the River Thames explode into chaos.",
+        "text": "Sirens tear across the city as panic erupts in the streets, Cage sprints out onto Westminster Bridge, just in time to watch the River Thames explode into chaos.",
         "gain": 0.4,
         "file": "media/vo_v3/n55.wav",
-        "duration": 8.0377
+        "duration": 8.0377,
+        "at": 984.7837
       },
       {
         "id": "n56",
-        "text": "Swallowed by London's fall, Cage resets and channels everything into the next loop—ripping through the combat simulator before heading straight to Carter.",
+        "text": "Swallowed by London's fall, Cage resets and channels everything into the next loop, ripping through the combat simulator, before heading straight to Carter.",
         "gain": 0.4,
         "file": "media/vo_v3/n56.wav",
-        "duration": 7.2274
+        "duration": 7.2274,
+        "at": 1001.8007
       },
       {
         "id": "n57",
-        "text": "And it shows. Cage drops the training dummy in a single crushing punch.",
+        "text": "And it shows, Cage drops the training dummy in a single crushing punch.",
         "gain": 0.4,
         "file": "media/vo_v3/n57.wav",
-        "duration": 3.5313
+        "duration": 3.5313,
+        "at": 1041.7406
       },
       {
         "id": "n58",
-        "text": "Back on the beach, he moves like a machine—gunning down charging Mimics alongside Rita until they finally clear the killing zone.",
+        "text": "Back on the beach, he moves like a machine, gunning down charging Mimics alongside Rita, until they finally clear the killing zone.",
         "gain": 0.4,
         "file": "media/vo_v3/n58.wav",
-        "duration": 6.1686
+        "duration": 6.1686,
+        "at": 1045.511
       },
       {
         "id": "n59",
         "text": "Leaving a stunned J Squad behind, they push up the ridge into an abandoned coastal trailer park.",
         "gain": 0.4,
         "file": "media/vo_v3/n59.wav",
-        "duration": 4.4611
+        "duration": 4.4611,
+        "at": 1051.9174
       },
       {
         "id": "n60",
-        "text": "Rita lures the Mimics away while Cage fires up the minivan and smashes through the gate—dodging a leaping Mimic with the whole white caravan still hooked to the back.",
+        "text": "Rita lures the Mimics away while Cage fires up the minivan, and smashes through the gate, dodging a leaping Mimic, with the whole white caravan still hooked to the back.",
         "gain": 0.4,
         "file": "media/vo_v3/n60.wav",
-        "duration": 7.463
+        "duration": 7.463,
+        "at": 1077.2427
       },
       {
         "id": "n61",
         "text": "With the beach finally behind them, they drive inland. Cage slips out tiny details from past loops—about Lyons, her family, and a soldier named Hendricks.",
         "gain": 0.4,
         "file": "media/vo_v3/n61.wav",
-        "duration": 7.985
+        "duration": 7.985,
+        "at": 1088.3205
       },
       {
         "id": "n62",
         "text": "Now Cage understands why she keeps everyone at arm's length. At an abandoned farmhouse, they find a parked helicopter, and Cage notices Rita bleeding from a bad shoulder wound.",
         "gain": 0.4,
         "file": "media/vo_v3/n62.wav",
-        "duration": 8.3402
+        "duration": 8.3402,
+        "at": 1117.7165
       },
       {
         "id": "n63",
-        "text": "Rita wants to reset, but Cage stalls her with hot coffee—dropping in three sugar cubes without asking. One glance tells Rita they've lived this exact stop before.",
+        "text": "Rita wants to reset, but Cage stalls her with hot coffee, dropping in three sugar cubes without asking, One glance tells Rita they've lived this exact stop before.",
         "gain": 0.4,
         "file": "media/vo_v3/n63.wav",
-        "duration": 8.3625
+        "duration": 8.3625,
+        "at": 1126.3251
       },
       {
         "id": "n64",
         "text": "Cage begs her to hide in the cellar and let him go on alone, but Rita refuses to abandon the fight.",
         "gain": 0.4,
         "file": "media/vo_v3/n64.wav",
-        "duration": 4.8889
+        "duration": 4.8889,
+        "at": 1152.9183
       },
       {
         "id": "n65",
         "text": "Rita marches toward the helicopter anyway. Seconds later, a buried Mimic erupts through the barn, fatally wounding her—and with her last breath, she whispers her middle name, Rose.",
         "gain": 0.4,
         "file": "media/vo_v3/n65.wav",
-        "duration": 9.0207
+        "duration": 9.0207,
+        "at": 1174.5399
       },
       {
         "id": "n66",
         "text": "Cage can't stomach watching her die one more time. Next loop, he walks into the gym alone.",
         "gain": 0.4,
         "file": "media/vo_v3/n66.wav",
-        "duration": 4.4819
+        "duration": 4.4819,
+        "at": 1183.7825
       },
       {
         "id": "n67",
         "text": "Fighting off the beach completely solo, Cage makes it all the way to the snowy walls of Curnera Dam in Germany.",
         "gain": 0.4,
         "file": "media/vo_v3/n67.wav",
-        "duration": 5.077
+        "duration": 5.077,
+        "at": 1216.2149
       },
       {
         "id": "n68",
         "text": "Inside the flooded cavern below, the Omega isn't there—just an Alpha waiting in the dark. Instead of killing him, it pins Cage down to bleed him dry, forcing him to drown himself just to reset.",
         "gain": 0.4,
         "file": "media/vo_v3/n68.wav",
-        "duration": 9.6089
+        "duration": 9.6089,
+        "at": 1221.5202
       },
       {
         "id": "n69",
-        "text": "With the dam a dead end, Carter pulls out an old transponder prototype built to track the Omega's signal.",
+        "text": "With the dam a dead end, Carter pulls out an old transponder prototype, built to track the Omega's signal.",
         "gain": 0.4,
         "file": "media/vo_v3/n69.wav",
-        "duration": 5.0509
+        "duration": 5.0509,
+        "at": 1252.718
       },
       {
         "id": "n70",
         "text": "Cage has Alpha blood inside him, so he's the live trigger. Memorizing every guard's step to the second, Cage and Rita walk straight into General Brigham's office.",
         "gain": 0.4,
         "file": "media/vo_v3/n70.wav",
-        "duration": 7.9371
+        "duration": 7.9371,
+        "at": 1282.014
       },
       {
         "id": "n71",
         "text": "Cage rattles off classified orders and Secretary Iris's private secrets until Brigham runs out of excuses.",
         "gain": 0.4,
         "file": "media/vo_v3/n71.wav",
-        "duration": 5.45
+        "duration": 5.45,
+        "at": 1303.769
       },
       {
         "id": "n72",
         "text": "Brigham hands over the working transponder, and for the first time, Cage admits he has no idea what happens next.",
         "gain": 0.4,
         "file": "media/vo_v3/n72.wav",
-        "duration": 5.5501
+        "duration": 5.5501,
+        "at": 1325.0236
       },
       {
         "id": "n73",
         "text": "Alarms blare as guards swarm the courtyard. Stealing a sedan, Cage jams the transponder straight into his own thigh to trigger a vision.",
         "gain": 0.4,
         "file": "media/vo_v3/n73.wav",
-        "duration": 6.9992
+        "duration": 6.9992,
+        "at": 1330.8294
       },
       {
         "id": "n74",
-        "text": "Seconds later, an armored soldier in a combat Exosuit tears down the street, slams straight into their car, and flips it across the pavement.",
+        "text": "Seconds later, an armored soldier in a combat Exosuit, tears down the street, slams straight into their car, and flips it across the pavement.",
         "gain": 0.4,
         "file": "media/vo_v3/n74.wav",
-        "duration": 6.959
+        "duration": 6.959,
+        "at": 1352.9515
       },
       {
         "id": "n75",
         "text": "Cage wakes up strapped to a hospital bed with a red IV drip hanging above him. He begs for news of Rita, only for the nurse to admit they gave him blood.",
         "gain": 0.4,
         "file": "media/vo_v3/n75.wav",
-        "duration": 7.2029
+        "duration": 7.2029,
+        "at": 1360.1253
       },
       {
         "id": "n76",
         "text": "Moments later, Rita kicks the hospital door open alive—and immediately raises a gun to send him back.",
         "gain": 0.4,
         "file": "media/vo_v3/n76.wav",
-        "duration": 4.9393
+        "duration": 4.9393,
+        "at": 1367.5995
       },
       {
         "id": "n77",
         "text": "With one life left, Cage marches into J Squad's barracks and proves he knows everything about them—even Ford sending his paychecks to a dead friend's family.",
         "gain": 0.4,
         "file": "media/vo_v3/n77.wav",
-        "duration": 7.4446
+        "duration": 7.4446,
+        "at": 1403.3352
       },
       {
         "id": "n78",
         "text": "Leaving Farell staring at an empty barracks, the crew steals a dropship and blasts into the night sky toward Paris.",
         "gain": 0.4,
         "file": "media/vo_v3/n78.wav",
-        "duration": 5.6161
+        "duration": 5.6161,
+        "at": 1430.1953
       },
       {
         "id": "n79",
         "text": "Over Paris, Mimic flak tears the dropship in half. Kimmel is blown out into the dark, Ford leaps, and Cage unhooks Rita's drop line while staying inside the burning wreck.",
         "gain": 0.4,
         "file": "media/vo_v3/n79.wav",
-        "duration": 8.7162
+        "duration": 8.7162,
+        "at": 1456.5884
       },
       {
         "id": "n80",
         "text": "Down in the flooded streets outside the Louvre, only four squad members crawl out alive. Cage regroups with Rita, Ford, Skinner, and a badly injured Griff.",
         "gain": 0.4,
         "file": "media/vo_v3/n80.wav",
-        "duration": 8.069
+        "duration": 8.069,
+        "at": 1465.5306
       },
       {
         "id": "n81",
         "text": "Skinner lays down cover fire while Cage and Rita climb into the battered cockpit and fight to spark the dead engines back to life.",
         "gain": 0.4,
         "file": "media/vo_v3/n81.wav",
-        "duration": 5.8943
+        "duration": 5.8943,
+        "at": 1505.6374
       },
       {
         "id": "n82",
         "text": "The engines catch, and Ford yells for them to climb aboard—only to realize neither Griff nor Skinner is coming.",
         "gain": 0.4,
         "file": "media/vo_v3/n82.wav",
-        "duration": 5.1908
+        "duration": 5.1908,
+        "at": 1517.9497
       },
       {
         "id": "n83",
         "text": "As the dropship blasts across the flooded courtyard, Griff and Skinner plant their boots in the water to hold back an ocean of Mimics.",
         "gain": 0.4,
         "file": "media/vo_v3/n83.wav",
-        "duration": 5.9426
+        "duration": 5.9426,
+        "at": 1531.7968
       },
       {
         "id": "n84",
-        "text": "Their sacrifice buys the final seconds. Mimics swarm the windshield and take out Ford in the back before Cage and Rita slam the ship straight through the Louvre's glass pyramid.",
+        "text": "Their sacrifice buys the final seconds, Mimics swarm the windshield, and take out Ford in the back, before Cage and Rita slam the ship straight through the Louvre's glass pyramid.",
         "gain": 0.4,
         "file": "media/vo_v3/n84.wav",
-        "duration": 8.425
+        "duration": 8.425,
+        "at": 1553.9857
       },
       {
         "id": "n85",
         "text": "Sinking into the flooded vault beneath the museum, they spot the glowing Omega below—guarded by a towering Alpha.",
         "gain": 0.4,
         "file": "media/vo_v3/n85.wav",
-        "duration": 5.3318
+        "duration": 5.3318,
+        "at": 1562.661
       },
       {
         "id": "n86",
         "text": "Cage knows she's right. In the dim firelight, they share one final, quiet goodbye.",
         "gain": 0.4,
         "file": "media/vo_v3/n86.wav",
-        "duration": 4.3941
+        "duration": 4.3941,
+        "at": 1582.7811
       },
       {
         "id": "n87",
         "text": "Rita charges into the dark to draw the Alpha away. Cage dives into the deep water, pulls the pins on his grenade belt, and drops them straight onto the Omega as the Alpha impales him—blasting the alien brain to ashes.",
         "gain": 0.4,
         "file": "media/vo_v3/n87.wav",
-        "duration": 10.5274
+        "duration": 10.5274,
+        "at": 1599.4644
       },
       {
         "id": "n88",
         "text": "Dying bathed in the Omega's blue energy, Cage triggers one last reset—gasping awake on the helicopter landing in London before he ever met Brigham.",
         "gain": 0.4,
         "file": "media/vo_v3/n88.wav",
-        "duration": 7.3522
+        "duration": 7.3522,
+        "at": 1610.2419
       },
       {
         "id": "n89",
         "text": "At Heathrow, all of J Squad is alive and well. Restored to his rank, Cage heads straight for the gym to find Rita.",
         "gain": 0.4,
         "file": "media/vo_v3/n89.wav",
-        "duration": 5.785
+        "duration": 5.785,
+        "at": 1638.0363
       },
       {
         "id": "n90",
-        "text": "She has no idea who he is. But he knows her middle name is Rose.",
+        "text": "She has no idea who he is, But he knows her middle name is Rose.",
         "gain": 0.4,
         "file": "media/vo_v3/n90.wav",
-        "duration": 3.3803
+        "duration": 3.3803,
+        "at": 1654.4193
       }
     ]
   },
