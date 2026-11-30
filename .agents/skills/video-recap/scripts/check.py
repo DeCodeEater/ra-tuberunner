@@ -18,7 +18,7 @@ from typing import Any, Sequence
 from _audio import measure_loudness
 from _common import has_tool, load_json, parse_fps, probe_media, run_cmd, save_json, timeline_video_spans
 
-__all__ = ["check_media", "main"]
+__all__ = ["_check_copyright_cuts", "check_media", "main"]
 
 _BLACK_RE = re.compile(r"black_start:(\d+(?:\.\d+)?)\s+black_end:(\d+(?:\.\d+)?)\s+black_duration:(\d+(?:\.\d+)?)")
 _FREEZE_START_RE = re.compile(r"freeze_start:\s*(\d+(?:\.\d+)?)")
@@ -98,6 +98,75 @@ def _scan_edge_audio(media: Path, timeline: dict[str, Any] | None, spans: Sequen
     return warns
 
 
+def _check_copyright_cuts(
+    spans: Sequence[dict[str, Any]],
+    max_clip_s: float = 5.0,
+    min_gap_s: float = 1.0,
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
+    """Verify no uninterrupted clip reaches max_clip_s and consecutive forward same-source segments skip >= min_gap_s."""
+    long_clips: list[dict[str, Any]] = []
+    contiguous_runs: list[dict[str, Any]] = []
+    max_src = 0.0
+    max_tl = 0.0
+    clips_gt_2_5 = 0
+
+    run_ids: list[str] = []
+    run_source: str | None = None
+    run_src_s = 0.0
+    run_tl_s = 0.0
+    prev_out = 0.0
+
+    def _flush_run() -> None:
+        if len(run_ids) >= 2 and (run_src_s >= max_clip_s or run_tl_s >= max_clip_s):
+            contiguous_runs.append({
+                "ids": list(run_ids),
+                "source": run_source,
+                "run_src_s": round(run_src_s, 3),
+                "run_timeline_s": round(run_tl_s, 3),
+            })
+
+    for s in spans:
+        cid = str(s.get("id", ""))
+        src = str(s.get("source", ""))
+        src_in = float(s["in"])
+        src_out = float(s["out"])
+        src_dur = src_out - src_in
+        tl_dur = float(s["duration"])
+        max_src = max(max_src, src_dur)
+        max_tl = max(max_tl, tl_dur)
+        if tl_dur > 2.5 or src_dur > 2.5:
+            clips_gt_2_5 += 1
+        if src_dur >= max_clip_s or tl_dur >= max_clip_s:
+            long_clips.append({
+                "id": cid,
+                "src_duration_s": round(src_dur, 3),
+                "timeline_duration_s": round(tl_dur, 3),
+            })
+
+        gap = src_in - prev_out
+        if run_source == src and 0.0 <= gap < min_gap_s:
+            run_ids.append(cid)
+            run_src_s += src_dur
+            run_tl_s += tl_dur
+        else:
+            _flush_run()
+            run_ids = [cid]
+            run_source = src
+            run_src_s = src_dur
+            run_tl_s = tl_dur
+        prev_out = src_out
+
+    _flush_run()
+    stats = {
+        "max_src_clip_s": round(max_src, 3),
+        "max_timeline_clip_s": round(max_tl, 3),
+        "clips_ge_5s": len(long_clips),
+        "clips_gt_2_5s": clips_gt_2_5,
+        "contiguous_runs_ge_5s": len(contiguous_runs),
+    }
+    return long_clips, contiguous_runs, stats
+
+
 def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = None, timeline_path: str | Path | None = None) -> dict[str, Any]:
     """Run all 7 physical-only checks and return check.json v1 payload."""
     media = Path(media_path)
@@ -114,7 +183,7 @@ def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = Non
     info: dict[str, Any] | None = None
     if not media.is_file() or media.stat().st_size == 0:
         checks["container_valid"] = _entry("fail", f"Missing or empty media file: {media}")
-        for key in ("decode_integrity", "geometry_and_cfr", "av_sync", "audio_health", "visual_health", "subtitle_and_timing"):
+        for key in ("decode_integrity", "geometry_and_cfr", "av_sync", "audio_health", "visual_health", "subtitle_and_timing", "copyright_cut_safety"):
             checks[key] = _entry("skip", "Skipped because container_valid failed")
         return {"schema_version": 1, "media": str(media), "timeline": str(timeline_path) if timeline_path else None, "ok": False, "checks": checks, "review_hints": review_hints, "telemetry": telemetry, "limitations": limitations}
 
@@ -241,6 +310,29 @@ def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = Non
                     review_hints.append({"check": "subtitle_and_timing", "code": "narration_overlap", "indices": [i - 1, i], "at": cur_at, "detail": msg})
             status = "fail" if t_fails else ("warn" if t_warns else "pass")
             checks["subtitle_and_timing"] = _entry(status, "; ".join(t_fails + t_warns) if (t_fails or t_warns) else f"{len(subs)} subtitles, {len(narrs)} narration segs, 0 collisions")
+
+    # 8. copyright_cut_safety
+    if not timeline or not spans:
+        checks["copyright_cut_safety"] = _entry("skip", "No timeline video spans to audit")
+    else:
+        long_clips, contiguous_runs, cut_stats = _check_copyright_cuts(spans)
+        telemetry["copyright_cut_stats"] = cut_stats
+        for w in long_clips:
+            review_hints.append({"check": "copyright_cut_safety", "code": "clip_ge_5s", **w})
+        for r in contiguous_runs:
+            review_hints.append({"check": "copyright_cut_safety", "code": "contiguous_run_ge_5s", **r})
+        if long_clips or contiguous_runs:
+            checks["copyright_cut_safety"] = _entry(
+                "fail",
+                f"{len(long_clips)} clip(s) >= 5.0s, {len(contiguous_runs)} contiguous same-source run(s) >= 5.0s",
+                {"long_clips": long_clips[:20], "contiguous_runs": contiguous_runs[:20], "stats": cut_stats},
+            )
+        else:
+            checks["copyright_cut_safety"] = _entry(
+                "pass",
+                f"max_clip={cut_stats['max_timeline_clip_s']}s, clips_gt_2_5s={cut_stats['clips_gt_2_5s']}, 0 violations",
+                cut_stats,
+            )
 
     return {"schema_version": 1, "media": str(media), "timeline": str(timeline_path) if timeline_path else None, "ok": all(row["status"] != "fail" for row in checks.values()), "checks": checks, "review_hints": review_hints, "telemetry": telemetry, "limitations": limitations}
 
