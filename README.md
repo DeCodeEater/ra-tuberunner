@@ -71,8 +71,8 @@ Developed and tested on Windows 11. macOS and Linux should work for the core scr
 ## Setup
 
 ```bash
-git clone <repo-url>
-cd "Youtube Script Researcher"
+git clone https://github.com/DeCodeEater/youtube-script-researcher.git
+cd youtube-script-researcher
 uv sync                      # creates .venv with Python 3.13 and all Python deps
 cp .env.example .env         # optional: only for cloud TTS/ASR
 uv run pytest                # sanity check
