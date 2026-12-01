@@ -4,5 +4,15 @@ version = "0.1.0"
 description = "Fetch and export top competitor YouTube transcripts using yt-dlp"
 requires-python = ">=3.13"
 dependencies = [
+    "pillow",
     "yt-dlp",
 ]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

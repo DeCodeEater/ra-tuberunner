@@ -7,3 +7,8 @@ __pycache__/
 projects/*/media/
 projects/*/out/
 ~$*.docx
+!.env.example
+.pytest_cache/
+node_modules/
+check.json
+competitor scripts/

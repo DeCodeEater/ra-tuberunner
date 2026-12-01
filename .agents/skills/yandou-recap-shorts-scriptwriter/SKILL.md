@@ -5,7 +5,7 @@ description: Write, rewrite, or review YouTube Shorts movie-recap narration scri
 
 # Yandou Recap Shorts Scriptwriter
 
-A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃故事 (https://www.youtube.com/@Yandou-stories/shorts), ranging from 171K to 13.4M views. Source transcripts: `competitor scripts/yandou-stories-top-50.txt` in the Youtube Script Researcher project.
+A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃故事 (https://www.youtube.com/@Yandou-stories/shorts), ranging from 171K to 13.4M views. Source transcripts: `competitor scripts/yandou-stories-top-50.txt` in the Youtube Script Researcher project (gitignored; if missing, regenerate it with `uv run python fetch_competitor_scripts.py`).
 
 Use it to reproduce the *structure, pacing, and voice* of the channel. Never copy the competitor's sentences. Every script must be original wording about the chosen film or story.
 

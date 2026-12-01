@@ -1,0 +1,135 @@
+# YouTube Script Researcher
+
+Tools for researching, writing, and editing narrated movie-recap YouTube Shorts:
+
+- **`fetch_competitor_scripts.py`**: pulls the transcripts of a channel's most-viewed videos (via `yt-dlp`) into one text file for style research.
+- **`.agents/skills/video-recap/`**: an AI-agent skill plus command-line scripts that turn source footage and a script into a finished, subtitled, voiced video. The single source of truth is a `timeline.json` file.
+- **`.agents/skills/video-reference/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
+- **`.agents/skills/yandou-recap-shorts-scriptwriter/`**: a scriptwriting style guide for recap Shorts.
+
+The skills are written to be driven by an AI coding agent (Claude Code, Codex, and similar tools). Open this folder in the agent and ask it to, for example, "use the video-recap skill to make a 60s recap from `projects/my-film/media/source.mp4`". You can also run every script by hand (see below).
+
+## Dependencies (install checklist for humans and AI agents)
+
+> **For an AI agent setting this repo up:** work through this section top to bottom. Run each "verify" command; if it fails, run the install command for the user's OS, then re-verify. Ask the user before installing the **optional** items, since each one only enables one feature.
+
+### 1. Required
+
+| # | Dependency | Why | Verify | Windows | macOS | Debian/Ubuntu |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | **Git** | clone the repo | `git --version` | `winget install Git.Git` | `xcode-select --install` | `sudo apt install git` |
+| 2 | **uv** (Python manager) | installs Python 3.13 and the Python packages | `uv --version` | `winget install astral-sh.uv` | `brew install uv` | `curl -LsSf https://astral.sh/uv/install.sh \| sh` |
+| 3 | **Python 3.13+** | runs every script | `uv run python --version` | installed automatically by `uv sync` | same | same |
+| 4 | **ffmpeg + ffprobe** (full build, on `PATH`) | probing, cutting, rendering, loudness, subtitles, QC: every video script | `ffmpeg -version` and `ffprobe -version` | `winget install Gyan.FFmpeg` | `brew install ffmpeg` | `sudo apt install ffmpeg` |
+
+ffmpeg must include these filters: `ass`, `subtitles`, `drawtext`, `loudnorm`, `alimiter`, plus the `libx264` and `libvpx-vp9` codecs. The packages above include all of them. To check:
+
+```bash
+ffmpeg -hide_banner -filters | grep -E " (ass|subtitles|drawtext|loudnorm|alimiter) "
+ffmpeg -hide_banner -encoders | grep -E "libx264|libvpx-vp9"
+```
+
+(PowerShell: replace `grep -E` with `Select-String`.) After installing ffmpeg on Windows, **open a new terminal** so `PATH` picks it up.
+
+### 2. Python packages (automatic)
+
+`uv sync` installs everything in [pyproject.toml](pyproject.toml) into `.venv/`:
+
+- `yt-dlp`: downloads YouTube metadata and transcripts (`fetch_competitor_scripts.py`)
+- `pillow`: draws title cards and overlays (`packaging.py`)
+- `pytest` (dev): the test suite
+
+Always run scripts through `uv run ...` so they use `.venv`. Note that `uv sync` removes any package in `.venv` that isn't in `pyproject.toml`, so install extras (like Whisper below) **after** syncing, and again after any later `uv sync`.
+
+### 3. Optional (by feature)
+
+| Feature | Dependency | Verify | Install |
+| --- | --- | --- | --- |
+| **Offline transcription** of footage with no subtitle track (`transcribe.py`) | One of: `openai-whisper`, `faster-whisper`, or whisper.cpp's `whisper-cli` + a model file | `uv run whisper --help` | `uv pip install openai-whisper` (about 2 GB with PyTorch). For whisper.cpp: download a `ggml-*.bin` model and set `WHISPER_MODEL_PATH` in `.env` |
+| **Offline narration voice** (`tts.py --engine local`) | macOS `say` (built in), or `espeak-ng` | `espeak-ng --version` | Windows: `winget install eSpeak-NG.eSpeak-NG` · Linux: `sudo apt install espeak-ng` |
+| **Cloud narration voice** (`tts.py --engine fish/openai/indextts`) | An API key | `.env` filled in | Fish Audio: <https://fish.audio> → API key into `FISH_API_KEY` (and `FISH_VOICE_ID`). OpenAI: `OPENAI_API_KEY` |
+| **Remote transcription** (`transcribe.py --provider api`) | Any OpenAI-compatible speech-to-text endpoint | `.env` filled in | Set `ASR_API_URL` and `ASR_API_KEY` |
+| **Animated overlays** (`packaging.py remotion-init` / `remotion-render`) | **Node.js 18+** with `npm`/`npx` | `node --version` | Windows: `winget install OpenJS.NodeJS.LTS` · macOS: `brew install node` · Linux: `sudo apt install nodejs npm`. Remotion's npm packages install automatically on first render |
+| **Static overlay fallback** (used only if Pillow fails) | ImageMagick (`magick`) | `magick -version` | Windows: `winget install ImageMagick.ImageMagick` · macOS: `brew install imagemagick` |
+| **Chinese/CJK text** in overlays and subtitles | A CJK font | n/a | Windows and macOS: built in (Microsoft YaHei / PingFang). Linux: `sudo apt install fonts-noto-cjk` |
+| **JianYing/CapCut draft export** (`export_jianying.py`) | JianYing or CapCut desktop app | n/a | Install from the official site; drafts are written as files, no app needed to export |
+| **Editing `.docx` scripts** in `projects/*/` | Word, LibreOffice, or Google Docs | n/a | Any; the `.md` versions hold the same text |
+
+### 4. Verify the whole setup
+
+```bash
+uv sync
+uv run pytest                                               # expect: all tests pass
+uv run python .agents/skills/video-recap/scripts/probe.py --help
+uv run python fetch_competitor_scripts.py --help
+```
+
+### Platform notes
+
+Developed and tested on Windows 11. macOS and Linux should work for the core scripts (font paths for both are built in) but haven't been tested.
+
+## Setup
+
+```bash
+git clone <repo-url>
+cd "Youtube Script Researcher"
+uv sync                      # creates .venv with Python 3.13 and all Python deps
+cp .env.example .env         # optional: only for cloud TTS/ASR
+uv run pytest                # sanity check
+```
+
+To regenerate the competitor transcripts the `yandou-recap-shorts-scriptwriter` skill learns from (they are not included in the repo), run:
+
+```bash
+uv run python fetch_competitor_scripts.py
+```
+
+### API keys (optional)
+
+With no keys set, everything runs locally. To use cloud voices (Fish Audio, OpenAI) or remote transcription, fill in `.env`. The scripts read environment variables but don't load `.env` themselves, so run them with:
+
+```bash
+uv run --env-file .env python .agents/skills/video-recap/scripts/tts.py ...
+```
+
+Never commit `.env`; it is gitignored. See [remote-services.md](.agents/skills/video-recap/references/remote-services.md) for exactly what each engine sends over the network.
+
+## Usage
+
+### Research a channel's top scripts
+
+```bash
+uv run python fetch_competitor_scripts.py --url https://www.youtube.com/@SomeChannel/shorts --limit 50 --output "competitor scripts/somechannel-top-50.txt"
+```
+
+Per-video results are cached in `.cache/`, so re-runs are fast.
+
+### Make a video
+
+Each video lives in its own folder under `projects/<name>/`. Put source footage in `projects/<name>/media/`; renders land in `projects/<name>/out/`. Both folders are gitignored. `projects/edge-of-tomorrow/` is a worked example.
+
+The typical flow (scripts are in `.agents/skills/video-recap/scripts/`):
+
+```bash
+S=.agents/skills/video-recap/scripts
+uv run python $S/probe.py media/source.mp4 --scenes --silence --out media/probe.json
+uv run python $S/transcribe.py media/source.mp4 --provider auto --out media/transcript.json
+uv run python $S/frames.py media/source.mp4 --grid 4x4 --out media/contact.jpg
+# ...write BRIEF.md, EDIT_PLAN.md, timeline.json (see references/timeline-schema.md)...
+uv run python $S/tts.py --timeline timeline.json --out-dir media/vo --engine local --update-timeline --sync-subtitles --out media/measure.json
+uv run python $S/render.py timeline.json --out out/preview.mp4 --preview
+uv run python $S/render.py timeline.json --out out/final.mp4
+uv run python $S/check.py out/final.mp4 --timeline timeline.json --out check.json
+```
+
+Run those commands from inside the project folder (adjust `S` to a relative or absolute path). The full workflow is in [video-recap/SKILL.md](.agents/skills/video-recap/SKILL.md).
+
+## Copyright-safe cutting rules
+
+Every timeline must keep each uninterrupted source clip **under 5 seconds**, skip **at least 1 second** between kept pieces of the same scene, and aim for about 2-second cuts overall. `check.py` enforces this (`copyright_cut_safety`) and fails the render QC if a clip breaks the rule. See [AGENTS.md](AGENTS.md).
+
+These rules reduce automated Content ID matches. They are not legal advice and don't make any use of copyrighted footage automatically fair use.
+
+## Licenses
+
+The `video-recap` and `video-reference` skills are MIT-licensed (see their `LICENSE` files). JianYing templates are credited in `references/jianying/SOURCE.md`.
