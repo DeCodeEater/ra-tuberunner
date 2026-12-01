@@ -147,7 +147,7 @@ def _narration_windows(timeline: dict[str, Any], base_dir: Path | None = None) -
 
 def ducking_keyframes(timeline: dict[str, Any], *, base_dir: Path | None = None) -> dict[str, list[dict[str, float]]]:
     """Derive canonical `{"original": [...], "bgm": [...]}` keyframes from `timeline.json` v3."""
-    _spans, total_dur = timeline_video_spans(timeline)
+    spans, total_dur = timeline_video_spans(timeline)
     if total_dur <= 0:
         return {"original": [], "bgm": []}
     duck = (timeline.get("mix") or {}).get("duck") or {}
@@ -158,9 +158,14 @@ def ducking_keyframes(timeline: dict[str, Any], *, base_dir: Path | None = None)
     narr_spans = _narration_windows(timeline, base_dir=base_dir)
     bgm_tracks = (timeline.get("audio") or {}).get("bgm") or []
     bgm_idle = float(bgm_tracks[0].get("gain", 0.25)) if bgm_tracks else 0.25
+    bgm_windows = [(s, e, min(bgm_idle, bgm_under)) for s, e in narr_spans]
+    if "bgm_under_orig" in duck:  # mirror render.py: also duck BGM under original-dialogue clips
+        lv = min(bgm_idle, float(duck["bgm_under_orig"]))
+        bgm_windows += [(float(sp["timeline_start"]), float(sp["timeline_end"]), lv) for sp in spans
+                        if sp["clip"].get("keep_windows") and str(sp["clip"].get("audio", "keep")) != "mute"]
     return {
         "original": ducking_keyframes_for_span([(s, e, orig_under) for s, e in narr_spans], 1.0, fade_s, 0.0, total_dur, bridge_s),
-        "bgm": ducking_keyframes_for_span([(s, e, min(bgm_idle, bgm_under)) for s, e in narr_spans], bgm_idle, fade_s, 0.0, total_dur, bridge_s),
+        "bgm": ducking_keyframes_for_span(bgm_windows, bgm_idle, fade_s, 0.0, total_dur, bridge_s),
     }
 
 

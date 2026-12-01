@@ -2897,12 +2897,12 @@
     {
       "id": "o01p0",
       "source": "s1",
-      "in": 3138.85,
+      "in": 3139.05,
       "out": 3143.45,
       "audio": "keep",
       "keep_windows": [
         [
-          3138.88,
+          3139.05,
           3140.559
         ],
         [
@@ -2916,7 +2916,7 @@
       "source": "s1",
       "in": 3157.8261,
       "out": 3158.8939,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n01c1",
@@ -2930,58 +2930,65 @@
       "source": "s1",
       "in": 3155.5875,
       "out": 3157.2225,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n01c3_0",
       "source": "s1",
       "in": 3151.31,
       "out": 3152.945,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n01c3_1",
       "source": "s1",
       "in": 3160.911,
       "out": 3162.5126,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n01c3_2",
       "source": "s1",
       "in": 3163.761,
       "out": 3165.3626,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o02p0",
       "source": "s1",
-      "in": 3446.65,
-      "out": 3448.95,
+      "in": 3446.75,
+      "out": 3448.75,
       "audio": "keep",
       "keep_windows": []
     },
     {
       "id": "o02p1",
       "source": "s1",
-      "in": 3450.05,
-      "out": 3452.45,
+      "in": 3449.93,
+      "out": 3452.29,
       "audio": "keep",
       "keep_windows": []
     },
     {
       "id": "o02p2",
       "source": "s1",
-      "in": 3453.55,
-      "out": 3455.9,
+      "in": 3453.65,
+      "out": 3456.12,
       "audio": "keep",
       "keep_windows": []
     },
     {
+      "id": "n02c1_1",
+      "source": "s1",
+      "in": 3166.5502,
+      "out": 3168.719,
+      "audio": "mute"
+    },
+    {
       "id": "n02c0",
       "source": "s1",
-      "in": 3169.2342,
-      "out": 3170.7357,
+      "in": 3169.7842,
+      "out": 3171.2857,
       "audio": "keep"
     },
     {
@@ -2992,47 +2999,39 @@
       "audio": "keep"
     },
     {
-      "id": "n02c1_1",
-      "source": "s1",
-      "in": 3166.917,
-      "out": 3168.719,
-      "audio": "keep",
-      "speed": 0.830861
-    },
-    {
       "id": "n03c0",
       "source": "s1",
       "in": 43.3828,
       "out": 44.4172,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n03c1",
       "source": "s1",
       "in": 45.6158,
       "out": 47.2842,
-      "audio": "keep"
-    },
-    {
-      "id": "n03c2_0",
-      "source": "s1",
-      "in": 62.33,
-      "out": 63.7981,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n03c2_1",
       "source": "s1",
       "in": 59.312,
       "out": 60.7468,
-      "audio": "keep"
+      "audio": "mute"
+    },
+    {
+      "id": "n03c2_0",
+      "source": "s1",
+      "in": 62.33,
+      "out": 63.7981,
+      "audio": "mute"
     },
     {
       "id": "n04c0",
       "source": "s1",
       "in": 74.84,
       "out": 76.32,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.964253
     },
     {
@@ -3040,50 +3039,54 @@
       "source": "s1",
       "in": 97.66,
       "out": 98.9613,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n04c1_1",
       "source": "s1",
       "in": 95.915,
       "out": 97.1829,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n04c2",
       "source": "s1",
       "in": 99.9859,
       "out": 101.5541,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n04c3",
       "source": "s1",
       "in": 89.0229,
       "out": 89.9571,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n04c4",
       "source": "s1",
       "in": 102.8561,
       "out": 103.9239,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o03p0",
       "source": "s1",
-      "in": 105.15,
-      "out": 107.65,
+      "in": 105.03,
+      "out": 107.77,
       "audio": "keep",
       "keep_windows": [
+        [
+          105.03,
+          105.089
+        ],
         [
           105.2,
           107.599
         ],
         [
           107.6,
-          107.65
+          107.77
         ]
       ]
     },
@@ -3091,7 +3094,7 @@
       "id": "o03p1",
       "source": "s1",
       "in": 110.3,
-      "out": 114.32,
+      "out": 114.3,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3107,47 +3110,47 @@
     {
       "id": "o03p2",
       "source": "s1",
-      "in": 116.72,
-      "out": 121.08,
+      "in": 116.77,
+      "out": 120.93,
       "audio": "keep",
       "keep_windows": [
         [
-          116.76,
+          116.77,
           118.999
         ],
         [
           119.0,
-          121.039
+          120.93
         ]
       ]
-    },
-    {
-      "id": "n05c0_0",
-      "source": "s1",
-      "in": 147.751,
-      "out": 149.119,
-      "audio": "keep"
-    },
-    {
-      "id": "n05c0_1",
-      "source": "s1",
-      "in": 150.169,
-      "out": 151.537,
-      "audio": "keep"
     },
     {
       "id": "n05c1",
       "source": "s1",
       "in": 127.0489,
       "out": 129.151,
-      "audio": "keep"
+      "audio": "mute"
+    },
+    {
+      "id": "n05c0_0",
+      "source": "s1",
+      "in": 147.801,
+      "out": 149.169,
+      "audio": "mute"
+    },
+    {
+      "id": "n05c0_1",
+      "source": "s1",
+      "in": 150.219,
+      "out": 151.587,
+      "audio": "mute"
     },
     {
       "id": "n05c2_0",
       "source": "s1",
-      "in": 152.45,
-      "out": 154.452,
-      "audio": "keep"
+      "in": 152.65,
+      "out": 154.652,
+      "audio": "mute"
     },
     {
       "id": "n05c2_1",
@@ -3175,23 +3178,21 @@
     {
       "id": "n06c1_0",
       "source": "s1",
-      "in": 244.6712,
+      "in": 244.1373,
       "out": 246.2728,
-      "audio": "keep",
-      "speed": 0.75
+      "audio": "mute"
     },
     {
       "id": "n06c1_1",
       "source": "s1",
       "in": 247.3228,
-      "out": 248.8994,
-      "audio": "keep",
-      "speed": 0.75
+      "out": 249.4249,
+      "audio": "mute"
     },
     {
       "id": "o04p0",
       "source": "s1",
-      "in": 250.9,
+      "in": 250.91,
       "out": 253.52,
       "audio": "keep",
       "keep_windows": [
@@ -3204,8 +3205,8 @@
     {
       "id": "o04p1",
       "source": "s1",
-      "in": 259.55,
-      "out": 262.85,
+      "in": 259.6,
+      "out": 262.8,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3219,40 +3220,44 @@
       "source": "s1",
       "in": 272.0408,
       "out": 273.7425,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n07c0_1",
       "source": "s1",
       "in": 274.8,
       "out": 276.4683,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n07c0_2",
       "source": "s1",
       "in": 277.52,
       "out": 279.1883,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o05p0",
       "source": "s1",
-      "in": 284.1,
-      "out": 288.08,
+      "in": 284.23,
+      "out": 288.13,
       "audio": "keep",
       "keep_windows": [
         [
-          284.1,
+          284.23,
           288.039
+        ],
+        [
+          288.04,
+          288.13
         ]
       ]
     },
     {
       "id": "o05p1",
       "source": "s1",
-      "in": 292.65,
-      "out": 295.45,
+      "in": 292.67,
+      "out": 295.42,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3265,12 +3270,12 @@
       "id": "o05p2",
       "source": "s1",
       "in": 297.05,
-      "out": 301.22,
+      "out": 301.15,
       "audio": "keep",
       "keep_windows": [
         [
           297.08,
-          301.199
+          301.15
         ]
       ]
     },
@@ -3279,29 +3284,33 @@
       "source": "s1",
       "in": 319.1069,
       "out": 321.1423,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n08c0_1",
       "source": "s1",
       "in": 322.1923,
       "out": 324.2277,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n08c0_2",
       "source": "s1",
       "in": 325.2777,
       "out": 327.3131,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o06p0",
       "source": "s1",
-      "in": 331.8,
-      "out": 335.92,
+      "in": 331.78,
+      "out": 335.95,
       "audio": "keep",
       "keep_windows": [
+        [
+          331.78,
+          331.839
+        ],
         [
           331.84,
           335.883
@@ -3311,10 +3320,14 @@
     {
       "id": "o06p1",
       "source": "s1",
-      "in": 337.6,
+      "in": 337.55,
       "out": 341.08,
       "audio": "keep",
       "keep_windows": [
+        [
+          337.55,
+          337.639
+        ],
         [
           337.64,
           341.046
@@ -3339,27 +3352,27 @@
       "source": "s1",
       "in": 352.9654,
       "out": 354.2667,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n09c0_1",
       "source": "s1",
       "in": 355.3167,
       "out": 356.5846,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n09c1",
       "source": "s1",
       "in": 360.5327,
       "out": 361.8673,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o07p0",
       "source": "s1",
-      "in": 363.92,
-      "out": 366.85,
+      "in": 363.94,
+      "out": 366.83,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3371,23 +3384,31 @@
     {
       "id": "o07p1",
       "source": "s1",
-      "in": 368.0,
-      "out": 372.0,
+      "in": 367.92,
+      "out": 372.08,
       "audio": "keep",
       "keep_windows": [
         [
           368.04,
           371.959
+        ],
+        [
+          371.96,
+          372.08
         ]
       ]
     },
     {
       "id": "o07p2",
       "source": "s1",
-      "in": 375.24,
-      "out": 377.52,
+      "in": 375.18,
+      "out": 377.54,
       "audio": "keep",
       "keep_windows": [
+        [
+          375.18,
+          375.279
+        ],
         [
           375.28,
           377.491
@@ -3398,7 +3419,7 @@
       "id": "o07p3",
       "source": "s1",
       "in": 380.84,
-      "out": 383.05,
+      "out": 383.04,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3412,33 +3433,31 @@
       "source": "s1",
       "in": 387.941,
       "out": 389.209,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n10c1_0",
       "source": "s1",
-      "in": 407.9528,
+      "in": 407.4022,
       "out": 409.6045,
-      "audio": "keep",
-      "speed": 0.75
+      "audio": "mute"
     },
     {
       "id": "n10c1_1",
       "source": "s1",
       "in": 410.6545,
-      "out": 412.3062,
-      "audio": "keep",
-      "speed": 0.75
+      "out": 412.8568,
+      "audio": "mute"
     },
     {
       "id": "o08p0",
       "source": "s1",
-      "in": 433.4,
-      "out": 435.8,
+      "in": 433.56,
+      "out": 435.84,
       "audio": "keep",
       "keep_windows": [
         [
-          433.44,
+          433.56,
           435.765
         ]
       ]
@@ -3462,12 +3481,12 @@
     {
       "id": "o09p0",
       "source": "s1",
-      "in": 456.04,
+      "in": 456.13,
       "out": 458.25,
       "audio": "keep",
       "keep_windows": [
         [
-          456.08,
+          456.13,
           458.211
         ]
       ]
@@ -3475,21 +3494,25 @@
     {
       "id": "o09p1",
       "source": "s1",
-      "in": 459.95,
-      "out": 462.32,
+      "in": 459.77,
+      "out": 462.43,
       "audio": "keep",
       "keep_windows": [
         [
           460.0,
           462.279
+        ],
+        [
+          462.28,
+          462.43
         ]
       ]
     },
     {
       "id": "o09p2",
       "source": "s1",
-      "in": 472.0,
-      "out": 476.12,
+      "in": 471.97,
+      "out": 476.18,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3507,21 +3530,21 @@
       "source": "s1",
       "in": 481.0691,
       "out": 482.971,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n12c1",
       "source": "s1",
       "in": 477.2128,
       "out": 478.3472,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n12c2",
       "source": "s1",
       "in": 483.23,
       "out": 484.95,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.888766
     },
     {
@@ -3536,7 +3559,7 @@
       "source": "s1",
       "in": 485.071,
       "out": 486.0386,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n13c2",
@@ -3557,20 +3580,20 @@
       "source": "s1",
       "in": 497.4072,
       "out": 499.209,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n14c1_1",
       "source": "s1",
       "in": 500.259,
       "out": 502.0274,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o10p0",
       "source": "s1",
-      "in": 547.76,
-      "out": 551.28,
+      "in": 547.77,
+      "out": 551.41,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3580,33 +3603,45 @@
         [
           549.44,
           551.239
+        ],
+        [
+          551.24,
+          551.41
         ]
       ]
     },
     {
       "id": "o10p1",
       "source": "s1",
-      "in": 558.0,
-      "out": 561.48,
+      "in": 558.05,
+      "out": 561.51,
       "audio": "keep",
       "keep_windows": [
         [
-          558.04,
+          558.05,
           559.559
         ],
         [
           559.56,
           561.439
+        ],
+        [
+          561.44,
+          561.51
         ]
       ]
     },
     {
       "id": "o10p2",
       "source": "s1",
-      "in": 563.48,
-      "out": 566.48,
+      "in": 563.26,
+      "out": 566.45,
       "audio": "keep",
       "keep_windows": [
+        [
+          563.26,
+          563.519
+        ],
         [
           563.52,
           566.448
@@ -3618,55 +3653,55 @@
       "source": "s1",
       "in": 574.8621,
       "out": 576.13,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n15c0_1",
       "source": "s1",
       "in": 577.18,
       "out": 578.4479,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n15c1_0",
       "source": "s1",
       "in": 583.0351,
       "out": 584.6367,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n15c1_1",
       "source": "s1",
       "in": 585.6867,
       "out": 587.2549,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n16c0",
       "source": "s1",
       "in": 643.879,
       "out": 645.981,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n16c1_0",
       "source": "s1",
       "in": 662.098,
       "out": 663.8331,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n16c1_1",
       "source": "s1",
       "in": 664.8831,
       "out": 666.5848,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o11p0",
       "source": "s1",
-      "in": 670.12,
-      "out": 672.32,
+      "in": 670.02,
+      "out": 672.35,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3679,7 +3714,7 @@
       "id": "o11p1",
       "source": "s1",
       "in": 686.4,
-      "out": 688.78,
+      "out": 689.02,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3693,31 +3728,31 @@
       "source": "s1",
       "in": 714.183,
       "out": 716.1516,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n17c0_1",
       "source": "s1",
       "in": 717.2016,
       "out": 719.1369,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n17c1",
       "source": "s1",
       "in": 749.1872,
       "out": 751.4228,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o12p0",
       "source": "s1",
-      "in": 771.96,
+      "in": 772.07,
       "out": 776.32,
       "audio": "keep",
       "keep_windows": [
         [
-          772.0,
+          772.07,
           776.282
         ]
       ]
@@ -3725,7 +3760,7 @@
     {
       "id": "o12p1",
       "source": "s1",
-      "in": 777.4,
+      "in": 777.38,
       "out": 780.48,
       "audio": "keep",
       "keep_windows": [
@@ -3738,12 +3773,12 @@
     {
       "id": "o13p0",
       "source": "s1",
-      "in": 785.56,
-      "out": 788.12,
+      "in": 785.61,
+      "out": 788.21,
       "audio": "keep",
       "keep_windows": [
         [
-          785.6,
+          785.61,
           788.084
         ]
       ]
@@ -3751,10 +3786,14 @@
     {
       "id": "o13p1",
       "source": "s1",
-      "in": 792.8,
-      "out": 796.36,
+      "in": 792.54,
+      "out": 796.37,
       "audio": "keep",
       "keep_windows": [
+        [
+          792.54,
+          792.839
+        ],
         [
           792.84,
           795.319
@@ -3768,13 +3807,21 @@
     {
       "id": "o13p2",
       "source": "s1",
-      "in": 801.04,
-      "out": 804.98,
+      "in": 800.98,
+      "out": 805.28,
       "audio": "keep",
       "keep_windows": [
         [
+          800.98,
+          801.079
+        ],
+        [
           801.08,
           804.959
+        ],
+        [
+          804.96,
+          805.28
         ]
       ]
     },
@@ -3783,7 +3830,7 @@
       "source": "s1",
       "in": 843.1396,
       "out": 843.8403,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n18c1",
@@ -3811,28 +3858,32 @@
       "source": "s1",
       "in": 889.9928,
       "out": 891.1272,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o14p0",
       "source": "s1",
       "in": 924.12,
-      "out": 926.36,
+      "out": 926.29,
       "audio": "keep",
       "keep_windows": [
         [
           924.16,
-          926.325
+          926.29
         ]
       ]
     },
     {
       "id": "o14p1",
       "source": "s1",
-      "in": 928.68,
+      "in": 928.5,
       "out": 932.16,
       "audio": "keep",
       "keep_windows": [
+        [
+          928.5,
+          928.719
+        ],
         [
           928.72,
           932.126
@@ -3844,20 +3895,13 @@
       "source": "s1",
       "in": 941.1376,
       "out": 942.6724,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
-      "id": "n19c1_0",
+      "id": "n19c3",
       "source": "s1",
-      "in": 966.836,
-      "out": 968.3709,
-      "audio": "keep"
-    },
-    {
-      "id": "n19c1_1",
-      "source": "s1",
-      "in": 969.4209,
-      "out": 970.9558,
+      "in": 955.3426,
+      "out": 956.7774,
       "audio": "keep"
     },
     {
@@ -3868,11 +3912,18 @@
       "audio": "keep"
     },
     {
-      "id": "n19c3",
+      "id": "n19c1_0",
       "source": "s1",
-      "in": 955.3426,
-      "out": 956.7774,
+      "in": 966.936,
+      "out": 968.4709,
       "audio": "keep"
+    },
+    {
+      "id": "n19c1_1",
+      "source": "s1",
+      "in": 969.5709,
+      "out": 971.1058,
+      "audio": "mute"
     },
     {
       "id": "n20c0_0",
@@ -3902,13 +3953,13 @@
       "source": "s1",
       "in": 1049.6824,
       "out": 1051.5176,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o15p0",
       "source": "s1",
-      "in": 1080.08,
-      "out": 1083.48,
+      "in": 1079.91,
+      "out": 1083.45,
       "audio": "keep",
       "keep_windows": [
         [
@@ -3922,14 +3973,14 @@
       "source": "s1",
       "in": 1096.8341,
       "out": 1098.5358,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n21c1_0",
       "source": "s1",
       "in": 1103.3028,
       "out": 1104.9544,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -3937,7 +3988,7 @@
       "source": "s1",
       "in": 1106.0044,
       "out": 1107.6561,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -3945,40 +3996,40 @@
       "source": "s1",
       "in": 1132.9308,
       "out": 1134.5992,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n22c1",
       "source": "s1",
       "in": 1136.5824,
       "out": 1138.5176,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n22c2",
       "source": "s1",
       "in": 1141.0844,
       "out": 1142.2856,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o16p0",
       "source": "s1",
-      "in": 1146.24,
-      "out": 1148.5,
+      "in": 1146.22,
+      "out": 1148.44,
       "audio": "keep",
       "keep_windows": [
         [
           1146.28,
-          1148.445
+          1148.44
         ]
       ]
     },
     {
       "id": "o16p1",
       "source": "s1",
-      "in": 1156.92,
-      "out": 1159.36,
+      "in": 1156.82,
+      "out": 1159.63,
       "audio": "keep",
       "keep_windows": []
     },
@@ -4007,22 +4058,22 @@
       "id": "n23c1_1",
       "source": "s1",
       "in": 1174.593,
-      "out": 1175.661,
+      "out": 1175.6707,
       "audio": "keep",
-      "speed": 0.842316
+      "speed": 0.85
+    },
+    {
+      "id": "n24c1_0",
+      "source": "s1",
+      "in": 1199.81,
+      "out": 1201.5117,
+      "audio": "keep"
     },
     {
       "id": "n24c0",
       "source": "s1",
       "in": 1206.5093,
       "out": 1207.9107,
-      "audio": "keep"
-    },
-    {
-      "id": "n24c1_0",
-      "source": "s1",
-      "in": 1199.76,
-      "out": 1201.4617,
       "audio": "keep"
     },
     {
@@ -4054,24 +4105,17 @@
       "audio": "keep"
     },
     {
-      "id": "n26c0",
-      "source": "s1",
-      "in": 1312.9971,
-      "out": 1315.4329,
-      "audio": "keep"
-    },
-    {
-      "id": "n26c1",
-      "source": "s1",
-      "in": 1330.4623,
-      "out": 1332.4977,
-      "audio": "keep"
-    },
-    {
       "id": "n26c2",
       "source": "s1",
       "in": 1299.9014,
       "out": 1300.4686,
+      "audio": "keep"
+    },
+    {
+      "id": "n26c0",
+      "source": "s1",
+      "in": 1312.9971,
+      "out": 1315.4329,
       "audio": "keep"
     },
     {
@@ -4089,10 +4133,17 @@
       "audio": "keep"
     },
     {
+      "id": "n26c1",
+      "source": "s1",
+      "in": 1330.4623,
+      "out": 1332.4977,
+      "audio": "keep"
+    },
+    {
       "id": "o17p0",
       "source": "s1",
-      "in": 1339.24,
-      "out": 1342.64,
+      "in": 1339.07,
+      "out": 1342.65,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4102,65 +4153,77 @@
         [
           1341.0,
           1342.599
+        ],
+        [
+          1342.6,
+          1342.65
         ]
       ]
     },
     {
       "id": "o17p1",
       "source": "s1",
-      "in": 1346.92,
-      "out": 1351.28,
+      "in": 1346.89,
+      "out": 1351.13,
       "audio": "keep",
       "keep_windows": [
+        [
+          1346.89,
+          1346.959
+        ],
         [
           1346.96,
           1349.239
         ],
         [
           1349.24,
-          1351.239
+          1351.13
         ]
       ]
     },
     {
       "id": "o18p0",
       "source": "s1",
-      "in": 1354.68,
-      "out": 1358.76,
+      "in": 1354.4,
+      "out": 1358.7,
       "audio": "keep",
       "keep_windows": [
+        [
+          1354.4,
+          1354.719
+        ],
         [
           1354.72,
           1357.17
         ],
         [
           1357.36,
-          1358.719
+          1358.7
         ]
       ]
     },
     {
       "id": "o18p1",
       "source": "s1",
-      "in": 1363.44,
-      "out": 1367.65,
+      "in": 1363.45,
+      "out": 1367.64,
       "audio": "keep",
       "keep_windows": [
         [
           1363.48,
-          1367.648
+          1367.64
         ]
       ]
     },
     {
       "id": "o18p2",
       "source": "s1",
-      "in": 1368.72,
+      "in": 1368.83,
       "out": 1372.95,
       "audio": "keep",
       "keep_windows": [
         [
-          1368.72,
+          1368.83,
           1370.559
         ],
         [
@@ -4172,8 +4235,8 @@
     {
       "id": "o18p3",
       "source": "s1",
-      "in": 1376.24,
-      "out": 1380.82,
+      "in": 1376.27,
+      "out": 1380.98,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4183,6 +4246,10 @@
         [
           1379.04,
           1380.799
+        ],
+        [
+          1380.8,
+          1380.98
         ]
       ]
     },
@@ -4191,14 +4258,14 @@
       "source": "s1",
       "in": 1384.453,
       "out": 1385.9879,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n27c0_1",
       "source": "s1",
       "in": 1387.0379,
       "out": 1388.5394,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n27c1",
@@ -4208,24 +4275,24 @@
       "audio": "keep"
     },
     {
-      "id": "n28c0",
-      "source": "s1",
-      "in": 1448.7041,
-      "out": 1450.606,
-      "audio": "keep"
-    },
-    {
       "id": "n28c1",
       "source": "s1",
       "in": 1446.6659,
       "out": 1448.1341,
+      "audio": "mute"
+    },
+    {
+      "id": "n28c0",
+      "source": "s1",
+      "in": 1449.2041,
+      "out": 1451.106,
       "audio": "keep"
     },
     {
       "id": "n28c2",
       "source": "s1",
-      "in": 1452.0971,
-      "out": 1454.5329,
+      "in": 1452.1971,
+      "out": 1454.6329,
       "audio": "keep"
     },
     {
@@ -4254,7 +4321,7 @@
       "source": "s1",
       "in": 1466.251,
       "out": 1467.886,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n30c0",
@@ -4311,9 +4378,8 @@
       "id": "n32c0",
       "source": "s1",
       "in": 1475.49,
-      "out": 1476.84,
-      "audio": "keep",
-      "speed": 0.825705
+      "out": 1477.125,
+      "audio": "keep"
     },
     {
       "id": "n32c1",
@@ -4356,7 +4422,7 @@
       "source": "s1",
       "in": 1444.1,
       "out": 1446.2688,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n33c3",
@@ -4370,57 +4436,65 @@
       "source": "s1",
       "in": 1518.6567,
       "out": 1520.325,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n34c0_1",
       "source": "s1",
       "in": 1521.375,
       "out": 1523.0433,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n34c1",
       "source": "s1",
       "in": 1534.4305,
       "out": 1536.7995,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o19p0",
       "source": "s1",
-      "in": 1554.92,
-      "out": 1557.12,
+      "in": 1554.98,
+      "out": 1557.17,
       "audio": "keep",
       "keep_windows": [
         [
-          1554.96,
+          1554.98,
           1557.079
+        ],
+        [
+          1557.08,
+          1557.17
         ]
       ]
     },
     {
       "id": "o19p1",
       "source": "s1",
-      "in": 1558.72,
-      "out": 1562.8,
+      "in": 1558.63,
+      "out": 1562.74,
       "audio": "keep",
       "keep_windows": [
         [
+          1558.63,
+          1558.759
+        ],
+        [
           1558.76,
-          1562.761
+          1562.74
         ]
       ]
     },
     {
       "id": "o19p2",
       "source": "s1",
-      "in": 1572.56,
-      "out": 1577.25,
+      "in": 1572.57,
+      "out": 1577.31,
       "audio": "keep",
       "keep_windows": [
         [
-          1572.56,
+          1572.57,
           1575.479
         ],
         [
@@ -4434,7 +4508,7 @@
       "source": "s1",
       "in": 1669.019,
       "out": 1671.1211,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n35c1_0",
@@ -4461,7 +4535,7 @@
       "id": "o20p0",
       "source": "s1",
       "in": 1797.4,
-      "out": 1799.85,
+      "out": 1799.8,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4470,28 +4544,28 @@
         ],
         [
           1798.56,
-          1799.849
+          1799.8
         ]
       ]
     },
     {
       "id": "o20p1",
       "source": "s1",
-      "in": 1800.96,
-      "out": 1802.76,
+      "in": 1800.95,
+      "out": 1802.7,
       "audio": "keep",
       "keep_windows": [
         [
           1800.96,
-          1802.727
+          1802.7
         ]
       ]
     },
     {
       "id": "o20p2",
       "source": "s1",
-      "in": 1807.4,
-      "out": 1810.36,
+      "in": 1807.37,
+      "out": 1810.39,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4503,25 +4577,25 @@
     {
       "id": "o20p3",
       "source": "s1",
-      "in": 1817.76,
-      "out": 1822.2,
+      "in": 1817.93,
+      "out": 1822.14,
       "audio": "keep",
       "keep_windows": [
         [
-          1817.8,
+          1817.93,
           1820.279
         ],
         [
           1820.28,
-          1822.161
+          1822.14
         ]
       ]
     },
     {
       "id": "o20p4",
       "source": "s1",
-      "in": 1825.0,
-      "out": 1829.36,
+      "in": 1824.72,
+      "out": 1829.24,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4530,7 +4604,7 @@
         ],
         [
           1827.32,
-          1829.326
+          1829.24
         ]
       ]
     },
@@ -4539,7 +4613,7 @@
       "source": "s1",
       "in": 1838.07,
       "out": 1839.01,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.939061
     },
     {
@@ -4547,7 +4621,7 @@
       "source": "s1",
       "in": 1833.5,
       "out": 1834.41,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.940439
     },
     {
@@ -4562,39 +4636,54 @@
       "source": "s1",
       "in": 1842.093,
       "out": 1843.8948,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n36c4",
       "source": "s1",
       "in": 1835.4,
-      "out": 1836.34,
-      "audio": "keep",
-      "speed": 0.782551
+      "out": 1836.6012,
+      "audio": "mute"
     },
     {
       "id": "o21p0",
       "source": "s1",
-      "in": 1844.76,
-      "out": 1848.52,
+      "in": 1844.66,
+      "out": 1848.55,
       "audio": "keep",
       "keep_windows": [
         [
+          1844.66,
+          1844.799
+        ],
+        [
           1844.8,
           1848.479
+        ],
+        [
+          1848.48,
+          1848.55
         ]
       ]
     },
     {
       "id": "o21p1",
       "source": "s1",
-      "in": 1850.12,
-      "out": 1852.92,
+      "in": 1850.02,
+      "out": 1853.22,
       "audio": "keep",
       "keep_windows": [
         [
+          1850.02,
+          1850.159
+        ],
+        [
           1850.16,
           1852.879
+        ],
+        [
+          1852.88,
+          1853.22
         ]
       ]
     },
@@ -4603,14 +4692,14 @@
       "source": "s1",
       "in": 1864.4156,
       "out": 1866.4844,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n37c1_0",
       "source": "s1",
       "in": 1875.6428,
       "out": 1877.2945,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -4618,32 +4707,48 @@
       "source": "s1",
       "in": 1878.3445,
       "out": 1879.9961,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
       "id": "o22p0",
       "source": "s1",
-      "in": 1887.08,
-      "out": 1891.16,
+      "in": 1887.04,
+      "out": 1891.19,
       "audio": "keep",
       "keep_windows": [
         [
+          1887.04,
+          1887.119
+        ],
+        [
           1887.12,
           1891.119
+        ],
+        [
+          1891.12,
+          1891.19
         ]
       ]
     },
     {
       "id": "o22p1",
       "source": "s1",
-      "in": 1897.88,
-      "out": 1900.52,
+      "in": 1897.67,
+      "out": 1900.59,
       "audio": "keep",
       "keep_windows": [
         [
+          1897.67,
+          1897.919
+        ],
+        [
           1897.92,
           1900.499
+        ],
+        [
+          1900.5,
+          1900.59
         ]
       ]
     },
@@ -4651,7 +4756,7 @@
       "id": "o22p2",
       "source": "s1",
       "in": 1906.32,
-      "out": 1910.64,
+      "out": 1910.66,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4669,7 +4774,7 @@
       "source": "s1",
       "in": 1920.8479,
       "out": 1922.4745,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -4677,7 +4782,7 @@
       "source": "s1",
       "in": 1923.5245,
       "out": 1925.1261,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -4685,38 +4790,38 @@
       "source": "s1",
       "in": 1930.999,
       "out": 1933.001,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n38c1_1",
       "source": "s1",
       "in": 1934.051,
       "out": 1936.0196,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o23p0",
       "source": "s1",
-      "in": 2019.48,
-      "out": 2023.16,
+      "in": 2019.55,
+      "out": 2022.96,
       "audio": "keep",
       "keep_windows": [
         [
-          2019.52,
-          2023.124
+          2019.55,
+          2022.96
         ]
       ]
     },
     {
       "id": "o23p1",
       "source": "s1",
-      "in": 2028.2,
-      "out": 2031.68,
+      "in": 2028.36,
+      "out": 2031.55,
       "audio": "keep",
       "keep_windows": [
         [
-          2028.24,
-          2031.639
+          2028.36,
+          2031.55
         ]
       ]
     },
@@ -4733,7 +4838,7 @@
       "source": "s1",
       "in": 2041.94,
       "out": 2042.88,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.939061
     },
     {
@@ -4741,7 +4846,7 @@
       "source": "s1",
       "in": 2054.0708,
       "out": 2055.8392,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n39c3",
@@ -4754,8 +4859,8 @@
     {
       "id": "o24p0",
       "source": "s1",
-      "in": 2061.92,
-      "out": 2065.93,
+      "in": 2061.88,
+      "out": 2065.95,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4771,12 +4876,12 @@
     {
       "id": "o24p1",
       "source": "s1",
-      "in": 2067.0,
-      "out": 2068.96,
+      "in": 2067.08,
+      "out": 2068.94,
       "audio": "keep",
       "keep_windows": [
         [
-          2067.0,
+          2067.08,
           2068.926
         ]
       ]
@@ -4784,13 +4889,17 @@
     {
       "id": "o24p2",
       "source": "s1",
-      "in": 2070.04,
-      "out": 2071.96,
+      "in": 2070.24,
+      "out": 2072.12,
       "audio": "keep",
       "keep_windows": [
         [
-          2070.08,
+          2070.24,
           2071.959
+        ],
+        [
+          2071.96,
+          2072.12
         ]
       ]
     },
@@ -4799,62 +4908,74 @@
       "source": "s1",
       "in": 2086.5194,
       "out": 2087.7206,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n40c1_0",
       "source": "s1",
       "in": 2096.69,
       "out": 2098.4251,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n40c1_1",
       "source": "s1",
       "in": 2099.564,
       "out": 2101.2991,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n40c1_2",
       "source": "s1",
       "in": 2108.359,
       "out": 2110.0607,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o25p0",
       "source": "s1",
       "in": 2127.4,
-      "out": 2130.32,
+      "out": 2130.4,
       "audio": "keep",
       "keep_windows": [
         [
           2127.44,
           2130.279
+        ],
+        [
+          2130.28,
+          2130.4
         ]
       ]
     },
     {
       "id": "o25p1",
       "source": "s1",
-      "in": 2132.12,
-      "out": 2136.52,
+      "in": 2132.26,
+      "out": 2136.79,
       "audio": "keep",
       "keep_windows": [
         [
-          2132.16,
+          2132.26,
           2136.487
+        ],
+        [
+          2136.72,
+          2136.79
         ]
       ]
     },
     {
       "id": "o25p2",
       "source": "s1",
-      "in": 2138.84,
-      "out": 2141.28,
+      "in": 2138.8,
+      "out": 2141.49,
       "audio": "keep",
       "keep_windows": [
+        [
+          2138.8,
+          2138.879
+        ],
         [
           2138.88,
           2141.25
@@ -4866,34 +4987,34 @@
       "source": "s1",
       "in": 2155.8477,
       "out": 2157.0823,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n41c1_0",
       "source": "s1",
-      "in": 2201.969,
-      "out": 2203.5372,
-      "audio": "keep"
+      "in": 2202.019,
+      "out": 2203.5872,
+      "audio": "mute"
     },
     {
       "id": "n41c1_1",
       "source": "s1",
-      "in": 2204.5872,
-      "out": 2206.1221,
-      "audio": "keep"
-    },
-    {
-      "id": "n41c2_0",
-      "source": "s1",
-      "in": 2227.19,
-      "out": 2228.4913,
-      "audio": "keep"
+      "in": 2204.6372,
+      "out": 2206.1721,
+      "audio": "mute"
     },
     {
       "id": "n41c2_1",
       "source": "s1",
       "in": 2225.309,
       "out": 2226.5769,
+      "audio": "mute"
+    },
+    {
+      "id": "n41c2_0",
+      "source": "s1",
+      "in": 2227.64,
+      "out": 2228.9413,
       "audio": "keep"
     },
     {
@@ -4901,7 +5022,7 @@
       "source": "s1",
       "in": 2286.2778,
       "out": 2287.4122,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n42c1_0",
@@ -4920,8 +5041,8 @@
     {
       "id": "o26p0",
       "source": "s1",
-      "in": 2315.44,
-      "out": 2318.8,
+      "in": 2315.14,
+      "out": 2318.72,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4930,15 +5051,15 @@
         ],
         [
           2316.56,
-          2318.771
+          2318.72
         ]
       ]
     },
     {
       "id": "o26p1",
       "source": "s1",
-      "in": 2320.0,
-      "out": 2323.84,
+      "in": 2319.97,
+      "out": 2323.83,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4954,10 +5075,14 @@
     {
       "id": "o26p2",
       "source": "s1",
-      "in": 2325.8,
+      "in": 2325.7,
       "out": 2328.44,
       "audio": "keep",
       "keep_windows": [
+        [
+          2325.7,
+          2325.839
+        ],
         [
           2325.84,
           2328.404
@@ -4967,8 +5092,8 @@
     {
       "id": "o26p3",
       "source": "s1",
-      "in": 2330.88,
-      "out": 2334.4,
+      "in": 2330.87,
+      "out": 2334.53,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4980,8 +5105,8 @@
     {
       "id": "o26p4",
       "source": "s1",
-      "in": 2336.68,
-      "out": 2341.24,
+      "in": 2336.62,
+      "out": 2341.11,
       "audio": "keep",
       "keep_windows": [
         [
@@ -4990,7 +5115,7 @@
         ],
         [
           2339.16,
-          2341.199
+          2341.11
         ]
       ]
     },
@@ -4999,7 +5124,7 @@
       "source": "s1",
       "in": 2376.44,
       "out": 2377.55,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.811384
     },
     {
@@ -5007,14 +5132,14 @@
       "source": "s1",
       "in": 2378.6,
       "out": 2379.8679,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n43c2",
       "source": "s1",
       "in": 2399.7472,
       "out": 2402.0828,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n43c3",
@@ -5028,7 +5153,7 @@
       "id": "o27p0",
       "source": "s1",
       "in": 2383.24,
-      "out": 2387.88,
+      "out": 2387.9,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5037,28 +5162,32 @@
         ],
         [
           2385.68,
-          2387.88
+          2387.9
         ]
       ]
     },
     {
       "id": "o27p1",
       "source": "s1",
-      "in": 2390.8,
-      "out": 2392.52,
+      "in": 2390.93,
+      "out": 2392.74,
       "audio": "keep",
       "keep_windows": [
         [
-          2390.84,
+          2390.93,
           2392.479
+        ],
+        [
+          2392.48,
+          2392.74
         ]
       ]
     },
     {
       "id": "o27p2",
       "source": "s1",
-      "in": 2395.68,
-      "out": 2397.96,
+      "in": 2395.59,
+      "out": 2397.95,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5072,14 +5201,14 @@
       "source": "s1",
       "in": 2444.6264,
       "out": 2446.4282,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n44c0_1",
       "source": "s1",
       "in": 2450.1656,
       "out": 2451.9674,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n44c0_2",
@@ -5093,13 +5222,13 @@
       "source": "s1",
       "in": 2441.192,
       "out": 2442.9938,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o28p0",
       "source": "s1",
-      "in": 2455.64,
-      "out": 2458.76,
+      "in": 2455.63,
+      "out": 2458.7,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5108,15 +5237,15 @@
         ],
         [
           2456.96,
-          2458.727
+          2458.7
         ]
       ]
     },
     {
       "id": "o28p1",
       "source": "s1",
-      "in": 2460.56,
-      "out": 2465.12,
+      "in": 2460.58,
+      "out": 2465.08,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5125,20 +5254,28 @@
         ],
         [
           2462.96,
-          2465.091
+          2465.08
         ]
       ]
     },
     {
       "id": "o28p2",
       "source": "s1",
-      "in": 2466.68,
-      "out": 2470.76,
+      "in": 2466.58,
+      "out": 2470.96,
       "audio": "keep",
       "keep_windows": [
         [
+          2466.58,
+          2466.719
+        ],
+        [
           2466.72,
           2470.719
+        ],
+        [
+          2470.72,
+          2470.96
         ]
       ]
     },
@@ -5147,57 +5284,67 @@
       "source": "s1",
       "in": 2497.4639,
       "out": 2499.566,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n45c1_0",
       "source": "s1",
-      "in": 2508.7329,
+      "in": 2508.1907,
       "out": 2510.3595,
-      "audio": "keep",
-      "speed": 0.75
+      "audio": "keep"
     },
     {
       "id": "n45c1_1",
       "source": "s1",
       "in": 2511.4095,
-      "out": 2513.0111,
-      "audio": "keep",
-      "speed": 0.75
+      "out": 2513.545,
+      "audio": "mute"
     },
     {
       "id": "o29p0",
       "source": "s1",
-      "in": 2515.96,
-      "out": 2520.04,
+      "in": 2516.03,
+      "out": 2520.26,
       "audio": "keep",
       "keep_windows": [
         [
-          2516.0,
+          2516.03,
           2519.999
+        ],
+        [
+          2520.0,
+          2520.26
         ]
       ]
     },
     {
       "id": "o29p1",
       "source": "s1",
-      "in": 2523.0,
-      "out": 2527.12,
+      "in": 2522.99,
+      "out": 2527.25,
       "audio": "keep",
       "keep_windows": [
         [
           2523.04,
           2527.079
+        ],
+        [
+          2527.08,
+          2527.25
         ]
       ]
     },
     {
       "id": "o29p2",
       "source": "s1",
-      "in": 2531.84,
-      "out": 2533.68,
+      "in": 2531.74,
+      "out": 2533.66,
       "audio": "keep",
       "keep_windows": [
+        [
+          2531.74,
+          2531.879
+        ],
         [
           2531.88,
           2533.639
@@ -5207,12 +5354,12 @@
     {
       "id": "o29p3",
       "source": "s1",
-      "in": 2537.44,
-      "out": 2541.72,
+      "in": 2537.52,
+      "out": 2541.71,
       "audio": "keep",
       "keep_windows": [
         [
-          2537.48,
+          2537.52,
           2541.679
         ]
       ]
@@ -5222,34 +5369,34 @@
       "source": "s1",
       "in": 2543.4076,
       "out": 2544.9424,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n46c1_0",
       "source": "s1",
       "in": 2548.0175,
       "out": 2549.7192,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n46c1_1",
       "source": "s1",
       "in": 2550.7692,
       "out": 2552.4709,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n46c1_2",
       "source": "s1",
       "in": 2553.5209,
       "out": 2555.2226,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o30p0",
       "source": "s1",
-      "in": 2568.24,
-      "out": 2572.6,
+      "in": 2568.23,
+      "out": 2572.49,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5258,7 +5405,7 @@
         ],
         [
           2570.4,
-          2572.559
+          2572.49
         ]
       ]
     },
@@ -5266,48 +5413,48 @@
       "id": "o30p1",
       "source": "s1",
       "in": 2579.1,
-      "out": 2583.0,
+      "out": 2582.95,
       "audio": "keep",
       "keep_windows": [
         [
           2579.1,
-          2583.0
+          2582.95
         ]
       ]
-    },
-    {
-      "id": "n47c0_0",
-      "source": "s1",
-      "in": 2627.0913,
-      "out": 2628.9598,
-      "audio": "keep"
     },
     {
       "id": "n47c0_1",
       "source": "s1",
       "in": 2617.9505,
       "out": 2619.819,
-      "audio": "keep"
-    },
-    {
-      "id": "n47c0_2",
-      "source": "s1",
-      "in": 2632.5143,
-      "out": 2634.3495,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n47c0_3",
       "source": "s1",
       "in": 2622.907,
       "out": 2624.7422,
-      "audio": "keep"
+      "audio": "mute"
+    },
+    {
+      "id": "n47c0_0",
+      "source": "s1",
+      "in": 2627.0913,
+      "out": 2628.9598,
+      "audio": "mute"
+    },
+    {
+      "id": "n47c0_2",
+      "source": "s1",
+      "in": 2632.5143,
+      "out": 2634.3495,
+      "audio": "mute"
     },
     {
       "id": "o31p0",
       "source": "s1",
       "in": 2637.64,
-      "out": 2639.76,
+      "out": 2639.79,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5319,8 +5466,8 @@
     {
       "id": "o31p1",
       "source": "s1",
-      "in": 2643.76,
-      "out": 2645.64,
+      "in": 2643.78,
+      "out": 2645.65,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5332,8 +5479,8 @@
     {
       "id": "o31p2",
       "source": "s1",
-      "in": 2648.04,
-      "out": 2652.08,
+      "in": 2647.83,
+      "out": 2652.14,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5343,6 +5490,10 @@
         [
           2650.52,
           2652.039
+        ],
+        [
+          2652.04,
+          2652.14
         ]
       ]
     },
@@ -5351,7 +5502,7 @@
       "source": "s1",
       "in": 2714.0641,
       "out": 2715.966,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n48c1_0",
@@ -5365,73 +5516,81 @@
       "source": "s1",
       "in": 2737.805,
       "out": 2739.3732,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n48c2",
       "source": "s1",
       "in": 2766.0158,
       "out": 2767.6842,
-      "audio": "keep"
-    },
-    {
-      "id": "n49c0_0",
-      "source": "s1",
-      "in": 2827.2814,
-      "out": 2829.25,
-      "audio": "keep"
-    },
-    {
-      "id": "n49c0_1",
-      "source": "s1",
-      "in": 2830.3,
-      "out": 2832.2686,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n49c1",
       "source": "s1",
       "in": 2822.2206,
       "out": 2824.2894,
-      "audio": "keep"
+      "audio": "mute"
+    },
+    {
+      "id": "n49c0_0",
+      "source": "s1",
+      "in": 2827.2814,
+      "out": 2829.25,
+      "audio": "mute"
+    },
+    {
+      "id": "n49c0_1",
+      "source": "s1",
+      "in": 2830.3,
+      "out": 2832.2686,
+      "audio": "mute"
     },
     {
       "id": "n49c2_0",
       "source": "s1",
       "in": 2837.3571,
       "out": 2838.625,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n49c2_1",
       "source": "s1",
       "in": 2839.675,
       "out": 2840.9429,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o32p0",
       "source": "s1",
-      "in": 2848.88,
-      "out": 2852.56,
+      "in": 2848.89,
+      "out": 2852.7,
       "audio": "keep",
       "keep_windows": [
         [
           2848.92,
           2852.519
+        ],
+        [
+          2852.52,
+          2852.7
         ]
       ]
     },
     {
       "id": "o32p1",
       "source": "s1",
-      "in": 2858.44,
-      "out": 2862.28,
+      "in": 2858.27,
+      "out": 2862.43,
       "audio": "keep",
       "keep_windows": [
         [
           2858.48,
           2862.239
+        ],
+        [
+          2862.24,
+          2862.43
         ]
       ]
     },
@@ -5439,12 +5598,12 @@
       "id": "o32p2",
       "source": "s1",
       "in": 2865.96,
-      "out": 2867.96,
+      "out": 2867.94,
       "audio": "keep",
       "keep_windows": [
         [
           2866.0,
-          2867.96
+          2867.94
         ]
       ]
     },
@@ -5453,39 +5612,39 @@
       "source": "s1",
       "in": 2869.8879,
       "out": 2870.8221,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n50c1",
       "source": "s1",
       "in": 2876.661,
       "out": 2877.929,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n50c2",
       "source": "s1",
       "in": 2895.6628,
       "out": 2896.6972,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n50c3",
       "source": "s1",
       "in": 2915.2638,
       "out": 2917.6662,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o33p0",
       "source": "s1",
-      "in": 2940.96,
-      "out": 2945.12,
+      "in": 2941.02,
+      "out": 2944.97,
       "audio": "keep",
       "keep_windows": [
         [
-          2941.0,
-          2945.079
+          2941.02,
+          2944.97
         ]
       ]
     },
@@ -5493,7 +5652,7 @@
       "id": "o33p1",
       "source": "s1",
       "in": 2955.08,
-      "out": 2959.48,
+      "out": 2959.78,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5503,6 +5662,10 @@
         [
           2958.36,
           2959.439
+        ],
+        [
+          2959.44,
+          2959.78
         ]
       ]
     },
@@ -5516,63 +5679,65 @@
     {
       "id": "n51c1_0",
       "source": "s1",
-      "in": 3018.0829,
+      "in": 3017.5407,
       "out": 3019.7095,
-      "audio": "keep",
-      "speed": 0.75
+      "audio": "keep"
     },
     {
       "id": "n51c1_1",
       "source": "s1",
       "in": 3020.7595,
-      "out": 3022.3611,
-      "audio": "keep",
-      "speed": 0.75
+      "out": 3022.895,
+      "audio": "keep"
     },
     {
       "id": "o34p0",
       "source": "s1",
-      "in": 3040.84,
-      "out": 3044.96,
+      "in": 3040.91,
+      "out": 3045.0,
       "audio": "keep",
       "keep_windows": [
         [
-          3040.88,
+          3040.91,
           3042.239
         ],
         [
           3042.24,
           3044.919
+        ],
+        [
+          3044.92,
+          3045.0
         ]
       ]
     },
     {
       "id": "o34p1",
       "source": "s1",
-      "in": 3046.72,
-      "out": 3048.72,
+      "in": 3046.77,
+      "out": 3048.68,
       "audio": "keep",
       "keep_windows": [
         [
-          3046.76,
-          3048.686
+          3046.77,
+          3048.68
         ]
       ]
     },
     {
       "id": "o34p2",
       "source": "s1",
-      "in": 3062.28,
-      "out": 3066.28,
+      "in": 3062.4,
+      "out": 3066.2,
       "audio": "keep",
       "keep_windows": [
         [
-          3062.32,
+          3062.4,
           3064.279
         ],
         [
           3064.28,
-          3066.239
+          3066.2
         ]
       ]
     },
@@ -5581,14 +5746,14 @@
       "source": "s1",
       "in": 3079.3334,
       "out": 3081.0017,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n52c0_1",
       "source": "s1",
       "in": 3082.0517,
       "out": 3083.6867,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n52c1_0",
@@ -5616,27 +5781,27 @@
       "source": "s1",
       "in": 3176.426,
       "out": 3178.5615,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n53c1_0",
       "source": "s1",
       "in": 3203.7371,
       "out": 3205.005,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n53c1_1",
       "source": "s1",
       "in": 3206.055,
       "out": 3207.3229,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o35p0",
       "source": "s1",
-      "in": 3228.4,
-      "out": 3232.12,
+      "in": 3228.42,
+      "out": 3232.07,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5645,20 +5810,24 @@
         ],
         [
           3230.44,
-          3232.079
+          3232.07
         ]
       ]
     },
     {
       "id": "o35p1",
       "source": "s1",
-      "in": 3236.64,
-      "out": 3239.52,
+      "in": 3236.52,
+      "out": 3239.54,
       "audio": "keep",
       "keep_windows": [
         [
           3236.68,
           3239.479
+        ],
+        [
+          3239.48,
+          3239.54
         ]
       ]
     },
@@ -5667,14 +5836,14 @@
       "source": "s1",
       "in": 3254.7173,
       "out": 3256.8527,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n54c1_0",
       "source": "s1",
       "in": 3304.871,
       "out": 3306.2224,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -5682,7 +5851,7 @@
       "source": "s1",
       "in": 3307.2724,
       "out": 3308.6238,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -5690,44 +5859,52 @@
       "source": "s1",
       "in": 3309.6738,
       "out": 3311.0251,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
       "id": "o36p0",
       "source": "s1",
-      "in": 3312.28,
-      "out": 3315.26,
+      "in": 3312.25,
+      "out": 3315.2,
       "audio": "keep",
       "keep_windows": [
         [
+          3312.25,
+          3312.319
+        ],
+        [
           3312.32,
-          3315.241
+          3315.2
         ]
       ]
     },
     {
       "id": "o36p1",
       "source": "s1",
-      "in": 3317.24,
-      "out": 3319.76,
+      "in": 3317.27,
+      "out": 3319.84,
       "audio": "keep",
       "keep_windows": [
         [
           3317.28,
           3319.719
+        ],
+        [
+          3319.72,
+          3319.84
         ]
       ]
     },
     {
       "id": "o36p2",
       "source": "s1",
-      "in": 3326.36,
-      "out": 3328.32,
+      "in": 3326.43,
+      "out": 3328.33,
       "audio": "keep",
       "keep_windows": [
         [
-          3326.4,
+          3326.43,
           3328.281
         ]
       ]
@@ -5735,8 +5912,8 @@
     {
       "id": "o36p3",
       "source": "s1",
-      "in": 3330.76,
-      "out": 3334.28,
+      "in": 3330.47,
+      "out": 3334.37,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5752,18 +5929,25 @@
     {
       "id": "n55c0_0",
       "source": "s1",
-      "in": 3335.468,
-      "out": 3336.8187,
+      "in": 3335.518,
+      "out": 3336.8687,
       "audio": "keep",
       "speed": 0.92
     },
     {
       "id": "n55c0_1",
       "source": "s1",
-      "in": 3337.8687,
-      "out": 3339.2194,
+      "in": 3337.9187,
+      "out": 3339.2694,
       "audio": "keep",
       "speed": 0.92
+    },
+    {
+      "id": "n55c2_1",
+      "source": "s1",
+      "in": 3349.766,
+      "out": 3351.2341,
+      "audio": "keep"
     },
     {
       "id": "n55c1",
@@ -5780,13 +5964,6 @@
       "audio": "keep"
     },
     {
-      "id": "n55c2_1",
-      "source": "s1",
-      "in": 3349.766,
-      "out": 3351.2341,
-      "audio": "keep"
-    },
-    {
       "id": "o37p0",
       "source": "s1",
       "in": 3360.0,
@@ -5797,8 +5974,8 @@
     {
       "id": "o37p1",
       "source": "s1",
-      "in": 3363.6,
-      "out": 3366.1,
+      "in": 3363.58,
+      "out": 3365.9,
       "audio": "keep",
       "keep_windows": []
     },
@@ -5836,9 +6013,8 @@
       "id": "n56c2",
       "source": "s1",
       "in": 3386.95,
-      "out": 3388.39,
-      "audio": "keep",
-      "speed": 0.799201
+      "out": 3388.7518,
+      "audio": "keep"
     },
     {
       "id": "n56c3",
@@ -5850,12 +6026,12 @@
     {
       "id": "o38p0",
       "source": "s1",
-      "in": 3401.68,
-      "out": 3406.24,
+      "in": 3401.79,
+      "out": 3406.25,
       "audio": "keep",
       "keep_windows": [
         [
-          3401.72,
+          3401.79,
           3403.159
         ],
         [
@@ -5867,8 +6043,8 @@
     {
       "id": "o38p1",
       "source": "s1",
-      "in": 3411.12,
-      "out": 3415.76,
+      "in": 3411.15,
+      "out": 3415.69,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5877,15 +6053,15 @@
         ],
         [
           3413.28,
-          3415.73
+          3415.69
         ]
       ]
     },
     {
       "id": "o38p2",
       "source": "s1",
-      "in": 3421.68,
-      "out": 3424.56,
+      "in": 3421.65,
+      "out": 3424.86,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5897,8 +6073,8 @@
     {
       "id": "o39p0",
       "source": "s1",
-      "in": 3436.76,
-      "out": 3441.0,
+      "in": 3436.8,
+      "out": 3440.98,
       "audio": "keep",
       "keep_windows": [
         [
@@ -5910,13 +6086,13 @@
     {
       "id": "o39p1",
       "source": "s1",
-      "in": 3442.96,
-      "out": 3445.28,
+      "in": 3442.98,
+      "out": 3445.1,
       "audio": "keep",
       "keep_windows": [
         [
           3443.0,
-          3445.245
+          3445.1
         ]
       ]
     },
@@ -5955,7 +6131,7 @@
       "source": "s1",
       "in": 3467.53,
       "out": 3468.64,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.950478
     },
     {
@@ -5963,59 +6139,62 @@
       "source": "s1",
       "in": 3469.7,
       "out": 3472.0357,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n58c3",
       "source": "s1",
       "in": 3473.0857,
-      "out": 3474.5952,
-      "audio": "keep",
-      "speed": 0.78
+      "out": 3475.021,
+      "audio": "keep"
     },
     {
       "id": "n59c0",
       "source": "s1",
       "in": 3494.4774,
       "out": 3496.3126,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n59c1_0",
       "source": "s1",
       "in": 3503.57,
       "out": 3505.0048,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n59c1_1",
       "source": "s1",
       "in": 3506.0548,
       "out": 3507.4896,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o40p0",
       "source": "s1",
-      "in": 3517.88,
-      "out": 3522.56,
+      "in": 3517.94,
+      "out": 3522.64,
       "audio": "keep",
       "keep_windows": [
         [
-          3517.92,
+          3517.94,
           3519.359
         ],
         [
           3519.36,
           3522.519
+        ],
+        [
+          3522.52,
+          3522.64
         ]
       ]
     },
     {
       "id": "o40p1",
       "source": "s1",
-      "in": 3525.64,
-      "out": 3528.8,
+      "in": 3525.63,
+      "out": 3528.76,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6027,13 +6206,13 @@
     {
       "id": "o40p2",
       "source": "s1",
-      "in": 3530.08,
-      "out": 3534.24,
+      "in": 3530.2,
+      "out": 3534.12,
       "audio": "keep",
       "keep_windows": [
         [
-          3530.12,
-          3534.198
+          3530.2,
+          3534.12
         ]
       ]
     },
@@ -6063,20 +6242,20 @@
       "source": "s1",
       "in": 3578.661,
       "out": 3579.8288,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n60c3",
       "source": "s1",
       "in": 3600.3355,
       "out": 3602.6045,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o41p0",
       "source": "s1",
       "in": 3624.64,
-      "out": 3628.12,
+      "out": 3628.18,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6094,14 +6273,14 @@
       "source": "s1",
       "in": 3678.2476,
       "out": 3679.7824,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n61c1_0",
       "source": "s1",
       "in": 3692.8144,
       "out": 3694.4911,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -6109,7 +6288,7 @@
       "source": "s1",
       "in": 3695.5411,
       "out": 3697.2178,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -6117,25 +6296,25 @@
       "source": "s1",
       "in": 3727.8746,
       "out": 3728.5753,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n61c3",
       "source": "s1",
       "in": 3739.7642,
       "out": 3741.2657,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o42p0",
       "source": "s1",
-      "in": 3749.8,
-      "out": 3753.6,
+      "in": 3749.79,
+      "out": 3753.52,
       "audio": "keep",
       "keep_windows": [
         [
           3749.84,
-          3753.565
+          3753.52
         ]
       ]
     },
@@ -6143,20 +6322,20 @@
       "id": "o42p1",
       "source": "s1",
       "in": 3756.25,
-      "out": 3759.5,
+      "out": 3759.49,
       "audio": "keep",
       "keep_windows": [
         [
           3756.25,
-          3759.5
+          3759.49
         ]
       ]
     },
     {
       "id": "o42p2",
       "source": "s1",
-      "in": 3769.36,
-      "out": 3773.36,
+      "in": 3769.33,
+      "out": 3773.37,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6172,18 +6351,16 @@
     {
       "id": "n62c0_0",
       "source": "s1",
-      "in": 3836.6179,
+      "in": 3836.0757,
       "out": 3838.2445,
-      "audio": "keep",
-      "speed": 0.75
+      "audio": "mute"
     },
     {
       "id": "n62c0_1",
       "source": "s1",
       "in": 3839.2945,
-      "out": 3840.8961,
-      "audio": "keep",
-      "speed": 0.75
+      "out": 3841.43,
+      "audio": "keep"
     },
     {
       "id": "n62c1",
@@ -6197,7 +6374,7 @@
       "source": "s1",
       "in": 3890.4752,
       "out": 3891.91,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n62c2_1",
@@ -6211,41 +6388,41 @@
       "source": "s1",
       "in": 3942.521,
       "out": 3943.889,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n63c1",
       "source": "s1",
       "in": 3963.2291,
       "out": 3965.0309,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n63c2",
       "source": "s1",
       "in": 3990.6922,
       "out": 3992.9278,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n63c3_0",
       "source": "s1",
       "in": 4038.404,
       "out": 4040.0056,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n63c3_1",
       "source": "s1",
       "in": 4041.0556,
       "out": 4042.6572,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o43p0",
       "source": "s1",
-      "in": 4044.76,
-      "out": 4048.0,
+      "in": 4044.77,
+      "out": 4048.03,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6257,39 +6434,43 @@
     {
       "id": "o43p1",
       "source": "s1",
-      "in": 4051.28,
-      "out": 4053.44,
+      "in": 4051.27,
+      "out": 4053.39,
       "audio": "keep",
       "keep_windows": [
         [
           4051.32,
-          4053.399
+          4053.39
         ]
       ]
     },
     {
       "id": "o43p2",
       "source": "s1",
-      "in": 4055.88,
-      "out": 4058.92,
+      "in": 4055.89,
+      "out": 4058.78,
       "audio": "keep",
       "keep_windows": [
         [
           4055.92,
-          4058.882
+          4058.78
         ]
       ]
     },
     {
       "id": "o43p3",
       "source": "s1",
-      "in": 4065.84,
-      "out": 4069.48,
+      "in": 4065.83,
+      "out": 4069.54,
       "audio": "keep",
       "keep_windows": [
         [
           4065.88,
           4069.439
+        ],
+        [
+          4069.44,
+          4069.54
         ]
       ]
     },
@@ -6298,44 +6479,44 @@
       "source": "s1",
       "in": 4082.54,
       "out": 4084.0749,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n64c0_1",
       "source": "s1",
       "in": 4087.436,
       "out": 4088.9375,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n64c1",
       "source": "s1",
       "in": 4093.294,
       "out": 4095.3961,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o44p0",
       "source": "s1",
-      "in": 4098.28,
-      "out": 4102.98,
+      "in": 4098.46,
+      "out": 4102.97,
       "audio": "keep",
       "keep_windows": [
         [
-          4098.32,
+          4098.46,
           4099.479
         ],
         [
           4099.48,
-          4102.98
+          4102.97
         ]
       ]
     },
     {
       "id": "o44p1",
       "source": "s1",
-      "in": 4104.32,
-      "out": 4107.64,
+      "in": 4104.36,
+      "out": 4107.71,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6347,12 +6528,12 @@
     {
       "id": "o44p2",
       "source": "s1",
-      "in": 4110.4,
-      "out": 4114.52,
+      "in": 4110.55,
+      "out": 4114.53,
       "audio": "keep",
       "keep_windows": [
         [
-          4110.44,
+          4110.55,
           4112.241
         ],
         [
@@ -6364,8 +6545,8 @@
     {
       "id": "o44p3",
       "source": "s1",
-      "in": 4115.92,
-      "out": 4118.12,
+      "in": 4115.9,
+      "out": 4118.15,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6400,7 +6581,7 @@
       "source": "s1",
       "in": 4208.6105,
       "out": 4210.8795,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n65c3",
@@ -6433,8 +6614,8 @@
     {
       "id": "o45p0",
       "source": "s1",
-      "in": 4270.0,
-      "out": 4272.72,
+      "in": 4269.97,
+      "out": 4272.96,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6446,8 +6627,8 @@
     {
       "id": "o45p1",
       "source": "s1",
-      "in": 4275.44,
-      "out": 4278.52,
+      "in": 4275.43,
+      "out": 4278.77,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6460,7 +6641,7 @@
       "id": "o45p2",
       "source": "s1",
       "in": 4281.24,
-      "out": 4283.84,
+      "out": 4283.91,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6473,7 +6654,7 @@
       "id": "o46p0",
       "source": "s1",
       "in": 4310.28,
-      "out": 4312.16,
+      "out": 4312.42,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6485,13 +6666,13 @@
     {
       "id": "o46p1",
       "source": "s1",
-      "in": 4313.48,
-      "out": 4317.4,
+      "in": 4313.52,
+      "out": 4317.21,
       "audio": "keep",
       "keep_windows": [
         [
           4313.52,
-          4317.369
+          4317.21
         ]
       ]
     },
@@ -6554,8 +6735,8 @@
     {
       "id": "o47p0",
       "source": "s1",
-      "in": 4529.24,
-      "out": 4533.32,
+      "in": 4529.09,
+      "out": 4533.53,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6565,16 +6746,24 @@
         [
           4531.36,
           4533.279
+        ],
+        [
+          4533.28,
+          4533.53
         ]
       ]
     },
     {
       "id": "o47p1",
       "source": "s1",
-      "in": 4535.92,
-      "out": 4538.28,
+      "in": 4535.79,
+      "out": 4538.31,
       "audio": "keep",
       "keep_windows": [
+        [
+          4535.79,
+          4535.959
+        ],
         [
           4535.96,
           4538.25
@@ -6584,26 +6773,30 @@
     {
       "id": "o47p2",
       "source": "s1",
-      "in": 4542.64,
-      "out": 4545.52,
+      "in": 4542.51,
+      "out": 4545.44,
       "audio": "keep",
       "keep_windows": [
         [
           4542.68,
-          4545.479
+          4545.44
         ]
       ]
     },
     {
       "id": "o47p3",
       "source": "s1",
-      "in": 4549.04,
-      "out": 4550.76,
+      "in": 4548.88,
+      "out": 4550.82,
       "audio": "keep",
       "keep_windows": [
         [
           4549.08,
           4550.719
+        ],
+        [
+          4550.72,
+          4550.82
         ]
       ]
     },
@@ -6612,41 +6805,49 @@
       "source": "s1",
       "in": 4554.5044,
       "out": 4555.8057,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n69c1",
       "source": "s1",
       "in": 4551.3589,
       "out": 4553.6612,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n69c2",
       "source": "s1",
       "in": 4561.46,
       "out": 4562.9064,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.85
     },
     {
       "id": "o48p0",
       "source": "s1",
-      "in": 4564.08,
-      "out": 4566.2,
+      "in": 4564.01,
+      "out": 4566.28,
       "audio": "keep",
       "keep_windows": [
         [
+          4564.01,
+          4564.119
+        ],
+        [
           4564.12,
           4566.159
+        ],
+        [
+          4566.16,
+          4566.28
         ]
       ]
     },
     {
       "id": "o48p1",
       "source": "s1",
-      "in": 4571.4,
-      "out": 4574.76,
+      "in": 4571.43,
+      "out": 4574.84,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6658,8 +6859,8 @@
     {
       "id": "o48p2",
       "source": "s1",
-      "in": 4576.76,
-      "out": 4581.2,
+      "in": 4576.75,
+      "out": 4581.0,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6668,20 +6869,24 @@
         ],
         [
           4578.36,
-          4581.159
+          4581.0
         ]
       ]
     },
     {
       "id": "o48p3",
       "source": "s1",
-      "in": 4587.36,
-      "out": 4589.64,
+      "in": 4587.43,
+      "out": 4589.81,
       "audio": "keep",
       "keep_windows": [
         [
-          4587.4,
+          4587.43,
           4589.599
+        ],
+        [
+          4589.6,
+          4589.81
         ]
       ]
     },
@@ -6690,43 +6895,47 @@
       "source": "s1",
       "in": 4600.4958,
       "out": 4602.2642,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n70c1_0",
       "source": "s1",
       "in": 4626.425,
       "out": 4628.2268,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n70c1_1",
       "source": "s1",
       "in": 4629.2768,
       "out": 4631.0452,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n70c2_0",
       "source": "s1",
       "in": 4669.8519,
       "out": 4671.2867,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n70c2_1",
       "source": "s1",
       "in": 4672.3367,
       "out": 4673.7381,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o49p0",
       "source": "s1",
-      "in": 4685.84,
-      "out": 4690.0,
+      "in": 4685.79,
+      "out": 4690.26,
       "audio": "keep",
       "keep_windows": [
+        [
+          4685.79,
+          4685.879
+        ],
         [
           4685.88,
           4689.968
@@ -6736,7 +6945,7 @@
     {
       "id": "o49p1",
       "source": "s1",
-      "in": 4694.4,
+      "in": 4694.39,
       "out": 4697.4,
       "audio": "keep",
       "keep_windows": [
@@ -6751,29 +6960,33 @@
       "source": "s1",
       "in": 4712.2422,
       "out": 4714.1441,
-      "audio": "keep"
+      "audio": "mute"
+    },
+    {
+      "id": "n71c0_2",
+      "source": "s1",
+      "in": 4715.1959,
+      "out": 4717.0978,
+      "audio": "mute"
     },
     {
       "id": "n71c0_1",
       "source": "s1",
       "in": 4742.391,
       "out": 4744.2929,
-      "audio": "keep"
-    },
-    {
-      "id": "n71c0_2",
-      "source": "s1",
-      "in": 4714.9459,
-      "out": 4716.8478,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o50p0",
       "source": "s1",
-      "in": 4846.72,
-      "out": 4850.8,
+      "in": 4846.65,
+      "out": 4850.93,
       "audio": "keep",
       "keep_windows": [
+        [
+          4846.65,
+          4846.759
+        ],
         [
           4846.76,
           4850.769
@@ -6783,8 +6996,8 @@
     {
       "id": "o50p1",
       "source": "s1",
-      "in": 4855.0,
-      "out": 4859.62,
+      "in": 4854.99,
+      "out": 4859.69,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6819,7 +7032,7 @@
       "source": "s1",
       "in": 4876.125,
       "out": 4877.3929,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n73c0_0",
@@ -6836,24 +7049,24 @@
       "audio": "keep"
     },
     {
-      "id": "n73c1_0",
-      "source": "s1",
-      "in": 4929.66,
-      "out": 4931.5285,
-      "audio": "keep"
-    },
-    {
       "id": "n73c1_1",
       "source": "s1",
       "in": 4926.508,
       "out": 4928.3432,
-      "audio": "keep"
+      "audio": "mute"
+    },
+    {
+      "id": "n73c1_0",
+      "source": "s1",
+      "in": 4929.66,
+      "out": 4931.5285,
+      "audio": "mute"
     },
     {
       "id": "o51p0",
       "source": "s1",
-      "in": 4935.64,
-      "out": 4939.16,
+      "in": 4935.62,
+      "out": 4939.35,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6863,27 +7076,31 @@
         [
           4937.28,
           4939.119
+        ],
+        [
+          4939.12,
+          4939.35
         ]
       ]
     },
     {
       "id": "o51p1",
       "source": "s1",
-      "in": 4942.4,
-      "out": 4946.2,
+      "in": 4942.47,
+      "out": 4946.0,
       "audio": "keep",
       "keep_windows": [
         [
-          4942.44,
-          4946.159
+          4942.47,
+          4946.0
         ]
       ]
     },
     {
       "id": "o51p2",
       "source": "s1",
-      "in": 4954.04,
-      "out": 4955.84,
+      "in": 4954.08,
+      "out": 4956.07,
       "audio": "keep",
       "keep_windows": [
         [
@@ -6907,13 +7124,6 @@
       "audio": "keep"
     },
     {
-      "id": "n74c2",
-      "source": "s1",
-      "in": 4969.579,
-      "out": 4970.6801,
-      "audio": "keep"
-    },
-    {
       "id": "n74c3",
       "source": "s1",
       "in": 4967.8326,
@@ -6921,11 +7131,18 @@
       "audio": "keep"
     },
     {
+      "id": "n74c2",
+      "source": "s1",
+      "in": 4970.329,
+      "out": 4971.4301,
+      "audio": "keep"
+    },
+    {
       "id": "n74c4",
       "source": "s1",
       "in": 4973.2659,
       "out": 4974.8341,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n75c0_0",
@@ -6953,7 +7170,7 @@
       "source": "s1",
       "in": 5036.8356,
       "out": 5039.0044,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n76c0",
@@ -6975,16 +7192,20 @@
       "source": "s1",
       "in": 5081.6311,
       "out": 5083.2327,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
       "id": "o52p0",
       "source": "s1",
-      "in": 5097.76,
-      "out": 5101.6,
+      "in": 5097.55,
+      "out": 5101.71,
       "audio": "keep",
       "keep_windows": [
+        [
+          5097.55,
+          5097.799
+        ],
         [
           5097.8,
           5101.565
@@ -6994,23 +7215,27 @@
     {
       "id": "o52p1",
       "source": "s1",
-      "in": 5105.0,
-      "out": 5107.28,
+      "in": 5105.05,
+      "out": 5107.19,
       "audio": "keep",
       "keep_windows": [
         [
-          5105.04,
-          5107.251
+          5105.05,
+          5107.19
         ]
       ]
     },
     {
       "id": "o52p2",
       "source": "s1",
-      "in": 5110.48,
-      "out": 5113.36,
+      "in": 5110.38,
+      "out": 5113.39,
       "audio": "keep",
       "keep_windows": [
+        [
+          5110.38,
+          5110.486
+        ],
         [
           5110.52,
           5113.322
@@ -7020,25 +7245,25 @@
     {
       "id": "o53p0",
       "source": "s1",
-      "in": 5127.64,
-      "out": 5132.0,
+      "in": 5127.63,
+      "out": 5131.86,
       "audio": "keep",
       "keep_windows": [
         [
           5127.68,
-          5131.963
+          5131.86
         ]
       ]
     },
     {
       "id": "o53p1",
       "source": "s1",
-      "in": 5134.88,
-      "out": 5138.35,
+      "in": 5134.93,
+      "out": 5138.37,
       "audio": "keep",
       "keep_windows": [
         [
-          5134.92,
+          5134.93,
           5138.326
         ]
       ]
@@ -7046,10 +7271,14 @@
     {
       "id": "o53p2",
       "source": "s1",
-      "in": 5140.44,
-      "out": 5143.56,
+      "in": 5140.28,
+      "out": 5143.53,
       "audio": "keep",
       "keep_windows": [
+        [
+          5140.28,
+          5140.479
+        ],
         [
           5140.48,
           5143.521
@@ -7061,34 +7290,34 @@
       "source": "s1",
       "in": 5168.7211,
       "out": 5169.8889,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n77c1_0",
       "source": "s1",
       "in": 5203.3701,
       "out": 5205.5723,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n77c1_1",
       "source": "s1",
       "in": 5206.6223,
       "out": 5208.7911,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n77c1_2",
       "source": "s1",
       "in": 5209.8411,
       "out": 5212.0099,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o54p0",
       "source": "s1",
-      "in": 5232.16,
-      "out": 5234.12,
+      "in": 5231.86,
+      "out": 5234.1,
       "audio": "keep",
       "keep_windows": [
         [
@@ -7100,21 +7329,21 @@
     {
       "id": "o54p1",
       "source": "s1",
-      "in": 5241.4,
-      "out": 5244.1,
+      "in": 5241.39,
+      "out": 5244.05,
       "audio": "keep",
       "keep_windows": [
         [
           5241.44,
-          5244.083
+          5244.05
         ]
       ]
     },
     {
       "id": "o54p2",
       "source": "s1",
-      "in": 5247.44,
-      "out": 5249.92,
+      "in": 5247.35,
+      "out": 5249.91,
       "audio": "keep",
       "keep_windows": [
         [
@@ -7126,13 +7355,17 @@
     {
       "id": "o54p3",
       "source": "s1",
-      "in": 5255.68,
-      "out": 5258.52,
+      "in": 5255.5,
+      "out": 5258.46,
       "audio": "keep",
       "keep_windows": [
         [
+          5255.5,
+          5255.648
+        ],
+        [
           5255.72,
-          5258.488
+          5258.46
         ]
       ]
     },
@@ -7141,7 +7374,7 @@
       "source": "s1",
       "in": 5284.2456,
       "out": 5286.4144,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n78c1_0",
@@ -7161,7 +7394,7 @@
       "id": "o55p0",
       "source": "s1",
       "in": 5321.28,
-      "out": 5324.2,
+      "out": 5324.17,
       "audio": "keep",
       "keep_windows": [
         [
@@ -7173,12 +7406,12 @@
     {
       "id": "o55p1",
       "source": "s1",
-      "in": 5327.84,
-      "out": 5332.44,
+      "in": 5327.93,
+      "out": 5332.47,
       "audio": "keep",
       "keep_windows": [
         [
-          5327.88,
+          5327.93,
           5329.479
         ],
         [
@@ -7192,42 +7425,42 @@
       "source": "s1",
       "in": 5367.6312,
       "out": 5368.4988,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n79c1_0",
       "source": "s1",
       "in": 5384.95,
       "out": 5386.7518,
-      "audio": "keep"
-    },
-    {
-      "id": "n79c1_1",
-      "source": "s1",
-      "in": 5400.148,
-      "out": 5401.9498,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n79c2",
       "source": "s1",
       "in": 5395.378,
       "out": 5396.112,
-      "audio": "keep"
+      "audio": "mute"
+    },
+    {
+      "id": "n79c1_1",
+      "source": "s1",
+      "in": 5400.148,
+      "out": 5401.9498,
+      "audio": "mute"
     },
     {
       "id": "n79c3_0",
       "source": "s1",
-      "in": 5404.936,
-      "out": 5406.8045,
-      "audio": "keep"
+      "in": 5404.986,
+      "out": 5406.8545,
+      "audio": "mute"
     },
     {
       "id": "n79c3_1",
       "source": "s1",
-      "in": 5407.8545,
-      "out": 5409.723,
-      "audio": "keep"
+      "in": 5407.9045,
+      "out": 5409.773,
+      "audio": "mute"
     },
     {
       "id": "n80c0",
@@ -7268,7 +7501,7 @@
       "id": "o56p0",
       "source": "s1",
       "in": 5585.56,
-      "out": 5588.24,
+      "out": 5588.25,
       "audio": "keep",
       "keep_windows": [
         [
@@ -7280,7 +7513,7 @@
     {
       "id": "o56p1",
       "source": "s1",
-      "in": 5601.36,
+      "in": 5601.37,
       "out": 5605.96,
       "audio": "keep",
       "keep_windows": [
@@ -7297,13 +7530,13 @@
     {
       "id": "o56p2",
       "source": "s1",
-      "in": 5614.76,
-      "out": 5618.44,
+      "in": 5614.95,
+      "out": 5618.31,
       "audio": "keep",
       "keep_windows": [
         [
-          5614.8,
-          5618.401
+          5614.95,
+          5618.31
         ]
       ]
     },
@@ -7312,32 +7545,32 @@
       "source": "s1",
       "in": 5633.3303,
       "out": 5635.399,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n81c0_1",
       "source": "s1",
       "in": 5636.449,
       "out": 5638.4844,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n81c0_2",
       "source": "s1",
       "in": 5639.5344,
       "out": 5641.5698,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o57p0",
       "source": "s1",
-      "in": 5648.0,
-      "out": 5650.36,
+      "in": 5648.01,
+      "out": 5650.17,
       "audio": "keep",
       "keep_windows": [
         [
           5648.04,
-          5650.33
+          5650.17
         ]
       ]
     },
@@ -7346,47 +7579,45 @@
       "source": "s1",
       "in": 5654.2445,
       "out": 5655.2455,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n82c1_0",
       "source": "s1",
-      "in": 5660.6911,
+      "in": 5660.1322,
       "out": 5662.3678,
-      "audio": "keep",
-      "speed": 0.75
+      "audio": "mute"
     },
     {
       "id": "n82c1_1",
       "source": "s1",
       "in": 5663.4178,
-      "out": 5665.0694,
-      "audio": "keep",
-      "speed": 0.75
+      "out": 5665.6199,
+      "audio": "mute"
     },
     {
       "id": "o58p0",
       "source": "s1",
-      "in": 5688.68,
-      "out": 5691.08,
+      "in": 5688.78,
+      "out": 5690.99,
       "audio": "keep",
       "keep_windows": [
         [
-          5688.72,
-          5691.045
+          5688.78,
+          5690.99
         ]
       ]
     },
     {
       "id": "o58p1",
       "source": "s1",
-      "in": 5694.84,
-      "out": 5696.92,
+      "in": 5694.75,
+      "out": 5696.87,
       "audio": "keep",
       "keep_windows": [
         [
           5694.88,
-          5696.886
+          5696.87
         ]
       ]
     },
@@ -7395,52 +7626,56 @@
       "source": "s1",
       "in": 5698.0987,
       "out": 5699.4,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n83c0_1",
       "source": "s1",
       "in": 5702.583,
       "out": 5703.8843,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n83c1_0",
       "source": "s1",
       "in": 5705.73,
       "out": 5707.5318,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n83c1_1",
       "source": "s1",
       "in": 5708.956,
       "out": 5710.7578,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "o59p0",
       "source": "s1",
-      "in": 5718.08,
-      "out": 5721.56,
+      "in": 5718.11,
+      "out": 5721.46,
       "audio": "keep",
       "keep_windows": [
         [
           5718.12,
-          5721.519
+          5721.46
         ]
       ]
     },
     {
       "id": "o59p1",
       "source": "s1",
-      "in": 5722.84,
-      "out": 5725.4,
+      "in": 5722.77,
+      "out": 5725.3,
       "audio": "keep",
       "keep_windows": [
         [
+          5722.77,
+          5722.879
+        ],
+        [
           5722.88,
-          5725.364
+          5725.3
         ]
       ]
     },
@@ -7464,7 +7699,7 @@
       "source": "s1",
       "in": 5747.8924,
       "out": 5748.8434,
-      "audio": "keep",
+      "audio": "mute",
       "speed": 0.75
     },
     {
@@ -7486,7 +7721,7 @@
       "source": "s1",
       "in": 5912.2471,
       "out": 5913.515,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n85c0_1",
@@ -7512,27 +7747,27 @@
     {
       "id": "o60p0",
       "source": "s1",
-      "in": 5948.45,
-      "out": 5952.65,
+      "in": 5948.63,
+      "out": 5952.47,
       "audio": "keep",
       "keep_windows": [
         [
-          5948.45,
-          5948.639
-        ],
-        [
           5948.64,
-          5952.65
+          5952.47
         ]
       ]
     },
     {
       "id": "o60p1",
       "source": "s1",
-      "in": 5959.68,
-      "out": 5963.16,
+      "in": 5959.61,
+      "out": 5963.22,
       "audio": "keep",
       "keep_windows": [
+        [
+          5959.61,
+          5959.719
+        ],
         [
           5959.72,
           5963.126
@@ -7563,8 +7798,8 @@
     {
       "id": "o61p0",
       "source": "s1",
-      "in": 5985.32,
-      "out": 5990.0,
+      "in": 5985.36,
+      "out": 5990.05,
       "audio": "keep",
       "keep_windows": [
         [
@@ -7573,19 +7808,19 @@
         ],
         [
           5987.76,
-          5990.0
+          5990.05
         ]
       ]
     },
     {
       "id": "o61p1",
       "source": "s1",
-      "in": 5994.76,
+      "in": 5994.84,
       "out": 5997.36,
       "audio": "keep",
       "keep_windows": [
         [
-          5994.8,
+          5994.84,
           5997.36
         ]
       ]
@@ -7593,12 +7828,12 @@
     {
       "id": "o61p2",
       "source": "s1",
-      "in": 5998.48,
-      "out": 6001.28,
+      "in": 5998.49,
+      "out": 6001.31,
       "audio": "keep",
       "keep_windows": [
         [
-          5998.48,
+          5998.49,
           6001.248
         ]
       ]
@@ -7678,12 +7913,12 @@
     {
       "id": "o62p0",
       "source": "s1",
-      "in": 6233.36,
-      "out": 6237.2,
+      "in": 6233.41,
+      "out": 6237.22,
       "audio": "keep",
       "keep_windows": [
         [
-          6233.4,
+          6233.41,
           6237.17
         ]
       ]
@@ -7691,13 +7926,13 @@
     {
       "id": "o62p1",
       "source": "s1",
-      "in": 6246.16,
-      "out": 6250.8,
+      "in": 6246.23,
+      "out": 6250.81,
       "audio": "keep",
       "keep_windows": [
         [
-          6246.2,
-          6250.8
+          6246.23,
+          6250.81
         ]
       ]
     },
@@ -7706,7 +7941,7 @@
       "source": "s1",
       "in": 6291.4746,
       "out": 6292.2754,
-      "audio": "keep"
+      "audio": "mute"
     },
     {
       "id": "n89c1_0",
@@ -7732,8 +7967,8 @@
     {
       "id": "o63p0",
       "source": "s1",
-      "in": 6338.76,
-      "out": 6342.32,
+      "in": 6338.74,
+      "out": 6342.46,
       "audio": "keep",
       "keep_windows": [
         [
@@ -7749,8 +7984,8 @@
     {
       "id": "o63p1",
       "source": "s1",
-      "in": 6345.16,
-      "out": 6346.88,
+      "in": 6345.14,
+      "out": 6346.9,
       "audio": "keep",
       "keep_windows": []
     },
@@ -7777,7 +8012,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n01.wav",
         "duration": 7.9635,
-        "at": 4.7046
+        "at": 4.5044
       },
       {
         "id": "n02",
@@ -7785,7 +8020,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n02.wav",
         "duration": 5.6239,
-        "at": 19.9532
+        "at": 19.5528
       },
       {
         "id": "n03",
@@ -7793,7 +8028,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n03.wav",
         "duration": 5.3436,
-        "at": 25.8257
+        "at": 25.4253
       },
       {
         "id": "n04",
@@ -7801,7 +8036,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n04.wav",
         "duration": 7.3974,
-        "at": 31.4313
+        "at": 31.0309
       },
       {
         "id": "n05",
@@ -7809,7 +8044,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n05.wav",
         "duration": 8.5489,
-        "at": 49.9832
+        "at": 49.6161
       },
       {
         "id": "n06",
@@ -7817,7 +8052,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n06.wav",
         "duration": 7.943,
-        "at": 58.792
+        "at": 58.4249
       },
       {
         "id": "n07",
@@ -7825,7 +8060,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n07.wav",
         "duration": 4.7961,
-        "at": 72.9394
+        "at": 72.4389
       },
       {
         "id": "n08",
@@ -7833,7 +8068,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n08.wav",
         "duration": 5.8463,
-        "at": 88.9221
+        "at": 88.2214
       },
       {
         "id": "n09",
@@ -7841,7 +8076,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n09.wav",
         "duration": 3.6741,
-        "at": 105.7722
+        "at": 105.205
       },
       {
         "id": "n10",
@@ -7849,7 +8084,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n10.wav",
         "duration": 5.4037,
-        "at": 121.0875
+        "at": 120.7539
       },
       {
         "id": "n11",
@@ -7857,7 +8092,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n11.wav",
         "duration": 3.6074,
-        "at": 129.1623
+        "at": 128.6951
       },
       {
         "id": "n12",
@@ -7865,7 +8100,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n12.wav",
         "duration": 4.7367,
-        "at": 141.7081
+        "at": 141.5747
       },
       {
         "id": "n13",
@@ -7873,7 +8108,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n13.wav",
         "duration": 4.4874,
-        "at": 146.6798
+        "at": 146.5463
       },
       {
         "id": "n14",
@@ -7881,7 +8116,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n14.wav",
         "duration": 4.1292,
-        "at": 151.4178
+        "at": 151.2844
       },
       {
         "id": "n15",
@@ -7889,7 +8124,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n15.wav",
         "duration": 5.4405,
-        "at": 165.7989
+        "at": 165.9991
       },
       {
         "id": "n16",
@@ -7897,7 +8132,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n16.wav",
         "duration": 5.2748,
-        "at": 171.5046
+        "at": 171.7048
       },
       {
         "id": "n17",
@@ -7905,7 +8140,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n17.wav",
         "duration": 5.9088,
-        "at": 181.6147
+        "at": 182.2153
       },
       {
         "id": "n18",
@@ -7913,7 +8148,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n18.wav",
         "duration": 5.9832,
-        "at": 205.2716
+        "at": 206.4395
       },
       {
         "id": "n19",
@@ -7921,7 +8156,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n19.wav",
         "duration": 7.8327,
-        "at": 217.2169
+        "at": 218.5182
       },
       {
         "id": "n20",
@@ -7929,7 +8164,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n20.wav",
         "duration": 7.1605,
-        "at": 225.2916
+        "at": 226.5929
       },
       {
         "id": "n21",
@@ -7937,7 +8172,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n21.wav",
         "duration": 5.8529,
-        "at": 236.1024
+        "at": 237.5372
       },
       {
         "id": "n22",
@@ -7945,7 +8180,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n22.wav",
         "duration": 4.5349,
-        "at": 242.2085
+        "at": 243.6433
       },
       {
         "id": "n23",
@@ -7953,7 +8188,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n23.wav",
         "duration": 5.0404,
-        "at": 251.718
+        "at": 253.4865
       },
       {
         "id": "n24",
@@ -7961,7 +8196,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n24.wav",
         "duration": 4.5648,
-        "at": 257.0233
+        "at": 258.7918
       },
       {
         "id": "n25",
@@ -7969,7 +8204,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n25.wav",
         "duration": 4.6547,
-        "at": 261.8281
+        "at": 263.5966
       },
       {
         "id": "n26",
@@ -7977,7 +8212,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n26.wav",
         "duration": 6.9508,
-        "at": 266.733
+        "at": 268.5015
       },
       {
         "id": "n27",
@@ -7985,7 +8220,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n27.wav",
         "duration": 4.709,
-        "at": 298.7984
+        "at": 300.8338
       },
       {
         "id": "n28",
@@ -7993,7 +8228,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n28.wav",
         "duration": 5.5609,
-        "at": 303.7367
+        "at": 305.772
       },
       {
         "id": "n29",
@@ -8001,7 +8236,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n29.wav",
         "duration": 4.4785,
-        "at": 309.5425
+        "at": 311.5778
       },
       {
         "id": "n30",
@@ -8009,7 +8244,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n30.wav",
         "duration": 6.1658,
-        "at": 314.2805
+        "at": 316.3159
       },
       {
         "id": "n31",
@@ -8017,7 +8252,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n31.wav",
         "duration": 4.3173,
-        "at": 320.7203
+        "at": 322.7557
       },
       {
         "id": "n32",
@@ -8025,7 +8260,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n32.wav",
         "duration": 4.3367,
-        "at": 325.2915
+        "at": 327.3269
       },
       {
         "id": "n33",
@@ -8033,7 +8268,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n33.wav",
         "duration": 8.504,
-        "at": 329.8628
+        "at": 331.8981
       },
       {
         "id": "n34",
@@ -8041,7 +8276,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n34.wav",
         "duration": 5.4422,
-        "at": 338.6048
+        "at": 340.6402
       },
       {
         "id": "n35",
@@ -8049,7 +8284,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n35.wav",
         "duration": 6.8546,
-        "at": 355.2882
+        "at": 357.3903
       },
       {
         "id": "n36",
@@ -8057,7 +8292,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n36.wav",
         "duration": 5.5775,
-        "at": 378.4113
+        "at": 380.3799
       },
       {
         "id": "n37",
@@ -8065,7 +8300,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n37.wav",
         "duration": 6.2325,
-        "at": 390.7903
+        "at": 393.2928
       },
       {
         "id": "n38",
@@ -8073,7 +8308,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n38.wav",
         "duration": 8.0289,
-        "at": 408.2744
+        "at": 411.1773
       },
       {
         "id": "n39",
@@ -8081,7 +8316,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n39.wav",
         "duration": 5.4594,
-        "at": 423.6898
+        "at": 426.0589
       },
       {
         "id": "n40",
@@ -8089,7 +8324,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n40.wav",
         "duration": 6.1437,
-        "at": 437.3034
+        "at": 439.5724
       },
       {
         "id": "n41",
@@ -8097,7 +8332,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n41.wav",
         "duration": 6.6523,
-        "at": 453.4529
+        "at": 456.189
       },
       {
         "id": "n42",
@@ -8105,7 +8340,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n42.wav",
         "duration": 4.5276,
-        "at": 460.3598
+        "at": 463.0959
       },
       {
         "id": "n43",
@@ -8113,7 +8348,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n43.wav",
         "duration": 7.0178,
-        "at": 483.0491
+        "at": 486.219
       },
       {
         "id": "n44",
@@ -8121,7 +8356,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n44.wav",
         "duration": 6.9684,
-        "at": 498.9317
+        "at": 502.3017
       },
       {
         "id": "n45",
@@ -8129,7 +8364,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n45.wav",
         "duration": 6.1384,
-        "at": 517.9173
+        "at": 521.4542
       },
       {
         "id": "n46",
@@ -8137,7 +8372,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n46.wav",
         "duration": 6.3778,
-        "at": 538.6046
+        "at": 542.5085
       },
       {
         "id": "n47",
@@ -8145,7 +8380,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n47.wav",
         "duration": 7.1609,
-        "at": 553.5195
+        "at": 557.2566
       },
       {
         "id": "n48",
@@ -8153,7 +8388,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n48.wav",
         "duration": 6.4285,
-        "at": 568.9683
+        "at": 572.9723
       },
       {
         "id": "n49",
@@ -8161,7 +8396,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n49.wav",
         "duration": 8.2931,
-        "at": 575.675
+        "at": 579.679
       },
       {
         "id": "n50",
@@ -8169,7 +8404,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n50.wav",
         "duration": 5.4075,
-        "at": 593.7264
+        "at": 598.1641
       },
       {
         "id": "n51",
@@ -8177,7 +8412,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n51.wav",
         "duration": 5.5346,
-        "at": 607.9406
+        "at": 612.4451
       },
       {
         "id": "n52",
@@ -8185,7 +8420,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n52.wav",
         "duration": 9.3733,
-        "at": 623.8231
+        "at": 628.0273
       },
       {
         "id": "n53",
@@ -8193,7 +8428,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n53.wav",
         "duration": 4.4005,
-        "at": 633.4327
+        "at": 637.6369
       },
       {
         "id": "n54",
@@ -8201,7 +8436,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n54.wav",
         "duration": 7.3,
-        "at": 644.6773
+        "at": 648.9816
       },
       {
         "id": "n55",
@@ -8209,7 +8444,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n55.wav",
         "duration": 8.0377,
-        "at": 663.1958
+        "at": 667.8337
       },
       {
         "id": "n56",
@@ -8217,7 +8452,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n56.wav",
         "duration": 7.2274,
-        "at": 678.0439
+        "at": 682.5151
       },
       {
         "id": "n57",
@@ -8225,7 +8460,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n57.wav",
         "duration": 3.5313,
-        "at": 704.17
+        "at": 708.5077
       },
       {
         "id": "n58",
@@ -8233,7 +8468,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n58.wav",
         "duration": 6.1686,
-        "at": 707.9405
+        "at": 712.2781
       },
       {
         "id": "n59",
@@ -8241,7 +8476,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n59.wav",
         "duration": 4.4611,
-        "at": 714.3469
+        "at": 718.6845
       },
       {
         "id": "n60",
@@ -8249,7 +8484,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n60.wav",
         "duration": 7.463,
-        "at": 731.0636
+        "at": 735.1343
       },
       {
         "id": "n61",
@@ -8257,7 +8492,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n61.wav",
         "duration": 7.985,
-        "at": 742.2414
+        "at": 746.3789
       },
       {
         "id": "n62",
@@ -8265,7 +8500,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n62.wav",
         "duration": 8.3402,
-        "at": 761.494
+        "at": 765.5981
       },
       {
         "id": "n63",
@@ -8273,7 +8508,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n63.wav",
         "duration": 8.3625,
-        "at": 770.1026
+        "at": 774.2067
       },
       {
         "id": "n64",
@@ -8281,7 +8516,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n64.wav",
         "duration": 4.8889,
-        "at": 790.7899
+        "at": 794.8273
       },
       {
         "id": "n65",
@@ -8289,7 +8524,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n65.wav",
         "duration": 9.0207,
-        "at": 810.276
+        "at": 814.0131
       },
       {
         "id": "n66",
@@ -8297,7 +8532,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n66.wav",
         "duration": 4.4819,
-        "at": 819.5186
+        "at": 823.2557
       },
       {
         "id": "n67",
@@ -8305,7 +8540,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n67.wav",
         "duration": 5.077,
-        "at": 838.4375
+        "at": 842.8419
       },
       {
         "id": "n68",
@@ -8313,7 +8548,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n68.wav",
         "duration": 9.6089,
-        "at": 843.7428
+        "at": 848.1472
       },
       {
         "id": "n69",
@@ -8321,7 +8556,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n69.wav",
         "duration": 5.0509,
-        "at": 864.6303
+        "at": 869.8355
       },
       {
         "id": "n70",
@@ -8329,7 +8564,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n70.wav",
         "duration": 7.9371,
-        "at": 882.1478
+        "at": 887.4198
       },
       {
         "id": "n71",
@@ -8337,7 +8572,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n71.wav",
         "duration": 5.45,
-        "at": 897.4965
+        "at": 903.0687
       },
       {
         "id": "n72",
@@ -8345,7 +8580,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n72.wav",
         "duration": 5.5501,
-        "at": 911.8775
+        "at": 917.7501
       },
       {
         "id": "n73",
@@ -8353,7 +8588,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n73.wav",
         "duration": 6.9992,
-        "at": 917.6833
+        "at": 923.5559
       },
       {
         "id": "n74",
@@ -8361,7 +8596,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n74.wav",
         "duration": 6.959,
-        "at": 934.033
+        "at": 940.0724
       },
       {
         "id": "n75",
@@ -8369,7 +8604,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n75.wav",
         "duration": 7.2029,
-        "at": 941.2068
+        "at": 947.2462
       },
       {
         "id": "n76",
@@ -8377,7 +8612,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n76.wav",
         "duration": 4.9393,
-        "at": 948.681
+        "at": 954.7203
       },
       {
         "id": "n77",
@@ -8385,7 +8620,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n77.wav",
         "duration": 7.4446,
-        "at": 973.8394
+        "at": 980.1457
       },
       {
         "id": "n78",
@@ -8393,7 +8628,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n78.wav",
         "duration": 5.6161,
-        "at": 991.5238
+        "at": 998.2972
       },
       {
         "id": "n79",
@@ -8401,7 +8636,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n79.wav",
         "duration": 8.7162,
-        "at": 1004.9372
+        "at": 1011.6105
       },
       {
         "id": "n80",
@@ -8409,7 +8644,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n80.wav",
         "duration": 8.069,
-        "at": 1013.8794
+        "at": 1020.5528
       },
       {
         "id": "n81",
@@ -8417,7 +8652,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n81.wav",
         "duration": 5.8943,
-        "at": 1033.1654
+        "at": 1039.5718
       },
       {
         "id": "n82",
@@ -8425,7 +8660,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n82.wav",
         "duration": 5.1908,
-        "at": 1041.6739
+        "at": 1047.8801
       },
       {
         "id": "n83",
@@ -8433,7 +8668,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n83.wav",
         "duration": 5.9426,
-        "at": 1051.5838
+        "at": 1057.6565
       },
       {
         "id": "n84",
@@ -8441,7 +8676,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n84.wav",
         "duration": 8.425,
-        "at": 1063.8293
+        "at": 1069.7352
       },
       {
         "id": "n85",
@@ -8449,7 +8684,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n85.wav",
         "duration": 5.3318,
-        "at": 1072.5047
+        "at": 1078.4106
       },
       {
         "id": "n86",
@@ -8457,7 +8692,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n86.wav",
         "duration": 4.3941,
-        "at": 1085.7512
+        "at": 1091.4236
       },
       {
         "id": "n87",
@@ -8465,7 +8700,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n87.wav",
         "duration": 10.5274,
-        "at": 1100.4659
+        "at": 1106.1383
       },
       {
         "id": "n88",
@@ -8473,7 +8708,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n88.wav",
         "duration": 7.3522,
-        "at": 1111.2434
+        "at": 1116.9157
       },
       {
         "id": "n89",
@@ -8481,7 +8716,7 @@
         "gain": 0.4,
         "file": "media/vo_v3/n89.wav",
         "duration": 5.785,
-        "at": 1127.3261
+        "at": 1132.8983
       },
       {
         "id": "n90",
@@ -8489,7 +8724,69 @@
         "gain": 0.4,
         "file": "media/vo_v3/n90.wav",
         "duration": 3.3803,
-        "at": 1138.6374
+        "at": 1144.3765
+      }
+    ],
+    "bgm": [
+      {
+        "source": "media/bgm/01_hook_norm.wav",
+        "in": 0.0,
+        "at": 0.0,
+        "out": 178.0,
+        "fade_in": 1.5,
+        "fade_out": 4.0,
+        "loop": false,
+        "gain": 0.22
+      },
+      {
+        "source": "media/bgm/02_loop_norm.wav",
+        "in": 0.0,
+        "at": 174.0,
+        "out": 459.0,
+        "fade_in": 4.0,
+        "fade_out": 4.0,
+        "loop": false,
+        "gain": 0.22
+      },
+      {
+        "source": "media/bgm/02_loop_norm.wav",
+        "in": 20.0,
+        "at": 455.0,
+        "out": 720.0,
+        "fade_in": 4.0,
+        "fade_out": 4.0,
+        "loop": false,
+        "gain": 0.22
+      },
+      {
+        "source": "media/bgm/02_loop_norm.wav",
+        "in": 20.0,
+        "at": 716.0,
+        "out": 939.0,
+        "fade_in": 4.0,
+        "fade_out": 6.0,
+        "loop": false,
+        "gain": 0.22
+      },
+      {
+        "source": "media/bgm/01_hook_norm.wav",
+        "in": 0.0,
+        "at": 935.0,
+        "out": 1101.9,
+        "fade_in": 4.0,
+        "fade_out": 12.0,
+        "loop": false,
+        "gain": 0.22
+      },
+      {
+        "source": "media/bgm/03_ending_norm.wav",
+        "in": 0.0,
+        "at": 1089.9,
+        "out": 1147.9,
+        "fade_in": 3.0,
+        "fade_out": 4.0,
+        "loop": false,
+        "gain": 0.22
       }
     ]
   },
@@ -8515,7 +8812,9 @@
     "duck": {
       "under_narration": 0.18,
       "fade_s": 0.25,
-      "bridge_s": 0.5
+      "bridge_s": 0.5,
+      "bgm_under_narration": 0.05,
+      "bgm_under_orig": 0.05
     }
   }
 }

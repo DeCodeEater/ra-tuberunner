@@ -422,6 +422,31 @@ def _bundle_media(content: dict, meta: dict, draft_dir: str) -> list[str]:
     return notes
 
 
+_CAPCUT_DRAFT_NEW_VERSION = "164.0.0"  # value CapCut 9.x writes into draft_meta_info.json
+
+
+def _register_external_media(content: dict, meta: dict) -> None:
+    """List externally-referenced media in draft_meta_info (as CapCut does) when media is not bundled."""
+    values, seen = [], set()
+    for mkey in ("videos", "audios"):
+        for mat in content["materials"][mkey]:
+            src = str(mat.get("path") or "")
+            if not src or src in seen or not os.path.isfile(src):
+                continue
+            seen.add(src)
+            mtype = "music" if mkey == "audios" else ("photo" if mat.get("type") == "photo" else "video")
+            dur = int(mat.get("duration") or 0)
+            mv = _template("meta_material")
+            mv.update({"duration": dur, "height": int(mat.get("height") or 0), "id": _default_id(), "md5": "",
+                       "metetype": mtype, "type": 0, "width": int(mat.get("width") or 0), "create_time": -1,
+                       "extra_info": os.path.basename(src), "file_Path": src.replace("\\", "/"),
+                       "import_time": -1, "import_time_ms": -1, "item_source": 1,
+                       "roughcut_time_range": {"duration": dur, "start": 0}, "sub_time_range": {"duration": -1, "start": -1}})
+            values.append(mv)
+    next(g for g in meta["draft_materials"] if g["type"] == 0)["value"] = values
+    meta["draft_timeline_materials_size_"] = sum(os.path.getsize(v["file_Path"]) for v in values)
+
+
 def _has_content(path: str) -> bool:
     try:
         return os.path.exists(path) and any(os.scandir(path))
@@ -451,9 +476,16 @@ def export_timeline_to_jianying(
         os.makedirs(tmp_dir, exist_ok=False)
         if bundle_media:
             notes.extend(_bundle_media(content, meta, tmp_dir))
-        ts_ms = int(time.time() * 1000)
-        meta.update({"draft_name": actual_name, "draft_fold_path": draft_dir,
-                     "tm_draft_create": ts_ms, "tm_draft_modified": ts_ms})
+        else:
+            _register_external_media(content, meta)
+        ts_us = int(time.time() * 1_000_000)  # CapCut stores draft timestamps in microseconds
+        # CapCut rejects drafts whose meta doesn't look like its own ("Current project is from an
+        # unusual path"): forward-slash fold/root paths, a draft_new_version, and microsecond times.
+        fold_fwd, root_fwd = draft_dir.replace("\\", "/"), out_abs.replace("\\", "/")
+        meta.update({"draft_name": actual_name, "draft_fold_path": fold_fwd, "draft_root_path": root_fwd,
+                     "draft_removable_storage_device": os.path.splitdrive(out_abs)[0],
+                     "draft_new_version": meta.get("draft_new_version") or _CAPCUT_DRAFT_NEW_VERSION,
+                     "tm_draft_create": ts_us, "tm_draft_modified": ts_us})
         content["name"] = actual_name
         for fname in ("draft_content.json", "draft_info.json"):
             with open(os.path.join(tmp_dir, fname), "w", encoding="utf-8") as fh:

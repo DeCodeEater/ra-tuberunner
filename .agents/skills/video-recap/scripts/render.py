@@ -250,6 +250,17 @@ def _clip_afilter(in_ref: str, out_lbl: str, spans: Sequence[dict[str, Any]], id
     return f"anullsrc=r=48000:cl=stereo:d={qd:.6f}{out_lbl}", False
 
 
+def _dialogue_windows(tl: dict[str, Any], spans: Sequence[dict[str, Any]]) -> list[tuple[float, float]]:
+    """Timeline windows of audible original-dialogue clips (clips carrying keep_windows).
+
+    The chunked renderer flattens clips into one intermediate, so it precomputes these into `mix._dialogue_windows`."""
+    pre = (tl.get("mix") or {}).get("_dialogue_windows")
+    if pre is not None:
+        return [(float(a), float(b)) for a, b in pre]
+    return [(float(s["timeline_start"]), float(s["timeline_end"])) for s in spans
+            if s["clip"].get("keep_windows") and str(s["clip"].get("audio", "keep")) != "mute"]
+
+
 def _build_audio_graph(tl: dict[str, Any], base_dir: Path | None, spans: Sequence[dict[str, Any]],
                        source_info: dict[str, dict[str, Any]], src_to_idx: dict[str, int],
                        narrs: Sequence[dict[str, Any]], total_dur: float, inputs: list[str]) -> tuple[list[str], bool]:
@@ -308,8 +319,11 @@ def _build_audio_graph(tl: dict[str, Any], base_dir: Path | None, spans: Sequenc
         if b_at > 0:
             ms = int(round(b_at * 1000))
             ch.append(f"adelay={ms}|{ms}")
-        if narrs:
-            bw = [(n["at"], n["end"], min(b_gain, float(duck.get("bgm_under_narration", 0.12)))) for n in narrs]
+        bw = [(n["at"], n["end"], min(b_gain, float(duck.get("bgm_under_narration", 0.12)))) for n in narrs]
+        if "bgm_under_orig" in duck:  # also duck under original-dialogue clips (those carrying keep_windows)
+            lv = min(b_gain, float(duck["bgm_under_orig"]))
+            bw += [(a, b, lv) for a, b in _dialogue_windows(tl, spans)]
+        if bw:
             ch.extend(ducking_filters(bw, b_gain, fade_s, bridge_s))
         else:
             ch.append(f"volume={b_gain:.4f}")
@@ -391,6 +405,7 @@ def _render_chunked(timeline: dict[str, Any], out: Path, spans: Sequence[dict[st
     total = spans[-1]["timeline_end"]
     flat = {**timeline, "sources": {**(timeline.get("sources") or {}), "__chunks": str(cat)},
             "canvas": {**{k: v for k, v in canvas.items() if k not in {"backdrop", "viewport"}}, "fps": fps_str},
+            "mix": {**(timeline.get("mix") or {}), "_dialogue_windows": _dialogue_windows(timeline, spans)},
             "video": [{"id": "chunks", "source": "__chunks", "in": 0.0, "out": total, "audio": "keep" if any_orig_audio else "mute"}]}
     res = render_timeline(flat, out, base_dir=base_dir, work_dir=tmp, **kw)
     res["warnings"] = list(dict.fromkeys([*warnings, *(res.get("warnings") or ())]))
