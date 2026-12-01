@@ -3,9 +3,11 @@
 Tools for researching, writing, and editing narrated movie-recap YouTube Shorts:
 
 - **`fetch_competitor_scripts.py`**: pulls the transcripts of a channel's most-viewed videos (via `yt-dlp`) into one text file for style research.
+- **`fetch_competitor_thumbnails.py`**: downloads the top-viewed thumbnails of a channel (via `yt-dlp` and `pillow`), builds a manifest/index, and renders numbered contact sheets for visual style research.
 - **`.agents/skills/video-recap/`**: an AI-agent skill plus command-line scripts that turn source footage and a script into a finished, subtitled, voiced video. The single source of truth is a `timeline.json` file.
 - **`.agents/skills/video-reference/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
 - **`.agents/skills/yandou-recap-shorts-scriptwriter/`**: a scriptwriting style guide for recap Shorts.
+- **`.agents/skills/next-prime-recap-thumbnail-style/`**: a thumbnail style guide reverse-engineered from Next Prime Recap's top 50 thumbnails.
 
 The skills are written to be driven by an AI coding agent (Claude Code, Codex, and similar tools). Open this folder in the agent and ask it to, for example, "use the video-recap skill to make a 60s recap from `projects/my-film/media/source.mp4`". You can also run every script by hand (see below).
 
@@ -103,6 +105,14 @@ uv run python fetch_competitor_scripts.py --url https://www.youtube.com/@SomeCha
 ```
 
 Per-video results are cached in `.cache/`, so re-runs are fast.
+
+### Research a channel's top thumbnails
+
+```bash
+uv run python fetch_competitor_thumbnails.py --url https://www.youtube.com/@Nextprimerecap/videos --limit 50 --output-dir "competitor thumbnails/nextprimerecap"
+```
+
+Downloads ranked full-resolution thumbnails into `competitor thumbnails/<channel>/` alongside `manifest.json`, `index.txt`, and numbered `contact_sheet_*.jpg` grids. Per-video downloads are cached in `.cache/thumbnails/`.
 
 ### Make a video
 

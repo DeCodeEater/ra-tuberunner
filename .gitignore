@@ -12,3 +12,4 @@ projects/*/out/
 node_modules/
 check.json
 competitor scripts/
+competitor thumbnails/
