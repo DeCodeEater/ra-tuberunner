@@ -4,10 +4,12 @@ Tools for researching, writing, and editing narrated movie-recap YouTube Shorts:
 
 - **`fetch_competitor_scripts.py`**: pulls the transcripts of a channel's most-viewed videos (via `yt-dlp`) into one text file for style research.
 - **`fetch_competitor_thumbnails.py`**: downloads the top-viewed thumbnails of a channel (via `yt-dlp` and `pillow`), builds a manifest/index, and renders numbered contact sheets for visual style research.
+- **`fetch_competitor_titles.py`**: scans a channel's full upload list (via `yt-dlp`), compares all-time top and recent titles, and exports `manifest.json`, `top_titles.txt`, and `analysis_report.md` for title-pattern research.
 - **`.agents/skills/video-recap/`**: an AI-agent skill plus command-line scripts that turn source footage and a script into a finished, subtitled, voiced video. The single source of truth is a `timeline.json` file.
 - **`.agents/skills/video-reference/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
 - **`.agents/skills/yandou-recap-shorts-scriptwriter/`**: a scriptwriting style guide for recap Shorts.
 - **`.agents/skills/next-prime-recap-thumbnail-style/`**: a thumbnail style guide reverse-engineered from Next Prime Recap's top 50 thumbnails.
+- **`.agents/skills/movie-recaps-title-style/`**: a YouTube title style guide reverse-engineered from Movie Recaps' 1,215 videos (`@movierecapsofficial`).
 
 The skills are written to be driven by an AI coding agent (Claude Code, Codex, and similar tools). Open this folder in the agent and ask it to, for example, "use the video-recap skill to make a 60s recap from `projects/my-film/media/source.mp4`". You can also run every script by hand (see below).
 
@@ -113,6 +115,14 @@ uv run python fetch_competitor_thumbnails.py --url https://www.youtube.com/@Next
 ```
 
 Downloads ranked full-resolution thumbnails into `competitor thumbnails/<channel>/` alongside `manifest.json`, `index.txt`, and numbered `contact_sheet_*.jpg` grids. Per-video downloads are cached in `.cache/thumbnails/`.
+
+### Research a channel's title patterns
+
+```bash
+uv run python fetch_competitor_titles.py --url https://www.youtube.com/@movierecapsofficial/videos --top-n 100 --recent-n 100 --output-dir "competitor titles/movierecapsofficial"
+```
+
+Scans a channel's `/videos` catalog and writes `manifest.json`, `top_titles.txt`, and `analysis_report.md` into `competitor titles/<channel>/`. Channel listings are cached in `.cache/titles/` (pass `--refresh` to re-fetch).
 
 ### Make a video
 
