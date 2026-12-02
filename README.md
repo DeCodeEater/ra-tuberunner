@@ -5,6 +5,8 @@ Tools for researching, writing, and editing narrated movie-recap YouTube Shorts:
 - **`fetch_competitor_scripts.py`**: pulls the transcripts of a channel's most-viewed videos (via `yt-dlp`) into one text file for style research.
 - **`fetch_competitor_thumbnails.py`**: downloads the top-viewed thumbnails of a channel (via `yt-dlp` and `pillow`), builds a manifest/index, and renders numbered contact sheets for visual style research.
 - **`fetch_competitor_titles.py`**: scans a channel's full upload list (via `yt-dlp`), compares all-time top and recent titles, and exports `manifest.json`, `top_titles.txt`, and `analysis_report.md` for title-pattern research.
+- **`fetch_competitor_videos.py`**: downloads a channel's top-watched and most-recent videos in compact low-res MP4 (`360p` default, deduplicated on overlap) and runs `analyze_reference.py` locally to produce `manifest.json`, `summary.md`, `reference_metrics.json`, and `contact_sheet.jpg` grids.
+- **`.agents/skills/competitor-video-research/`**: guides an AI agent through fetching a channel's top 5 most watched and top 5 most recent videos, comparing pacing/loudness metrics, and distilling reusable editing craft notes.
 - **`.agents/skills/video-recap/`**: an AI-agent skill plus command-line scripts that turn source footage and a script into a finished, subtitled, voiced video. The single source of truth is a `timeline.json` file.
 - **`.agents/skills/video-reference/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
 - **`.agents/skills/yandou-recap-shorts-scriptwriter/`**: a scriptwriting style guide for recap Shorts.
@@ -123,6 +125,14 @@ uv run python fetch_competitor_titles.py --url https://www.youtube.com/@movierec
 ```
 
 Scans a channel's `/videos` catalog and writes `manifest.json`, `top_titles.txt`, and `analysis_report.md` into `competitor titles/<channel>/`. Channel listings are cached in `.cache/titles/` (pass `--refresh` to re-fetch).
+
+### Research a channel's top and recent videos
+
+```bash
+uv run python fetch_competitor_videos.py https://www.youtube.com/@Nextprimerecap --content-type videos --top-n 5 --recent-n 5 --max-height 360
+```
+
+Downloads the top 5 most watched and top 5 most recent uploads (or `--content-type shorts` / `all`) as compact `360p` MP4s into `competitor videos/<channel>/videos/` (saving overlapping videos once and listing them in both sets), runs local pacing/audio/contact-sheet analysis into `analysis/<video_id>/`, and writes `manifest.json` and `summary.md`. Catalog scans are cached in `.cache/videos/`.
 
 ### Make a video
 
