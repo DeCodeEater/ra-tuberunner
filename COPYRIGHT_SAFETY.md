@@ -1,7 +1,7 @@
 # Copyright Safety Rulebook (Movie / TV Recaps)
 
 **Who reads this:** every AI agent (and human) working on a recap in this workspace.
-**When:** read it in full at the start of every recap project, then run the matching **Gate** checklist at each phase below. Gate 1 also applies to stand-alone script writing (Yandou shorts, long-form scripts, rewrites).
+**When:** read it in full at the start of every recap project, then run the matching **Gate** checklist at each phase below. Gate 1 also applies to stand-alone script writing (Yandou shorts, long-form scripts, rewrites). **Shorts:** read Section 0 first, because the Yandou guide replaces several editing and audio items.
 
 **How to use it:**
 - Each gate is a list of pass/fail items. Before moving to the next phase, write the gate result into the project's `EDIT_PLAN.md` (or `SCRIPT_NOTES.md` for script-only work) under a heading `## Copyright Gate N`. Mark each item `PASS`, `FAIL`, or `N/A (reason)`.
@@ -12,9 +12,27 @@
 
 ---
 
-## 1. Hard rules (always on)
+## 0. Shorts scope (user decision, 2026-12-02)
 
-These copy and extend the rules in [AGENTS.md](AGENTS.md). If the two ever disagree, the stricter rule wins.
+For **Shorts**, [brand_analysis/visual_editing_audit.md](brand_analysis/visual_editing_audit.md) (the Yandou guide) is the complete editing, audio, caption, and thumbnail spec. The user accepted the added Content ID risk on 2026-12-02. **The 5-second rule is not exempt** (user decision, 2026-12-03). H1, H2, G2.2, G2.8, and G4.1 (`copyright_cut_safety`) apply to Shorts exactly as to long-form. Where Yandou holds a shot for 5 s or longer, split it with a ≥ 1.0 s trim or a cutaway. In Shorts gate logs, mark the items below `N/A (Shorts: Yandou guide)` and follow the guide instead:
+
+| Item | Replaced for Shorts by |
+|---|---|
+| G2.1 median and B-roll targets (the `< 5.0 s` ceiling still applies) | Yandou shot distribution: median ~1.6 s, ~89% < 3 s |
+| H3, G1.6 `orig` clip length/gap (each clip still `< 5.0 s`) | Short 1–2 s film lines in some videos (cold-open hook or closing line) |
+| H5, G3.1 narration bed muted | Guide's audio section (quiet bed ~18 dB under voice; film-audio bursts allowed) |
+| G2.3 shot order, G2.4 footage density, G2.5 framing | 100% film footage, square subject-centred crops, no zoom keyframes |
+| G3.2 stem separation | Not required |
+| G3.4 loudness / BGM level | About −8 to −9 LUFS integrated, true peak ≤ −1 dBTP |
+| G4.4 re-confirm G2.3/G2.4 | N/A |
+
+**Still required for Shorts:** H1/H2 5-second rule and middle trim (G2.2, G2.8, G4.1), Gate 0 (release window, studio risk tier, trailer inventory), H4 (no reused source footage), H6/G2.7 (no logos or credits), G2.6 (trailer overlap), G3.3 (own or licensed music only), Gate 1 script items other than G1.6, and Gate 5.
+
+---
+
+## 1. Hard rules (always on for long-form; see Section 0 for Shorts)
+
+These copy and extend the rules in [AGENTS.md](AGENTS.md). If the two ever disagree, the stricter rule wins, except where Section 0 replaces an item for Shorts.
 
 | # | Rule | Threshold | Enforced |
 |---|---|---|---|
