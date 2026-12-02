@@ -4,14 +4,13 @@ __pycache__/
 .cache/
 .env
 .env.*
-projects/*/media/
-projects/*/out/
-~$*.docx
 !.env.example
 .pytest_cache/
 node_modules/
 check.json
-competitor scripts/
-competitor thumbnails/
-competitor titles/
-competitor videos/
+~$*.docx
+
+# Per-channel heavy/generated files: source footage, renders, competitor downloads
+channels/*/projects/*/*/media/
+channels/*/projects/*/*/out/
+channels/*/research/
