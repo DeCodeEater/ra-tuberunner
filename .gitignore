@@ -10,7 +10,7 @@ node_modules/
 check.json
 ~$*.docx
 
-# Per-channel heavy/generated files: source footage, renders, competitor downloads
-channels/*/projects/*/*/media/
-channels/*/projects/*/*/out/
-channels/*/research/
+# Heavy/generated files: source footage, renders (per channel), competitor downloads (per niche)
+niches/*/channels/*/projects/*/*/media/
+niches/*/channels/*/projects/*/*/out/
+niches/*/research/
