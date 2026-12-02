@@ -189,7 +189,7 @@ Audited the live CapCut draft (`D:/Capcut/Projects/CapCut Drafts/EOT FULL RECAP`
 - Gate status after restore: G1.1 thesis and G1.2 commentary density back to **FAIL** (4 beats). G2.3 shot order **FAIL** (longest forward run 57). G2.4 density **FAIL** (100% raw footage). All are blocking until fixed or the user accepts the risk.
 - Next (agreed with user): (1) full narration with all movie dialogue removed, new lines in the previous script's style, approved before voicing; (2) redo the shot reshuffle without freezes; (3) propose non-freeze options for G2.4.
 
-## Copyright Gate 1 (v7 full-narration draft, pending user approval)
+## Copyright Gate 1 (v7 full-narration draft, approved by user; see Fix 8)
 Draft: [SCRIPT_V7_FULL_NARRATION.md](SCRIPT_V7_FULL_NARRATION.md). All 88 orig dialogue clips will be removed, and 55 new narration lines (868 words) fill the 55 dialogue slots (279 s). The previous narration (90 lines) and the 4 Spotter beats are unchanged. Slot data: `media/v7_narration_slots.json`. Not voiced yet.
 - G1.1 Transformative thesis: PASS. "Every death is practice." Intro 0:00 (d01) + 0:14 (n02t); act turns 3:10 (d13), 4:47 (d16), 7:29 (d29), 10:57 (d41), 12:36 (d46); ending 14:58 (d55).
 - G1.2 Commentary density: PASS. 19 beats in 15:04: 0:11, 0:14, 0:52, 1:44, 2:31, 3:10, 4:47, 5:03, 6:13, 6:37, 7:29, 8:48, 9:03, 10:36, 10:57, 12:36, 13:44, 14:37, 14:58. Longest gap is 99 s (10:57 to 12:36). Only the 4 existing Spotter beats are jokes. The new beats are plain observations, per the user's "jokes once in a while" feedback.
@@ -200,3 +200,41 @@ Draft: [SCRIPT_V7_FULL_NARRATION.md](SCRIPT_V7_FULL_NARRATION.md). All 88 orig d
 - G1.7 Trailer money shots: FAIL (no trailer inventory yet; pre-existing).
 - G1.8 Metadata: N/A.
 - Gate 3 effect once applied: G3.4 voiceover dominance moves to narration over ~100% of the speech runtime, with 0 s of film audio.
+
+## Fix 8: full narration, no movie audio (2026-12-02)
+- User decision: follow the niche's format. All movie dialogue removed, and the narrator speaks over the whole video. The user approved the v7 lines ([SCRIPT_V7_FULL_NARRATION.md](SCRIPT_V7_FULL_NARRATION.md)).
+- Removed all 88 orig dialogue stems (`media/stems_v5`). 0 clips carry film audio.
+- 53 new lines recorded (Fish Audio `s2.1-pro-free`, same voice and settings as v3/v5: speed 1.0, temp 0.9, top_p 0.9) in `media/vo_v7/`, leveled to −14 LUFS. d47 is time-stretched 1.034x (`d47_fit.wav`). d24 gained "on the beach" to fill its slot.
+- Cut at user request, footage included: d01 "This is William Cage…" + cold-open clip (0:00-3:90), c01 "Small problem: he can't even find the safety" + clip (12.01-14.38), and d03 "Cage hears a tragedy…" + Brigham clip (53.42-55.86; n07 starts 0.04 s earlier as a result).
+- Pacing: each boundary set to chain (0.25 s), normal (0.45 s) or pause (0.85 s; after big moments, theme lines and time jumps). Leftover slot footage was ripple-trimmed (116 tail/head trims, every trimmed clip kept ≥ 1.0 s). Total removed: 46.8 s. Runtime 15:03.9 → 14:17.6.
+- Ending: the last 2 shots slowed to 0.9x (G2.5 pacing range) so the picture holds 1.07 s after the final line. The source can't be extended because the "Directed by" card follows.
+- BGM: dialogue ducking removed. Each of the 7 segments now holds its original under-narration level (0.17-0.49), with crossfades matching the segment overlaps. The music plays continuously, ripple-shifted, with tails shortened.
+- Captions: 53 lines added in the draft's style (uppercase, ≤ 5 words, timed to speech). 796 caption segments in total.
+- Verified: 6 draft copies identical (md5 c54056b8…), 0 missing media, 146 VO lines, min VO gap 0.19 s, 0 gaps > 1.5 s, 0 overlaps.
+- Backup before this change: `out/capcut_backup_2026-12-02_pre_v7_full_narration/`. Patch script: session scratchpad `patch_v7.py` (plan in `v7_plan.json`).
+
+## Copyright Gate 1 (v7 as built)
+- G1.1 PASS (theme at intro n02t, act turns d13/d16/d29/d41/d46, ending d55). G1.2 PASS: 17 beats in 14:18 (c01 and d03 removed; ≥ 15 needed). G1.3 PARTIAL (unchanged). G1.4/G1.5 PASS. G1.6 N/A. G1.7 FAIL (no trailer inventory). G1.8 N/A.
+
+## Copyright Gate 2 / 3 (v7 as built)
+- G2.1 PASS (max clip 4.80 s timeline / 4.42 s source). G2.2 PASS (0 H2 fails). G2.8 duplicates PASS (0 overlaps > 0.15 s). G2.7 PASS (credit trim kept).
+- G2.3 FAIL: longest forward run 40 (was 57). Next step: reshuffle, no freezes.
+- G2.4 FAIL: 100% raw footage. User rejected freezes; propose non-freeze options.
+- G3.1 PASS, G3.2 N/A (no orig audio), G3.4 PASS (narration continuous, 0 dead-air spans > 1.5 s, 0% film audio).
+
+## Fix 9: hook re-cut to match the user's short (2026-12-02)
+- The user asked for the hook footage from their short ("He cant die he has infinite lives E.mp4") under "Every time this man dies… endless alien war". The same shots were cut from the original BluRay, not the short (the short has burned-in captions and is a square crop). Shots were found by frame matching and contact sheets:
+  - 0:00-1:60 "Every time this man dies": burned face, src 1485.40 (first death).
+  - 1:60-2:70 "the day resets": handcuffed, hand over face at Heathrow, src 1492.90.
+  - 2:70-4:64 "He wakes up 24 hours earlier": confused close-up at Heathrow, src 1534.00. The short's exact take (UDF stencil, red berets) wasn't found after scanning 19:10-1:45:40; the user OK'd using the closest shot.
+  - 4:64-6:37 "trapped in an endless alien war": helmet profile, Chinook, tracers, src 1745.50 (match score 0.86 vs the short).
+  - 6:37-8:11 "on this hellish beach": the existing beach shot, head extended (src 1211.74).
+- H4: the first-death face clip (n33) moved to src 1487.10-1490.15. Neighbours stretched to fill the same span (A to 1484.75 at 0.891x; W src 1490.19 at 0.905x). 0 overlaps.
+- Backup: `out/capcut_backup_2026-12-02_pre_hook_recut/`.
+
+## Fix 10: G2.3 shot reshuffle, no freezes (2026-12-02)
+- 55 swaps of timeline-adjacent clips. Constraints: same scene (source within 45 s), pair ≤ 8 s, each clip moved at most once, hook and slowed ending fixed, H2 re-checked per swap. Picture shift is mean 2.26 s, max 4.54 s. Narration, captions and music untouched.
+- **G2.3 → PASS:** longest forward run 6 (was 40); 82 backward steps in 403 cuts.
+- Final checks: H1 max 4.82 s, H2 0 fails, H4 0 overlaps, gapless, 0 audible clips, 0 missing media, 6 draft copies identical (md5 4f13be51…).
+- Backup: `out/capcut_backup_2026-12-02_pre_shuffle_v7/`.
+- Still open: G2.4 footage density (100% raw; non-freeze options to propose), G0.2 tier note, G0.3/G1.7/G2.6 trailer inventory, G3.3 BGM license record.
