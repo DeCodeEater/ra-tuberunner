@@ -104,3 +104,99 @@
 | Section 9: One Life Left and Recruiting J Squad | 7 | 172 | 48.7s | 5 | 85.22s | 133.9s |
 | Section 10: The Louvre Sacrifice and a New Tomorrow | 11 | 257 | 72.8s | 8 | 119.52s | 192.4s |
 | **Total** | **90** | **1953** | **555.1s** | **63** | **1080.91s** | **1636.0s (27.27 min)** |
+---
+
+# Copyright Audit: CapCut draft "EOT FULL RECAP" (2026-12-02)
+
+Audited the live CapCut draft (`D:/Capcut/Projects/CapCut Drafts/EOT FULL RECAP`, compound clip, 15:03.9, 408 video clips, 90 VO segments, 7 BGM segments) against `COPYRIGHT_SAFETY.md`. This draft predates the rulebook. Its V3 brief deliberately kept original audio under narration and told the story chronologically, and both now conflict with the rules. **Score: 33 / 100. Not upload-ready.**
+
+## Copyright Gate 0
+- G0.1 Release window: PASS (2014 catalog title).
+- G0.2 Studio risk tier: FAIL (not logged). Warner Bros. = **High** tier. Use the strictest settings.
+- G0.3 Trailer inventory: FAIL (not done; `MEDIA_NOTES.md` has no trailer shot list).
+
+## Copyright Gate 1 (script, rebuilt from caption track, ~2,018 words)
+- G1.1 Transformative thesis: FAIL. The intro is a hook question, act transitions have no point of view, and the ending is a plain retelling.
+- G1.2 Commentary density: FAIL. 0 analysis beats found; ~15 needed for 15 min.
+- G1.3 Not a market substitute: FAIL. Covers every act, and the Louvre finale and ending reset beat by beat.
+- G1.4 Original wording: PASS (reads original; no EOT competitor script on file to diff against).
+- G1.5 Human-authored structure: PASS (specific details, varied phrasing), but the whole script is "first X, then Y".
+- G1.6 Orig picks short: PASS for the < 5 s ceiling. 22 of 92 lines sit outside 2.0-4.5 s (15 short, 7 at 4.5-4.87 s).
+- G1.7 Trailer money shots: FAIL (unverifiable without G0.3).
+- G1.8 Metadata: N/A (no PROMO.md yet).
+
+## Copyright Gate 2 (timeline)
+- G2.1 Clip ceilings: PASS. Max 4.87 s, median 2.00 s. Only 60% of muted B-roll is in 1.5-2.5 s, and 20 clips are < 1 s.
+- G2.2 Middle trims: PASS (auto). 5 same-source pairs have sub-1 s gaps (clips 118/119 0.02 s, 131/132, 197/198, 306/307, 391/392). Each pair totals < 5 s.
+- G2.3 Non-monotonic order: FAIL. Longest forward run is **57 clips** (11:49-13:52), then 55 clips (09:49-11:49). 14 runs are > 6. Only 30 backward steps in 407 cuts.
+- G2.4 Footage density: FAIL. **100%** raw footage (target <= 70%). No freeze frames, stills, or cards.
+- G2.5 Dynamic framing: PARTIAL. No static tricks (good), but there are 0 keyframed zooms and 49 clips run at speeds outside 0.85-1.10x (down to 0.55x).
+- G2.6 Trailer overlap: FAIL (no inventory).
+- G2.7 Logos / credits: FAIL. Clip 407 (15:02.1) runs from src 6345.17 to 6346.94 and includes the "Directed by Doug Liman" credit card (~0.4 s, starting near 6346.5 s).
+- G2.8 Timeline checks: copyright_cut_safety PASS. duplicate_source_clips **FAIL**, 6 pairs: clips 1/124, 2/125 (hook reuses 04:36-04:41 footage), 20/26, 130/142, 171/172 (2.5 s), 225/254.
+
+## Copyright Gate 3 (audio)
+- G3.1 Narration B-roll muted: FAIL. 56 clips play movie audio under VO (94 s total) at volumes 0.13-1.41. That is ducking, not muting.
+- G3.2 Stem separation: FAIL. CapCut vocal separation is off on all clips, and every clip points to the original BluRay mix. `media/demucs_clips` (28 stems) is not wired into the draft.
+- G3.3 Own / licensed music: PASS with a note. BGM is AI-generated (`media/bgm/t*.json`, instrumental). Record the provider's license terms.
+- G3.4 VO dominance: FAIL. Movie audio is audible for ~398 s (44% of runtime), and 86 orig clips are boosted above unity (up to 7.9x / +18 dB). VO covers 61% of runtime.
+
+## Copyright Gate 4 / 5
+- N/A. No export of the current draft yet (latest render is `out/recap_v4_bgm.mp4`, 2026-11-30). Run after export.
+
+## Copyright fix log (2026-12-02)
+- **G3.1 / H5 → PASS.** Muted 56 narration-bed clips (volume → 0; the previous level is kept in `last_nonzero_volume` so CapCut's unmute restores it). Clips: 4, 9, 52, 105-106, 115-124, 149, 163, 166, 214-216, 220-221, 239, 251, 255, 320-321, 326, 329-331, 333, 336-337, 350-351, 359-363, 380-384, 386-388, 397, 399-400, 402-404. Re-audit: 0 clips with movie audio under VO. Movie audio now plays only in the 92 dialogue/action lines (288.9 s, 32% of runtime). Clip 31 is left as is (it touches VO for 0.03 s only).
+- **G2.7 / H6 → PASS.** Clip 407 source moved from 6345.17-6346.94 to 6344.40-6346.17 (same 1.77 s length and timeline position). The film cuts to the "Directed by" card at 6346.21 s, and the new last frame is Cage on the final shot.
+- Patched: root `draft_content.json` and `template-2.tmp`, plus `Timelines/9D56BBE6…/draft_content.json` and `template-2.tmp`. Backup: `out/capcut_backup_2026-12-02_pre_mute_credit_fix/`.
+- Score after fixes: **47 / 100**. Still open: G3.2 stems, G3.4 orig gain boosts, H4 reuse, G2.3 order, G2.4 density, Gate 1 commentary, G0.2/G0.3.
+
+## Copyright fix log 2 (2026-12-02)
+- **G3.2 → PASS.** All 92 audible orig clips were run through Demucs `htdemucs` (shifts=1, 1 s padding; `media/stem_orig_clips_v5.py` writes `media/stems_v5/`). 88 dry vocal stems were placed on a new audio track at each clip's exact timeline position and speed, leveled to −16 LUFS (2 dB under the −14 LUFS VO; gain 1.5-10x, 4 clips capped at 10x: 50, 155, 234, 319). Every video clip is now muted (0 clips carry the BluRay mix). Dropped as no usable speech: 7 (no transcript dialogue; stem is creature noise/bleed), 240, 241, 396 (silent after separation). Stem audio overlapping VO: 0.03 s (clip 31).
+- **H4 / G2.8 → PASS.** Moved 6 reused B-roll clips to fresh, matching shots (same length and timeline slot): 1 → 2068.40 (dropship explosion), 2 → 4227.50 (Cage wakes, close-up), 20 → 102.45 (same BBC shot), 130 → 1763.60 (beach wide), 171 → 2370.00 (Rita/Cage walk-and-talk), 225 → 3147.20 (beach/map montage). Remaining overlaps: 2 of 4-7 ms (below the 0.15 s tolerance).
+- **Visual fix:** removed the 16 "Adjust1" adjustment layers (smart color 0.8 + color match 0.8 + color correct 0.8 + shadows +0.35 + LUT + HSL sat +44/+25; 255.7 s across 00:03-14:45). These caused the patchy color shifts and weren't a copyright measure (G2.5).
+- Backup: `out/capcut_backup_2026-12-02_pre_stems_reuse_fix/`.
+- Score after fixes: **60 / 100**. Still open: G2.3 order, G2.4 density, Gate 1 commentary (4 narration slots drafted, pending approval), G0.2/G0.3.
+
+## Commentary log (2026-12-02)
+- Added 4 "Spotter" commentary beats (persona in [COMMENTARY_VOICE.md](COMMENTARY_VOICE.md)) in the narration gaps left after stem separation: 0:11.6, 2:31.5, 9:03.7, 14:37.7. Fish Audio `s2.1-pro-free`, same voice and settings as v4 VO (`media/vo_v5_spotter/`), gain ≈ 2.1x (−14 LUFS effective, matching the VO), with matching burned-in captions (14 caption segments).
+- G1.2 commentary density: 4 of ~15 beats. The rest needs rewording of existing narration (fix 7).
+- Backup before this change: `out/capcut_backup_2026-12-02_pre_spotter_vo/`.
+
+## Fix 7: Spotter narration rewrite (2026-12-02)
+- Rewrote all 90 narration blocks in the Spotter voice ([SCRIPT_V6_SPOTTER.md](SCRIPT_V6_SPOTTER.md)). Each block keeps its exact start time, so the picture edit is untouched, and each line fits before the next narration or dialogue. Fish Audio `s2.1-pro-free`, same voice as v4, leveled to −14 LUFS. All captions were rebuilt from the new text (512 caption segments).
+- Two iterations: the first draft cut too much (480 s of VO → 46 dead-air gaps). The lines were lengthened until there were 0 gaps > 1.5 s between narration and dialogue. Final VO: 539 s.
+- Backup: `out/capcut_backup_2026-12-02_pre_spotter_rewrite/`.
+
+## Copyright Gate 1 (re-run on v6 narration)
+- G1.1 Transformative thesis: **PASS.** "Dying as a learning curve": intro 0:14 ("How many deaths does it take to get good?"), act turns 4:32 / 6:06 / 7:57 / 8:26 / 11:55 / 12:44, ending 14:48 ("The secret to winning? Losing. A lot.").
+- G1.2 Commentary density: **PASS.** 30+ commentary/analysis beats across 15 min (e.g. 0:11, 0:35, 1:06, 1:28, 2:31, 3:03 dramatic irony, 3:36, 4:32, 5:30, 6:06, 7:07 "enemy studying for the test", 7:57 game-tutorial structure, 8:26, 9:26, 9:41 caravan setup, 10:16 sugar detail, 10:42 "Rose" setup, 11:08, 11:55, 12:44, 13:49, 13:59, 14:37, 14:48).
+- G1.3 Not a market substitute: **PARTIAL.** Narration is far less beat-by-beat (and 350 fewer plot words than v4), but the picture edit still walks through every act, including the ending. A full PASS needs scenes cut from the edit.
+- G1.4 Original wording: PASS. G1.5 Human-authored structure: PASS. G1.6: unchanged (PASS). G1.7: FAIL until the trailer inventory exists. G1.8: N/A.
+- Score after fix 7: **77 / 100.** Still open: G2.3 shot order, G2.4 footage density, G1.3 scene selection, G0.2/G0.3 + trailer overlap.
+
+## Fixes 5 + 6: shot order and footage density (2026-12-02)
+- **G2.4 → PASS (67.9% raw footage, was 100%).** 135 muted B-roll clips (290 s) became freeze frames: the sharpest frame of each shot (ffmpeg `blurdetect`, with contrast-aware re-picks), as photo materials with keyframed 2.5D zoom (`KFTypeScaleX/Y`, 100%→112% alternating in/out). Frames saved in `media/freeze_v7/`. Shots with no usable still were banned from freezing (20 clips, mostly the dark underwater/night Louvre finale and one dust-cloud frame) and replaced with other clips. Every freeze was checked on a contact sheet.
+- **G2.3 → PASS (longest forward run 6 moving clips, was 57).** 61 swaps of nearby muted B-roll (never across a dialogue clip, swap window ≤ 8 s, so the picture stays with its narration). Clips at backward jumps were locked so freezes couldn't erase them. 67 backward steps in 272 moving cuts (was 30/407). Dialogue clips are unchanged (verified).
+- H4 now 0 overlaps; H1/H2/H6 still pass. G2.5: freezes use keyframed motion (PASS). 24 moving clips are still outside 0.85-1.10x speed (PARTIAL; was 49).
+- Planner/extractor: `media/plan56_v7.json`, `media/extract_freezes_v7.py`. Backup: `out/capcut_backup_2026-12-02_pre_freeze_reorder/`.
+- Score after fixes 5 + 6: **88 / 100.** Still open: G0.2 tier note in BRIEF.md, G0.3/G1.7/G2.6 trailer inventory, G1.3 scene selection (partial), G3.3 BGM license record, the 24 speed outliers, then Gates 4-5 after export.
+
+## Restore: previous script, no freezes (2026-12-02)
+- User feedback: the freeze frames looked bad, and the v6 Spotter rewrite had too many jokes ("it loses its importance"). The user preferred the previous script.
+- Restored the live draft from `out/capcut_backup_2026-12-02_pre_spotter_rewrite/` (07:25): previous narration (`media/vo_v3`, 88 segments, plus 2 from `media/vo_v4`) and the 4 sparse Spotter beats (`media/vo_v5_spotter`: 0:11, 2:31, 9:03, 14:37). This drops fix 7 (v6 rewrite) and fixes 5 + 6 (135 freezes and 61 shot swaps). Earlier fixes stay: G3.1 muting, G2.7 credit trim, G3.2 stems, H4 reuse swaps, and the color-layer removal.
+- Verified: 408 video / 561 text / 189 audio segments, 0 freezes, 0 v6 VO, 0 missing media. Root, timeline, `template-2.tmp` and both `.bak` files now hold the restored version.
+- Backup of the freeze/v6 state: `out/capcut_backup_2026-12-02_pre_restore_v4_script/`.
+- Gate status after restore: G1.1 thesis and G1.2 commentary density back to **FAIL** (4 beats). G2.3 shot order **FAIL** (longest forward run 57). G2.4 density **FAIL** (100% raw footage). All are blocking until fixed or the user accepts the risk.
+- Next (agreed with user): (1) full narration with all movie dialogue removed, new lines in the previous script's style, approved before voicing; (2) redo the shot reshuffle without freezes; (3) propose non-freeze options for G2.4.
+
+## Copyright Gate 1 (v7 full-narration draft, pending user approval)
+Draft: [SCRIPT_V7_FULL_NARRATION.md](SCRIPT_V7_FULL_NARRATION.md). All 88 orig dialogue clips will be removed, and 55 new narration lines (868 words) fill the 55 dialogue slots (279 s). The previous narration (90 lines) and the 4 Spotter beats are unchanged. Slot data: `media/v7_narration_slots.json`. Not voiced yet.
+- G1.1 Transformative thesis: PASS. "Every death is practice." Intro 0:00 (d01) + 0:14 (n02t); act turns 3:10 (d13), 4:47 (d16), 7:29 (d29), 10:57 (d41), 12:36 (d46); ending 14:58 (d55).
+- G1.2 Commentary density: PASS. 19 beats in 15:04: 0:11, 0:14, 0:52, 1:44, 2:31, 3:10, 4:47, 5:03, 6:13, 6:37, 7:29, 8:48, 9:03, 10:36, 10:57, 12:36, 13:44, 14:37, 14:58. Longest gap is 99 s (10:57 to 12:36). Only the 4 existing Spotter beats are jokes. The new beats are plain observations, per the user's "jokes once in a while" feedback.
+- G1.3 Not a market substitute: PARTIAL (unchanged). The picture edit still walks every act, including the ending.
+- G1.4 Original wording: PASS. Paraphrased throughout. Short in-narration echoes of film lines (d21 "find me when you wake up", d51 "see you in the next life") are spoken by our narrator, not taken from film audio.
+- G1.5 Human-authored structure: PASS. Each line is written for its scene, with callbacks (d26 → d33 fingers, d36 → d37 caravan, d13 → d46 "no second chances").
+- G1.6 Orig picks short: N/A (no orig audio in v7).
+- G1.7 Trailer money shots: FAIL (no trailer inventory yet; pre-existing).
+- G1.8 Metadata: N/A.
+- Gate 3 effect once applied: G3.4 voiceover dominance moves to narration over ~100% of the speech runtime, with 0 s of film audio.

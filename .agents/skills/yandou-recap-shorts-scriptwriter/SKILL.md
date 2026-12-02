@@ -9,6 +9,8 @@ A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃
 
 Use it to reproduce the *structure, pacing, and voice* of the channel. Never copy the competitor's sentences. Every script must be original wording about the chosen film or story.
 
+> **Copyright Gate 1 applies.** Every script written with this skill must also pass Gate 1 of `COPYRIGHT_SAFETY.md` (workspace root). Add at least one commentary or analysis beat (an opinion, a "why it works" point, or a plot-hole observation) to the narration so the script is not a pure plot retelling. Keep each of the 1–4 original-audio lines between 2.0 and 4.5 s.
+
 > Caveat: the source text is YouTube auto-captions, so punctuation and some words are machine-generated. Sentence-length numbers below are approximate; word counts and durations are reliable.
 
 ---

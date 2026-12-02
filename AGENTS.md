@@ -1,5 +1,21 @@
 # Project Rules
 
+## MANDATORY: Copyright Safety Rulebook
+
+[COPYRIGHT_SAFETY.md](COPYRIGHT_SAFETY.md) is the full copyright rulebook for every movie/TV recap, compilation, and recap script in this workspace. Agents must:
+
+1. **Read it in full** at the start of any recap project or recap script task (including Yandou shorts and long-form scripts).
+2. **Run the matching gate checklist** at each phase and log the result (`## Copyright Gate N`, each item PASS / FAIL / N/A) in the project's `EDIT_PLAN.md` (or `SCRIPT_NOTES.md` for script-only work):
+   - Gate 0: project selection (release window, studio risk tier, trailer inventory)
+   - Gate 1: **script writing**, during drafting and on the final read-through
+   - Gate 2: edit plan / timeline, before render
+   - Gate 3: audio, before final render
+   - Gate 4: post-render QC, after `render.py` + `check.py`
+   - Gate 5: test upload and claim handling
+3. **Treat any FAIL as blocking** until it is fixed or the user explicitly accepts the risk (record that acceptance in the gate log).
+
+The cutting rules below are the automated core of that rulebook. If the two disagree, the stricter rule wins.
+
 ## Copyright-Safe Video Cutting Rules
 
 All video compilations and movie/TV recaps in this workspace must follow these rules to avoid YouTube Content ID matches on both video and audio tracks:

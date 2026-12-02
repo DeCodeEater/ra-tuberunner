@@ -12,6 +12,7 @@ Tools for researching, writing, and editing narrated movie-recap YouTube Shorts:
 - **`.agents/skills/yandou-recap-shorts-scriptwriter/`**: a scriptwriting style guide for recap Shorts.
 - **`.agents/skills/next-prime-recap-thumbnail-style/`**: a thumbnail style guide reverse-engineered from Next Prime Recap's top 50 thumbnails.
 - **`.agents/skills/movie-recaps-title-style/`**: a YouTube title style guide reverse-engineered from Movie Recaps' 1,215 videos (`@movierecapsofficial`).
+- **[`COPYRIGHT_SAFETY.md`](COPYRIGHT_SAFETY.md)**: the copyright rulebook every recap must pass. It has phase-by-phase gate checklists covering project selection, script writing, timeline, audio, post-render QC, and upload, plus background on how YouTube Content ID and claims work.
 
 The skills are written to be driven by an AI coding agent (Claude Code, Codex, and similar tools). Open this folder in the agent and ask it to, for example, "use the video-recap skill to make a 60s recap from `projects/my-film/media/source.mp4`". You can also run every script by hand (see below).
 

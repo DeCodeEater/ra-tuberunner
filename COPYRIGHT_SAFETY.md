@@ -1,0 +1,160 @@
+# Copyright Safety Rulebook (Movie / TV Recaps)
+
+**Who reads this:** every AI agent (and human) working on a recap in this workspace.
+**When:** read it in full at the start of every recap project, then run the matching **Gate** checklist at each phase below. Gate 1 also applies to stand-alone script writing (Yandou shorts, long-form scripts, rewrites).
+
+**How to use it:**
+- Each gate is a list of pass/fail items. Before moving to the next phase, write the gate result into the project's `EDIT_PLAN.md` (or `SCRIPT_NOTES.md` for script-only work) under a heading `## Copyright Gate N`. Mark each item `PASS`, `FAIL`, or `N/A (reason)`.
+- Any `FAIL` blocks the next phase until it is fixed or the user explicitly accepts the risk in writing. If the user accepts a risk, record that in the gate log.
+- Items tagged **[auto]** are enforced by `check.py`. Items tagged **[manual]** have no automated check yet. The agent must verify them itself and say how it did so.
+
+> **Confidence note:** YouTube does not publish Content ID thresholds. Numbers marked *(community)* come from creator testing and forum reports, not official documentation. Treat them as safety margins, not guarantees. Passing every gate lowers claim risk. It does **not** make a recap legal or guarantee it stays monetized (see Section 9).
+
+---
+
+## 1. Hard rules (always on)
+
+These copy and extend the rules in [AGENTS.md](AGENTS.md). If the two ever disagree, the stricter rule wins.
+
+| # | Rule | Threshold | Enforced |
+|---|---|---|---|
+| H1 | No single unbroken source clip (video **or** original audio) reaches 5.0 s | `< 5.0 s`; narration B-roll target `1.5–2.5 s`, essential reveals `≤ 4.5 s` | **[auto]** `copyright_cut_safety` |
+| H2 | Splitting a long scene requires a real middle trim | `next.in − prev.out ≥ 1.0 s` (prefer `≥ 1.5–2.0 s`) for consecutive forward clips from the same source | **[auto]** `copyright_cut_safety` |
+| H3 | Original-dialogue (`orig`) clips stay short and clean | `2.0–4.5 s`, each `< 5.0 s`, cut on sentence or silence boundaries, never mid-word, `≥ 1.0 s` source skip between kept lines | **[auto]** duration/gap; **[manual]** word boundaries (check `edge_speech_truncation` hints) |
+| H4 | Never reuse the same source footage | No overlapping source `[in, out]` intervals anywhere in the timeline | **[auto]** `duplicate_source_clips` |
+| H5 | Original movie audio is **fully muted** under narration (no ducking) | Narration B-roll clips: `audio = mute`. Never "duck to 10%" | **[manual]**; check `narration_bed_audio_leak` hints |
+| H6 | No studio logos, opening title cards, or end credits | Zero frames | **[manual]** |
+| H7 | The video must not be pure plot retelling | Commentary, analysis, or critique beats are required (see Gate 1) | **[manual]** |
+
+---
+
+## 2. Gate 0: Project selection (before any work)
+
+- [ ] **G0.1 Release window.** The title is **not** in theaters, not a camrip leak, and is **≥ 3–6 months** past its theatrical release / first PVOD-streaming debut *(community)*. Write the release dates in `BRIEF.md`.
+- [ ] **G0.2 Studio risk tier.** Look up the distributor and write the tier in `BRIEF.md`:
+  - **Extreme (stop and ask the user before going ahead):** Japanese studios / anime represented by CODA (Toho, Toei Animation, Studio Ghibli, Kadokawa, Shochiku). Japan has no fair-use doctrine, and "fast movie" uploaders there have faced arrests and a ~¥500M civil judgment (Tokyo District Court, 2022). Also **Disney** (Marvel, Star Wars, Pixar, 20th Century), the Western studio most likely to block worldwide and escalate manually.
+  - **High (claims and revenue capture likely):** Warner Bros. Discovery (DC, HBO), Universal, Sony Pictures, Paramount. Use only older catalog titles and the strictest settings.
+  - **Moderate / selective:** Lionsgate, A24, Neon, independent and genre distributors (IFC, Magnet, Blumhouse catalog, older European/Korean genre titles), older catalog films.
+- [ ] **G0.3 Trailer inventory.** Find the film's official trailer(s) and note in `MEDIA_NOTES.md` which scenes or shots appear in them (rough source timestamps). Trailers are registered as separate, short reference assets, so a few seconds of trailer shots can be a large % of that reference (see Section 8, "trailer trap").
+
+---
+
+## 3. Gate 1: Script writing (EDIT_PLAN.md / any narration script)
+
+Apply this during drafting and again on the final read-through.
+
+- [ ] **G1.1 Transformative thesis.** The script states at least one clear point of view: a theme, a character or filmmaking critique, a plot-hole analysis, or an editorial or comedic angle. It appears in the **intro**, at **act transitions**, and in the **ending**. A pure "first X, then Y" retelling fails this item.
+- [ ] **G1.2 Commentary density.** At least **one commentary/analysis beat for every ~60 s of runtime** (shorts under 60 s: at least one) *(workspace target)*. List the beat timestamps or line numbers in the gate log.
+- [ ] **G1.3 Not a market substitute.** The script does not cover every scene. It selects and skips, and it does not reproduce the full ending beat by beat unless that is needed for the analysis.
+- [ ] **G1.4 Original wording.** No copied sentences from competitor scripts, plot synopses, or Wikipedia. Write in original voice (the Yandou style guide already requires this).
+- [ ] **G1.5 Human-authored structure (YPP "Inauthentic content").** The script is not a generic template fill. It has specific observations, a varied structure, and deliberate pacing, so the video does not read as mass-produced. AI voiceover is allowed. A templated, low-insight script is not.
+- [ ] **G1.6 Original-audio picks are short.** Each planned `orig` line fits in `2.0–4.5 s`. Longer exchanges are split into separate lines with skipped material between them, or bridged with narration (H3).
+- [ ] **G1.7 Avoid trailer money shots.** Planned key visuals are not clustered on shots from the G0.3 trailer inventory. Where a trailer shot is essential, use it briefly (`≤ 2 s`) and not next to other trailer shots.
+- [ ] **G1.8 Metadata hygiene (PROMO.md).** Titles, descriptions, and tags never include "Full Movie", "Watch Free", "Free Download", or similar piracy-style terms.
+
+> **Chronology note:** [long-form-script.md](.agents/skills/video-recap/references/long-form-script.md) requires the **story** to move forward with no spoilers. That still applies. G2.3 below is about **shot order inside a scene**, not story order: narration keeps moving forward while the pictures under it are shuffled locally.
+
+---
+
+## 4. Gate 2: Edit plan and timeline (before render)
+
+- [ ] **G2.1 Clip ceilings.** Every clip is `< 5.0 s`, the median clip is about `2.0 s`, and narration B-roll stays within `1.5–2.5 s` (H1).
+- [ ] **G2.2 Middle trims.** Every same-source forward pair either leaves a gap of `≥ 1.0 s` or has a different scene or angle cut in between. Sub-second micro-trims (for example `0.1 s`) **do not count**, because matching links across them *(community)* (H2).
+- [ ] **G2.3 Non-monotonic shot order.** Source timestamps must **not** run strictly forward for long stretches. Inside a scene, cut in reaction shots, establishing or atmosphere shots, and cutaways from earlier or later in the same scene. **[manual] target:** no run of more than **6 consecutive clips** whose source timestamps all increase. Report the longest run you found.
+- [ ] **G2.4 Footage density (60/40–70/30 rule).** At most **~70% of runtime** is raw moving movie footage *(community)*. The rest uses non-matching visuals: freeze frames with a 2.5D pan/zoom and text callouts, motion-graphic chapter cards, transitions, production or context stills, maps, or a presenter or avatar. Report the % in the gate log.
+- [ ] **G2.5 Dynamic framing over static tricks.** Where it is used, zoom/pan is **keyframed and moving** (for example `100% → 112%`). Do **not** rely on static mirroring, static crops, uniform speed-ups, color LUTs, film grain, or shrinking the footage into a PiP border to beat Content ID. Section 8 explains why these don't work. Flip a shot only for eyeline continuity. Change speed only for pacing (`0.85×–1.10×`).
+- [ ] **G2.6 Trailer overlap check.** Cross-check the clip list against the G0.3 trailer inventory. Total trailer-shot time is minimal, and no two trailer shots sit next to each other.
+- [ ] **G2.7 Logos / credits.** No studio logo, title card, or credit frame appears in any clip (H6).
+- [ ] **G2.8 Run the timeline checks.** `copyright_cut_safety` and `duplicate_source_clips` pass on the timeline (run `check.py` on the preview if needed).
+
+---
+
+## 5. Gate 3: Audio (before final render)
+
+- [ ] **G3.1 Narration B-roll fully muted** (H5). No original score or ambience leaks between words, and there are no `narration_bed_audio_leak` hints.
+- [ ] **G3.2 Stem-separate every `orig` clip.** Run each kept original-dialogue clip through a vocal stem separator (`Demucs` or `Ultimate Vocal Remover`) to remove the film score and ambient bed. Keep only the dry, isolated speech. Music Content ID can catch roughly **1.5–3.5 s** of recognizable score, even when it is ducked to −15 to −25 dB *(community)*. **[manual]**: record which clips were separated and with which model. If separation leaves bad artifacts, cut the line instead of keeping the scored version.
+- [ ] **G3.3 Own or licensed music only.** BGM and SFX are royalty-free or licensed, and the source and license are recorded (`library.py` license audit where available). Never use the film's soundtrack or score.
+- [ ] **G3.4 Voiceover dominance.** Narration is continuous, with minimal dead air (`> 1.5 s` spans are flagged as `dead_air`). BGM sits at about `−22 to −28 LUFS` under narration, and the overall mix is `−14 LUFS` integrated. Your original audio should make up about 90%+ of the soundtrack's acoustic content.
+
+---
+
+## 6. Gate 4: Post-render QC (after `render.py`)
+
+- [ ] **G4.1** `check.py out/final.mp4 --timeline timeline.json --out check.json` reports **zero `fail`s**, including `copyright_cut_safety` and `duplicate_source_clips`.
+- [ ] **G4.2** Every `review_hints` entry has been looked at, especially `narration_bed_audio_leak`, `edge_speech_truncation`, `dead_air`, and `freeze_span`. Freeze spans are fine when they are deliberate 2.5D stills.
+- [ ] **G4.3** Contact sheet of the render (`frames.py out/final.mp4 --interval 5`) inspected: no logos or credits, no PiP borders, no mirrored on-screen text.
+- [ ] **G4.4** Re-confirm G2.3 (shot order), G2.4 (density), and G2.6 (trailer overlap) against the **final** timeline, not the plan.
+- [ ] **G4.5** Re-read the final narration against Gate 1 (G1.1–G1.3). Edits made for timing often cut commentary first, so check that it survived.
+
+---
+
+## 7. Gate 5: Upload and after upload
+
+- [ ] **G5.1 Test upload first.** Upload the render as **Private/Unlisted** to a separate test channel, wait 1–2 hours for HD processing and YouTube Studio **Checks**, and record the result. If Checks flag a window (for example `04:12–04:19` visual or audio), re-cut or stem-strip that exact window locally and re-test before uploading to the main channel.
+- [ ] **G5.2 Know the limit.** Passing Checks only clears automated matching at upload time. Studios re-scan when they add new reference files, and third-party vendors (Vobile, MarkMonitor, Corsearch, CODA) can file manual claims or DMCA strikes later, often once a video reaches about 10k–100k+ views *(community)*.
+- [ ] **G5.3 Claim response.** Do **not** dispute a claim on a recap with a copy-pasted "Section 107 fair use" notice. On a non-transformative plot summary, a disputed claim can turn into a **copyright strike** (three strikes terminate the channel). Escalate to the user with the claim details. Trim, mute, or remove the flagged segment, or accept the claim.
+
+---
+
+## 8. Reference: how YouTube enforcement works (why the rules exist)
+
+### Layer 1: Content ID fingerprinting (at upload and on later rescans)
+- **Audio:** spectral-peak fingerprints (melody, harmonics, transient timing). The film's **score is registered separately by music publishers**, so it is the most sensitive vector. Clean dialogue and SFX tend to match at around 3–6+ s *(community)*.
+- **Video:** spatiotemporal perceptual descriptors across frame sequences, not raw pixel hashes. They are built to survive resolution changes and re-encoding, letterboxing, static horizontal flips, static crop or zoom, global color shifts, and small uniform speed changes. That is why static "tricks" don't work, and why cut length, shot order, and footage density matter more.
+
+### Layer 2: Rights-holder match policies (YouTube Content Manager)
+A match becomes a claim (Monetize / Track / Block) only if the rights holder's policy conditions are met:
+
+| Condition | Measures | Recap impact |
+|---|---|---|
+| Match type | Audio / Video / Audio+Video | Muting audio removes audio-based rules. Video-only rules remain. |
+| Single continuous match | Longest unbroken matched segment | Often reported around 5–10 s *(community)*. This is where the `< 5 s` rule comes from. |
+| User video match amount | **Cumulative** seconds or % of *your* video | Many 3 s clips can still add up to a claim. Hence G2.4 density. |
+| Reference match amount | Seconds or % of the *reference* file | **Trailer trap:** 12 s is 0.16% of a 2 h film but 10% of a 2 min trailer. Hence G0.3, G1.7, and G2.6. |
+| Territory | Per-country actions | Blocks are common where a title's release window is active. |
+
+### Layer 3: Third-party anti-piracy vendors
+Vendors such as Vobile, MarkMonitor, Corsearch, and CODA have manual-claim access. They search by title, actors, plot keywords, transcripts, and frame similarity, then file manual claims (which take 100% of revenue) or DMCA takedowns (strikes).
+
+### Layer 4: YouTube Partner Program review
+- **Reused content:** third-party footage without significant original commentary or educational value. Pure chronological retellings are often judged non-transformative.
+- **Inauthentic content** (renamed from "repetitious content" in July 2025): mass-produced, templated videos such as generic AI scripts over assembly-line montages. AI voice is allowed. Low-effort templating is not.
+
+### What works and what doesn't
+
+| Technique | Effect on matching | Verdict |
+|---|---|---|
+| Micro-cuts (`1.5–3.5 s`) + non-linear shot order | High | Primary defense |
+| Vocal stem isolation on `orig` dialogue | High | Required whenever score plays under a line |
+| Freeze frames with 2.5D pan / callouts | High (held segment ≈ no video match) | Use for density breaks |
+| Keyframed moving zoom/pan | Moderate (helper) | Use for polish, not as protection |
+| Static horizontal flip | Low / outdated | Eyeline matching only. Mirrored text looks cheap. |
+| Uniform speed-up | Low | Pacing only |
+| LUTs / contrast / grain | Very low | Branding only |
+| PiP border / template frame | Ineffective and harmful | Never. Inner frame still matches, and reviewers flag it as spam. |
+
+---
+
+## 9. Legal reality: avoiding Content ID is not fair use
+
+- Retelling a fictional plot in order can be an unauthorized **abridgment** (derivative work), not fair use. See *Twin Peaks Productions v. Publications International*, 996 F.2d 1366 (2d Cir. 1993). After *Andy Warhol Foundation v. Goldsmith* (2023), commercial uses that serve the same purpose as the original get less latitude. Detailed synopses that substitute for watching the film fail factor 1 (purpose) and factor 4 (market harm).
+- Getting past Content ID only means a machine did not match the video. It says nothing about legality.
+- The sustainable path is **genuine commentary**: critique *why* the film works or fails, not only *what happens next*. Gate 1 exists for this reason.
+- Agents must not give the user legal advice beyond pointing out these risks. For disputes, counter-notifications, or high-value titles, recommend the user talk to a qualified lawyer.
+
+---
+
+## 10. Automation status (keep updated)
+
+| Item | Status |
+|---|---|
+| H1, H2 clip ceiling and middle trim | **[auto]** `check.py` → `copyright_cut_safety` |
+| H4 duplicate source intervals | **[auto]** `check.py` → `duplicate_source_clips` |
+| H3 word boundaries, H5 bed leak | Partial: `review_hints` (`edge_speech_truncation`, `narration_bed_audio_leak`) |
+| G2.3 monotonic shot-order runs | **[manual]**: candidate for a new `check.py` warn |
+| G2.4 raw-footage density % | **[manual]**: candidate (sum of clip durations ÷ runtime) |
+| G0.3 / G2.6 trailer overlap | **[manual]**: candidate (needs a per-project `trailer_shots` list) |
+| G3.2 stem separation of `orig` clips | **[manual]**: candidate (timeline flag such as `audio_stem: "vocals"`) |
+| Gate 1 commentary density | **[manual]** |
+
+When a manual item gets automated, update its tag here and in the gate lists above.

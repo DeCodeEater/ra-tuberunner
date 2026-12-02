@@ -42,6 +42,8 @@ Optional companion tools (read `timeline.json` one-way without affecting the cor
 
 ## 3. Production Workflow & Iteration
 
+> **Copyright gates (mandatory):** Read `COPYRIGHT_SAFETY.md` at the workspace root before step 1, and log each gate in `EDIT_PLAN.md`: Gate 0 at step 1, Gate 1 while writing narration in step 3, Gates 2–3 before rendering in steps 4–5, Gate 4 after `check.py` in step 5, and Gate 5 before publishing. A FAIL blocks the next step.
+
 1. **Confirm Requirements & Aspect Ratio (Mandatory Before Starting)**: Run `probe.py` first to inspect source orientation; if not explicitly specified by the user, **you must ask the user to confirm the target aspect ratio and framing mode before planning or rendering** (recommend based on source footage and platform: `3:4` full-bleed / `9:16` / `16:9`, and `cover` full-bleed crop vs. `contain` letterbox/pillarbox preserving original aspect), and record this in `BRIEF.md` alongside language, narration/original-audio mode, and network authorization.
 2. **Probe & Visual Footage Review**: Run `transcribe.py` and `frames.py` to generate contact sheets; inspect both frames and transcripts to write `MEDIA_NOTES.md`.
 3. **Draft Edit & Audio-Visual Plan**: Write `EDIT_PLAN.md` following `references/editorial-craft.md` for 30–240s shorts or `references/long-form.md` for multi-episode long-form recaps (pause here if user sign-off is needed).
