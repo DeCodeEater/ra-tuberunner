@@ -16,6 +16,10 @@
 
 The cutting rules below are the automated core of that rulebook. If the two disagree, the stricter rule wins.
 
+## Brand Style (long-form recaps and thumbnails)
+
+For any long-form 16:9 recap edit, packaging, or thumbnail, read [BRAND_STYLE.md](BRAND_STYLE.md) and use the `movie-recaps-visual-style` skill (`.agents/skills/movie-recaps-visual-style/SKILL.md`) for editing and thumbnail craft. Titles use `movie-recaps-title-style`. The Next Prime Recap thumbnail guide is retired; don't recreate it. Precedence: copyright rules > BRAND_STYLE.md > skill.
+
 ## Copyright-Safe Video Cutting Rules
 
 All video compilations and movie/TV recaps in this workspace must follow these rules to avoid YouTube Content ID matches on both video and audio tracks:

@@ -163,7 +163,7 @@ Audited the live CapCut draft (`D:/Capcut/Projects/CapCut Drafts/EOT FULL RECAP`
 - Backup before this change: `out/capcut_backup_2026-12-02_pre_spotter_vo/`.
 
 ## Fix 7: Spotter narration rewrite (2026-12-02)
-- Rewrote all 90 narration blocks in the Spotter voice ([SCRIPT_V6_SPOTTER.md](SCRIPT_V6_SPOTTER.md)). Each block keeps its exact start time, so the picture edit is untouched, and each line fits before the next narration or dialogue. Fish Audio `s2.1-pro-free`, same voice as v4, leveled to −14 LUFS. All captions were rebuilt from the new text (512 caption segments).
+- Rewrote all 90 narration blocks in the Spotter voice (v6 script, retired and since deleted). Each block keeps its exact start time, so the picture edit is untouched, and each line fits before the next narration or dialogue. Fish Audio `s2.1-pro-free`, same voice as v4, leveled to −14 LUFS. All captions were rebuilt from the new text (512 caption segments).
 - Two iterations: the first draft cut too much (480 s of VO → 46 dead-air gaps). The lines were lengthened until there were 0 gaps > 1.5 s between narration and dialogue. Final VO: 539 s.
 - Backup: `out/capcut_backup_2026-12-02_pre_spotter_rewrite/`.
 
@@ -238,3 +238,56 @@ Draft: [SCRIPT_V7_FULL_NARRATION.md](SCRIPT_V7_FULL_NARRATION.md). All 88 orig d
 - Final checks: H1 max 4.82 s, H2 0 fails, H4 0 overlaps, gapless, 0 audible clips, 0 missing media, 6 draft copies identical (md5 4f13be51…).
 - Backup: `out/capcut_backup_2026-12-02_pre_shuffle_v7/`.
 - Still open: G2.4 footage density (100% raw; non-freeze options to propose), G0.2 tier note, G0.3/G1.7/G2.6 trailer inventory, G3.3 BGM license record.
+
+## Cleanup (2026-12-02)
+- Deleted superseded files: `SCRIPT.md`, `SCRIPT.docx`, `EDIT_PLAN.docx`, `SCRIPT_V6_SPOTTER.md`, `V3_SCRIPT_BRIEF.md` (all still in git history), plus local intermediates in `media/` (v3 render work, `source_vocals.mkv`, Demucs stems, `freeze_v7/`, one-off scripts, QA sheets) and old renders/backups in `out/`. Paths to those files in the log above are historical.
+- Kept: everything the CapCut draft "EOT FULL RECAP" uses (`media/bgm`, `vo_v3`, `vo_v4`, `vo_v5_spotter`, `vo_v7`; 149 files, 0 missing), `media/voice_ref`, transcripts, `probe.json`, the thumbnail source frame, the v8 thumbnail options, and the latest backup `out/capcut_backup_2026-12-02_pre_shuffle_v7/`.
+
+## Copyright Gate 2: G2.4 risk acceptance (2026-12-02)
+- **G2.4 footage density → FAIL, risk accepted by the user.** The draft is 100% raw footage. The user chose to match Movie Recaps (about 100% footage) for this video only. Future videos must meet G2.4 (≤ ~70% raw footage, see BRAND_STYLE.md §6).
+
+## Style audit vs. Movie Recaps (2026-12-02)
+Scanned the live CapCut draft (saved 13:29) against `.agents/skills/movie-recaps-visual-style/`. Audio was measured from an ffmpeg rebuild of the draft's narration and music, including the volume keyframes.
+
+| Metric | This draft | Movie Recaps | Verdict |
+|---|---|---|---|
+| Cuts/min | 28.2 | 36.8 (29–41) | Too slow |
+| Median / mean shot | 1.97 / 2.12 s | 1.50 / 1.62 s | Too long |
+| Shots < 3 s / 3–5 s | 84.7% / 15.3% | 94.9% / ~4% | Too many long shots |
+| Hook 0–30 s / Q2 cuts/min | 38.0 / 24.9 | 41.0 / 37.2 | Hook OK, Q2 slowest |
+| Longest clip | 4.82 s | ~4.5 s | OK (H1 passes) |
+| Same-scene trims | 45.7% of cuts | 37.6% | OK |
+| Transitions | 100% hard cuts, no fades | ~98% hard, fade in/out | Add open and end fades |
+| Speed | 310/404 clips slowed (0.55–0.94×), 48 below 0.85× | 1.00× | Off-style; G2.5 limit 0.85× |
+| Zoom / flip / keyframes / scale | none | none | OK |
+| Aspect and grade | native, letterbox kept | native | OK |
+| Film audio | 0% (all 404 muted) | 0% | OK |
+| SFX | none | none | OK |
+| Captions | 796, ALL CAPS, 91.7% of runtime | none | Off-style |
+| Title card / name tags / watermark / end card | none | all four | Missing |
+| B&W gore | none applied | 3.6% median | Spot-check blood shots |
+| Music | 3 tracks swapping, levels 0.17–0.49 | 1 bed, flat | Off-style |
+| Voice-to-music gap | ~14 dB (VO −14.2, bed −28.0 LUFS) | ~24 dB | Music too loud |
+| Mix | −14.1 LUFS, LRA 1.4, peak −1.7 dB | −17.9 LUFS, LRA 1.7 | Matches brand (−14) |
+| Narration pauses | median 0.47 s; ≥ 1.0 s at 8:34 (1.39 s) and 12:34 (1.03 s) | median 0.49 s, none ≥ 1.0 s | Fix 2 gaps |
+
+## Fix 11: Movie Recaps style pass (2026-12-02)
+Backup: `out/capcut_backup_2026-12-02_pre_style_fix/` (whole draft folder). Written to all 4 draft copies (md5 b68d9164…) plus `draft_meta_info.json` duration. The planner and validator scripts lived in the session scratchpad.
+
+- **Re-pace at 1.00×:** all 404 slots back to normal speed (310 had been slowed to 0.55–0.94×). 136 long slots were split into ~1.5 s pieces (1.25 s in the hook), with ≥ 1.05 s of film skipped between pieces of a slot. Pieces stay near the matched moment. 26 pieces moved more than 3 s; each was checked against its matched frame, and 5 that had jumped scenes were placed by hand (corridor/taser 1:40–1:46, Alpha death 4:13–4:20). Slots 119/120 were rebalanced (5.66 s / 2.96 s) because the hook reuses the start of the burned-face shot. Result: 560 clips, 39.1 cuts/min, median 1.50 s, max 2.96 s, hook 44 c/m. H1 0, H2 0, H4 0, longest forward run 6.
+- **Captions removed:** all 796.
+- **Overlays (PNG photo clips, opacity keyframes):**
+  - title card `Edge of Tomorrow (2014)` in the bottom bar, 0.5–4.0 s
+  - name tags, each placed next to the character and checked on real frames: Cage 0:47.2, Brigham 0:50.8, Farell 1:52.8, Rita 2:40.1, Griff 2:43.4, Kimmel 3:20.3, Carter 6:21.3, Ford 12:09.9 (Skinner not tagged: never clearly visible)
+  - watermark `© Ra Movie Recaps` from 1:15
+  - 10 s end card at 14:17.6
+- **Fades:** 0.75 s from black at the open; 0.5 s to black into the end card. Runtime is now 14:27.6.
+- **Black-and-white gore:** 4 clips rendered from the film with `hue=s=0` into `media/bw/`: burned face at 0:00 and 4:19, Griff's bloody face at 12:53.6, body on the ground at 13:19.7.
+- **Music:** one bed, `media/bgm/04_bed_flat.wav`. Built from `02_loop_norm.wav`: looped with crossfades, −8 dB EQ cut around 1.7 kHz, loudness-flattened to −35.2 LUFS (LRA 1.8), 1 s fade-in, 4 s fade-out under the end card. It replaces the 3 swapping tracks.
+- **Pauses:** VO blocks n53, n56, n66, n80 moved 0.15–0.5 s earlier. Longest narration silence is now 0.92 s (was 1.37 s).
+- **Measured mix (rebuild):** −14.2 LUFS, LRA 1.4, peak −1.7 dB; voice-to-music gap 21.0 dB.
+- **Still open:**
+  - narrator CTA line for the end card (needs the user's approval before recording)
+  - G3.3 license record for the AI-generated music
+  - G0.3 trailer inventory
+  - export and run Gate 4 (`check.py`) on the render

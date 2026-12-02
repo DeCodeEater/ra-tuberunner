@@ -1,0 +1,157 @@
+# Brand Style: Long-Form Movie Recaps
+
+**Who reads this:** every agent or editor making a long-form 16:9 recap or its thumbnail in this workspace.
+**What it is:** our channel's own look, sound and identity. The editing and thumbnail *craft* comes from the `movie-recaps-visual-style` skill ([SKILL.md](.agents/skills/movie-recaps-visual-style/SKILL.md)), which was measured from Movie Recaps (`@movierecapsofficial`). This file sets the brand tokens that skill points to, and records where we deliberately differ from the competitor.
+
+**Precedence:** [COPYRIGHT_SAFETY.md](COPYRIGHT_SAFETY.md) / [AGENTS.md](AGENTS.md) > this file > the skill. Vertical Shorts are out of scope (they keep the Yandou + `video-recap` packaging styles).
+
+> **Channel:** Ra Movie Recaps. Reusable brand assets live in [assets/brand/](assets/brand/) (`watermark.png`, `end_card.png`).
+
+---
+
+## 1. Brand Promise
+
+**"The whole film, told fast and clean."** A calm, confident narrator, a cut every second and a half, nothing on screen that isn't the film or the story. The polish is in what we leave out: no captions, no zooms, no sound effects, no YouTuber graphics.
+
+What makes us *us* rather than a Movie Recaps clone:
+
+1. **Our narrator's point of view.** Every video carries a thesis and commentary beats (rulebook G1.1/G1.2), with occasional Spotter-style observations used sparingly (intro, a couple of act turns, ending).
+2. **Our own identity elements:** name, watermark, end card, chapter cards, accent color and music bed. Never reuse the competitor's watermark text, end-card asset, outro audio, or music loop.
+
+---
+
+## 2. Color Tokens
+
+| Token | Hex | Use |
+|---|---|---|
+| `ink` | `#000000` | Letterbox bars, end card, chapter cards |
+| `paper` | `#FFFFFF` | All in-video text |
+| `ember` (brand accent) | `#D98A2B` | Brand marks only: the end-card rule, chapter-card numbers. Never on footage, never on thumbnails as a graphic |
+| `shadow` | `#000000` at 60% | Name-tag outline and drop shadow |
+
+Footage keeps its native grade: no channel LUT, grain or vignette. Thumbnail palettes are chosen per film (skill §5.3), not from these tokens.
+
+---
+
+## 3. Typography
+
+| Role | Font (fallback) | Weight / style | Size @1080p | Color |
+|---|---|---|---|---|
+| Intro title card | **Inter** (Arial) | Bold Italic, Title Case | 54 px | `paper` |
+| Character name tag | **Inter** (Arial) | SemiBold, Title Case | 52 px | `paper` + 2–3 px `ink` outline + soft `shadow` drop shadow, no box |
+| Watermark | **Georgia** (Times New Roman) | Regular | 30 px | `paper` at 18% opacity |
+| Chapter card | **Georgia** | Number: Regular small caps in `ember`; title: Regular, Title Case | 40 px / 72 px | `ember` / `paper` |
+| End card | **Georgia** | Wordmark Regular caps; CTA Bold caps | 90 px | `paper` |
+
+Inter is a free Google font; install it (and make sure CapCut sees it) before the first render. If it's missing, use the fallback consistently for the whole video.
+
+**How we build text in CapCut:** render the title card, name tags, watermark and end card as full-canvas 1920×1080 transparent PNGs (Pillow) and place them as photo clips on overlay tracks, with opacity keyframes for the fades. CapCut only reliably loads fonts from its own library, so PNGs are the only way to get Georgia and the exact stroke and shadow, and they can be previewed on real frames before import. Edge of Tomorrow used Arial (Inter wasn't installed).
+
+---
+
+## 4. Identity Elements
+
+### 4.1 Intro title card
+`Movie Title (YYYY)`, centered inside the bottom letterbox bar (`y = 93.8%`); in films without bars, same anchor with the name-tag shadow. Fade in from 0.5 s over 0.4 s, hold, fade out by 4.0 s. The video opens with a ~0.75 s fade from black. **No logo bumper or channel intro.**
+
+### 4.2 Character name tags
+First name, first appearance only, placed next to that character (not on a fixed line). 0.25 s fade-in on the word where the narrator says the name; exit on the shot cut. Must never cover a face.
+
+### 4.3 Watermark
+Text: `© Ra Movie Recaps`. Bottom-right **inside the picture**, just above the bottom bar, 2% in from the right edge. **Hidden during the hook**; fades in at ~75 s and stays until the end card.
+
+### 4.4 Chapter cards (our addition)
+Solid `ink`, chapter number in `ember` small caps above a short `paper` title (e.g. `II` / `The Loop Breaks`). 2.0–3.0 s, 0.3 s fade in and out, narration continues over them (no dead air). Use them at act transitions, where the thesis and commentary lines land. They also count toward the rulebook's G2.4 non-footage time.
+
+### 4.5 End card
+Pre-rendered once and reused: [`assets/brand/end_card.png`](assets/brand/end_card.png), plus a recorded CTA line by our narrator (still to record; the user approves the line first):
+
+- **Duration:** 10.0 s; the final clip fades to black (0.5 s) into it.
+- **Background:** solid `ink`.
+- **Top (y ≈ 17%):** `RA MOVIE RECAPS` wordmark in Georgia caps, with a thin 2 px `ember` rule beneath it.
+- **Bottom (y ≈ 83%):** `SUBSCRIBE FOR THE NEXT ONE` in Georgia Bold caps.
+- **Middle 21–78% of the height:** empty, for YouTube's end-screen video and subscribe elements.
+- **Audio:** narrator CTA finishes ~4 s before the end; the music bed plays out and fades over the last 4 s.
+
+---
+
+## 5. Editing Signature
+
+Follow the skill (§2–3) without exceptions except these brand decisions:
+
+- **Rhythm:** median shot 1.5 s, hook 40–48 cuts/min, body 35–39, no clip over 4.5 s.
+- **Cuts:** ~97% hard cuts; ≤ 0.35 s dissolves only for time passing; fades only at open, act breaks and end card.
+- **Framing:** native aspect ratio and grade; pure black bars; no zooms, mirroring, speed changes or freeze frames.
+- **Censorship:** graphic violence in full-frame B&W; gore kept in color gets a soft feathered blur; never pixelate.
+- **Text:** only the five elements above (title card, name tags, watermark, chapter cards, end card). No subtitles or captions.
+
+---
+
+## 6. Copyright Rulebook vs. the Competitor's Look
+
+The competitor runs ~100% raw footage in near-chronological order. Our rulebook overrides that:
+
+- **G2.3 shot order:** shuffle shots inside scenes (no run of more than 6 forward clips). This doesn't change the look.
+- **G2.4 footage density (≤ ~70% raw footage):** the brand-approved non-footage devices are, in order of preference:
+  1. chapter cards (§4.4)
+  2. the end card
+  3. context stills, maps or production stills with a slow fade
+  4. trimming footage so narration runs over chapter cards instead of filler shots
+
+  **Freeze frames are not used** (the user rejected them). If a video can't reach the target with these, log the shortfall in the Gate 2 log and ask the user to accept the risk in writing. Don't add other devices across the timeline without approval.
+- **H7 / Gate 1 commentary:** required. The minimalist look must never become a pure retelling.
+
+---
+
+## 7. Sound
+
+| Item | Brand rule |
+|---|---|
+| Original movie audio | **None.** Every clip muted; no `orig` clips |
+| Narration | One consistent narrator voice across all videos, center mono. ~0.5 s median pause, chain ~0.25 s inside a thought, ~0.85 s after big moments, **no silence ≥ 1.0 s** |
+| Music | **One owned or licensed dark-ambient, non-percussive bed per video**, looped from 0:00, no track changes. Log the source and license (G3.3). Prefer one recurring "signature" bed across videos for recognition |
+| Bed level | Static, **20–24 dB under the narration**, little or no ducking; cut 800–3000 Hz on the bed |
+| SFX | **None** |
+| Master | **−14 LUFS integrated, −1.5 dBTP, LRA ≤ 3 LU** |
+
+**Why −14 LUFS and not the competitor's −18:** YouTube turns loud videos down to about −14 LUFS but does not turn quiet ones up, so a −18 master plays ~4 dB quieter than the videos around it. −14 is also what `render.py` and rulebook G3.4 target. We keep the competitor's flat, compressed feel (low LRA) and the large voice-to-bed gap. With the voice at about −14 LUFS, the bed sits around −34 to −38 LUFS. That's quieter than G3.4's "about −22 to −28" guide, which is fine because G3.4's goal is voice dominance.
+
+### `timeline.json` defaults for long-form
+
+```json
+{
+  "canvas": {"width": 1920, "height": 1080, "fps": "30000/1001"},
+  "subtitles": [],
+  "mix": {"target_lufs": -14.0, "true_peak_dbtp": -1.5,
+          "duck": {"bgm_under_narration": 1.0}}
+}
+```
+
+Set the bed's `audio.bgm[].gain` by measurement so it lands 20–24 dB under the narration, and don't pass `--sync-subtitles` to `tts.py`.
+
+---
+
+## 8. Thumbnails
+
+Use the skill's thumbnail system (§5) as written:
+
+- text-free photorealistic cinema still
+- nobody looks at the camera, no exaggerated faces
+- cool desaturated base with one film-specific accent
+- mean luma 95–135
+- one anomaly readable in under 0.5 s
+
+No logo, watermark, `RECAP` badge or border on thumbnails: the brand shows through consistency, not marks. Every thumbnail depicts something true to its film. Titles follow `movie-recaps-title-style` and never repeat what the thumbnail shows.
+
+---
+
+## 9. Brand QC (add to the Gate 4 log)
+
+- [ ] Opens with a fade from black and the title card in the bottom bar; no logo bumper
+- [ ] Name tags only on first appearance, synced to the spoken name, faces clear
+- [ ] Watermark `© Ra Movie Recaps` hidden in the hook, present after ~75 s, 18% opacity
+- [ ] Chapter cards at act transitions, in brand fonts and colors
+- [ ] Our end card (10.0 s), not a copied asset; middle area empty
+- [ ] No subtitles, SFX, zooms, freeze frames, or original movie audio
+- [ ] −14 LUFS / −1.5 dBTP; bed 20–24 dB under the voice; music license logged
+- [ ] G2.4 density % recorded, plus how it was reached (or the user's risk acceptance)

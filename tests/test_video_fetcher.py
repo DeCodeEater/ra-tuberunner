@@ -41,8 +41,8 @@ class VideoFetcherTests(unittest.TestCase):
             "https://www.youtube.com/@Yandou-stories",
         )
         self.assertEqual(
-            normalize_channel_base_url("https://www.youtube.com/@Nextprimerecap/videos"),
-            "https://www.youtube.com/@Nextprimerecap",
+            normalize_channel_base_url("https://www.youtube.com/@movierecapsofficial/videos"),
+            "https://www.youtube.com/@movierecapsofficial",
         )
         self.assertEqual(
             build_tab_urls("https://www.youtube.com/@Yandou-stories/", "videos"),

@@ -15,7 +15,7 @@ A friend on the couch who has seen the movie five times and catches what everyon
 7. **Density: sparingly.** A joke lands because it is rare. Aim for one Spotter beat every 3-4 minutes (intro, a couple of act turns, the ending), not every line. Analysis beats that meet Gate 1 do not have to be jokes.
 
 ## Lines in use (Edge of Tomorrow)
-A full Spotter rewrite ([SCRIPT_V6_SPOTTER.md](SCRIPT_V6_SPOTTER.md)) was tried and retired as too joke-heavy. These three beats are the ones in use. A fourth ("Small problem: he can't even find the safety.") was cut from the hook: the safety gag hasn't been set up that early.
+A full Spotter rewrite (v6, since deleted) was tried and retired as too joke-heavy. These three beats are the ones in use. A fourth ("Small problem: he can't even find the safety.") was cut from the hook: the safety gag hasn't been set up that early.
 | Time | Line |
 |---|---|
 | 2:17 | A pink bathrobe. A "Mimic This" T-shirt. Yep, humanity's last hope. |

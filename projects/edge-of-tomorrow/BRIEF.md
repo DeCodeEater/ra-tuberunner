@@ -3,7 +3,7 @@
 ## 1. Project & Deliverable Scope
 - **Title**: *Edge of Tomorrow* (2014) — Chronological Extended Action Recap (V3)
 - **Working Directory**: `projects/edge-of-tomorrow/`
-- **Current Phase Scope**: V3 extended script (`25–30` min), edit plan, Fish Audio voiceover synthesis, strict visual-matched shot planning, and `render.py` video compilation (`BRIEF.md`, `MEDIA_NOTES.md`, `EDIT_PLAN.md`, `SCRIPT.md`, `timeline.json`, `tts.py --engine fish`, and `render.py`).
+- **Current Phase Scope**: V3 extended script (`25–30` min), edit plan, Fish Audio voiceover synthesis, strict visual-matched shot planning, and `render.py` video compilation (`BRIEF.md`, `MEDIA_NOTES.md`, `EDIT_PLAN.md`, `SCRIPT.md` (superseded by `SCRIPT_V7_FULL_NARRATION.md`), `timeline.json`, `tts.py --engine fish`, and `render.py`).
 - **Language**: English
 
 ## 2. Source Footage Specifications (`media/probe.json`)

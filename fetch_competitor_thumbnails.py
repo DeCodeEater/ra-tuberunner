@@ -23,8 +23,8 @@ from fetch_competitor_scripts import (
     strip_emoji,
 )
 
-DEFAULT_CHANNEL_URL = "https://www.youtube.com/@Nextprimerecap/videos"
-DEFAULT_OUTPUT_DIR = Path("competitor thumbnails") / "nextprimerecap"
+DEFAULT_CHANNEL_URL = "https://www.youtube.com/@movierecapsofficial/videos"
+DEFAULT_OUTPUT_DIR = Path("competitor thumbnails") / "movierecapsofficial"
 DEFAULT_CACHE_DIR = Path(".cache") / "thumbnails"
 DEFAULT_LIMIT = 50
 DEFAULT_COLS = 5
