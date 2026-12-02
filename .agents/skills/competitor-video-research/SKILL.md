@@ -26,9 +26,25 @@ uv run python fetch_competitor_videos.py <channel_url> \
 - `--top-n 5`: Number of all-time highest-view videos to include.
 - `--recent-n 5`: Number of newest uploads to include.
 - `--max-height 360`: Caps downloads at 360p MP4 (compact, fast to download, and fast for AI agent analysis). Increase to `480` or `720` only if fine on-screen text is unreadable at 360p.
-- `--max-scan N`: Optional limit on playlist entries scanned per tab (`0` scans the entire tab).
+- `--max-scan N`: Optional limit on playlist entries scanned per tab (`0` scans the entire tab). Combine with `--top-n 10 --recent-n 0` to pick the top 10 highest-viewed uploads from the N most recent videos.
 - `--skip-analysis`: Download MP4s only without running `analyze_reference.py`.
+- `--with-thumbnails`: Also download full-resolution thumbnails into `thumbnails/` and generate numbered contact sheets.
+- `--with-titles`: Also export title pattern analysis (`titles/analysis_report.md`, `titles/top_titles.txt`, `titles/manifest.json`) for the selected videos.
+- `--include-all-assets`: Shorthand that enables both `--with-thumbnails` and `--with-titles`.
 - `--refresh-catalog`, `--refresh-videos`, `--refresh-analysis`: Bypass cached catalog JSON, existing MP4s, or existing analysis outputs.
+
+### Example: Top 10 Highest-Viewed from Last 50 Uploads (All Assets)
+
+```bash
+uv run python fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial \
+  --content-type videos \
+  --max-scan 50 \
+  --top-n 10 \
+  --recent-n 0 \
+  --max-height 360 \
+  --include-all-assets \
+  --out-dir "competitor videos/movierecapsofficial-recent-top-10"
+```
 
 ## 2. Deduplicated Storage Layout
 

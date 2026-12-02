@@ -23,8 +23,12 @@ from fetch_competitor_scripts import (
     _is_transient_network_error,
     strip_emoji,
 )
-from fetch_competitor_thumbnails import slugify_title
-from fetch_competitor_titles import normalize_title
+from fetch_competitor_thumbnails import (
+    download_thumbnail,
+    generate_contact_sheets,
+    slugify_title,
+)
+from fetch_competitor_titles import export_title_analysis, normalize_title
 
 DEFAULT_CONTENT_TYPE = "videos"
 DEFAULT_TOP_N = 5
@@ -500,6 +504,8 @@ def _render_set_table(records: list[dict[str, Any]], rank_key: str) -> list[str]
                 links.append(f"[sheet]({rec['contact_sheet_path']})")
             if rec.get("metrics_path"):
                 links.append(f"[metrics]({rec['metrics_path']})")
+            if rec.get("thumbnail_path"):
+                links.append(f"[thumb]({rec['thumbnail_path']})")
             artifacts = " / ".join(links) if links else "n/a"
 
         lines.append(
@@ -518,6 +524,7 @@ def build_summary_markdown(manifest: dict[str, Any]) -> str:
     rec_agg = aggs["most_recent"]
     all_agg = aggs["all_unique"]
 
+    assets = manifest.get("assets") or {}
     lines: list[str] = [
         f"# Competitor Video Research: {channel['title']}",
         "",
@@ -527,34 +534,48 @@ def build_summary_markdown(manifest: dict[str, Any]) -> str:
         f"- **Unique Videos Downloaded:** {len(manifest['videos'])} "
         f"(Top {config['top_n']} Watched + Top {config['recent_n']} Recent, "
         f"Overlap: {manifest['overlap_count']})",
-        "",
-        "## Comparison: Top Watched vs Most Recent",
-        "",
-        "| Metric | Top Watched | Most Recent | All Unique |",
-        "| --- | --- | --- | --- |",
-        f"| Count | {top_agg['count']} | {rec_agg['count']} | {all_agg['count']} |",
-        f"| Median Views | {_fmt_views(top_agg['median_views'])} | {_fmt_views(rec_agg['median_views'])} | {_fmt_views(all_agg['median_views'])} |",
-        f"| Median Duration (s) | {_fmt_num(top_agg['median_duration_s'], 's', 1)} | {_fmt_num(rec_agg['median_duration_s'], 's', 1)} | {_fmt_num(all_agg['median_duration_s'], 's', 1)} |",
-        f"| Median File Size | {_fmt_num(top_agg['median_file_size_mb'], ' MB')} | {_fmt_num(rec_agg['median_file_size_mb'], ' MB')} | {_fmt_num(all_agg['median_file_size_mb'], ' MB')} |",
-        f"| Median Cuts/min | {_fmt_num(top_agg['median_cuts_per_min'], '', 1)} | {_fmt_num(rec_agg['median_cuts_per_min'], '', 1)} | {_fmt_num(all_agg['median_cuts_per_min'], '', 1)} |",
-        f"| Median Shot Length | {_fmt_num(top_agg['median_shot_s'], 's', 2)} | {_fmt_num(rec_agg['median_shot_s'], 's', 2)} | {_fmt_num(all_agg['median_shot_s'], 's', 2)} |",
-        f"| Median Loudness (LUFS) | {_fmt_num(top_agg['median_integrated_lufs'], '', 1)} | {_fmt_num(rec_agg['median_integrated_lufs'], '', 1)} | {_fmt_num(all_agg['median_integrated_lufs'], '', 1)} |",
-        f"| Median Active Audio Share | {_fmt_num(top_agg['median_active_audio_share'], '', 3)} | {_fmt_num(rec_agg['median_active_audio_share'], '', 3)} | {_fmt_num(all_agg['median_active_audio_share'], '', 3)} |",
-        "",
     ]
+    if assets.get("thumbnail_sheets"):
+        sheet_links = ", ".join(f"[{Path(p).name}]({p})" for p in assets["thumbnail_sheets"])
+        lines.append(f"- **Thumbnail Contact Sheets:** {sheet_links}")
+    if assets.get("titles_report_path"):
+        lines.append(
+            f"- **Title Analysis:** [analysis_report.md]({assets['titles_report_path']}) / "
+            f"[top_titles.txt]({assets.get('titles_list_path', '')})"
+        )
+    lines.extend(
+        [
+            "",
+            "## Comparison: Top Watched vs Most Recent",
+            "",
+            "| Metric | Top Watched | Most Recent | All Unique |",
+            "| --- | --- | --- | --- |",
+            f"| Count | {top_agg['count']} | {rec_agg['count']} | {all_agg['count']} |",
+            f"| Median Views | {_fmt_views(top_agg['median_views'])} | {_fmt_views(rec_agg['median_views'])} | {_fmt_views(all_agg['median_views'])} |",
+            f"| Median Duration (s) | {_fmt_num(top_agg['median_duration_s'], 's', 1)} | {_fmt_num(rec_agg['median_duration_s'], 's', 1)} | {_fmt_num(all_agg['median_duration_s'], 's', 1)} |",
+            f"| Median File Size | {_fmt_num(top_agg['median_file_size_mb'], ' MB')} | {_fmt_num(rec_agg['median_file_size_mb'], ' MB')} | {_fmt_num(all_agg['median_file_size_mb'], ' MB')} |",
+            f"| Median Cuts/min | {_fmt_num(top_agg['median_cuts_per_min'], '', 1)} | {_fmt_num(rec_agg['median_cuts_per_min'], '', 1)} | {_fmt_num(all_agg['median_cuts_per_min'], '', 1)} |",
+            f"| Median Shot Length | {_fmt_num(top_agg['median_shot_s'], 's', 2)} | {_fmt_num(rec_agg['median_shot_s'], 's', 2)} | {_fmt_num(all_agg['median_shot_s'], 's', 2)} |",
+            f"| Median Loudness (LUFS) | {_fmt_num(top_agg['median_integrated_lufs'], '', 1)} | {_fmt_num(rec_agg['median_integrated_lufs'], '', 1)} | {_fmt_num(all_agg['median_integrated_lufs'], '', 1)} |",
+            f"| Median Active Audio Share | {_fmt_num(top_agg['median_active_audio_share'], '', 3)} | {_fmt_num(rec_agg['median_active_audio_share'], '', 3)} | {_fmt_num(all_agg['median_active_audio_share'], '', 3)} |",
+            "",
+        ]
+    )
 
     by_id = {v["id"]: v for v in manifest["videos"]}
     top_records = [by_id[entry["id"]] for entry in manifest["top_watched"] if entry["id"] in by_id]
     recent_records = [by_id[entry["id"]] for entry in manifest["most_recent"] if entry["id"] in by_id]
 
-    lines.append(f"## Top {config['top_n']} Most Watched")
-    lines.append("")
-    lines.extend(_render_set_table(top_records, "top_rank"))
-    lines.append("")
-    lines.append(f"## Top {config['recent_n']} Most Recent")
-    lines.append("")
-    lines.extend(_render_set_table(recent_records, "recent_rank"))
-    lines.append("")
+    if top_records:
+        lines.append(f"## Top {config['top_n']} Most Watched")
+        lines.append("")
+        lines.extend(_render_set_table(top_records, "top_rank"))
+        lines.append("")
+    if recent_records:
+        lines.append(f"## Top {config['recent_n']} Most Recent")
+        lines.append("")
+        lines.extend(_render_set_table(recent_records, "recent_rank"))
+        lines.append("")
     return "\n".join(lines)
 
 
@@ -569,14 +590,21 @@ def run_competitor_video_research(
     out_dir: Path | None = None,
     cache_dir: Path = DEFAULT_CACHE_DIR,
     skip_analysis: bool = False,
+    with_thumbnails: bool = False,
+    with_titles: bool = False,
+    include_all_assets: bool = False,
     refresh_catalog: bool = False,
     refresh_videos: bool = False,
     refresh_analysis: bool = False,
     tab_fetcher: Callable[[str, int], tuple[str, list[dict[str, Any]]]] | None = None,
     video_downloader: Callable[[str, Path, int], Path] | None = None,
     analyzer: Callable[..., dict[str, Any]] | None = None,
+    thumbnail_downloader: Callable[..., dict[str, Any]] | None = None,
 ) -> dict[str, Any]:
     """Fetch catalog, download deduplicated top/recent videos, analyze locally, and write manifest/summary."""
+    want_thumbnails = with_thumbnails or include_all_assets
+    want_titles = with_titles or include_all_assets
+
     channel_title, catalog, _ = load_or_fetch_catalog(
         channel_url,
         content_type=content_type,
@@ -606,6 +634,11 @@ def run_competitor_video_research(
     if not skip_analysis:
         analyze_fn = analyzer or load_analyze_reference_fn()
 
+    thumb_dl_fn = thumbnail_downloader or download_thumbnail
+    thumbs_dir = dest_root / "thumbnails"
+    thumb_cache_dir = cache_dir.parent / "thumbnails"
+    thumb_sheet_records: list[dict[str, Any]] = []
+
     processed_records: list[dict[str, Any]] = []
     for idx, rec in enumerate(unique_records, start=1):
         entry = {
@@ -623,9 +656,30 @@ def run_competitor_video_research(
             "file_size_mb": None,
             "metrics_path": None,
             "contact_sheet_path": None,
+            "thumbnail_path": None,
             "metrics": None,
             "error": None,
         }
+
+        if want_thumbnails:
+            thumb_slug = slugify_title(str(rec.get("title") or "thumbnail"), max_len=50)
+            thumb_dest = thumbs_dir / f"{idx:02d}_{rec['id']}_{thumb_slug}.jpg"
+            try:
+                thumb_info = thumb_dl_fn(rec["id"], thumb_dest, thumb_cache_dir)
+                entry["thumbnail_path"] = thumb_dest.relative_to(dest_root).as_posix()
+                thumb_sheet_records.append(
+                    {
+                        "rank": rec.get("top_rank") or rec.get("recent_rank") or idx,
+                        "id": rec["id"],
+                        "title": rec["title"],
+                        "view_count": rec.get("view_count") or 0,
+                        "width": int(thumb_info.get("width") or 0),
+                        "height": int(thumb_info.get("height") or 0),
+                        "path": str(thumb_dest),
+                    }
+                )
+            except Exception as exc:
+                print(f"[WARN] Failed downloading thumbnail for {rec['id']}: {exc}", flush=True)
 
         try:
             video_path, from_cache = download_single_video(
@@ -673,6 +727,29 @@ def run_competitor_video_research(
 
         processed_records.append(entry)
 
+    assets: dict[str, Any] = {}
+    if want_thumbnails and thumb_sheet_records:
+        sheet_paths = generate_contact_sheets(
+            thumb_sheet_records,
+            thumbs_dir,
+            cols=5,
+            rows=2,
+        )
+        assets["thumbnail_sheets"] = [p.relative_to(dest_root).as_posix() for p in sheet_paths]
+
+    if want_titles and unique_records:
+        titles_dir = dest_root / "titles"
+        _, top_titles_path, report_path = export_title_analysis(
+            output_dir=titles_dir,
+            channel_title=channel_title,
+            channel_url=normalize_channel_base_url(channel_url),
+            all_videos=unique_records,
+            top_n=len(unique_records),
+            recent_n=len(unique_records),
+        )
+        assets["titles_list_path"] = top_titles_path.relative_to(dest_root).as_posix()
+        assets["titles_report_path"] = report_path.relative_to(dest_root).as_posix()
+
     by_id = {r["id"]: r for r in processed_records}
     top_resolved = [by_id[r["id"]] for r in top_records]
     recent_resolved = [by_id[r["id"]] for r in recent_records]
@@ -692,8 +769,11 @@ def run_competitor_video_research(
             "max_height": max_height,
             "max_scan": max_scan,
             "skip_analysis": skip_analysis,
+            "with_thumbnails": want_thumbnails,
+            "with_titles": want_titles,
         },
         "overlap_count": overlap_count,
+        "assets": assets,
         "top_watched": [{"id": r["id"], "rank": r["top_rank"]} for r in top_records],
         "most_recent": [{"id": r["id"], "rank": r["recent_rank"]} for r in recent_records],
         "aggregates": {
@@ -780,6 +860,21 @@ def build_arg_parser() -> argparse.ArgumentParser:
         help="Download videos only without running local ffmpeg analysis",
     )
     parser.add_argument(
+        "--with-thumbnails",
+        action="store_true",
+        help="Also download full-res thumbnails and generate a contact sheet",
+    )
+    parser.add_argument(
+        "--with-titles",
+        action="store_true",
+        help="Also export title pattern analysis for the selected videos",
+    )
+    parser.add_argument(
+        "--include-all-assets",
+        action="store_true",
+        help="Shorthand to enable both --with-thumbnails and --with-titles",
+    )
+    parser.add_argument(
         "--refresh-catalog",
         action="store_true",
         help="Bypass catalog cache and re-scan YouTube",
@@ -810,6 +905,9 @@ def main(argv: list[str] | None = None) -> int:
         out_dir=args.out_dir,
         cache_dir=args.cache_dir,
         skip_analysis=args.skip_analysis,
+        with_thumbnails=args.with_thumbnails,
+        with_titles=args.with_titles,
+        include_all_assets=args.include_all_assets,
         refresh_catalog=args.refresh_catalog,
         refresh_videos=args.refresh_videos,
         refresh_analysis=args.refresh_analysis,

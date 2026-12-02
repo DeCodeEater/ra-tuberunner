@@ -7,6 +7,8 @@ import tempfile
 import unittest
 from pathlib import Path
 
+from PIL import Image
+
 from fetch_competitor_videos import (
     build_format_selector,
     build_tab_urls,
@@ -180,3 +182,50 @@ class VideoFetcherTests(unittest.TestCase):
             self.assertEqual(len(analyzed_videos), 0)
             manifest_skip = json.loads((out_dir_skip / "manifest.json").read_text(encoding="utf-8"))
             self.assertEqual(manifest_skip["aggregates"]["all_unique"]["analyzed_count"], 0)
+
+    def test_include_all_assets_with_recent_zero(self) -> None:
+        catalog = _sample_catalog()
+
+        def fake_tab_fetcher(tab_url: str, max_scan: int) -> tuple[str, list[dict]]:
+            return "Sample Channel", catalog
+
+        def fake_downloader(url: str, dest_path: Path, max_height: int) -> Path:
+            dest_path.parent.mkdir(parents=True, exist_ok=True)
+            dest_path.write_bytes(b"0" * 512)
+            return dest_path
+
+        def fake_thumb_downloader(video_id: str, dest_path: Path, cache_dir: Path) -> dict:
+            dest_path.parent.mkdir(parents=True, exist_ok=True)
+            Image.new("RGB", (320, 180), (20, 40, 60)).save(dest_path, format="JPEG")
+            return {"width": 320, "height": 180, "source_url": "fake", "bytes": dest_path.stat().st_size, "cached": False}
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_root = Path(tmp)
+            result = run_competitor_video_research(
+                "https://www.youtube.com/@SampleChannel",
+                content_type="videos",
+                top_n=5,
+                recent_n=0,
+                max_height=360,
+                out_dir=tmp_root / "out_all",
+                cache_dir=tmp_root / "cache" / "videos",
+                skip_analysis=True,
+                include_all_assets=True,
+                tab_fetcher=fake_tab_fetcher,
+                video_downloader=fake_downloader,
+                thumbnail_downloader=fake_thumb_downloader,
+            )
+
+            manifest = result["manifest"]
+            self.assertEqual(len(manifest["videos"]), 5)
+            self.assertEqual(len(manifest["most_recent"]), 0)
+            self.assertTrue(manifest["assets"]["thumbnail_sheets"])
+            self.assertTrue((result["out_dir"] / manifest["assets"]["thumbnail_sheets"][0]).is_file())
+            self.assertTrue((result["out_dir"] / manifest["assets"]["titles_report_path"]).is_file())
+            self.assertTrue((result["out_dir"] / manifest["assets"]["titles_list_path"]).is_file())
+
+            summary_text = result["summary_path"].read_text(encoding="utf-8")
+            self.assertIn("Thumbnail Contact Sheets", summary_text)
+            self.assertIn("Title Analysis", summary_text)
+            self.assertIn("[thumb]", summary_text)
+            self.assertNotIn("Top 0 Most Recent", summary_text)
