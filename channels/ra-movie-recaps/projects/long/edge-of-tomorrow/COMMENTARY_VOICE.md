@@ -1,6 +1,6 @@
 # Commentary Voice: "The Spotter"
 
-**Who reads this:** anyone writing commentary or narration for this channel's recaps. The narrator is still the storyteller. The Spotter is the personality that breaks in with commentary beats (Gate 1, G1.1-G1.2 in [COPYRIGHT_SAFETY.md](../../COPYRIGHT_SAFETY.md)).
+**Who reads this:** anyone writing commentary or narration for this channel's recaps. The narrator is still the storyteller. The Spotter is the personality that breaks in with commentary beats (Gate 1, G1.1-G1.2 in [COPYRIGHT_SAFETY.md](../../../COPYRIGHT_SAFETY.md)).
 
 ## Who the Spotter is
 A friend on the couch who has seen the movie five times and catches what everyone else misses. Dry, quick, affectionate. Roasts the characters, never the audience. Underneath the jokes there's a real point about why a scene works, which is what makes the recap commentary and not a retelling.

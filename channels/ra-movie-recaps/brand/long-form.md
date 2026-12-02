@@ -1,11 +1,11 @@
 # Brand Style: Long-Form Movie Recaps
 
 **Who reads this:** every agent or editor making a long-form 16:9 recap or its thumbnail in this workspace.
-**What it is:** our channel's own look, sound and identity. The editing and thumbnail *craft* comes from the `movie-recaps-visual-style` skill ([SKILL.md](.agents/skills/movie-recaps-visual-style/SKILL.md)), which was measured from Movie Recaps (`@movierecapsofficial`). This file sets the brand tokens that skill points to, and records where we deliberately differ from the competitor.
+**What it is:** our channel's own look, sound and identity. The editing and thumbnail *craft* comes from the `ra-longform-visual-style` skill ([SKILL.md](../../../.agents/skills/ra-longform-visual-style/SKILL.md)), which was measured from Movie Recaps (`@movierecapsofficial`). This file sets the brand tokens that skill points to, and records where we deliberately differ from the competitor.
 
-**Precedence:** [COPYRIGHT_SAFETY.md](COPYRIGHT_SAFETY.md) / [AGENTS.md](AGENTS.md) > this file > the skill. Vertical Shorts are out of scope (they keep the Yandou + `video-recap` packaging styles).
+**Precedence:** [COPYRIGHT_SAFETY.md](../COPYRIGHT_SAFETY.md) / [AGENTS.md](../../../AGENTS.md) > this file > the skill. Vertical Shorts are out of scope: they follow [short-form.md](short-form.md) (the Yandou guide).
 
-> **Channel:** Ra Movie Recaps. Reusable brand assets live in [assets/brand/](assets/brand/) (`watermark.png`, `end_card.png`).
+> **Channel:** Ra Movie Recaps. Reusable brand assets live in [assets/](assets/) (`watermark.png`, `end_card.png`).
 
 ---
 
@@ -64,7 +64,7 @@ Text: `© Ra Movie Recaps`. Bottom-right **inside the picture**, just above the 
 Solid `ink`, chapter number in `ember` small caps above a short `paper` title (e.g. `II` / `The Loop Breaks`). 2.0–3.0 s, 0.3 s fade in and out, narration continues over them (no dead air). Use them at act transitions, where the thesis and commentary lines land. They also count toward the rulebook's G2.4 non-footage time.
 
 ### 4.5 End card
-Pre-rendered once and reused: [`assets/brand/end_card.png`](assets/brand/end_card.png), plus a recorded CTA line by our narrator (still to record; the user approves the line first):
+Pre-rendered once and reused: [`assets/end_card.png`](assets/end_card.png), plus a recorded CTA line by our narrator (still to record; the user approves the line first):
 
 - **Duration:** 10.0 s; the final clip fades to black (0.5 s) into it.
 - **Background:** solid `ink`.
@@ -141,7 +141,7 @@ Use the skill's thumbnail system (§5) as written:
 - mean luma 95–135
 - one anomaly readable in under 0.5 s
 
-No logo, watermark, `RECAP` badge or border on thumbnails: the brand shows through consistency, not marks. Every thumbnail depicts something true to its film. Titles follow `movie-recaps-title-style` and never repeat what the thumbnail shows.
+No logo, watermark, `RECAP` badge or border on thumbnails: the brand shows through consistency, not marks. Every thumbnail depicts something true to its film. Titles follow `ra-longform-title-style` and never repeat what the thumbnail shows.
 
 ---
 

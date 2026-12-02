@@ -1,7 +1,7 @@
 # Visual Editing & Thumbnail Audit: Yandou Stories (烟斗侃故事)
 
 **Channel:** https://www.youtube.com/@Yandou-stories
-**Corpus:** 10 Shorts (top 5 by views + 5 most recent; no overlap) in `competitor videos/yandou-stories/videos/`, plus their 10 YouTube thumbnails in `competitor videos/yandou-stories/thumbnails/`.
+**Corpus:** 10 Shorts (top 5 by views + 5 most recent; no overlap) in `channels/ra-movie-recaps/research/videos/yandou-stories/videos/`, plus their 10 YouTube thumbnails in `channels/ra-movie-recaps/research/videos/yandou-stories/thumbnails/`.
 **Audience:** Claude Code agents building Yandou-style recap Shorts in this workspace.
 **Scope:** visual craft, motion, pacing, sound, and thumbnail layout only. Script, copy, and title analysis are out of scope.
 
@@ -150,7 +150,7 @@ Same-scene jump % = share of cuts that jump forward within the same shot. R−B 
 
 ### 4. Notes for using this in this workspace
 
-**Scope (user decisions, 2026-12-02 and 2026-12-03):** for **Shorts**, this guide is the complete spec, and Yandou's practice wins over the long-form house rules (full narration with no `orig` audio, BRAND_STYLE.md). **One exception: the 5-second rule applies to Shorts too.** Every clip must be under 5.0 s, same-shot forward jumps need a ≥ 1.0 s source skip, and `check.py copyright_cut_safety` must pass.
+**Scope (user decisions, 2026-12-02 and 2026-12-03):** for **Shorts**, this guide is the complete spec, and Yandou's practice wins over the long-form house rules (full narration with no `orig` audio, long-form.md). **One exception: the 5-second rule applies to Shorts too.** Every clip must be under 5.0 s, same-shot forward jumps need a ≥ 1.0 s source skip, and `check.py copyright_cut_safety` must pass.
 
 For Shorts, that means:
 

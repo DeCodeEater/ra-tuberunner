@@ -14,9 +14,18 @@ from typing import Any
 import yt_dlp
 
 DEFAULT_CHANNEL_URL = "https://www.youtube.com/@Yandou-stories/shorts"
-DEFAULT_OUTPUT_PATH = Path("competitor scripts") / "yandou-stories-top-50.txt"
+CHANNELS_ROOT = Path("channels")
+DEFAULT_FOR_CHANNEL = "ra-movie-recaps"
+DEFAULT_OUTPUT_NAME = "yandou-stories-top-50.txt"
 DEFAULT_CACHE_DIR = Path(".cache")
 DEFAULT_LIMIT = 50
+
+def research_dir(for_channel: str, kind: str) -> Path:
+    """Return channels/<for_channel>/research/<kind>: where competitor research for one of our channels lives."""
+    return CHANNELS_ROOT / for_channel / "research" / kind
+
+
+DEFAULT_OUTPUT_PATH = research_dir(DEFAULT_FOR_CHANNEL, "scripts") / DEFAULT_OUTPUT_NAME
 
 _EMOJI_PATTERN = re.compile(
     "["
@@ -689,8 +698,15 @@ def build_arg_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--output",
         type=Path,
-        default=DEFAULT_OUTPUT_PATH,
-        help="Destination .txt file path (default: %(default)s)",
+        default=None,
+        help="Destination .txt file path "
+        f"(default: channels/<for-channel>/research/scripts/{DEFAULT_OUTPUT_NAME})",
+    )
+    parser.add_argument(
+        "--for-channel",
+        default=DEFAULT_FOR_CHANNEL,
+        help="Which of OUR channels this research is for; output goes under "
+        "channels/<for-channel>/research/ (default: %(default)s)",
     )
     parser.add_argument(
         "--cache-dir",
@@ -707,7 +723,7 @@ def main() -> int:
     collect_top_transcripts(
         channel_url=args.url,
         limit=args.limit,
-        output_path=args.output,
+        output_path=args.output or research_dir(args.for_channel, "scripts") / DEFAULT_OUTPUT_NAME,
         cache_dir=args.cache_dir,
     )
     return 0

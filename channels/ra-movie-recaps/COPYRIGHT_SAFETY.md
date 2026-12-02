@@ -14,7 +14,7 @@
 
 ## 0. Shorts scope (user decision, 2026-12-02)
 
-For **Shorts**, [brand_analysis/visual_editing_audit.md](brand_analysis/visual_editing_audit.md) (the Yandou guide) is the complete editing, audio, caption, and thumbnail spec. The user accepted the added Content ID risk on 2026-12-02. **The 5-second rule is not exempt** (user decision, 2026-12-03). H1, H2, G2.2, G2.8, and G4.1 (`copyright_cut_safety`) apply to Shorts exactly as to long-form. Where Yandou holds a shot for 5 s or longer, split it with a ≥ 1.0 s trim or a cutaway. In Shorts gate logs, mark the items below `N/A (Shorts: Yandou guide)` and follow the guide instead:
+For **Shorts**, [brand/short-form.md](brand/short-form.md) (the Yandou guide) is the complete editing, audio, caption, and thumbnail spec. The user accepted the added Content ID risk on 2026-12-02. **The 5-second rule is not exempt** (user decision, 2026-12-03). H1, H2, G2.2, G2.8, and G4.1 (`copyright_cut_safety`) apply to Shorts exactly as to long-form. Where Yandou holds a shot for 5 s or longer, split it with a ≥ 1.0 s trim or a cutaway. In Shorts gate logs, mark the items below `N/A (Shorts: Yandou guide)` and follow the guide instead:
 
 | Item | Replaced for Shorts by |
 |---|---|
@@ -32,7 +32,7 @@ For **Shorts**, [brand_analysis/visual_editing_audit.md](brand_analysis/visual_e
 
 ## 1. Hard rules (always on for long-form; see Section 0 for Shorts)
 
-These copy and extend the rules in [AGENTS.md](AGENTS.md). If the two ever disagree, the stricter rule wins, except where Section 0 replaces an item for Shorts.
+These copy and extend the cutting rules in [policies/copyright-core.md](../../policies/copyright-core.md). If the two ever disagree, the stricter rule wins, except where Section 0 replaces an item for Shorts.
 
 | # | Rule | Threshold | Enforced |
 |---|---|---|---|
@@ -70,7 +70,7 @@ Apply this during drafting and again on the final read-through.
 - [ ] **G1.7 Avoid trailer money shots.** Planned key visuals are not clustered on shots from the G0.3 trailer inventory. Where a trailer shot is essential, use it briefly (`≤ 2 s`) and not next to other trailer shots.
 - [ ] **G1.8 Metadata hygiene (PROMO.md).** Titles, descriptions, and tags never include "Full Movie", "Watch Free", "Free Download", or similar piracy-style terms.
 
-> **Chronology note:** [long-form-script.md](.agents/skills/video-recap/references/long-form-script.md) requires the **story** to move forward with no spoilers. That still applies. G2.3 below is about **shot order inside a scene**, not story order: narration keeps moving forward while the pictures under it are shuffled locally.
+> **Chronology note:** [long-form-script.md](../../.agents/skills/video-recap/references/long-form-script.md) requires the **story** to move forward with no spoilers. That still applies. G2.3 below is about **shot order inside a scene**, not story order: narration keeps moving forward while the pictures under it are shuffled locally.
 
 ---
 

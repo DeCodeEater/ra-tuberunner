@@ -244,10 +244,10 @@ Draft: [SCRIPT_V7_FULL_NARRATION.md](SCRIPT_V7_FULL_NARRATION.md). All 88 orig d
 - Kept: everything the CapCut draft "EOT FULL RECAP" uses (`media/bgm`, `vo_v3`, `vo_v4`, `vo_v5_spotter`, `vo_v7`; 149 files, 0 missing), `media/voice_ref`, transcripts, `probe.json`, the thumbnail source frame, the v8 thumbnail options, and the latest backup `out/capcut_backup_2026-12-02_pre_shuffle_v7/`.
 
 ## Copyright Gate 2: G2.4 risk acceptance (2026-12-02)
-- **G2.4 footage density → FAIL, risk accepted by the user.** The draft is 100% raw footage. The user chose to match Movie Recaps (about 100% footage) for this video only. Future videos must meet G2.4 (≤ ~70% raw footage, see BRAND_STYLE.md §6).
+- **G2.4 footage density → FAIL, risk accepted by the user.** The draft is 100% raw footage. The user chose to match Movie Recaps (about 100% footage) for this video only. Future videos must meet G2.4 (≤ ~70% raw footage, see brand/long-form.md §6).
 
 ## Style audit vs. Movie Recaps (2026-12-02)
-Scanned the live CapCut draft (saved 13:29) against `.agents/skills/movie-recaps-visual-style/`. Audio was measured from an ffmpeg rebuild of the draft's narration and music, including the volume keyframes.
+Scanned the live CapCut draft (saved 13:29) against `.agents/skills/ra-longform-visual-style/`. Audio was measured from an ffmpeg rebuild of the draft's narration and music, including the volume keyframes.
 
 | Metric | This draft | Movie Recaps | Verdict |
 |---|---|---|---|

@@ -1,5 +1,5 @@
 ---
-name: movie-recaps-visual-style
+name: ra-longform-visual-style
 description: Plan, edit, package, QC, or review long-form 16:9 movie/TV recap videos and their thumbnails in the minimalist cinematic style measured from Movie Recaps (@movierecapsofficial). Use for cut rhythm and transitions, on-screen text (intro title card, character name tags, watermark, end card), gore censorship FX, narration/music mix, and for designing, briefing, generating, or reviewing text-free cinema-still thumbnails. Replaces the old Next Prime Recap thumbnail guide.
 ---
 
@@ -8,18 +8,18 @@ description: Plan, edit, package, QC, or review long-form 16:9 movie/TV recap vi
 A post-production and thumbnail system measured from **Movie Recaps** (`@movierecapsofficial`): the 10 most-viewed of its 50 most recent uploads, i.e. 10 MP4s (2.82 h total, median 14m 35s) and their 10 thumbnails, analyzed frame by frame, by histogram, by loudness meter, and by eye.
 
 - **Evidence:** [references/visual-editing-audit.md](references/visual-editing-audit.md) is the full forensic audit (per-video tables, hex values, methodology). Open it when you need a number this file doesn't give, or need to justify a choice.
-- **Source corpus:** `competitor videos/movierecapsofficial-recent-top-10/` (gitignored; refetch with `uv run python fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial --top-n 10 --recent-n 0 --max-scan 50 --include-all-assets --out-dir "competitor videos/movierecapsofficial-recent-top-10"`).
-- **Companion skills:** titles come from `.agents/skills/movie-recaps-title-style/`; the edit itself is built with `.agents/skills/video-recap/`.
+- **Source corpus:** `channels/ra-movie-recaps/research/videos/movierecapsofficial-recent-top-10/` (gitignored; refetch with `uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial --top-n 10 --recent-n 0 --max-scan 50 --include-all-assets --out-dir "channels/ra-movie-recaps/research/videos/movierecapsofficial-recent-top-10"`).
+- **Companion skills:** titles come from `.agents/skills/ra-longform-title-style/`; the edit itself is built with `.agents/skills/video-recap/`.
 
 ## 0. Precedence (read first)
 
 This file describes **what the competitor does**. What we ship is decided in this order:
 
-1. **[COPYRIGHT_SAFETY.md](../../../COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md)**: always win. The competitor runs ~100% raw footage in near-chronological order; our rulebook still requires G2.3 (shuffled shot order), G2.4 (footage density) and H7/G1 (commentary). Run the gates as usual.
-2. **[BRAND_STYLE.md](../../../BRAND_STYLE.md)**: our channel's own identity (name, watermark, end card, fonts, accent, loudness). Never copy the competitor's watermark text, end card asset, or music bed.
+1. **[COPYRIGHT_SAFETY.md](../../../channels/ra-movie-recaps/COPYRIGHT_SAFETY.md), [policies/copyright-core.md](../../../policies/copyright-core.md) and [AGENTS.md](../../../AGENTS.md)**: always win. The competitor runs ~100% raw footage in near-chronological order; our rulebook still requires G2.3 (shuffled shot order), G2.4 (footage density) and H7/G1 (commentary). Run the gates as usual.
+2. **[brand/long-form.md](../../../channels/ra-movie-recaps/brand/long-form.md)**: our channel's own identity (name, watermark, end card, fonts, accent, loudness). Never copy the competitor's watermark text, end card asset, or music bed.
 3. **This skill**: everything else (rhythm, transitions, text behavior, censorship FX, thumbnail look).
 
-Scope: long-form 16:9 recaps. Vertical Shorts keep the `yandou-recap-shorts-scriptwriter` + `video-recap` packaging styles.
+Scope: long-form 16:9 recaps. Vertical Shorts keep the `ra-shorts-scriptwriter` + `video-recap` packaging styles.
 
 ---
 
@@ -59,7 +59,7 @@ Fast, invisible editing that never looks "edited": **hard cuts every ~1.5 s**, n
 - **Keep the native aspect ratio.** Scope films keep their `2.35:1` pure `#000000` bars (132 px top and bottom at 1080p). Never crop scope to fill 16:9 and never use blurred sidebars.
 - **No global LUT, no added grain or vignette.** Leave each film's grade alone.
 - **No artificial zoom keyframes, no mirroring, native `1.00×` speed.** (Rulebook G2.5 allows moving zooms for polish; the brand look doesn't use them. Mirroring is allowed only for eyeline continuity.)
-- **No freeze frames** as filler (the user rejected them; see memory). Density breaks come from the brand-approved devices in BRAND_STYLE.md §6.
+- **No freeze frames** as filler (the user rejected them; see memory). Density breaks come from the brand-approved devices in brand/long-form.md §6.
 
 ### 2.4 Censorship FX (monetization safety)
 
@@ -71,14 +71,14 @@ Fast, invisible editing that never looks "edited": **hard cuts every ~1.5 s**, n
 
 ## 3. On-Screen Text System (only 4 elements)
 
-No captions, no word-by-word subtitles, no lower-third bars, no callout boxes, no subscribe pop-ups. (Our brand adds one fifth element, **chapter cards** at act transitions; see BRAND_STYLE.md §4.4.) For long-form, leave `timeline.json` `subtitles` empty (don't pass `--sync-subtitles` to `tts.py`). Exact fonts, colors and wording live in **BRAND_STYLE.md §3–5**; the behavior is:
+No captions, no word-by-word subtitles, no lower-third bars, no callout boxes, no subscribe pop-ups. (Our brand adds one fifth element, **chapter cards** at act transitions; see brand/long-form.md §4.4.) For long-form, leave `timeline.json` `subtitles` empty (don't pass `--sync-subtitles` to `tts.py`). Exact fonts, colors and wording live in **brand/long-form.md §3–5**; the behavior is:
 
 | Element | Content | Position (1080p) | Timing |
 |---|---|---|---|
 | **1. Intro title card** | `Movie Title (YYYY)`, Title Case | Centered inside the bottom letterbox bar (`y ≈ 93.8%`); ~54 px | Fade in from 0.5 s over 0.4 s, hold, fade out by ~4.0 s. No motion. |
 | **2. Character name tags** | First name only, first appearance only | **Anchored next to that character** (shoulder/torso/chin), not a fixed subtitle line; two characters get two tags at their own positions | 0.25 s opacity fade-in **on the exact word** the narrator says the name; exit on the shot cut. |
-| **3. Corner watermark** | Brand watermark (BRAND_STYLE.md) | Bottom-right **inside the picture** (just above the bottom bar, ~2% right inset) | **Withheld for the hook**; appears ~60–90 s in and stays until the end card. |
-| **4. End card** | Brand end card (BRAND_STYLE.md) | Solid black; middle 21–78% of the height left empty for YouTube end-screen elements | ~9–10 s; the final clip fades to black into it. |
+| **3. Corner watermark** | Brand watermark (brand/long-form.md) | Bottom-right **inside the picture** (just above the bottom bar, ~2% right inset) | **Withheld for the hook**; appears ~60–90 s in and stays until the end card. |
+| **4. End card** | Brand end card (brand/long-form.md) | Solid black; middle 21–78% of the height left empty for YouTube end-screen elements | ~9–10 s; the final clip fades to black into it. |
 
 Implement name tags and the title card as `overlays[]` PNGs with a `rect` (see `video-recap/references/timeline-schema.md`) or directly in CapCut. Verify placement on a `frames.py` contact sheet: tags must not cover faces.
 
@@ -93,7 +93,7 @@ Implement name tags and the title card as `overlays[]` PNGs with a `rect` (see `
 | Music | One dark-ambient, non-percussive synth drone, looped for the whole video | One **owned/licensed** dark-ambient bed per video (log license, G3.3). No drums, no melody hooks, no track swaps between acts |
 | Bed level | Static ~24 dB under the voice, ~0.5 dB ducking | Static **20–24 dB under the voice**, little or no ducking. Scoop the bed's 800–3000 Hz band so it never masks speech |
 | SFX | None | **None**: no whooshes, risers, hits, or clicks |
-| Loudness | −18 LUFS, LRA 1.7 LU, −6 dBTP | **BRAND_STYLE.md §7** (we master to −14 LUFS; see why there) |
+| Loudness | −18 LUFS, LRA 1.7 LU, −6 dBTP | **brand/long-form.md §7** (we master to −14 LUFS; see why there) |
 
 Narration pacing (chain ~0.25 s when a thought continues, ~0.85 s pause after big moments) follows the user's existing recap rules.
 
@@ -159,7 +159,7 @@ Never copy, trace, or re-upload a competitor thumbnail.
 When asked for thumbnails, give **3 concepts across at least 2 archetype variants**:
 
 ```text
-PAIRED TITLE: <from movie-recaps-title-style; the thumbnail must not repeat it>
+PAIRED TITLE: <from ra-longform-title-style; the thumbnail must not repeat it>
 
 CONCEPT 1 (Archetype A: foreground witness)
 - Anchor -> anomaly -> setting (eye path):
@@ -191,7 +191,7 @@ CONCEPT 1 (Archetype A: foreground witness)
 - [ ] Only the 4 text elements plus brand chapter cards; no subtitles; name tags synced to the spoken name and clear of faces
 - [ ] Watermark absent during the hook, present after
 - [ ] No original movie audio; one licensed bed 20–24 dB under the voice; no SFX; no silence ≥ 1.0 s
-- [ ] Loudness per BRAND_STYLE.md §7
+- [ ] Loudness per brand/long-form.md §7
 - [ ] COPYRIGHT_SAFETY Gates 2–4 logged (G2.3 shot order and G2.4 density still apply)
 
 ## 7. Anti-Patterns (the competitor never does these)

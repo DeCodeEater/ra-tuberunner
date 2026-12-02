@@ -10,10 +10,10 @@ Use this skill when researching a competitor YouTube channel's editing pace, sho
 
 ## 1. Run the Fetcher and Batch Analyzer
 
-Run `fetch_competitor_videos.py` from the repository root with `uv run python` (or `.venv\Scripts\python.exe`):
+Run `tools/research/fetch_competitor_videos.py` from the repository root with `uv run python` (or `.venv\Scripts\python.exe`):
 
 ```bash
-uv run python fetch_competitor_videos.py <channel_url> \
+uv run python tools/research/fetch_competitor_videos.py <channel_url> \
   --content-type videos \
   --top-n 5 \
   --recent-n 5 \
@@ -23,6 +23,7 @@ uv run python fetch_competitor_videos.py <channel_url> \
 ### Flags
 
 - `--content-type {videos,shorts,all}`: Choose long-form uploads (`videos`, default), Shorts (`shorts`), or both tabs merged (`all`).
+- `--for-channel <slug>`: Which of **our** channels this research is for (a folder under `channels/`, default `ra-movie-recaps`). Outputs go to `channels/<slug>/research/videos/<channel_slug>/` unless `--out-dir` is given.
 - `--top-n 5`: Number of all-time highest-view videos to include.
 - `--recent-n 5`: Number of newest uploads to include.
 - `--max-height 360`: Caps downloads at 360p MP4 (compact, fast to download, and fast for AI agent analysis). Increase to `480` or `720` only if fine on-screen text is unreadable at 360p.
@@ -36,19 +37,19 @@ uv run python fetch_competitor_videos.py <channel_url> \
 ### Example: Top 10 Highest-Viewed from Last 50 Uploads (All Assets)
 
 ```bash
-uv run python fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial \
+uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial \
   --content-type videos \
   --max-scan 50 \
   --top-n 10 \
   --recent-n 0 \
   --max-height 360 \
   --include-all-assets \
-  --out-dir "competitor videos/movierecapsofficial-recent-top-10"
+  --out-dir "channels/ra-movie-recaps/research/videos/movierecapsofficial-recent-top-10"
 ```
 
 ## 2. Deduplicated Storage Layout
 
-Outputs land under `competitor videos/<channel_slug>/` (gitignored):
+Outputs land under `channels/<for-channel>/research/videos/<channel_slug>/` (gitignored):
 
 - `videos/<video_id>_<slug>.mp4`: Each unique video is downloaded **once**. If a video appears in both Top 5 Most Watched and Top 5 Most Recent, it is saved once on disk and listed in both sets (tagged `[both]` in `summary.md`, with both `top_rank` and `recent_rank` in `manifest.json`).
 - `analysis/<video_id>/reference_metrics.json`: Aspect ratio, duration, shot cut timestamps, median/P10/P90 shot lengths, cuts per minute, 10-second cut-density curve, loudness (LUFS / LRA / True Peak), and active audio share.
@@ -58,7 +59,7 @@ Outputs land under `competitor videos/<channel_slug>/` (gitignored):
 
 ## 3. Inspect and Distill Craft Notes
 
-1. Read `competitor videos/<channel_slug>/summary.md` first to compare Top Watched vs. Most Recent medians (duration, cuts/min, median shot length, integrated LUFS, active audio share).
+1. Read `channels/<for-channel>/research/videos/<channel_slug>/summary.md` first to compare Top Watched vs. Most Recent medians (duration, cuts/min, median shot length, integrated LUFS, active audio share).
 2. Inspect `analysis/<video_id>/contact_sheet.jpg` across the top-performing and newest videos to observe opening visual hooks, subtitle styling, aspect ratio handling, and scene transitions.
 3. Open `analysis/<video_id>/reference_metrics.json` for videos with notable pacing shifts to inspect `shots.density_curve_10s_cpm` and `shots.review_windows`.
 4. Synthesize a reusable, **spoiler-free** editing and storytelling style guide:
