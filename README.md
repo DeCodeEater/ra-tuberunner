@@ -1,26 +1,29 @@
 # YouTube Script Researcher
 
-A multi-channel toolkit for researching competitors, then writing, editing and packaging YouTube videos (long-form and Shorts). Each channel we run has its own folder with its rules, brand, research and projects. The research tools and the editing engine are shared.
+A multi-channel toolkit for researching competitors, then writing, editing and packaging YouTube videos (long-form and Shorts). Work is organized as **niche > channel > format**. A niche holds what its channels share (the copyright rulebook, competitor research). Each channel holds its own brand and projects, split into long-form and Shorts. The research tools and the editing engine are shared.
 
 ## Layout
 
 ```text
-AGENTS.md                    # agent entry point: pick the channel, then read its CHANNEL.md
-policies/copyright-core.md   # cutting rules every channel follows (the 5-second rule)
-tools/research/              # competitor fetchers (scripts, thumbnails, titles, videos)
-.agents/skills/              # generic skills + channel skills (prefixed, e.g. ra-)
-channels/
-  ra-movie-recaps/           # Ra Movie Recaps
-    CHANNEL.md               # what the channel makes, which rules and skills apply
-    COPYRIGHT_SAFETY.md      # movie/TV copyright rulebook with Gate 0-5 checklists
-    brand/                   # long-form.md, short-form.md (Yandou guide), assets/
-    projects/long/<film>/    # one folder per long-form recap
-    projects/shorts/<film>/  # one folder per Short
-    research/                # competitor downloads (gitignored)
+AGENTS.md                        # agent entry point: pick the channel, then read its CHANNEL.md
+policies/copyright-core.md       # cutting rules every channel follows (the 5-second rule)
+tools/research/                  # competitor fetchers (scripts, thumbnails, titles, videos)
+.agents/skills/                  # generic skills + channel skills (prefixed, e.g. ra-)
+niches/
+  movie-recaps/
+    NICHE.md                     # what the niche shares, which channels are in it
+    COPYRIGHT_SAFETY.md          # movie/TV copyright rulebook with Gate 0-5 checklists
+    research/                    # competitor downloads (gitignored)
+    channels/
+      ra-movie-recaps/           # Ra Movie Recaps
+        CHANNEL.md               # what the channel makes, which rules and skills apply
+        brand/                   # long-form.md, short-form.md (Yandou guide), assets/
+        projects/long/<film>/    # one folder per long-form recap
+        projects/shorts/<film>/  # one folder per Short
 tests/
 ```
 
-**Research tools** (`tools/research/`; each takes `--for-channel <channel>`, default `ra-movie-recaps`, and writes under `channels/<channel>/research/`):
+**Research tools** (`tools/research/`; each takes `--niche <niche>`, default `movie-recaps`, and writes under `niches/<niche>/research/`):
 
 - **`fetch_competitor_scripts.py`**: pulls the transcripts of a channel's most-viewed videos (via `yt-dlp`) into one text file for style research.
 - **`fetch_competitor_thumbnails.py`**: downloads the top-viewed thumbnails of a channel (via `yt-dlp` and `pillow`), builds a manifest/index, and renders numbered contact sheets for visual style research.
@@ -33,18 +36,22 @@ tests/
 - **`.agents/skills/video-recap/`**: an AI-agent skill plus command-line scripts that turn source footage and a script into a finished, subtitled, voiced video. The single source of truth is a `timeline.json` file.
 - **`.agents/skills/video-reference/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
 
-**Ra Movie Recaps** ([CHANNEL.md](channels/ra-movie-recaps/CHANNEL.md)):
+**Ra Movie Recaps** ([CHANNEL.md](niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md)):
 
 - **`.agents/skills/ra-shorts-scriptwriter/`**: a Yandou-style scriptwriting guide for recap Shorts.
 - **`.agents/skills/ra-longform-visual-style/`**: the editing and thumbnail style guide for long-form recaps, measured from Movie Recaps' (`@movierecapsofficial`) top recent videos and thumbnails. It covers cut rhythm, transitions, on-screen text, censorship FX, the audio mix, and text-free cinema-still thumbnails. The full forensic audit is in its `references/` folder.
 - **`.agents/skills/ra-longform-title-style/`**: a YouTube title style guide reverse-engineered from Movie Recaps' 1,215 videos (`@movierecapsofficial`).
-- **[`brand/long-form.md`](channels/ra-movie-recaps/brand/long-form.md)**: the channel's brand tokens (colors, fonts, watermark, chapter cards, end card, loudness) and where we deliberately differ from the competitor.
-- **[`brand/short-form.md`](channels/ra-movie-recaps/brand/short-form.md)**: the Yandou visual and editing guide, the complete spec for Shorts.
-- **[`COPYRIGHT_SAFETY.md`](channels/ra-movie-recaps/COPYRIGHT_SAFETY.md)**: the copyright rulebook every recap must pass. It has phase-by-phase gate checklists covering project selection, script writing, timeline, audio, post-render QC, and upload, plus background on how YouTube Content ID and claims work.
+- **[`brand/long-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)**: the channel's brand tokens (colors, fonts, watermark, chapter cards, end card, loudness) and where we deliberately differ from the competitor.
+- **[`brand/short-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)**: the Yandou visual and editing guide, the complete spec for Shorts.
+- **[`brand/short-form-titles.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/short-form-titles.md)**: Yandou Shorts title research, the blueprint for a future Shorts title skill.
 
-To add a channel, follow "Adding a channel" in [AGENTS.md](AGENTS.md).
+**Movie Recaps niche** ([NICHE.md](niches/movie-recaps/NICHE.md)), shared by every channel in it:
 
-The skills are written to be driven by an AI coding agent (Claude Code, Codex, and similar tools). Open this folder in the agent and ask it to, for example, "use the video-recap skill to make a 60s recap from `channels/ra-movie-recaps/projects/shorts/my-film/media/source.mp4`". You can also run every script by hand (see below).
+- **[`COPYRIGHT_SAFETY.md`](niches/movie-recaps/COPYRIGHT_SAFETY.md)**: the copyright rulebook every recap must pass. It has phase-by-phase gate checklists covering project selection, script writing, timeline, audio, post-render QC, and upload, plus background on how YouTube Content ID and claims work.
+
+To add a niche or channel, follow "Adding a niche or channel" in [AGENTS.md](AGENTS.md).
+
+The skills are written to be driven by an AI coding agent (Claude Code, Codex, and similar tools). Open this folder in the agent and ask it to, for example, "use the video-recap skill to make a 60s recap from `niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/my-film/media/source.mp4`". You can also run every script by hand (see below).
 
 ## Dependencies (install checklist for humans and AI agents)
 
@@ -90,7 +97,7 @@ Always run scripts through `uv run ...` so they use `.venv`. Note that `uv sync`
 | **Static overlay fallback** (used only if Pillow fails) | ImageMagick (`magick`) | `magick -version` | Windows: `winget install ImageMagick.ImageMagick` · macOS: `brew install imagemagick` |
 | **Chinese/CJK text** in overlays and subtitles | A CJK font | n/a | Windows and macOS: built in (Microsoft YaHei / PingFang). Linux: `sudo apt install fonts-noto-cjk` |
 | **JianYing/CapCut draft export** (`export_jianying.py`) | JianYing or CapCut desktop app | n/a | Install from the official site; drafts are written as files, no app needed to export |
-| **Editing `.docx` scripts** in `channels/ra-movie-recaps/projects/` | Word, LibreOffice, or Google Docs | n/a | Any; the `.md` versions hold the same text |
+| **Editing `.docx` scripts** in `niches/movie-recaps/channels/ra-movie-recaps/projects/` | Word, LibreOffice, or Google Docs | n/a | Any; the `.md` versions hold the same text |
 
 ### 4. Verify the whole setup
 
@@ -118,7 +125,7 @@ uv run pytest                # sanity check
 To regenerate the competitor transcripts the `ra-shorts-scriptwriter` skill learns from (they are not included in the repo), run:
 
 ```bash
-uv run python tools/research/fetch_competitor_scripts.py   # -> channels/ra-movie-recaps/research/scripts/
+uv run python tools/research/fetch_competitor_scripts.py   # -> niches/movie-recaps/research/scripts/
 ```
 
 ### API keys (optional)
@@ -136,7 +143,7 @@ Never commit `.env`; it is gitignored. See [remote-services.md](.agents/skills/v
 ### Research a channel's top scripts
 
 ```bash
-uv run python tools/research/fetch_competitor_scripts.py --url https://www.youtube.com/@SomeChannel/shorts --limit 50 --output channels/ra-movie-recaps/research/scripts/somechannel-top-50.txt
+uv run python tools/research/fetch_competitor_scripts.py --url https://www.youtube.com/@SomeChannel/shorts --limit 50 --output niches/movie-recaps/research/scripts/somechannel-top-50.txt
 ```
 
 Per-video results are cached in `.cache/`, so re-runs are fast.
@@ -144,30 +151,30 @@ Per-video results are cached in `.cache/`, so re-runs are fast.
 ### Research a channel's top thumbnails
 
 ```bash
-uv run python tools/research/fetch_competitor_thumbnails.py --url https://www.youtube.com/@movierecapsofficial/videos --limit 50 --for-channel ra-movie-recaps
+uv run python tools/research/fetch_competitor_thumbnails.py --url https://www.youtube.com/@movierecapsofficial/videos --limit 50 --niche movie-recaps
 ```
 
-Downloads ranked full-resolution thumbnails into `channels/<for-channel>/research/thumbnails/movierecapsofficial/` (or `--output-dir`) alongside `manifest.json`, `index.txt`, and numbered `contact_sheet_*.jpg` grids. Per-video downloads are cached in `.cache/thumbnails/`.
+Downloads ranked full-resolution thumbnails into `niches/<niche>/research/thumbnails/movierecapsofficial/` (or `--output-dir`) alongside `manifest.json`, `index.txt`, and numbered `contact_sheet_*.jpg` grids. Per-video downloads are cached in `.cache/thumbnails/`.
 
 ### Research a channel's title patterns
 
 ```bash
-uv run python tools/research/fetch_competitor_titles.py --url https://www.youtube.com/@movierecapsofficial/videos --top-n 100 --recent-n 100 --for-channel ra-movie-recaps
+uv run python tools/research/fetch_competitor_titles.py --url https://www.youtube.com/@movierecapsofficial/videos --top-n 100 --recent-n 100 --niche movie-recaps
 ```
 
-Scans a channel's `/videos` catalog and writes `manifest.json`, `top_titles.txt`, and `analysis_report.md` into `channels/<for-channel>/research/titles/movierecapsofficial/` (or `--output-dir`). Channel listings are cached in `.cache/titles/` (pass `--refresh` to re-fetch).
+Scans a channel's `/videos` catalog and writes `manifest.json`, `top_titles.txt`, and `analysis_report.md` into `niches/<niche>/research/titles/movierecapsofficial/` (or `--output-dir`). Channel listings are cached in `.cache/titles/` (pass `--refresh` to re-fetch).
 
 ### Research a channel's top and recent videos
 
 ```bash
-uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial --for-channel ra-movie-recaps --content-type videos --top-n 5 --recent-n 5 --max-height 360
+uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial --niche movie-recaps --content-type videos --top-n 5 --recent-n 5 --max-height 360
 ```
 
-Downloads the top 5 most watched and top 5 most recent uploads (or `--content-type shorts` / `all`) as compact `360p` MP4s into `channels/<for-channel>/research/videos/<competitor>/videos/` (saving overlapping videos once and listing them in both sets), runs local pacing/audio/contact-sheet analysis into `analysis/<video_id>/`, and writes `manifest.json` and `summary.md`. Catalog scans are cached in `.cache/videos/`.
+Downloads the top 5 most watched and top 5 most recent uploads (or `--content-type shorts` / `all`) as compact `360p` MP4s into `niches/<niche>/research/videos/<competitor>/videos/` (saving overlapping videos once and listing them in both sets), runs local pacing/audio/contact-sheet analysis into `analysis/<video_id>/`, and writes `manifest.json` and `summary.md`. Catalog scans are cached in `.cache/videos/`.
 
 ### Make a video
 
-Each video lives in its own folder under `channels/<channel>/projects/long/<name>/` or `.../projects/shorts/<name>/`. Put source footage in `media/` inside it; renders land in `out/`. Both folders are gitignored. [`channels/ra-movie-recaps/projects/long/edge-of-tomorrow/`](channels/ra-movie-recaps/projects/long/edge-of-tomorrow/) is a worked example.
+Each video lives in its own folder under `niches/<niche>/channels/<channel>/projects/long/<name>/` or `.../projects/shorts/<name>/`. Put source footage in `media/` inside it; renders land in `out/`. Both folders are gitignored. [`niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/`](niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/) is a worked example.
 
 The typical flow (scripts are in `.agents/skills/video-recap/scripts/`):
 

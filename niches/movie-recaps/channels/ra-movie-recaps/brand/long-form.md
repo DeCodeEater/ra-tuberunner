@@ -1,9 +1,9 @@
 # Brand Style: Long-Form Movie Recaps
 
 **Who reads this:** every agent or editor making a long-form 16:9 recap or its thumbnail in this workspace.
-**What it is:** our channel's own look, sound and identity. The editing and thumbnail *craft* comes from the `ra-longform-visual-style` skill ([SKILL.md](../../../.agents/skills/ra-longform-visual-style/SKILL.md)), which was measured from Movie Recaps (`@movierecapsofficial`). This file sets the brand tokens that skill points to, and records where we deliberately differ from the competitor.
+**What it is:** our channel's own look, sound and identity. The editing and thumbnail *craft* comes from the `ra-longform-visual-style` skill ([SKILL.md](../../../../../.agents/skills/ra-longform-visual-style/SKILL.md)), which was measured from Movie Recaps (`@movierecapsofficial`). This file sets the brand tokens that skill points to, and records where we deliberately differ from the competitor.
 
-**Precedence:** [COPYRIGHT_SAFETY.md](../COPYRIGHT_SAFETY.md) / [AGENTS.md](../../../AGENTS.md) > this file > the skill. Vertical Shorts are out of scope: they follow [short-form.md](short-form.md) (the Yandou guide).
+**Precedence:** [COPYRIGHT_SAFETY.md](../../../COPYRIGHT_SAFETY.md) / [AGENTS.md](../../../../../AGENTS.md) > this file > the skill. Vertical Shorts are out of scope: they follow [short-form.md](short-form.md) (the Yandou guide).
 
 > **Channel:** Ra Movie Recaps. Reusable brand assets live in [assets/](assets/) (`watermark.png`, `end_card.png`).
 

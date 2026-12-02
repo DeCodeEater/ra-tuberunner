@@ -14,18 +14,18 @@ from typing import Any
 import yt_dlp
 
 DEFAULT_CHANNEL_URL = "https://www.youtube.com/@Yandou-stories/shorts"
-CHANNELS_ROOT = Path("channels")
-DEFAULT_FOR_CHANNEL = "ra-movie-recaps"
+NICHES_ROOT = Path("niches")
+DEFAULT_NICHE = "movie-recaps"
 DEFAULT_OUTPUT_NAME = "yandou-stories-top-50.txt"
 DEFAULT_CACHE_DIR = Path(".cache")
 DEFAULT_LIMIT = 50
 
-def research_dir(for_channel: str, kind: str) -> Path:
-    """Return channels/<for_channel>/research/<kind>: where competitor research for one of our channels lives."""
-    return CHANNELS_ROOT / for_channel / "research" / kind
+def research_dir(niche: str, kind: str) -> Path:
+    """Return niches/<niche>/research/<kind>: competitor research, shared by every channel in the niche."""
+    return NICHES_ROOT / niche / "research" / kind
 
 
-DEFAULT_OUTPUT_PATH = research_dir(DEFAULT_FOR_CHANNEL, "scripts") / DEFAULT_OUTPUT_NAME
+DEFAULT_OUTPUT_PATH = research_dir(DEFAULT_NICHE, "scripts") / DEFAULT_OUTPUT_NAME
 
 _EMOJI_PATTERN = re.compile(
     "["
@@ -700,13 +700,13 @@ def build_arg_parser() -> argparse.ArgumentParser:
         type=Path,
         default=None,
         help="Destination .txt file path "
-        f"(default: channels/<for-channel>/research/scripts/{DEFAULT_OUTPUT_NAME})",
+        f"(default: niches/<niche>/research/scripts/{DEFAULT_OUTPUT_NAME})",
     )
     parser.add_argument(
-        "--for-channel",
-        default=DEFAULT_FOR_CHANNEL,
-        help="Which of OUR channels this research is for; output goes under "
-        "channels/<for-channel>/research/ (default: %(default)s)",
+        "--niche",
+        default=DEFAULT_NICHE,
+        help="Niche this competitor research is for (shared by every channel in it); "
+        "output goes under niches/<niche>/research/ (default: %(default)s)",
     )
     parser.add_argument(
         "--cache-dir",
@@ -723,7 +723,7 @@ def main() -> int:
     collect_top_transcripts(
         channel_url=args.url,
         limit=args.limit,
-        output_path=args.output or research_dir(args.for_channel, "scripts") / DEFAULT_OUTPUT_NAME,
+        output_path=args.output or research_dir(args.niche, "scripts") / DEFAULT_OUTPUT_NAME,
         cache_dir=args.cache_dir,
     )
     return 0

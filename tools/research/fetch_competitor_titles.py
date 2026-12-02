@@ -14,7 +14,7 @@ from typing import Any, Callable
 import yt_dlp
 
 from fetch_competitor_scripts import (
-    DEFAULT_FOR_CHANNEL,
+    DEFAULT_NICHE,
     _extract_video_id,
     _flatten_entries,
     _format_duration,
@@ -25,7 +25,7 @@ from fetch_competitor_thumbnails import slugify_title
 
 DEFAULT_CHANNEL_URL = "https://www.youtube.com/@movierecapsofficial/videos"
 DEFAULT_OUTPUT_SUBDIR = "movierecapsofficial"
-DEFAULT_OUTPUT_DIR = research_dir(DEFAULT_FOR_CHANNEL, "titles") / DEFAULT_OUTPUT_SUBDIR
+DEFAULT_OUTPUT_DIR = research_dir(DEFAULT_NICHE, "titles") / DEFAULT_OUTPUT_SUBDIR
 DEFAULT_CACHE_DIR = Path(".cache") / "titles"
 DEFAULT_TOP_N = 100
 DEFAULT_RECENT_N = 100
@@ -834,13 +834,13 @@ def build_arg_parser() -> argparse.ArgumentParser:
         type=Path,
         default=None,
         help="Destination folder for manifest, list, and report "
-        f"(default: channels/<for-channel>/research/titles/{DEFAULT_OUTPUT_SUBDIR})",
+        f"(default: niches/<niche>/research/titles/{DEFAULT_OUTPUT_SUBDIR})",
     )
     parser.add_argument(
-        "--for-channel",
-        default=DEFAULT_FOR_CHANNEL,
-        help="Which of OUR channels this research is for; output goes under "
-        "channels/<for-channel>/research/ (default: %(default)s)",
+        "--niche",
+        default=DEFAULT_NICHE,
+        help="Niche this competitor research is for (shared by every channel in it); "
+        "output goes under niches/<niche>/research/ (default: %(default)s)",
     )
     parser.add_argument(
         "--cache-dir",
@@ -865,7 +865,7 @@ def main() -> int:
         recent_n=args.recent_n,
         max_scan=args.max_scan,
         output_dir=args.output_dir
-        or research_dir(args.for_channel, "titles") / DEFAULT_OUTPUT_SUBDIR,
+        or research_dir(args.niche, "titles") / DEFAULT_OUTPUT_SUBDIR,
         cache_dir=args.cache_dir,
         refresh=args.refresh,
     )

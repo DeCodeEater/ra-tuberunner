@@ -1,6 +1,6 @@
 # Long-Form Scriptwriting: Highlight List, Outline, Drafting & Read-Through Revision
 
-> **Copyright Gate 1 applies.** Before drafting and again on the final read-through, run Gate 1 of the channel's `COPYRIGHT_SAFETY.md` (`channels/<channel>/COPYRIGHT_SAFETY.md`): a transformative thesis, a commentary beat at least every ~60 s, no full beat-by-beat substitute, short `orig` picks, and no clusters of trailer money shots. "Chronology strictly forward" below means **story** order. Shot order inside a scene should still be shuffled per Gate 2 (G2.3).
+> **Copyright Gate 1 applies.** Before drafting and again on the final read-through, run Gate 1 of the channel's `COPYRIGHT_SAFETY.md` (`niches/<niche>/COPYRIGHT_SAFETY.md`): a transformative thesis, a commentary beat at least every ~60 s, no full beat-by-beat substitute, short `orig` picks, and no clusters of trailer money shots. "Chronology strictly forward" below means **story** order. Shot order inside a scene should still be shuffled per Gate 2 (G2.3).
 
 ## 1. Highlight List
 

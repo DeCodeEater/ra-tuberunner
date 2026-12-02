@@ -1,7 +1,7 @@
 # Visual Editing & Thumbnail Audit: Yandou Stories (烟斗侃故事)
 
 **Channel:** https://www.youtube.com/@Yandou-stories
-**Corpus:** 10 Shorts (top 5 by views + 5 most recent; no overlap) in `channels/ra-movie-recaps/research/videos/yandou-stories/videos/`, plus their 10 YouTube thumbnails in `channels/ra-movie-recaps/research/videos/yandou-stories/thumbnails/`.
+**Corpus:** 10 Shorts (top 5 by views + 5 most recent; no overlap) in `niches/movie-recaps/research/videos/yandou-stories/videos/`, plus their 10 YouTube thumbnails in `niches/movie-recaps/research/videos/yandou-stories/thumbnails/`.
 **Audience:** Claude Code agents building Yandou-style recap Shorts in this workspace.
 **Scope:** visual craft, motion, pacing, sound, and thumbnail layout only. Script, copy, and title analysis are out of scope.
 

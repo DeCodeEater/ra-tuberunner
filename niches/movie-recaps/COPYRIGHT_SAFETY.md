@@ -14,7 +14,7 @@
 
 ## 0. Shorts scope (user decision, 2026-12-02)
 
-For **Shorts**, [brand/short-form.md](brand/short-form.md) (the Yandou guide) is the complete editing, audio, caption, and thumbnail spec. The user accepted the added Content ID risk on 2026-12-02. **The 5-second rule is not exempt** (user decision, 2026-12-03). H1, H2, G2.2, G2.8, and G4.1 (`copyright_cut_safety`) apply to Shorts exactly as to long-form. Where Yandou holds a shot for 5 s or longer, split it with a ≥ 1.0 s trim or a cutaway. In Shorts gate logs, mark the items below `N/A (Shorts: Yandou guide)` and follow the guide instead:
+For **Shorts** on Ra Movie Recaps, [the Yandou guide](channels/ra-movie-recaps/brand/short-form.md) is the complete editing, audio, caption, and thumbnail spec. The user accepted the added Content ID risk on 2026-12-02. **The 5-second rule is not exempt** (user decision, 2026-12-03). H1, H2, G2.2, G2.8, and G4.1 (`copyright_cut_safety`) apply to Shorts exactly as to long-form. Where Yandou holds a shot for 5 s or longer, split it with a ≥ 1.0 s trim or a cutaway. In Shorts gate logs, mark the items below `N/A (Shorts: Yandou guide)` and follow the guide instead:
 
 | Item | Replaced for Shorts by |
 |---|---|

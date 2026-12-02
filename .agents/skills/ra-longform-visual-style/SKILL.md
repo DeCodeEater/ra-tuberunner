@@ -8,15 +8,15 @@ description: Plan, edit, package, QC, or review long-form 16:9 movie/TV recap vi
 A post-production and thumbnail system measured from **Movie Recaps** (`@movierecapsofficial`): the 10 most-viewed of its 50 most recent uploads, i.e. 10 MP4s (2.82 h total, median 14m 35s) and their 10 thumbnails, analyzed frame by frame, by histogram, by loudness meter, and by eye.
 
 - **Evidence:** [references/visual-editing-audit.md](references/visual-editing-audit.md) is the full forensic audit (per-video tables, hex values, methodology). Open it when you need a number this file doesn't give, or need to justify a choice.
-- **Source corpus:** `channels/ra-movie-recaps/research/videos/movierecapsofficial-recent-top-10/` (gitignored; refetch with `uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial --top-n 10 --recent-n 0 --max-scan 50 --include-all-assets --out-dir "channels/ra-movie-recaps/research/videos/movierecapsofficial-recent-top-10"`).
+- **Source corpus:** `niches/movie-recaps/research/videos/movierecapsofficial-recent-top-10/` (gitignored; refetch with `uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial --top-n 10 --recent-n 0 --max-scan 50 --include-all-assets --out-dir "niches/movie-recaps/research/videos/movierecapsofficial-recent-top-10"`).
 - **Companion skills:** titles come from `.agents/skills/ra-longform-title-style/`; the edit itself is built with `.agents/skills/video-recap/`.
 
 ## 0. Precedence (read first)
 
 This file describes **what the competitor does**. What we ship is decided in this order:
 
-1. **[COPYRIGHT_SAFETY.md](../../../channels/ra-movie-recaps/COPYRIGHT_SAFETY.md), [policies/copyright-core.md](../../../policies/copyright-core.md) and [AGENTS.md](../../../AGENTS.md)**: always win. The competitor runs ~100% raw footage in near-chronological order; our rulebook still requires G2.3 (shuffled shot order), G2.4 (footage density) and H7/G1 (commentary). Run the gates as usual.
-2. **[brand/long-form.md](../../../channels/ra-movie-recaps/brand/long-form.md)**: our channel's own identity (name, watermark, end card, fonts, accent, loudness). Never copy the competitor's watermark text, end card asset, or music bed.
+1. **[COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md), [policies/copyright-core.md](../../../policies/copyright-core.md) and [AGENTS.md](../../../AGENTS.md)**: always win. The competitor runs ~100% raw footage in near-chronological order; our rulebook still requires G2.3 (shuffled shot order), G2.4 (footage density) and H7/G1 (commentary). Run the gates as usual.
+2. **[brand/long-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)**: our channel's own identity (name, watermark, end card, fonts, accent, loudness). Never copy the competitor's watermark text, end card asset, or music bed.
 3. **This skill**: everything else (rhythm, transitions, text behavior, censorship FX, thumbnail look).
 
 Scope: long-form 16:9 recaps. Vertical Shorts keep the `ra-shorts-scriptwriter` + `video-recap` packaging styles.

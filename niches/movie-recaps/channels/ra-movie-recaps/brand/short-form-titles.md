@@ -1,8 +1,8 @@
 # Title System Research & Skill Blueprint: Yandou Stories (烟斗侃故事)
 
 **Channel:** https://www.youtube.com/@Yandou-stories
-**Audience:** Claude Code agents creating a dedicated Yandou Shorts title skill (e.g. `.agents/skills/yandou-title-style/SKILL.md`) and updating `.agents/skills/yandou-recap-shorts-scriptwriter/SKILL.md` §11.
-**Scope:** Full title reverse-engineering (structure, length, archetypes, casing, punctuation, hashtags, POV, tense, IP naming, chronological evolution, performance lifts, and title-description-hook-thumbnail division of labor). Visual editing and thumbnail forensics are covered separately in [visual_editing_audit.md](visual_editing_audit.md); script narration craft is in [yandou-recap-shorts-scriptwriter/SKILL.md](../.agents/skills/yandou-recap-shorts-scriptwriter/SKILL.md).
+**Audience:** Claude Code agents creating a dedicated Yandou Shorts title skill (e.g. `.agents/skills/ra-shorts-title-style/SKILL.md`) and updating `.agents/skills/ra-shorts-scriptwriter/SKILL.md` §11.
+**Scope:** Full title reverse-engineering (structure, length, archetypes, casing, punctuation, hashtags, POV, tense, IP naming, chronological evolution, performance lifts, and title-description-hook-thumbnail division of labor). Visual editing and thumbnail forensics are covered separately in [short-form.md](short-form.md); script narration craft is in [ra-shorts-scriptwriter/SKILL.md](../../../../../.agents/skills/ra-shorts-scriptwriter/SKILL.md).
 
 ---
 
@@ -10,8 +10,8 @@
 
 ### Data Sources
 - **Full Shorts catalog:** All **135 Shorts** uploaded between **2026-04-13** and **2026-12-02** (90,146,020 total views; 3,052 to 13,463,046 views per Short; median 87,000), sourced from `.cache/videos/yandou-stories_shorts_catalog.json` (fetched 2026-12-02) and reconciled with exact view counts/dates from per-video metadata caches.
-- **Title-to-script corpus:** **50 most-viewed Shorts** paired with full transcripts, durations, and upload dates in `competitor scripts/yandou-stories-top-50.txt` and `.cache/videos/<id>.json`.
-- **Title-to-thumbnail corpus:** **10 audited Shorts** (top 5 most watched + 5 most recent) cross-referenced with [visual_editing_audit.md](visual_editing_audit.md) and `competitor videos/yandou-stories/manifest.json`.
+- **Title-to-script corpus:** **50 most-viewed Shorts** paired with full transcripts, durations, and upload dates in `niches/movie-recaps/research/scripts/yandou-stories-top-50.txt` and `.cache/videos/<id>.json`.
+- **Title-to-thumbnail corpus:** **10 audited Shorts** (top 5 most watched + 5 most recent) cross-referenced with [short-form.md](short-form.md) and `niches/movie-recaps/research/videos/yandou-stories/manifest.json`.
 - **Deep metadata/description/tag probe:** Live `yt-dlp` metadata inspection (descriptions, backend tags, upload dates, likes, views) on **10 era-boundary videos** (`r001`, `r002`, `r003`, `r004`, `r008`, `r015`, `r016`, `r035`, `r100`, `r135`).
 - **Long-form tab check (`/videos`):** All **5 long-form uploads** scanned separately (252 to 1,500 views; 15m–19m) to confirm Yandou is a Shorts-first channel.
 - **Raw reproducible analysis files:** `C:\Users\idris\.gemini\antigravity\brain\c4a82ee3-cac2-4726-94d7-f5138f7fd348\scratch\` (`yandou_title_forensics.json`, `era_probe.json`, `top50_title_script_pairs.txt`, `full_yandou_title_analysis.py`, `deep_dive_patterns.py`, `extra_checks.py`, `verify_numbers.py`).
@@ -47,7 +47,7 @@ In contrast to long-form recap channels like Movie Recaps (`@movierecapsofficial
 | **Commas (`,`)** | 3.8% (3/80) | 0.0% *(1 in `r02`)* | 11.1% (2/18) | 23.7% (28% Recent) |
 | **Median views** | 201,700 | **643,000** | 3,959,624 | 417,000 |
 
-**Critical skill-boundary rule for Claude:** Agents must NEVER let `movie-recaps-title-style` bleed into Yandou Shorts (no 14-word plot summaries, no `Unaware That...` / `Only to Discover...` / `In Future,...` clauses). Conversely, Yandou's 6-word taglines are optimized for the Shorts vertical feed and should not replace Movie Recaps loglines on 16:9 long-form videos.
+**Critical skill-boundary rule for Claude:** Agents must NEVER let `ra-longform-title-style` bleed into Yandou Shorts (no 14-word plot summaries, no `Unaware That...` / `Only to Discover...` / `In Future,...` clauses). Conversely, Yandou's 6-word taglines are optimized for the Shorts vertical feed and should not replace Movie Recaps loglines on 16:9 long-form videos.
 
 ---
 
@@ -131,7 +131,7 @@ Two brothers find cursed gold, and the younger's greed triggers a dark spell. Un
 ```
 
 ### Title-to-Thumbnail Pairing (10 Audited Shorts) `[observed]`
-Cross-referencing the 10 videos in `competitor videos/yandou-stories/` with [visual_editing_audit.md](visual_editing_audit.md):
+Cross-referencing the 10 videos in `niches/movie-recaps/research/videos/yandou-stories/` with [short-form.md](short-form.md):
 - **Shocked close-up face (`6/10`) + Warning / Twist / Matchup title:** `Rb0eNLLTfHk` (shocked face + `Don't Touch the Cursed Treasure`), `lmNMlPZL30U` (panicked face + `He Thought It Was Over, Then the Ground Split Open`), `xHmVO7kNM3E` (intense face + `One Man vs. Wolverine & Sabretooth`). The thumbnail provides human emotion; the title provides the reason.
 - **Glowing spectacle / army / deity (`4/10`) + Scale / FAFO / Mythic title:** `QZp6hNHhMUs` (robot army + `They Messed With the Wrong Robot.`), `rGx1H6Fm_6g` (golden backlit deity + `Never Touch the Golden Bow in the Desert.`), `dA4uCvZeSP4` (lone figure before wall of fire + `God picked him to save us. He refused.`). The thumbnail validates visual budget; the title supplies narrative tension.
 
@@ -336,9 +336,9 @@ All comparisons below are restricted to mature Era 3–4 uploads (`n=76`, upload
 
 ---
 
-## 9. Reconciling Existing Skill (`yandou-recap-shorts-scriptwriter/SKILL.md` §11)
+## 9. Reconciling Existing Skill (`ra-shorts-scriptwriter/SKILL.md` §11)
 
-When Claude creates the new dedicated Yandou title skill, **four discrepancies** in `.agents/skills/yandou-recap-shorts-scriptwriter/SKILL.md` §11 (lines 182–197) should be updated (and §11 can delegate to the new title skill):
+When Claude creates the new dedicated Yandou title skill, **four discrepancies** in `.agents/skills/ra-shorts-scriptwriter/SKILL.md` §11 (lines 182–197) should be updated (and §11 can delegate to the new title skill):
 
 1. **Outdated hashtag rule:** §11 currently states *"The competitor appends `#movie #film #movieclips #shorts #4k`"* and hardcodes a `HASHTAGS` block in §13. **Update:** Since `2026-10-21` (`r015–r001`), Yandou dropped hashtags from titles and descriptions completely; default to **zero hashtags** (keep legacy hashtags only as an explicit opt-in if the user requests them).
 2. **Inverted beat-count claim:** §11 says *"usually two beats."* **Correction:** In Modern Mature (`r005–r080`), **69.7% are 1-beat** and **27.6% are 2-beat** (Viral 18: **66.7% 1-beat**, **27.8% 2-beat**, **5.6% 3-beat**).
@@ -350,8 +350,8 @@ When Claude creates the new dedicated Yandou title skill, **four discrepancies**
 ## 10. Blueprint for Claude: Specification for the New Yandou Title Skill
 
 ### Recommended Skill Identity & Boundaries
-- **Suggested path & name:** `.agents/skills/yandou-title-style/SKILL.md` (`name: yandou-title-style`), paralleling `.agents/skills/movie-recaps-title-style/SKILL.md`.
-- **Trigger description:** Use when writing, rewriting, brainstorming, or scoring **YouTube Shorts** movie-recap titles (and companion descriptions) in the style of Yandou Stories (`@Yandou-stories`). Never invoke for 16:9 long-form Movie Recaps titles (use `movie-recaps-title-style` instead).
+- **Suggested path & name:** `.agents/skills/ra-shorts-title-style/SKILL.md` (`name: ra-shorts-title-style`), paralleling `.agents/skills/ra-longform-title-style/SKILL.md`.
+- **Trigger description:** Use when writing, rewriting, brainstorming, or scoring **YouTube Shorts** movie-recap titles (and companion descriptions) in the style of Yandou Stories (`@Yandou-stories`). Never invoke for 16:9 long-form Movie Recaps titles (use `ra-longform-title-style` instead).
 
 ### Recommended Skill Workflow (5 Steps)
 1. **Extract 5 Segment Ingredients** (from the script, `BRIEF.md`, or scene summary):

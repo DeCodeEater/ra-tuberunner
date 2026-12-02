@@ -17,7 +17,7 @@ from urllib.parse import urlparse
 import yt_dlp
 
 from fetch_competitor_scripts import (
-    DEFAULT_FOR_CHANNEL,
+    DEFAULT_NICHE,
     _extract_video_id,
     _flatten_entries,
     _format_duration,
@@ -589,7 +589,7 @@ def run_competitor_video_research(
     max_height: int = DEFAULT_MAX_HEIGHT,
     max_scan: int = 0,
     out_dir: Path | None = None,
-    for_channel: str = DEFAULT_FOR_CHANNEL,
+    niche: str = DEFAULT_NICHE,
     cache_dir: Path = DEFAULT_CACHE_DIR,
     skip_analysis: bool = False,
     with_thumbnails: bool = False,
@@ -616,7 +616,7 @@ def run_competitor_video_research(
         tab_fetcher=tab_fetcher,
     )
     channel_slug = derive_channel_slug(channel_url, channel_title)
-    dest_root = out_dir if out_dir is not None else (research_dir(for_channel, "videos") / channel_slug)
+    dest_root = out_dir if out_dir is not None else (research_dir(niche, "videos") / channel_slug)
     videos_dir = dest_root / "videos"
     analysis_root = dest_root / "analysis"
     dest_root.mkdir(parents=True, exist_ok=True)
@@ -848,13 +848,13 @@ def build_arg_parser() -> argparse.ArgumentParser:
         "--out-dir",
         type=Path,
         default=None,
-        help="Output folder (default: channels/<for-channel>/research/videos/<channel_slug>)",
+        help="Output folder (default: niches/<niche>/research/videos/<channel_slug>)",
     )
     parser.add_argument(
-        "--for-channel",
-        default=DEFAULT_FOR_CHANNEL,
-        help="Which of OUR channels this research is for; output goes under "
-        "channels/<for-channel>/research/ (default: %(default)s)",
+        "--niche",
+        default=DEFAULT_NICHE,
+        help="Niche this competitor research is for (shared by every channel in it); "
+        "output goes under niches/<niche>/research/ (default: %(default)s)",
     )
     parser.add_argument(
         "--cache-dir",
@@ -911,7 +911,7 @@ def main(argv: list[str] | None = None) -> int:
         max_height=args.max_height,
         max_scan=args.max_scan,
         out_dir=args.out_dir,
-        for_channel=args.for_channel,
+        niche=args.niche,
         cache_dir=args.cache_dir,
         skip_analysis=args.skip_analysis,
         with_thumbnails=args.with_thumbnails,

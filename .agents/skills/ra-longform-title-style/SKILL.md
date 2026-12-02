@@ -7,7 +7,7 @@ description: Write, rewrite, brainstorm, or score YouTube movie-recap titles in 
 
 A quantitative and structural title blueprint reverse-engineered from **all 1,215 videos** on **Movie Recaps** (`https://www.youtube.com/@movierecapsofficial/videos`), comparing the full catalog (35,000 to 16,000,000 views; median **417,000**) against the **All-Time Top 100** (2,900,000 to 16,000,000 views; median **4,100,000**) and **Recent 100** uploads (54,000 to 1,100,000 views; median **159,000**).
 
-Source dataset: `channels/ra-movie-recaps/research/titles/movierecapsofficial/` in the Youtube Script Researcher repository (gitignored; regenerate or refresh anytime with `uv run python tools/research/fetch_competitor_titles.py`).
+Source dataset: `niches/movie-recaps/research/titles/movierecapsofficial/` in the Youtube Script Researcher repository (gitignored; regenerate or refresh anytime with `uv run python tools/research/fetch_competitor_titles.py`).
 
 Use this skill to replicate the **premise compression, narrative tension, length discipline, and curiosity-gap mechanics** of the channel. Never copy a competitor's title verbatim; always write original wording tailored to your target film and thumbnail.
 
@@ -171,7 +171,7 @@ Use numbers in four proven ways:
 
 ## 7. Title-to-Thumbnail Pairing
 
-Movie Recaps titles are pure narrative premises with zero film names; paired with a **text-free visual-hook thumbnail** (see `.agents/skills/ra-longform-visual-style/SKILL.md` §5 and [brand/long-form.md](../../../channels/ra-movie-recaps/brand/long-form.md)), the title and thumbnail form a two-part curiosity gap:
+Movie Recaps titles are pure narrative premises with zero film names; paired with a **text-free visual-hook thumbnail** (see `.agents/skills/ra-longform-visual-style/SKILL.md` §5 and [brand/long-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)), the title and thumbnail form a two-part curiosity gap:
 
 - **Division of labor:**
   - **Thumbnail:** Shows the *visual anomaly, emotional shock, or impossible confrontation* with **zero text**.
@@ -183,7 +183,7 @@ Movie Recaps titles are pure narrative premises with zero film names; paired wit
 
 ## 8. Repeatable Workflow: Draft, Variant & Score
 
-When creating a title for any recap video or script (e.g., from `channels/ra-movie-recaps/projects/long/<name>/BRIEF.md` or `SCRIPT.md`):
+When creating a title for any recap video or script (e.g., from `niches/movie-recaps/channels/ra-movie-recaps/projects/long/<name>/BRIEF.md` or `SCRIPT.md`):
 
 ### Step 1: Extract the 4 Premise Ingredients
 1. **Anonymous protagonist or role:** (e.g., *Soldier*, *Scientists*, *Girl*, *Billionaire*)
