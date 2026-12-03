@@ -34,6 +34,23 @@ Niche rulebooks add gates on top. If any two rules disagree, the stricter one wi
 
 Rule of thumb for any new file: method → generic skill; competitor findings → niche playbook; our own choices → channel brand. Research updates playbooks. **Only the user decides brand.** Precedence: copyright > brand > playbook.
 
+## Two-agent workflow (Claude + Gemini)
+
+The user splits work between Claude (Claude Code) and Gemini (Antigravity). Both read this file and follow every rule in it. If a request falls in the other agent's lane, say so and suggest handing it over. Do the work anyway if the user asks.
+
+| Lane | Owner | Tasks |
+|---|---|---|
+| **Watching and listening** | Gemini | Competitor video analysis from the actual footage and audio (pacing, shot types, on-screen text, music character); bulk forensics across many downloads; watching our renders to check that footage matches narration; thumbnail image generation and variants |
+| **Rules, writing and repo** | Claude | Turning research into playbook edits (tagging [measured] vs [observed], dropping unsupported claims); narration scripts; edit decision lists and the copyright gate (`check.py`); titles and descriptions; `tools/`, `tests/` and keeping AGENTS.md / CHANNEL.md / skills structure consistent |
+| **Cross-check** | Both | Before anything goes public, the other agent reviews it: Claude checks Gemini's numbers before they become playbook rules, and Gemini watches the cut Claude built to confirm it looks right |
+
+Handoff rules:
+
+1. **One owner per file at a time.** Don't edit a file the other agent is working on. If the work overlaps, use separate git branches.
+2. **Hand off through the workspace.** Save studies, raw data and analysis scripts to `niches/<niche>/research/<study-name>/` (gitignored), not to an agent-private scratch folder such as `~/.gemini/antigravity/brain/`. Start each study with a short `README.md` saying who ran it, the date, what was measured vs observed, and which playbook reference it should update.
+3. **Research lands in playbooks, not brand.** Either agent may propose brand changes. Only the user approves them.
+4. **Copyright gate.** Whoever cuts a video runs `check.py`. The other agent's review never replaces it.
+
 ## Workspace layout
 
 | Path | What it holds |
