@@ -55,3 +55,19 @@ Where Yandou holds a shot for 5 s or longer, split it with a ≥ 1.0 s trim or a
 ## Long-form (brand style, editing, thumbnails)
 
 For any long-form 16:9 recap script, edit, packaging, or thumbnail, read [brand/long-form.md](brand/long-form.md) and use the `movie-recaps-longform` playbook ([SKILL.md](../../../../.agents/skills/movie-recaps-longform/SKILL.md)) for the craft: scripts, titles, thumbnails, description and tags, visual editing, audio. The Next Prime Recap thumbnail guide is retired; don't recreate it. Precedence: copyright rules > brand/long-form.md > playbook.
+
+When starting a new long-form recap, follow the order of work below.
+
+## New long-form recap: order of work
+
+User decision, 2026-12-03. Do these steps in this order.
+
+1. **Pick the film and run Gate 0 first.** Check the release window, the studio's risk tier and the trailer inventory (G0.1–G0.3 in [COPYRIGHT_SAFETY.md](../../COPYRIGHT_SAFETY.md)). A great title is wasted on a film we can't safely recap, so the film choice comes before anything else.
+2. **Plan the working title and thumbnail concept together, before the script.** Our title style is a one-sentence premise with no film name, for example *"Soldier Is Forced to Relive the Same Deadly Battle Every Time He Dies"*. That sentence is the promise the video has to keep. Writing it first does three things:
+   - The hook (first 30–60 s) is built to pay it off straight away, which keeps the viewers who clicked.
+   - It forces a choice of angle: which part of the premise is the click. That choice shapes what the script spends time on.
+   - The thumbnail can show something the title doesn't say. [brand/long-form.md](brand/long-form.md) §8 says the title must never repeat the thumbnail, and that only works if the two are planned side by side.
+
+   Record the working title and thumbnail concept in `BRIEF.md`.
+3. **Write the script against that working title.**
+4. **Finalize the title after the script.** Once the script exists there's often a sharper hook or a better twist to lead with. Rewrite the title then and score it against the playbook's titles reference ([titles.md](../../../../.agents/skills/movie-recaps-longform/references/titles.md) §8): 11–17 words, 65–90 characters, Title Case, no colons or question marks. Log the final title in `PROMO.md` with the G1.8 metadata check.
