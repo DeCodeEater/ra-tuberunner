@@ -20,7 +20,7 @@ For **Shorts** on Ra Movie Recaps, the Yandou-style [`movie-recaps-shorts` playb
 |---|---|
 | G2.1 median and B-roll targets (the `< 5.0 s` ceiling still applies) | Yandou shot distribution: median ~1.6 s, ~89% < 3 s |
 | H3, G1.6 `orig` clip length/gap (each clip still `< 5.0 s`) | Short 1–2 s film lines in some videos (cold-open hook or closing line) |
-| H5, G3.1 narration bed muted | Guide's audio section (quiet bed ~18 dB under voice; film-audio bursts allowed) |
+| H5, G3.1 narration bed muted | Ra brand/short-form.md audio mix (bed 12–14 dB under the voice while narrating; film-audio bursts allowed) |
 | G2.3 shot order, G2.4 footage density, G2.5 framing | 100% film footage, square subject-centred crops, no zoom keyframes |
 | G3.2 stem separation | Not required |
 | G3.4 loudness / BGM level | About −8 to −9 LUFS integrated, true peak ≤ −1 dBTP |
