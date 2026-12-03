@@ -178,9 +178,16 @@ Rules:
 
 ## 11. Title formulas
 
-> Quick formulas from the script corpus. The full title research in [titles.md](titles.md) supersedes this section where they differ (see its §9).
+> Quick formulas from the script corpus. To write and score titles, follow the workflow, rubric and output format in [titles.md](titles.md) §10. Corrected 2026-12-03 per [titles.md](titles.md) §9.
 
-Short, punchy, usually two beats. Title Case. No question marks. The competitor appends `#movie #film #movieclips #shorts #4k` (sometimes `#action` or `#drama`).
+A Shorts title is a **movie-poster tagline**, not a plot summary:
+
+- **Beats:** mostly **one beat** (~70% of the mature era), two beats ~28%, three-beat staccato rare.
+- **Length:** **5–8 words, 26–45 characters** (hard cap 55; 46–55 only for two-beat splits). Never 4 words or fewer.
+- **Format:** Title Case. No `?`, `!`, `:`. Lowercase `vs.` with its period. **Trailing period:** none on one-beat titles; keep periods on two-beat or sentence-case titles.
+- **No film title, no franchise or character names** (0 of 18 viral hits use them). Frame by role or archetype.
+- **Zero hashtags** in the title or description (Yandou dropped them on 2026-10-21 with no loss of reach). The old `#movie #film #movieclips #shorts #4k` tail is opt-in only, if the user asks.
+- **The film is named in the description instead:** `Official Title (Year)` on line 1, then 2–4 plain sentences (see [description-tags.md](description-tags.md)).
 
 | Formula | Corpus examples |
 |---|---|
@@ -192,7 +199,7 @@ Short, punchy, usually two beats. Title Case. No question marks. The competitor 
 | `[Three fragments].` | Instant Freeze. Instant Regeneration. No Escape. / Human. Amphibian. Airborne. She's all three. |
 | `The [Thing] [Ominous verb].` | The Dragon Has Awakened. / A Ship Bigger Than the Moon Is Coming. |
 
-Always provide 3 title options, each from a different formula.
+Run the [titles.md](titles.md) §10 workflow: 5 candidates, one per archetype, each scored on its 10-point rubric (ship only at 8/10 or above).
 
 ---
 
@@ -213,10 +220,12 @@ Always provide 3 title options, each from a different formula.
 ## 13. Output format
 
 ```
-TITLES
+TITLES (titles.md §10: top pick + the other 4 candidates, each with words/chars, archetype, score)
 1. ...
 2. ...
 3. ...
+4. ...
+5. ...
 
 HOOK (first sentence, for the thumbnail/caption frame)
 ...
@@ -229,8 +238,9 @@ SCRIPT  (~N words, ~N seconds at 210 wpm)
 BEAT MAP
 Hook | Rule | Escalation x N | Reveal | Climax | Exit type
 
-HASHTAGS
-#movie #film #movieclips #shorts #4k
+DESCRIPTION
+<Official Title> (<Year>)
+<2-4 plain sentences about the segment. No hashtags, links or CTAs.>
 ```
 
 ---

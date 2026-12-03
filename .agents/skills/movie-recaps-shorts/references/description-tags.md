@@ -12,7 +12,7 @@
 | Line 1 | median **25 chars**: the film or show's official title and release year (seasons named, e.g. "Season 1") |
 | Summary | plain, past/present-tense synopsis of the clip's story; total description median 252 chars (P10 194, P90 317) |
 | Links, CTAs, template text | **none**: every description is unique; 0/46 links |
-| Hashtags in description | 1/46 (an early video). In recent eras hashtags moved to the title or were dropped (see [titles.md](titles.md) §3) |
+| Hashtags | 1/46 descriptions (an early video). Until 2026-10-19 hashtags were appended to every **title**; since 2026-10-21 Yandou uses **none anywhere**, with no loss of reach (see [titles.md](titles.md) §3) |
 | Tags | **none** (0/46) |
 | Chapters | none |
 | Category | People & Blogs (46/46) |
@@ -30,5 +30,5 @@ Two brothers find cursed gold, and the younger's greed triggers a dark spell. Un
 
 - **Line 1:** `Official Title (Year)`. Unlike long-form, Shorts name the film in the description, because the title is an abstract tagline.
 - **Then:** 2–4 original plain sentences about the segment. No CTAs or links unless the channel brand adds them.
-- **Tags:** not needed. **Hashtags:** follow the current-era title rules in [titles.md](titles.md).
+- **Tags:** not needed. **Hashtags:** none by default, in the title or the description (opt-in only if the user asks).
 - **Copyright (G1.8):** never "Full Movie", "Watch Free", "Free Download", or similar piracy-style terms.

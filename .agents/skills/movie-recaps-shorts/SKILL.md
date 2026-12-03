@@ -54,7 +54,7 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 1. **Script:** [references/scripts.md](references/scripts.md) (Copyright Gate 1 applies).
 2. **Edit:** build with the `video-recap` skill using [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md), then apply the channel brand file's exceptions. Log Copyright Gates 2–4.
-3. **Package:** [references/titles.md](references/titles.md), [references/thumbnails.md](references/thumbnails.md), [references/description-tags.md](references/description-tags.md).
+3. **Package:** write titles with the [references/titles.md](references/titles.md) §10 workflow (5 archetype candidates, 10-point rubric, ship at 8/10 or above): 5–8-word taglines, no film or franchise names, **zero hashtags**. The description is `Official Title (Year)` plus 2–4 sentences ([references/description-tags.md](references/description-tags.md)). Thumbnail: [references/thumbnails.md](references/thumbnails.md).
 
 ## Sources and refresh
 

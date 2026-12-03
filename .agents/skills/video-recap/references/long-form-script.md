@@ -1,5 +1,7 @@
 # Long-Form Scriptwriting: Highlight List, Outline, Drafting & Read-Through Revision
 
+> **Niche playbooks take precedence.** This generic guide assumes narration mixed ~50/50 with original-audio clips. Where a niche playbook defines its own long-form script engine, follow the playbook instead. For **movie-recaps** long-form (full narration, no original film audio), use `.agents/skills/movie-recaps-longform/references/scripts.md` §10; the highlight list, `orig`-clip pairing and 12–35-character clause rules below don't apply there. The read-through revision (§4) and Gate 1 still do.
+
 > **Copyright Gate 1 applies.** Before drafting and again on the final read-through, run Gate 1 of the channel's `COPYRIGHT_SAFETY.md` (`niches/<niche>/COPYRIGHT_SAFETY.md`): a transformative thesis, a commentary beat at least every ~60 s, no full beat-by-beat substitute, short `orig` picks, and no clusters of trailer money shots. "Chronology strictly forward" below means **story** order. Shot order inside a scene should still be shuffled per Gate 2 (G2.3).
 
 ## 1. Highlight List

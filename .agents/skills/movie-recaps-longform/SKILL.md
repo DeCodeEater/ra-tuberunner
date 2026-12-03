@@ -33,9 +33,9 @@ Fast, invisible editing that never looks "edited": **hard cuts every ~1.5 s**, n
 
 ## Workflow
 
-1. **Script:** [references/scripts.md](references/scripts.md), plus the engine-level Gate 1 rules in `.agents/skills/video-recap/references/long-form-script.md`. Commentary beats follow the channel's voice guide (Ra: The Spotter, used sparingly).
+1. **Script:** follow [references/scripts.md](references/scripts.md) §10: the 6-stage workflow (10.2), the output and inline-cue format (10.3), and the 12-point rubric (10.4; ship at 10/12 or above with zero Gate 1 FAILs). The engine is continuous, present-tense, indirect-speech narration with **no original film audio**, so for this niche it **overrides** the clip-based structure in `.agents/skills/video-recap/references/long-form-script.md` (highlight list of `orig` clips, 12–35-character clauses, 50/50 narration/clip balance). Gate 1 still comes from the niche rulebook: thesis, a commentary beat about every 60 s, selective compression. Commentary voice follows the channel (Ra: The Spotter, sparingly: 3–5 beats per video).
 2. **Edit:** build the timeline with the `video-recap` skill. [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md) set the style. Log Copyright Gates 2–4.
-3. **Package:** [references/titles.md](references/titles.md), [references/thumbnails.md](references/thumbnails.md), [references/description-tags.md](references/description-tags.md). The title and thumbnail must not repeat each other.
+3. **Package:** [references/titles.md](references/titles.md) §8 workflow (5 archetype candidates, 10-point score), [references/thumbnails.md](references/thumbnails.md), and a one-sentence spoiler-free description ([references/description-tags.md](references/description-tags.md)). The title, thumbnail and opening 60 s must not repeat each other.
 
 ## Sources and refresh
 
