@@ -9,7 +9,8 @@ Cut multi-episode plots into a 20–60 minute "watch in one sitting" recap: tell
 
 ## 2. Outline & Drafting
 
-- See `long-form-script.md` for outlining, highlight listing, drafting, and read-through revision. Use `plan.py script timeline.json` to print the full script combining narration and original-audio dialogue for review.
+- **Long-form videos that keep original dialogue:** see `long-form-script.md` for outlining, highlight listing, drafting, and read-through revision. Use `plan.py script timeline.json` to print the full script combining narration and original-audio dialogue for review.
+- **Narration-only long-form videos (no original audio):** don't use `long-form-script.md`. Write the script with the niche playbook's script method (movie-recaps: `.agents/skills/movie-recaps-longform/references/scripts.md` §10).
 
 ## 3. The `recap` Section & `plan.py`
 
