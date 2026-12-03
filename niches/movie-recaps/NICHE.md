@@ -8,9 +8,11 @@
 | Path | What it holds |
 |---|---|
 | [COPYRIGHT_SAFETY.md](COPYRIGHT_SAFETY.md) | The movie/TV copyright rulebook: Gate 0–5 checklists, Content ID background. Its Shorts scope (Section 0) is a Ra Movie Recaps decision |
-| `research/` | Competitor downloads (gitignored), filled by `tools/research/` with `--niche movie-recaps`: `videos/`, `titles/`, `scripts/`, `thumbnails/` |
+| `research/` | Competitor downloads (gitignored), filled by `tools/research/` with `--niche movie-recaps`: `videos/`, `titles/`, `scripts/`, `thumbnails/`, `metadata/` |
+| [movie-recaps-longform](../../.agents/skills/movie-recaps-longform/SKILL.md) | Long-form playbook: scripts, titles, thumbnails, description and tags, visual editing, audio/BGM |
+| [movie-recaps-shorts](../../.agents/skills/movie-recaps-shorts/SKILL.md) | Shorts playbook: same areas |
 
-**Competitors tracked:** Movie Recaps (`@movierecapsofficial`, long-form) and 烟斗侃故事 / Yandou Stories (`@Yandou-stories`, Shorts).
+**Competitors tracked:** Movie Recaps (`@movierecapsofficial`, long-form) and 烟斗侃故事 / Yandou Stories (`@Yandou-stories`, Shorts). Refresh or extend the playbooks with the `channel-research` skill.
 
 ## Channels
 

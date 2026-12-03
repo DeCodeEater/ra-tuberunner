@@ -1,9 +1,9 @@
 # Brand Style: Long-Form Movie Recaps
 
 **Who reads this:** every agent or editor making a long-form 16:9 recap or its thumbnail in this workspace.
-**What it is:** our channel's own look, sound and identity. The editing and thumbnail *craft* comes from the `ra-longform-visual-style` skill ([SKILL.md](../../../../../.agents/skills/ra-longform-visual-style/SKILL.md)), which was measured from Movie Recaps (`@movierecapsofficial`). This file sets the brand tokens that skill points to, and records where we deliberately differ from the competitor.
+**What it is:** our channel's own look, sound and identity. The *craft* (scripts, titles, thumbnails, description and tags, editing, audio) comes from the niche's `movie-recaps-longform` playbook ([SKILL.md](../../../../../.agents/skills/movie-recaps-longform/SKILL.md)), which was measured from Movie Recaps (`@movierecapsofficial`). This file sets the brand tokens that skill points to, and records where we deliberately differ from the competitor.
 
-**Precedence:** [COPYRIGHT_SAFETY.md](../../../COPYRIGHT_SAFETY.md) / [AGENTS.md](../../../../../AGENTS.md) > this file > the skill. Vertical Shorts are out of scope: they follow [short-form.md](short-form.md) (the Yandou guide).
+**Precedence:** [COPYRIGHT_SAFETY.md](../../../COPYRIGHT_SAFETY.md) / [AGENTS.md](../../../../../AGENTS.md) > this file > the playbook. Vertical Shorts are out of scope: see [short-form.md](short-form.md).
 
 > **Channel:** Ra Movie Recaps. Reusable brand assets live in [assets/](assets/) (`watermark.png`, `end_card.png`).
 
@@ -29,7 +29,7 @@ What makes us *us* rather than a Movie Recaps clone:
 | `ember` (brand accent) | `#D98A2B` | Brand marks only: the end-card rule, chapter-card numbers. Never on footage, never on thumbnails as a graphic |
 | `shadow` | `#000000` at 60% | Name-tag outline and drop shadow |
 
-Footage keeps its native grade: no channel LUT, grain or vignette. Thumbnail palettes are chosen per film (skill §5.3), not from these tokens.
+Footage keeps its native grade: no channel LUT, grain or vignette. Thumbnail palettes are chosen per film (playbook thumbnails reference §5.3), not from these tokens.
 
 ---
 
@@ -77,7 +77,7 @@ Pre-rendered once and reused: [`assets/end_card.png`](assets/end_card.png), plus
 
 ## 5. Editing Signature
 
-Follow the skill (§2–3) without exceptions except these brand decisions:
+Follow the playbook's visual-editing reference (§2–3) without exceptions except these brand decisions:
 
 - **Rhythm:** median shot 1.5 s, hook 40–48 cuts/min, body 35–39, no clip over 4.5 s.
 - **Cuts:** ~97% hard cuts; ≤ 0.35 s dissolves only for time passing; fades only at open, act breaks and end card.
@@ -133,7 +133,7 @@ Set the bed's `audio.bgm[].gain` by measurement so it lands 20–24 dB under the
 
 ## 8. Thumbnails
 
-Use the skill's thumbnail system (§5) as written:
+Use the playbook's thumbnail reference (§5) as written:
 
 - text-free photorealistic cinema still
 - nobody looks at the camera, no exaggerated faces
@@ -141,7 +141,7 @@ Use the skill's thumbnail system (§5) as written:
 - mean luma 95–135
 - one anomaly readable in under 0.5 s
 
-No logo, watermark, `RECAP` badge or border on thumbnails: the brand shows through consistency, not marks. Every thumbnail depicts something true to its film. Titles follow `ra-longform-title-style` and never repeat what the thumbnail shows.
+No logo, watermark, `RECAP` badge or border on thumbnails: the brand shows through consistency, not marks. Every thumbnail depicts something true to its film. Titles follow the playbook's titles reference and never repeat what the thumbnail shows.
 
 ---
 

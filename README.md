@@ -7,8 +7,12 @@ A multi-channel toolkit for researching competitors, then writing, editing and p
 ```text
 AGENTS.md                        # agent entry point: pick the channel, then read its CHANNEL.md
 policies/copyright-core.md       # cutting rules every channel follows (the 5-second rule)
-tools/research/                  # competitor fetchers (scripts, thumbnails, titles, videos)
-.agents/skills/                  # generic skills + channel skills (prefixed, e.g. ra-)
+tools/research/                  # competitor research tools (titles, thumbnails, metadata, scripts, videos, BGM)
+.agents/skills/
+  channel-research/              # METHOD: how to research a channel, one guide per area
+  movie-recaps-longform/         # PLAYBOOK: what works in long-form movie recaps, one file per area
+  movie-recaps-shorts/           # PLAYBOOK: what works in movie-recap Shorts
+  video-recap/  video-reference/ # editing engine and reference-video analysis
 niches/
   movie-recaps/
     NICHE.md                     # what the niche shares, which channels are in it
@@ -17,33 +21,35 @@ niches/
     channels/
       ra-movie-recaps/           # Ra Movie Recaps
         CHANNEL.md               # what the channel makes, which rules and skills apply
-        brand/                   # long-form.md, short-form.md (Yandou guide), assets/
+        brand/                   # BRAND: long-form.md, short-form.md (Ra's own choices), assets/
         projects/long/<film>/    # one folder per long-form recap
         projects/shorts/<film>/  # one folder per Short
 tests/
 ```
 
+Knowledge sits in three layers: **method** (how to research: `channel-research`), **playbook** (what works in a niche, per format: `<niche>-longform`, `<niche>-shorts`), and **brand** (what our channel chooses: `niches/<niche>/channels/<channel>/brand/`). Research updates playbooks; only you decide brand. See [AGENTS.md](AGENTS.md).
+
 **Research tools** (`tools/research/`; each takes `--niche <niche>`, default `movie-recaps`, and writes under `niches/<niche>/research/`):
 
-- **`fetch_competitor_scripts.py`**: pulls the transcripts of a channel's most-viewed videos (via `yt-dlp`) into one text file for style research.
-- **`fetch_competitor_thumbnails.py`**: downloads the top-viewed thumbnails of a channel (via `yt-dlp` and `pillow`), builds a manifest/index, and renders numbered contact sheets for visual style research.
 - **`fetch_competitor_titles.py`**: scans a channel's full upload list (via `yt-dlp`), compares all-time top and recent titles, and exports `manifest.json`, `top_titles.txt`, and `analysis_report.md` for title-pattern research.
+- **`fetch_competitor_thumbnails.py`**: downloads the top-viewed thumbnails of a channel (via `yt-dlp` and `pillow`), builds a manifest/index, and renders numbered contact sheets for visual style research.
+- **`fetch_competitor_metadata.py`**: reads descriptions, tags, hashtags, chapters, and categories for a channel's top and recent videos (no download) and writes `report.md`, `descriptions.txt`, and `manifest.json`.
+- **`fetch_competitor_scripts.py`**: pulls the transcripts of a channel's most-viewed videos (via `yt-dlp`) into one text file for style research.
 - **`fetch_competitor_videos.py`**: downloads a channel's top-watched and most-recent videos in compact low-res MP4 (`360p` default, deduplicated on overlap) and runs `analyze_reference.py` locally to produce `manifest.json`, `summary.md`, `reference_metrics.json`, and `contact_sheet.jpg` grids.
+- **`analyze_audio_bgm.py`**: measures the music bed of downloaded videos with a mid/side split: voice and music share, bed level under the voice, ducking, music segments, and tempo. Writes per-video JSON and level plots plus `audio_bgm_summary.md`.
 
-**Generic skills** (any channel):
+**Skills:**
 
-- **`.agents/skills/competitor-video-research/`**: guides an AI agent through fetching a channel's top 5 most watched and top 5 most recent videos, comparing pacing/loudness metrics, and distilling reusable editing craft notes.
+- **`.agents/skills/channel-research/`** (method): how to research a channel across titles, thumbnails, description and tags, scripts, visual editing, and audio/BGM, and how to write the findings into a niche playbook.
+- **`.agents/skills/movie-recaps-longform/`** (playbook): long-form movie/TV recaps, measured from Movie Recaps (`@movierecapsofficial`). One reference file per area, plus the full forensic visual audit in `references/evidence/`.
+- **`.agents/skills/movie-recaps-shorts/`** (playbook): movie-recap Shorts, measured from 烟斗侃故事 (Yandou Stories). One reference file per area.
 - **`.agents/skills/video-recap/`**: an AI-agent skill plus command-line scripts that turn source footage and a script into a finished, subtitled, voiced video. The single source of truth is a `timeline.json` file.
 - **`.agents/skills/video-reference/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
 
 **Ra Movie Recaps** ([CHANNEL.md](niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md)):
 
-- **`.agents/skills/ra-shorts-scriptwriter/`**: a Yandou-style scriptwriting guide for recap Shorts.
-- **`.agents/skills/ra-longform-visual-style/`**: the editing and thumbnail style guide for long-form recaps, measured from Movie Recaps' (`@movierecapsofficial`) top recent videos and thumbnails. It covers cut rhythm, transitions, on-screen text, censorship FX, the audio mix, and text-free cinema-still thumbnails. The full forensic audit is in its `references/` folder.
-- **`.agents/skills/ra-longform-title-style/`**: a YouTube title style guide reverse-engineered from Movie Recaps' 1,215 videos (`@movierecapsofficial`).
 - **[`brand/long-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)**: the channel's brand tokens (colors, fonts, watermark, chapter cards, end card, loudness) and where we deliberately differ from the competitor.
-- **[`brand/short-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)**: the Yandou visual and editing guide, the complete spec for Shorts.
-- **[`brand/short-form-titles.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/short-form-titles.md)**: Yandou Shorts title research, the blueprint for a future Shorts title skill.
+- **[`brand/short-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)**: Ra's Shorts decisions on top of the Shorts playbook (5-second rule, film-audio lines, loudness, captions).
 
 **Movie Recaps niche** ([NICHE.md](niches/movie-recaps/NICHE.md)), shared by every channel in it:
 
@@ -80,7 +86,8 @@ ffmpeg -hide_banner -encoders | grep -E "libx264|libvpx-vp9"
 `uv sync` installs everything in [pyproject.toml](pyproject.toml) into `.venv/`:
 
 - `yt-dlp`: downloads YouTube metadata and transcripts (`fetch_competitor_scripts.py`)
-- `pillow`: draws title cards and overlays (`packaging.py`)
+- `pillow`: draws title cards and overlays (`packaging.py`), thumbnail contact sheets, and BGM level plots
+- `numpy`: audio analysis in `analyze_audio_bgm.py`
 - `pytest` (dev): the test suite
 
 Always run scripts through `uv run ...` so they use `.venv`. Note that `uv sync` removes any package in `.venv` that isn't in `pyproject.toml`, so install extras (like Whisper below) **after** syncing, and again after any later `uv sync`.
@@ -122,7 +129,7 @@ cp .env.example .env         # optional: only for cloud TTS/ASR
 uv run pytest                # sanity check
 ```
 
-To regenerate the competitor transcripts the `ra-shorts-scriptwriter` skill learns from (they are not included in the repo), run:
+To regenerate the competitor transcripts the `movie-recaps-shorts` scripts reference skill learns from (they are not included in the repo), run:
 
 ```bash
 uv run python tools/research/fetch_competitor_scripts.py   # -> niches/movie-recaps/research/scripts/
@@ -171,6 +178,22 @@ uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/
 ```
 
 Downloads the top 5 most watched and top 5 most recent uploads (or `--content-type shorts` / `all`) as compact `360p` MP4s into `niches/<niche>/research/videos/<competitor>/videos/` (saving overlapping videos once and listing them in both sets), runs local pacing/audio/contact-sheet analysis into `analysis/<video_id>/`, and writes `manifest.json` and `summary.md`. Catalog scans are cached in `.cache/videos/`.
+
+### Research descriptions, tags, and hashtags
+
+```bash
+uv run python tools/research/fetch_competitor_metadata.py https://www.youtube.com/@movierecapsofficial --niche movie-recaps --top-n 25 --recent-n 25
+```
+
+Writes `report.md`, `descriptions.txt`, and `manifest.json` into `niches/<niche>/research/metadata/<competitor>/`. Per-video metadata is cached in `.cache/metadata/`.
+
+### Measure a channel's music bed (BGM)
+
+```bash
+uv run python tools/research/analyze_audio_bgm.py niches/movie-recaps/research/videos/movierecapsofficial-recent-top-10
+```
+
+Run it on a folder created by `fetch_competitor_videos.py` (or on a single video file). It writes `analysis/<video_id>/audio_bgm.json` and `.png` per video, plus `audio_bgm_summary.md`. Limits (mono mixes, stereo SFX) are listed in each JSON.
 
 ### Make a video
 

@@ -247,7 +247,7 @@ Draft: [SCRIPT_V7_FULL_NARRATION.md](SCRIPT_V7_FULL_NARRATION.md). All 88 orig d
 - **G2.4 footage density → FAIL, risk accepted by the user.** The draft is 100% raw footage. The user chose to match Movie Recaps (about 100% footage) for this video only. Future videos must meet G2.4 (≤ ~70% raw footage, see brand/long-form.md §6).
 
 ## Style audit vs. Movie Recaps (2026-12-02)
-Scanned the live CapCut draft (saved 13:29) against `.agents/skills/ra-longform-visual-style/`. Audio was measured from an ffmpeg rebuild of the draft's narration and music, including the volume keyframes.
+Scanned the live CapCut draft (saved 13:29) against `.agents/skills/movie-recaps-longform/`. Audio was measured from an ffmpeg rebuild of the draft's narration and music, including the volume keyframes.
 
 | Metric | This draft | Movie Recaps | Verdict |
 |---|---|---|---|

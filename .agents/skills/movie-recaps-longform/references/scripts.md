@@ -1,8 +1,12 @@
 # Long-Form Script System Research & Skill Blueprint: Movie Recaps (`@movierecapsofficial`)
 
+> Part of the `movie-recaps-longform` playbook. Precedence: copyright rules > the channel's brand file (Ra: `brand/long-form.md`) > this file.
+
+> **How to read this file:** Gemini wrote it (2026-12-03) as a blueprint for a separate `ra-longform-scriptwriter` skill. This file now *is* that content, as the scripts reference of the `movie-recaps-longform` playbook. Wherever it says `ra-longform-scriptwriter`, read "this playbook's scripts reference". Its Ra-specific override columns follow the niche copyright rules (Gate 1), so they apply to any channel in the niche; voice details still come from the channel's brand file.
+
 **Competitor Analyzed:** Movie Recaps (https://www.youtube.com/@movierecapsofficial/videos)
-**Target Channel:** Ra Movie Recaps ([CHANNEL.md](../niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md))
-**Audience:** Claude Code agents creating a dedicated long-form scriptwriter skill (`.agents/skills/ra-longform-scriptwriter/SKILL.md`) for Ra Movie Recaps, harmonized with [COPYRIGHT_SAFETY.md](../niches/movie-recaps/COPYRIGHT_SAFETY.md), [brand/long-form.md](../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md), [COMMENTARY_VOICE.md](../niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/COMMENTARY_VOICE.md), [ra-longform-title-style](../.agents/skills/ra-longform-title-style/SKILL.md), and [ra-longform-visual-style](../.agents/skills/ra-longform-visual-style/SKILL.md).
+**Target Channel:** Ra Movie Recaps ([CHANNEL.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md))
+**Audience:** Claude Code agents creating a dedicated long-form scriptwriter skill (`.agents/skills/ra-longform-scriptwriter/SKILL.md`) for Ra Movie Recaps, harmonized with [COPYRIGHT_SAFETY.md](../../../../niches/movie-recaps/COPYRIGHT_SAFETY.md), [brand/long-form.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md), [COMMENTARY_VOICE.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/COMMENTARY_VOICE.md), [movie-recaps-longform titles reference](titles.md), and [movie-recaps-longform](../SKILL.md).
 **Scope:** Complete reverse-engineering of Movie Recaps' recent long-form script system (runtime/word budgets, WPM and pause cadence, visual-edit coupling, opening/hook architecture, act compression, flashback and TV-season rules, sentence syntax, transition engines, indirect dialogue compression, character-introduction economy, monetization-safe euphemisms, ending/CTA sync, description format, and the mandatory Gate 1 commentary overrides required for Ra Movie Recaps).
 
 ---
@@ -14,8 +18,8 @@
 - **Full timed-transcript corpus (`n = 50`, 0 skipped):** Every video exported with full text, upload date, view/like counts, duration, description, tags, chapters, and millisecond word-level caption timestamps (`json3`).
   - **Date window:** **2026-03-14** to **2026-11-26** (upload ranks `r006` to `r148` out of 150).
   - **Scale:** **16,529,719 total views** (209,490 to 1,171,327 views; median **267,839**; velocity 794 to 31,567 views/day, median **2,928/day**), **15.16 hours** of total runtime, **209,299 story words** (excluding outro CTAs), and **12,759 story sentences**.
-  - **Exported plain-text corpus (gitignored):** [movierecapsofficial-recent-top-50.txt](../niches/movie-recaps/research/scripts/movierecapsofficial-recent-top-50.txt).
-- **Visual-to-script cross-sync corpus (`n = 10`):** All 10 videos previously audited frame-by-frame in [visual-editing-audit.md](../.agents/skills/ra-longform-visual-style/references/visual-editing-audit.md) (`lCD7leAyMYo`, `SnAufo-cIao`, `lzp2qvAGVBc`, `b-Gt83Ve1S0`, `peGehvK_AaM`, `o4LGkWO0JtY`, `kFk3cAn06Jc`, `D3tG1bOAKag`, `ozGXHBgCL34`, `iASeZzV67JI`) fall inside our top 17 recent scripts, allowing direct cross-correlation between spoken WPM/sentence cadence and visual cut density.
+  - **Exported plain-text corpus (gitignored):** [movierecapsofficial-recent-top-50.txt](../../../../niches/movie-recaps/research/scripts/movierecapsofficial-recent-top-50.txt).
+- **Visual-to-script cross-sync corpus (`n = 10`):** All 10 videos previously audited frame-by-frame in [visual-editing-audit.md](evidence/movierecaps-visual-audit.md) (`lCD7leAyMYo`, `SnAufo-cIao`, `lzp2qvAGVBc`, `b-Gt83Ve1S0`, `peGehvK_AaM`, `o4LGkWO0JtY`, `kFk3cAn06Jc`, `D3tG1bOAKag`, `ozGXHBgCL34`, `iASeZzV67JI`) fall inside our top 17 recent scripts, allowing direct cross-correlation between spoken WPM/sentence cadence and visual cut density.
 - **Qualitative deep-read:** All **50 openings (first 3 sentences), closings (last 3 sentences), titles, and descriptions** were audited by eye; **6 representative full scripts** (`#01 Uncontained`, `#02 1381`, `#03 Project Hail Mary`, `#05 City of Blood`, `#11 Ted K`, and `#47` highest-velocity sci-fi portal hit at 31,567 views/day) were read across 0–90 s, midpoint, and finale windows.
 - **Raw reproducible analysis files:** `C:\Users\idris\.gemini\antigravity\brain\5e1f39eb-c822-4c60-8fd7-281d7bf63327\scratch\` (`recent_150_catalog.json`, `top50_manifest.json`, `timed_corpus/*.json`, `subs/*.json3`, `movierecaps_script_forensics.json`, `all50_open_close_audit.txt`, `top50_summary_table.json`, `fetch_movierecaps_recent_top50.py`, `analyze_movierecaps_scripts.py`, `deep_forensics_part2.py`, `deep_forensics_part3.py`, `final_deep_checks.py`, `verify_all_numbers.py`).
 
@@ -34,7 +38,7 @@ There is no host persona, no intro hook speech, no verbal announcement of the mo
 
 ### Side-by-Side System Matrix: Movie Recaps vs. Yandou Shorts vs. Ra Movie Recaps Target `[measured]`
 
-| Property | Movie Recaps: Standard Film (`<20m`, n=39) | Movie Recaps: Extended / TV Series (`>=20m`, n=11) | Yandou Stories Shorts (Top 50, `ra-shorts-scriptwriter`) | Ra Movie Recaps Long-Form Target (`ra-longform-scriptwriter`) |
+| Property | Movie Recaps: Standard Film (`<20m`, n=39) | Movie Recaps: Extended / TV Series (`>=20m`, n=11) | Yandou Stories Shorts (Top 50, `movie-recaps-shorts` scripts reference) | Ra Movie Recaps Long-Form Target (`ra-longform-scriptwriter`) |
 |---|---|---|---|---|
 | **Core role of script** | Full-film chronological narration | Full-season seamless movie narration | One act / single set-piece viral hook | Full-film clean narration **+ Gate 1 thesis & commentary** |
 | **Duration (min / med / max)** | 11m 11s / **15m 01s** / 19m 39s | 21m 19s / **29m 03s** / 39m 03s | 61s / **139s** / 180s | **12m–17m** (films); **22m–35m** (TV seasons) |
@@ -52,7 +56,7 @@ There is no host persona, no intro hook speech, no verbal announcement of the mo
 | **Chapter cards / structure** | **0%** (`0/50` chapters/episodes) | **0%** (erases episode breaks) | None | **3–4 chapter cards** at act turns (`brand/long-form.md` §4.4) |
 | **Outro CTA** | **98%** verbatim 19w line at `9.30 s` left | **100%** verbatim 19w line | Open loop / sting (no CTA) | **Ra custom CTA** (~10–14w) over 10.0 s black end card |
 
-**Critical skill-boundary rule for Claude:** `ra-longform-scriptwriter` is strictly for **16:9 long-form continuous-narration recaps**. Agents must NEVER blend `ra-shorts-scriptwriter` (past tense, staccato 13w fragments, 1–4 original film audio clips, mid-action cold opens, cliffhanger cutoffs) into long-form scripts, and must NEVER follow `.agents/skills/video-recap/references/long-form-script.md`'s 50/50 original-dialogue clip rules on Ra Movie Recaps (see Section 8.4).
+**Critical skill-boundary rule for Claude:** `ra-longform-scriptwriter` is strictly for **16:9 long-form continuous-narration recaps**. Agents must NEVER blend `movie-recaps-shorts` scripts reference (past tense, staccato 13w fragments, 1–4 original film audio clips, mid-action cold opens, cliffhanger cutoffs) into long-form scripts, and must NEVER follow `.agents/skills/video-recap/references/long-form-script.md`'s 50/50 original-dialogue clip rules on Ra Movie Recaps (see Section 8.4).
 
 ---
 
@@ -89,17 +93,17 @@ Across 15.16 hours of audio, speaking rate variance is remarkably narrow — beh
 
 - **Immediate entry:** First spoken word lands at median **`0.34 s`** (`P10 = 0.00 s`, `P90 = 0.40 s`, `max = 0.44 s`), starting before the `~0.75 s` fade-from-black even finishes.
 - **Zero dead air (`n = 49` word-timed `json3` videos, ~14.9 hours):** Only **1 single gap `>= 2.0 s`** occurs inside the story body across the entire 49-video dataset (`median = 0`, `P90 = 0`). Even gaps `>= 1.5 s` have a **median of `0`** (`25` total across 14.9 hours).
-- **Inter-sentence breathing cadence (`n = 12,612` sentence boundaries):** Word-start to next-sentence-word-start median gap is **`760 ms`** (`P25 = 680 ms`, `P75 = 840 ms`, `P90 = 920 ms`). Subtracting ~260 ms for the final word's spoken duration yields **`~500 ms` of pure inter-sentence silence**, matching [visual-editing-audit.md](../.agents/skills/ra-longform-visual-style/references/visual-editing-audit.md)'s independent waveform measurement (`0.48–0.50 s`) to within 20 ms.
+- **Inter-sentence breathing cadence (`n = 12,612` sentence boundaries):** Word-start to next-sentence-word-start median gap is **`760 ms`** (`P25 = 680 ms`, `P75 = 840 ms`, `P90 = 920 ms`). Subtracting ~260 ms for the final word's spoken duration yields **`~500 ms` of pure inter-sentence silence**, matching [visual-editing-audit.md](evidence/movierecaps-visual-audit.md)'s independent waveform measurement (`0.48–0.50 s`) to within 20 ms.
 - **Sentence delivery rate:** Median **`14.3 sentences/min`** (`min 12.3`, `max 16.0`), or **`4.20 s` per sentence cycle** (`~3.7–4.2 s` active speech + `~0.5 s` pause).
 
 ### 3.3 Cross-Modal Visual-to-Script Coupling (`n = 10` Overlapping Audited Videos)
-Cross-referencing our 10 visually audited scripts against [visual-editing-audit.md](../.agents/skills/ra-longform-visual-style/references/visual-editing-audit.md) reveals **why** Movie Recaps writes 16-word sentences instead of 8-word fragments:
+Cross-referencing our 10 visually audited scripts against [visual-editing-audit.md](evidence/movierecaps-visual-audit.md) reveals **why** Movie Recaps writes 16-word sentences instead of 8-word fragments:
 - **Narration rate (`n = 10` median):** **`233.3 WPM`** (`3.89 words/sec`), mean sentence **`16.2 words`** (`4.18 s` speaking time).
 - **Visual cutting rate:** Native-FPS verified median **`36.84 cuts/min`** (`1.50 s` median / `1.62 s` mean shot); coarse ffmpeg scene-detect baseline **`27.95 cuts/min`** (`1.77 s` median).
 - **Exact visual-to-verbal ratio:**
   - Under native-FPS cutting (`36.84 cpm`): **`6.3 spoken words per shot`**, meaning **1 sentence bridges `~2.6–2.9` visual shots**!
   - Even under coarse scene-change detection (`27.95 cpm`): **`8.23 words/shot`**, or **`1.93` major visual cuts per sentence**.
-- **Craft rule for scriptwriters:** Because the editor cuts every ~1.5 s (`ra-longform-visual-style` §2.1) with zero zooms, freeze frames, or captions, **every 15–18 word narration sentence must encode 2–3 distinct visualizable micro-actions** (e.g. `[Character does X] [as Y happens], so [Character reacts with Z]`). Abstract interior monologue sentences starve the editor of footage and force illegal `>= 5.0 s` holds.
+- **Craft rule for scriptwriters:** Because the editor cuts every ~1.5 s (`movie-recaps-longform` §2.1) with zero zooms, freeze frames, or captions, **every 15–18 word narration sentence must encode 2–3 distinct visualizable micro-actions** (e.g. `[Character does X] [as Y happens], so [Character reacts with Z]`). Abstract interior monologue sentences starve the editor of footage and force illegal `>= 5.0 s` holds.
 
 ### 3.4 Performance-Lift Check: The Zero-Variance Retention Machine `[measured + inferred]`
 Splitting the 50 recent videos into **Top 15 vs. Bottom 15 by upload-age-controlled velocity (`views/day`)** and by **raw views** reveals a striking **null result** on mechanical script variables:
@@ -255,7 +259,7 @@ Because 100% of original movie audio is muted, Movie Recaps converts every conve
   - `50–75%` of runtime: **5.0%** (`19/380`)
   - `75–100%` of runtime: **1.6%** (`6/380`)
 - **First recurring character named:** Median **`2.48 s`** (`P25 = 1.52 s`, `P75 = 12.88 s`, `n = 49` auto-timed scripts).
-- **Appositive introduction formula:** Always anchor every newly named character with a **1–3 word role or relationship prefix** immediately before their **first name only** (`former mechanic Hig`, `siblings Brooke and Jack`, `his wife Melanie`, `police chief Bum Sok`, `her manager Donovan`, `medical courier Brian`, `systems analyst Warren`, `a maniac named Simon`). In the edit (`ra-longform-visual-style` §3.2 & `brand/long-form.md` §4.2), the on-screen character name tag fades in on the exact millisecond that first name is spoken.
+- **Appositive introduction formula:** Always anchor every newly named character with a **1–3 word role or relationship prefix** immediately before their **first name only** (`former mechanic Hig`, `siblings Brooke and Jack`, `his wife Melanie`, `police chief Bum Sok`, `her manager Donovan`, `medical courier Brian`, `systems analyst Warren`, `a maniac named Simon`). In the edit (`movie-recaps-longform` §3.2 & `brand/long-form.md` §4.2), the on-screen character name tag fades in on the exact millisecond that first name is spoken.
 
 ---
 
@@ -285,10 +289,10 @@ Movie Recaps assigns a strict, non-overlapping job to each packaging layer (noti
 
 | Layer | Exact Job | Measured Movie Recaps Spec (`n = 50`) |
 |---|---|---|
-| **1. Thumbnail** | Visual scroll-stop anomaly in `< 0.5 s` | Text-free photorealistic cinema still, cool base + 1 accent (`ra-longform-visual-style` §5) |
-| **2. Title** | 1-sentence premise/stakes logline | **14w / 78c** Title Case, zero film name, zero `(YYYY)`, zero `: ? !` (`ra-longform-title-style`) |
+| **1. Thumbnail** | Visual scroll-stop anomaly in `< 0.5 s` | Text-free photorealistic cinema still, cool base + 1 accent (`movie-recaps-longform` §5) |
+| **2. Title** | 1-sentence premise/stakes logline | **14w / 78c** Title Case, zero film name, zero `(YYYY)`, zero `: ? !` (`movie-recaps-longform` titles reference) |
 | **3. Description** | Compact spoiler-free premise hook (SEO/preview) | **100% (`50/50`) exact 1-sentence synopsis** (`23–35w`, median **28w** / **157c**), **0%** film name/year, **0%** hashtags, **0%** backend tags, **0%** chapters, followed by channel promo link |
-| **4. Intro Title Card** | Official movie identification | `Movie Title (YYYY)` centered in bottom letterbox bar, `0.5–4.0 s` (`ra-longform-visual-style` §3.1) |
+| **4. Intro Title Card** | Official movie identification | `Movie Title (YYYY)` centered in bottom letterbox bar, `0.5–4.0 s` (`movie-recaps-longform` §3.1) |
 | **5. Spoken Narration** | Immediate Story Scene 1 + full arc | Starts at `0.34 s` with slugline opener; never names movie verbally; title content-word overlap is only **17% median in first 60 s** (`60%` across full script — title summarizes macro hook, script builds chronologically into it) |
 
 **Sample verified descriptions (`100%` single-sentence, `23–35` words):**
@@ -309,7 +313,7 @@ Auditing every potential meta-narrative marker across all **209,299 words / 12,7
 - **Film/craft commentary (`plot hole`, `foreshadows`, `the movie`, `the director`):** **`0 / 50` scripts** (the 7 `"scene"` hits are 6 literal `"crime/crash scene"` nouns and 1 continuity note `"The scene from the beginning is happening now, too."`).
 
 ### 8.2 Mandatory Ra Movie Recaps Overrides (Precedence Hierarchy)
-Per [CHANNEL.md](../niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md), **precedence is strictly:**
+Per [CHANNEL.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md), **precedence is strictly:**
 `policies/copyright-core.md` + `niches/movie-recaps/COPYRIGHT_SAFETY.md` **>** `brand/long-form.md` + `COMMENTARY_VOICE.md` **>** `ra-longform-scriptwriter` skill.
 
 Therefore, cloning Movie Recaps' 0%-commentary scripts directly would **FAIL** `COPYRIGHT_SAFETY.md` Hard Rule H7 and Gate 1 (`G1.1`, `G1.2`, `G1.3`, `G1.5` — exposing Ra Movie Recaps to YouTube Partner Program "Reused / Inauthentic content" demonetization and fair-use factor 1/4 weakness). The new skill must **adopt Movie Recaps' narrative prose engine while systematically layering Ra Movie Recaps' 5 mandatory overrides**:
@@ -329,9 +333,9 @@ The risk of tacking commentary onto a Movie Recaps script is making it feel like
 3. **~3–5% "The Spotter" Dry-Humor Beats (1 every ~3–4 minutes, 2–3 short punchy sentences/fragments, ~10–18 words total):** Grounded strictly in a verified on-screen detail (wardrobe, prop, callback, continuity beat) with `~0.3 s` breathing room on each side (`COMMENTARY_VOICE.md`).
 
 ### 8.4 Reconciling `.agents/skills/video-recap/references/long-form-script.md`
-When Claude creates `ra-longform-scriptwriter`, note a **direct conflict** in the shared generic skill [video-recap/references/long-form-script.md](../.agents/skills/video-recap/references/long-form-script.md):
+When Claude creates `ra-longform-scriptwriter`, note a **direct conflict** in the shared generic skill [video-recap/references/long-form-script.md](../../video-recap/references/long-form-script.md):
 - That generic reference assumes a **50/50 split between narration and kept original-audio highlight clips** and mandates `12–35 character` micro-clauses paired around `orig` clips.
-- For **Ra Movie Recaps long-form**, [brand/long-form.md](../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md) §7 bans all original movie audio (`audio = mute` on 100% of clips; zero `orig` clips), and Movie Recaps' proven spoken architecture uses **15–18 word (~80–105 char) causal English sentences**.
+- For **Ra Movie Recaps long-form**, [brand/long-form.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md) §7 bans all original movie audio (`audio = mute` on 100% of clips; zero `orig` clips), and Movie Recaps' proven spoken architecture uses **15–18 word (~80–105 char) causal English sentences**.
 - **Resolution:** `ra-longform-scriptwriter` must explicitly state that it **supersedes `video-recap/references/long-form-script.md`** for all Ra Movie Recaps long-form scripts (while still preserving `COPYRIGHT_SAFETY.md` Gate 1 and forward story chronology).
 
 ---
@@ -359,9 +363,9 @@ When Claude creates `ra-longform-scriptwriter`, note a **direct conflict** in th
 - **Target path:** `.agents/skills/ra-longform-scriptwriter/SKILL.md`
 - **Frontmatter:**
   - `name: ra-longform-scriptwriter`
-  - `description: Write, outline, rewrite, or audit 16:9 long-form movie and TV-season recap narration scripts for Ra Movie Recaps, combining Movie Recaps' (@movierecapsofficial) fast present-tense screenplay-prose engine with mandatory Gate 1 transformative commentary, Spotter beats, chapter-card transitions, and monetization-safe language. Use for all Ra Movie Recaps long-form scripts; supersedes video-recap/references/long-form-script.md. Never invoke for vertical Shorts (use ra-shorts-scriptwriter).`
-- **Companion skills:** Titles -> `ra-longform-title-style`; editing & thumbnails -> `ra-longform-visual-style`; timeline/render execution -> `video-recap`.
-- **Workspace update needed when Claude installs the skill:** Register `ra-longform-scriptwriter` in [niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md](../niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md) under `Skills for this channel` and `## Long-form`.
+  - `description: Write, outline, rewrite, or audit 16:9 long-form movie and TV-season recap narration scripts for Ra Movie Recaps, combining Movie Recaps' (@movierecapsofficial) fast present-tense screenplay-prose engine with mandatory Gate 1 transformative commentary, Spotter beats, chapter-card transitions, and monetization-safe language. Use for all Ra Movie Recaps long-form scripts; supersedes video-recap/references/long-form-script.md. Never invoke for vertical Shorts (use movie-recaps-shorts scripts reference).`
+- **Companion skills:** Titles -> `movie-recaps-longform` titles reference; editing & thumbnails -> `movie-recaps-longform`; timeline/render execution -> `video-recap`.
+- **Workspace update needed when Claude installs the skill:** Register `ra-longform-scriptwriter` in [niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md) under `Skills for this channel` and `## Long-form`.
 
 ### 10.2 Recommended 6-Stage Scriptwriting Workflow
 1. **Stage 1 — Gate 0 & Thesis Lock (Before Outlining):**
@@ -434,7 +438,7 @@ COMPANION DESCRIPTION (1-Sentence Movie Recaps Standard)
 9. **Monetization-safe lexicon:** Clean clinical action verbs (zero TikTok algospeak), zero profanity, strict euphemisms (`self-delete*`, `getting naughty`, `illegal substances`, `abused/take advantage of`), and `[CENSOR: B&W]` markers on gore.
 10. **Transformative thesis & Gate 1 commentary density (`HARD GATE`):** Clear thesis in intro, at 3–4 `[CHAPTER CARD]` act turns, and in the ending; >=1 commentary/analysis beat every ~60 s; 3–5 verified on-screen Spotter beats (never joke-bloated); selective scene-skipping (`G1.1–G1.5`).
 11. **Clean epilogue & Ra end-card CTA:** Resolves surviving character threads (epilogue time jump or closing sting), followed by Ra Movie Recaps' original CTA (never Movie Recaps' verbatim line).
-12. **Packaging & non-redundancy alignment:** Companion description is 1 clean sentence (`23–35w`, zero hashtags, zero piracy keywords per `G1.8`), and opening 60 s complements rather than parrots `ra-longform-title-style` and `ra-longform-visual-style`.
+12. **Packaging & non-redundancy alignment:** Companion description is 1 clean sentence (`23–35w`, zero hashtags, zero piracy keywords per `G1.8`), and opening 60 s complements rather than parrots `movie-recaps-longform` titles reference and `movie-recaps-longform`.
 
 ---
 
@@ -465,7 +469,7 @@ COMPANION DESCRIPTION (1-Sentence Movie Recaps Standard)
 | 19 | 282,079 | 2,766/d | `r059` | 2026-08-23 | 15m 02s | 3,536 | 237.8 | 17.7 | 14 | Film | They Destroy an Ancient Grave and Unknowingly Release a 1,000 Year-Old Vampire Trapped Underground |
 | 20 | 278,810 | 2,081/d | `r074` | 2026-07-22 | 15m 01s | 3,501 | 235.8 | 16.7 | 20 | Film | In 1344 AD, Mysterious Girl Single-Handedly Wiped Out 99% of Humanity |
 
-*(Remaining ranks `#21`–`#50` span 277,688 down to 209,490 views, including `#47 xUUUTqK42pM` at 31,567 views/day, `#40 PIxIb4bjHD4` at 20,862 views/day, `#49 DI44arkecVY` at 16,634 views/day [39m 03s, 8,795w], and `#38 FEtvwVWaGgI` [manual caption calibration video]. Full 50-video transcripts are stored in [movierecapsofficial-recent-top-50.txt](../niches/movie-recaps/research/scripts/movierecapsofficial-recent-top-50.txt).)*
+*(Remaining ranks `#21`–`#50` span 277,688 down to 209,490 views, including `#47 xUUUTqK42pM` at 31,567 views/day, `#40 PIxIb4bjHD4` at 20,862 views/day, `#49 DI44arkecVY` at 16,634 views/day [39m 03s, 8,795w], and `#38 FEtvwVWaGgI` [manual caption calibration video]. Full 50-video transcripts are stored in [movierecapsofficial-recent-top-50.txt](../../../../niches/movie-recaps/research/scripts/movierecapsofficial-recent-top-50.txt).)*
 
 ### A.2 All 11 Extended / TV-Series Scripts (`>= 20m`, `0/11` Mention Episode Numbers)
 

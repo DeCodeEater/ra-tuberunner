@@ -1,15 +1,12 @@
----
-name: ra-longform-title-style
-description: Write, rewrite, brainstorm, or score YouTube movie-recap titles in the proven style of Movie Recaps (@movierecapsofficial). Use when asked to generate high-CTR movie recap titles, replicate Movie Recaps' title formula, or pair premise-driven titles with text-free thumbnails.
----
+# Long-Form Titles: Movie Recaps Niche
 
-# Movie Recaps Title Style
+> Part of the `movie-recaps-longform` playbook. Precedence: copyright rules > the channel's brand file (Ra: `brand/long-form.md`) > this file.
 
 A quantitative and structural title blueprint reverse-engineered from **all 1,215 videos** on **Movie Recaps** (`https://www.youtube.com/@movierecapsofficial/videos`), comparing the full catalog (35,000 to 16,000,000 views; median **417,000**) against the **All-Time Top 100** (2,900,000 to 16,000,000 views; median **4,100,000**) and **Recent 100** uploads (54,000 to 1,100,000 views; median **159,000**).
 
 Source dataset: `niches/movie-recaps/research/titles/movierecapsofficial/` in the Youtube Script Researcher repository (gitignored; regenerate or refresh anytime with `uv run python tools/research/fetch_competitor_titles.py`).
 
-Use this skill to replicate the **premise compression, narrative tension, length discipline, and curiosity-gap mechanics** of the channel. Never copy a competitor's title verbatim; always write original wording tailored to your target film and thumbnail.
+Use this reference to replicate the **premise compression, narrative tension, length discipline, and curiosity-gap mechanics** of the channel. Never copy a competitor's title verbatim; always write original wording tailored to your target film and thumbnail.
 
 ---
 
@@ -171,7 +168,7 @@ Use numbers in four proven ways:
 
 ## 7. Title-to-Thumbnail Pairing
 
-Movie Recaps titles are pure narrative premises with zero film names; paired with a **text-free visual-hook thumbnail** (see `.agents/skills/ra-longform-visual-style/SKILL.md` §5 and [brand/long-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)), the title and thumbnail form a two-part curiosity gap:
+Movie Recaps titles are pure narrative premises with zero film names; paired with a **text-free visual-hook thumbnail** (see `.agents/skills/movie-recaps-longform/SKILL.md` §5 and [brand/long-form.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)), the title and thumbnail form a two-part curiosity gap:
 
 - **Division of labor:**
   - **Thumbnail:** Shows the *visual anomaly, emotional shock, or impossible confrontation* with **zero text**.

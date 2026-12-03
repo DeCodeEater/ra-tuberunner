@@ -1,9 +1,6 @@
----
-name: ra-shorts-scriptwriter
-description: Write, rewrite, or review YouTube Shorts movie-recap narration scripts in the proven style of the 烟斗侃故事 (Yandou-stories) channel. Use only when the user explicitly asks for Yandou style or invokes ra-shorts-scriptwriter.
----
+# Shorts Scripts: Yandou Stories (烟斗侃故事)
 
-# Yandou Recap Shorts Scriptwriter
+> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 5-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
 
 A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃故事 (https://www.youtube.com/@Yandou-stories/shorts), ranging from 171K to 13.4M views. Source transcripts: `niches/movie-recaps/research/scripts/yandou-stories-top-50.txt` in the Youtube Script Researcher project (gitignored; if missing, regenerate it with `uv run python tools/research/fetch_competitor_scripts.py`).
 
@@ -180,6 +177,8 @@ Rules:
 ---
 
 ## 11. Title formulas
+
+> Quick formulas from the script corpus. The full title research in [titles.md](titles.md) supersedes this section where they differ (see its §9).
 
 Short, punchy, usually two beats. Title Case. No question marks. The competitor appends `#movie #film #movieclips #shorts #4k` (sometimes `#action` or `#drama`).
 

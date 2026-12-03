@@ -24,6 +24,16 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 
 Niche rulebooks add gates on top. If any two rules disagree, the stricter one wins. A channel's `CHANNEL.md` records any target it relaxes, and never relaxes the 5-second ceiling.
 
+## Where knowledge lives (three layers)
+
+| Layer | Answers | Lives in |
+|---|---|---|
+| **Method** | *How* do we research a channel? | `.agents/skills/channel-research/` (generic) |
+| **Playbook** | *What works* in a niche, per format? | `.agents/skills/<niche>-longform/` and `<niche>-shorts/`, one `references/<area>.md` per area: scripts, titles, thumbnails, description-tags, visual-editing, audio-bgm |
+| **Brand** | What does *our channel* choose? | `niches/<niche>/channels/<channel>/brand/` (`long-form.md`, `short-form.md`): only where the channel adds to or departs from the playbook |
+
+Rule of thumb for any new file: method → generic skill; competitor findings → niche playbook; our own choices → channel brand. Research updates playbooks. **Only the user decides brand.** Precedence: copyright > brand > playbook.
+
 ## Workspace layout
 
 | Path | What it holds |
@@ -32,11 +42,11 @@ Niche rulebooks add gates on top. If any two rules disagree, the stricter one wi
 | `niches/<niche>/channels/<channel>/` | `CHANNEL.md`, `brand/` (`long-form.md`, `short-form.md`, `assets/`), `projects/long/<name>/`, `projects/shorts/<name>/` |
 | `policies/` | Rules shared by every niche and channel |
 | `tools/research/` | Competitor fetchers. Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
-| `.agents/skills/` | Generic skills (`video-recap`, `video-reference`, `competitor-video-research`) and channel skills, prefixed with the channel (`ra-...`) |
+| `.agents/skills/` | Generic skills (`video-recap`, `video-reference`, `channel-research`) and niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`) |
 | `tests/` | `uv run pytest` |
 
 ## Adding a niche or channel
 
-- **New niche:** create `niches/<niche>/` with `NICHE.md`, a `COPYRIGHT_SAFETY.md` written for that niche's risks, and `channels/`. Copy `niches/movie-recaps/` as the template.
-- **New channel:** create `niches/<niche>/channels/<channel>/` with `CHANNEL.md`, `brand/long-form.md`, `brand/short-form.md`, `brand/assets/`, `projects/long/` and `projects/shorts/`. Copy `niches/movie-recaps/channels/ra-movie-recaps/` as the template. Prefix the channel's skills with a short channel tag (`ra-` for Ra Movie Recaps).
+- **New niche:** create `niches/<niche>/` with `NICHE.md`, a `COPYRIGHT_SAFETY.md` written for that niche's risks, and `channels/`. Copy `niches/movie-recaps/` as the template. Create the playbooks `.agents/skills/<niche>-longform/` and `<niche>-shorts/` (copy the movie-recaps ones' structure) and fill them with the `channel-research` skill.
+- **New channel:** create `niches/<niche>/channels/<channel>/` with `CHANNEL.md`, `brand/long-form.md`, `brand/short-form.md`, `brand/assets/`, `projects/long/` and `projects/shorts/`. Copy `niches/movie-recaps/channels/ra-movie-recaps/` as the template. Brand files record only the channel's own choices on top of the niche playbooks.
 - Add a row to the table above, and to the niche's `NICHE.md`.
