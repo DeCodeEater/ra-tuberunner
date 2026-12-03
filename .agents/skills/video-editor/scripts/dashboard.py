@@ -288,7 +288,7 @@ def _media_path(root: Path, rel: str | None) -> Path:
 
 
 class _Handler(BaseHTTPRequestHandler):
-    server_version = "video-recap-dashboard"
+    server_version = "video-editor-dashboard"
     sys_version = ""
     _head = False
 

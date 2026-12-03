@@ -18,7 +18,7 @@
 | `projects/shorts/<film>/` | One folder per Short, same shape |
 | `../../research/` | Niche level: competitor downloads from `tools/research/` (gitignored): `videos/`, `titles/`, `scripts/`, `thumbnails/`, `metadata/` |
 
-**Skills:** the niche playbooks `movie-recaps-longform` and `movie-recaps-shorts` (scripts, titles, thumbnails, description and tags, visual editing, audio; one reference file per area) hold the craft. The brand files above hold Ra's own choices. The shared skills are `video-recap` (building the edit), `video-reference` and `channel-research` (refreshing the playbooks).
+**Skills:** the niche playbooks `movie-recaps-longform` and `movie-recaps-shorts` (scripts, titles, thumbnails, description and tags, visual editing, audio; one reference file per area) hold the craft. The brand files above hold Ra's own choices. The shared skills are `video-editor` (building the edit), `video-analyzer` and `channel-research` (refreshing the playbooks).
 
 **Precedence:** [policies/copyright-core.md](../../../../policies/copyright-core.md) and [COPYRIGHT_SAFETY.md](../../COPYRIGHT_SAFETY.md) > brand files > playbooks. Shorts have specific exceptions, listed below.
 

@@ -70,7 +70,7 @@ Apply this during drafting and again on the final read-through.
 - [ ] **G1.7 Avoid trailer money shots.** Planned key visuals are not clustered on shots from the G0.3 trailer inventory. Where a trailer shot is essential, use it briefly (`≤ 2 s`) and not next to other trailer shots.
 - [ ] **G1.8 Metadata hygiene (PROMO.md).** Titles, descriptions, and tags never include "Full Movie", "Watch Free", "Free Download", or similar piracy-style terms.
 
-> **Chronology note:** both long-form script guides ([long-form-script.md](../../.agents/skills/video-recap/references/long-form-script.md) for videos that keep original dialogue, and the [movie-recaps-longform scripts reference](../../.agents/skills/movie-recaps-longform/references/scripts.md) for narration-only videos) require the **story** to move forward with no spoilers. That still applies. G2.3 below is about **shot order inside a scene**, not story order: narration keeps moving forward while the pictures under it are shuffled locally.
+> **Chronology note:** both long-form script guides ([long-form-script.md](../../.agents/skills/video-editor/references/long-form-script.md) for videos that keep original dialogue, and the [movie-recaps-longform scripts reference](../../.agents/skills/movie-recaps-longform/references/scripts.md) for narration-only videos) require the **story** to move forward with no spoilers. That still applies. G2.3 below is about **shot order inside a scene**, not story order: narration keeps moving forward while the pictures under it are shuffled locally.
 
 ---
 

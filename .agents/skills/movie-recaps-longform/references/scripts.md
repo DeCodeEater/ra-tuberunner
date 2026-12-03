@@ -56,7 +56,7 @@ There is no host persona, no intro hook speech, no verbal announcement of the mo
 | **Chapter cards / structure** | **0%** (`0/50` chapters/episodes) | **0%** (erases episode breaks) | None | **3–4 chapter cards** at act turns (`brand/long-form.md` §4.4) |
 | **Outro CTA** | **98%** verbatim 19w line at `9.30 s` left | **100%** verbatim 19w line | Open loop / sting (no CTA) | **Ra custom CTA** (~10–14w) over 10.0 s black end card |
 
-**Critical skill-boundary rule for Claude:** `ra-longform-scriptwriter` is strictly for **16:9 long-form continuous-narration recaps**. Agents must NEVER blend `movie-recaps-shorts` scripts reference (past tense, staccato 13w fragments, 1–4 original film audio clips, mid-action cold opens, cliffhanger cutoffs) into long-form scripts, and must NEVER follow `.agents/skills/video-recap/references/long-form-script.md`'s 50/50 original-dialogue clip rules on Ra Movie Recaps (see Section 8.4).
+**Critical skill-boundary rule for Claude:** `ra-longform-scriptwriter` is strictly for **16:9 long-form continuous-narration recaps**. Agents must NEVER blend `movie-recaps-shorts` scripts reference (past tense, staccato 13w fragments, 1–4 original film audio clips, mid-action cold opens, cliffhanger cutoffs) into long-form scripts, and must NEVER follow `.agents/skills/video-editor/references/long-form-script.md`'s 50/50 original-dialogue clip rules on Ra Movie Recaps (see Section 8.4).
 
 ---
 
@@ -332,11 +332,11 @@ The risk of tacking commentary onto a Movie Recaps script is making it feel like
 2. **10–15% Calm Narrator Analytical Beats (every ~60–75 s, 1–2 sentences, 12–25 words):** Delivered in the *exact same calm voice and cadence* — highlighting character irony, structural setups, tactical/plot logic, or why a filmmaking choice works (e.g., pointing out a fatal flaw in a character's plan, why a visual detail foreshadows the twist, or how the script inverts a genre trope). Placed naturally at scene exits or over chapter cards so story velocity never stalls.
 3. **~3–5% "The Spotter" Dry-Humor Beats (1 every ~3–4 minutes, 2–3 short punchy sentences/fragments, ~10–18 words total):** Grounded strictly in a verified on-screen detail (wardrobe, prop, callback, continuity beat) with `~0.3 s` breathing room on each side (`COMMENTARY_VOICE.md`).
 
-### 8.4 Reconciling `.agents/skills/video-recap/references/long-form-script.md`
-When Claude creates `ra-longform-scriptwriter`, note a **direct conflict** in the shared generic skill [video-recap/references/long-form-script.md](../../video-recap/references/long-form-script.md):
+### 8.4 Reconciling `.agents/skills/video-editor/references/long-form-script.md`
+When Claude creates `ra-longform-scriptwriter`, note a **direct conflict** in the shared generic skill [video-editor/references/long-form-script.md](../../video-editor/references/long-form-script.md):
 - That generic reference assumes a **50/50 split between narration and kept original-audio highlight clips** and mandates `12–35 character` micro-clauses paired around `orig` clips.
 - For **Ra Movie Recaps long-form**, [brand/long-form.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md) §7 bans all original movie audio (`audio = mute` on 100% of clips; zero `orig` clips), and Movie Recaps' proven spoken architecture uses **15–18 word (~80–105 char) causal English sentences**.
-- **Resolution:** `ra-longform-scriptwriter` must explicitly state that it **supersedes `video-recap/references/long-form-script.md`** for all Ra Movie Recaps long-form scripts (while still preserving `COPYRIGHT_SAFETY.md` Gate 1 and forward story chronology).
+- **Resolution:** `ra-longform-scriptwriter` must explicitly state that it **supersedes `video-editor/references/long-form-script.md`** for all Ra Movie Recaps long-form scripts (while still preserving `COPYRIGHT_SAFETY.md` Gate 1 and forward story chronology).
 
 ---
 
@@ -363,8 +363,8 @@ When Claude creates `ra-longform-scriptwriter`, note a **direct conflict** in th
 - **Target path:** `.agents/skills/ra-longform-scriptwriter/SKILL.md`
 - **Frontmatter:**
   - `name: ra-longform-scriptwriter`
-  - `description: Write, outline, rewrite, or audit 16:9 long-form movie and TV-season recap narration scripts for Ra Movie Recaps, combining Movie Recaps' (@movierecapsofficial) fast present-tense screenplay-prose engine with mandatory Gate 1 transformative commentary, Spotter beats, chapter-card transitions, and monetization-safe language. Use for all Ra Movie Recaps long-form scripts; supersedes video-recap/references/long-form-script.md. Never invoke for vertical Shorts (use movie-recaps-shorts scripts reference).`
-- **Companion skills:** Titles -> `movie-recaps-longform` titles reference; editing & thumbnails -> `movie-recaps-longform`; timeline/render execution -> `video-recap`.
+  - `description: Write, outline, rewrite, or audit 16:9 long-form movie and TV-season recap narration scripts for Ra Movie Recaps, combining Movie Recaps' (@movierecapsofficial) fast present-tense screenplay-prose engine with mandatory Gate 1 transformative commentary, Spotter beats, chapter-card transitions, and monetization-safe language. Use for all Ra Movie Recaps long-form scripts; supersedes video-editor/references/long-form-script.md. Never invoke for vertical Shorts (use movie-recaps-shorts scripts reference).`
+- **Companion skills:** Titles -> `movie-recaps-longform` titles reference; editing & thumbnails -> `movie-recaps-longform`; timeline/render execution -> `video-editor`.
 - **Workspace update needed when Claude installs the skill:** Register `ra-longform-scriptwriter` in [niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md) under `Skills for this channel` and `## Long-form`.
 
 ### 10.2 Recommended 6-Stage Scriptwriting Workflow

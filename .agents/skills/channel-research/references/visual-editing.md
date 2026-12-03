@@ -1,7 +1,7 @@
 # Method: Visual Editing
 
 **Feeds:** the playbook's `references/visual-editing.md` (and the video corpus that thumbnails and audio research reuse).
-**Tool:** `tools/research/fetch_competitor_videos.py`. It downloads top-watched + most-recent videos at 360p and runs `.agents/skills/video-reference/scripts/analyze_reference.py` on each.
+**Tool:** `tools/research/fetch_competitor_videos.py`. It downloads top-watched + most-recent videos at 360p and runs `.agents/skills/video-analyzer/scripts/analyze_reference.py` on each.
 
 ## 1. Fetch and batch-analyze
 
@@ -59,7 +59,7 @@ Outputs land under `niches/<niche>/research/videos/<channel_slug>/` (gitignored)
 3. Open `analysis/<video_id>/reference_metrics.json` for videos with notable pacing shifts to inspect `shots.density_curve_10s_cpm` and `shots.review_windows`.
 4. Synthesize a reusable, **spoiler-free** editing and storytelling style guide:
    - Keep only transferable craft patterns (shot rhythm, hook pacing, audio ducking/density, subtitle placement, packaging cadence) alongside measured metric ranges.
-   - Do **not** include character names, verbatim plot dialogue, or plot-spoiling scene descriptions from the competitor's videos, matching the local craft rules in `.agents/skills/video-reference/SKILL.md`.
+   - Do **not** include character names, verbatim plot dialogue, or plot-spoiling scene descriptions from the competitor's videos, matching the local craft rules in `.agents/skills/video-analyzer/SKILL.md`.
 
 ## 4. What to measure (checklist)
 

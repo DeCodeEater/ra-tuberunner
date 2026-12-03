@@ -1,10 +1,12 @@
 ---
-name: video-reference
+name: video-analyzer
 user-invocable: true
 description: Analyze a finished reference video locally to extract shot rhythm, loudness/audio density, and contact sheets, then distill reusable editing and storytelling patterns into plain Markdown REFERENCE_NOTES.md without leaking source plot details.
 ---
 
-# Video Reference — Finished Film Pacing & Craft Breakdown
+# Video Analyzer — Finished Film Pacing & Craft Breakdown
+
+> Adapted from the `video-reference` skill by PiteChen (Zen Story AI), MIT-licensed: see [LICENSE](LICENSE). Renamed in this workspace on 2026-12-03.
 
 This skill analyzes a **finished reference video** on demand: first run local tools to obtain objective pacing and loudness metrics, then visually inspect the generated contact sheet yourself to distill a sanitized, reusable Markdown reference guide in `REFERENCE_NOTES.md`.
 

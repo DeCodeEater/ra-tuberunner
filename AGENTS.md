@@ -42,7 +42,7 @@ Rule of thumb for any new file: method â†’ generic skill; competitor findings â†
 | `niches/<niche>/channels/<channel>/` | `CHANNEL.md`, `brand/` (`long-form.md`, `short-form.md`, `assets/`), `projects/long/<name>/`, `projects/shorts/<name>/` |
 | `policies/` | Rules shared by every niche and channel |
 | `tools/research/` | Competitor fetchers. Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
-| `.agents/skills/` | Generic skills (`video-recap`, `video-reference`, `channel-research`) and niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`) |
+| `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`) and niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`) |
 | `tests/` | `uv run pytest` |
 
 ## Adding a niche or channel

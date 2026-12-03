@@ -1,4 +1,4 @@
-"""Shared stdlib + ffprobe/ffmpeg utilities for video-recap atomic primitives."""
+"""Shared stdlib + ffprobe/ffmpeg utilities for video-editor atomic primitives."""
 
 from __future__ import annotations
 

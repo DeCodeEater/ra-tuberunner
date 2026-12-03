@@ -1,10 +1,10 @@
-"""Unit tests for copyright-safe cut verification in video-recap check.py."""
+"""Unit tests for copyright-safe cut verification in video-editor check.py."""
 
 import sys
 import unittest
 from pathlib import Path
 
-_SCRIPTS_DIR = Path(__file__).resolve().parent.parent / ".agents" / "skills" / "video-recap" / "scripts"
+_SCRIPTS_DIR = Path(__file__).resolve().parent.parent / ".agents" / "skills" / "video-editor" / "scripts"
 if str(_SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS_DIR))
 

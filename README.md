@@ -12,7 +12,7 @@ tools/research/                  # competitor research tools (titles, thumbnails
   channel-research/              # METHOD: how to research a channel, one guide per area
   movie-recaps-longform/         # PLAYBOOK: what works in long-form movie recaps, one file per area
   movie-recaps-shorts/           # PLAYBOOK: what works in movie-recap Shorts
-  video-recap/  video-reference/ # editing engine and reference-video analysis
+  video-editor/  video-analyzer/ # editing engine and reference-video analysis
 niches/
   movie-recaps/
     NICHE.md                     # what the niche shares, which channels are in it
@@ -43,8 +43,8 @@ Knowledge sits in three layers: **method** (how to research: `channel-research`)
 - **`.agents/skills/channel-research/`** (method): how to research a channel across titles, thumbnails, description and tags, scripts, visual editing, and audio/BGM, and how to write the findings into a niche playbook.
 - **`.agents/skills/movie-recaps-longform/`** (playbook): long-form movie/TV recaps, measured from Movie Recaps (`@movierecapsofficial`). One reference file per area, plus the full forensic visual audit in `references/evidence/`.
 - **`.agents/skills/movie-recaps-shorts/`** (playbook): movie-recap Shorts, measured from 烟斗侃故事 (Yandou Stories). One reference file per area.
-- **`.agents/skills/video-recap/`**: an AI-agent skill plus command-line scripts that turn source footage and a script into a finished, subtitled, voiced video. The single source of truth is a `timeline.json` file.
-- **`.agents/skills/video-reference/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
+- **`.agents/skills/video-editor/`**: an AI-agent skill plus command-line scripts that turn source footage and a script into a finished, subtitled, voiced video. The single source of truth is a `timeline.json` file.
+- **`.agents/skills/video-analyzer/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
 
 **Ra Movie Recaps** ([CHANNEL.md](niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md)):
 
@@ -57,7 +57,7 @@ Knowledge sits in three layers: **method** (how to research: `channel-research`)
 
 To add a niche or channel, follow "Adding a niche or channel" in [AGENTS.md](AGENTS.md).
 
-The skills are written to be driven by an AI coding agent (Claude Code, Codex, and similar tools). Open this folder in the agent and ask it to, for example, "use the video-recap skill to make a 60s recap from `niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/my-film/media/source.mp4`". You can also run every script by hand (see below).
+The skills are written to be driven by an AI coding agent (Claude Code, Codex, and similar tools). Open this folder in the agent and ask it to, for example, "use the video-editor skill to make a 60s recap from `niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/my-film/media/source.mp4`". You can also run every script by hand (see below).
 
 ## Dependencies (install checklist for humans and AI agents)
 
@@ -111,7 +111,7 @@ Always run scripts through `uv run ...` so they use `.venv`. Note that `uv sync`
 ```bash
 uv sync
 uv run pytest                                               # expect: all tests pass
-uv run python .agents/skills/video-recap/scripts/probe.py --help
+uv run python .agents/skills/video-editor/scripts/probe.py --help
 uv run python tools/research/fetch_competitor_scripts.py --help
 ```
 
@@ -140,10 +140,10 @@ uv run python tools/research/fetch_competitor_scripts.py   # -> niches/movie-rec
 With no keys set, everything runs locally. To use cloud voices (Fish Audio, OpenAI) or remote transcription, fill in `.env`. The scripts read environment variables but don't load `.env` themselves, so run them with:
 
 ```bash
-uv run --env-file .env python .agents/skills/video-recap/scripts/tts.py ...
+uv run --env-file .env python .agents/skills/video-editor/scripts/tts.py ...
 ```
 
-Never commit `.env`; it is gitignored. See [remote-services.md](.agents/skills/video-recap/references/remote-services.md) for exactly what each engine sends over the network.
+Never commit `.env`; it is gitignored. See [remote-services.md](.agents/skills/video-editor/references/remote-services.md) for exactly what each engine sends over the network.
 
 ## Usage
 
@@ -199,10 +199,10 @@ Run it on a folder created by `fetch_competitor_videos.py` (or on a single video
 
 Each video lives in its own folder under `niches/<niche>/channels/<channel>/projects/long/<name>/` or `.../projects/shorts/<name>/`. Put source footage in `media/` inside it; renders land in `out/`. Both folders are gitignored. [`niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/`](niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/) is a worked example.
 
-The typical flow (scripts are in `.agents/skills/video-recap/scripts/`):
+The typical flow (scripts are in `.agents/skills/video-editor/scripts/`):
 
 ```bash
-S=.agents/skills/video-recap/scripts
+S=.agents/skills/video-editor/scripts
 uv run python $S/probe.py media/source.mp4 --scenes --silence --out media/probe.json
 uv run python $S/transcribe.py media/source.mp4 --provider auto --out media/transcript.json
 uv run python $S/frames.py media/source.mp4 --grid 4x4 --out media/contact.jpg
@@ -213,7 +213,7 @@ uv run python $S/render.py timeline.json --out out/final.mp4
 uv run python $S/check.py out/final.mp4 --timeline timeline.json --out check.json
 ```
 
-Run those commands from inside the project folder (adjust `S` to a relative or absolute path). The full workflow is in [video-recap/SKILL.md](.agents/skills/video-recap/SKILL.md).
+Run those commands from inside the project folder (adjust `S` to a relative or absolute path). The full workflow is in [video-editor/SKILL.md](.agents/skills/video-editor/SKILL.md).
 
 ## Copyright-safe cutting rules
 
@@ -223,4 +223,4 @@ These rules reduce automated Content ID matches. They are not legal advice and d
 
 ## Licenses
 
-The `video-recap` and `video-reference` skills are MIT-licensed (see their `LICENSE` files). JianYing templates are credited in `references/jianying/SOURCE.md`.
+The `video-editor` and `video-analyzer` skills are adapted from PiteChen's `video-recap` and `video-reference` skills (Zen Story AI) and are MIT-licensed (see their `LICENSE` files). JianYing templates are credited in `references/jianying/SOURCE.md`.

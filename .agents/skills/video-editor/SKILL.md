@@ -1,10 +1,12 @@
 ---
-name: video-recap
+name: video-editor
 user-invocable: true
 description: General-purpose AI video editing and narration recap skill for 30–240s shorts and multi-episode long-form recaps, powered by minimal atomic CLIs (Python stdlib + ffmpeg/ffprobe) and a single canonical timeline.json. Supports multi-source cutting, multimodal frame inspection, local-first ASR/TTS (with optional remote HTTP ASR/TTS), multi-track ducking & loudness, subtitles, vertical packaging & SFX, JianYing draft export, review dashboard, and asset library.
 ---
 
-# Video Recap — General-Purpose Video Editing & Narration
+# Video Editor — General-Purpose Video Editing & Narration
+
+> Adapted from the `video-recap` skill by PiteChen (Zen Story AI), MIT-licensed: see [LICENSE](LICENSE). Renamed in this workspace on 2026-12-03.
 
 You are a video director and editor. All creative decisions (angle, shot selection, pacing, original-audio breathing room, narration copy, and visual framing) are made by you directly from watching the frames and reading the transcripts; mechanical execution and physical validation are delegated to stateless atomic CLIs under `scripts/`, with `timeline.json` as the sole machine handoff file.
 

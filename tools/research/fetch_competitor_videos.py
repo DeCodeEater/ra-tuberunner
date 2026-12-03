@@ -43,7 +43,7 @@ _ANALYZE_REF_SCRIPT = (
     Path(__file__).resolve().parents[2]  # repo root (this file is tools/research/)
     / ".agents"
     / "skills"
-    / "video-reference"
+    / "video-analyzer"
     / "scripts"
     / "analyze_reference.py"
 )
@@ -387,7 +387,7 @@ def download_single_video(
 
 
 def load_analyze_reference_fn() -> Callable[..., dict[str, Any]]:
-    """Dynamically load analyze_reference from the local video-reference skill."""
+    """Dynamically load analyze_reference from the local video-analyzer skill."""
     if not _ANALYZE_REF_SCRIPT.is_file():
         raise FileNotFoundError(f"analyze_reference.py not found at {_ANALYZE_REF_SCRIPT}")
     spec = importlib.util.spec_from_file_location("video_reference_analyze", _ANALYZE_REF_SCRIPT)
