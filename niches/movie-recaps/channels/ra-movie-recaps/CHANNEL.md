@@ -66,7 +66,7 @@ When starting a new long-form recap, follow the order of work below.
 
 User decision, 2026-12-03. Do these steps in this order.
 
-1. **Pick the film and run Gate 0 first.** Check the release window, the studio's risk tier and the trailer inventory (G0.1–G0.3 in [COPYRIGHT_SAFETY.md](../../COPYRIGHT_SAFETY.md)). A great title is wasted on a film we can't safely recap, so the film choice comes before anything else.
+1. **Pick the film and run Gate 0 first.** Check the release window, the studio's risk tier and the trailer inventory (G0.1–G0.3 in [COPYRIGHT_SAFETY.md](../../COPYRIGHT_SAFETY.md)). A great title is wasted on a film we can't safely recap, so the film choice comes before anything else. `tools/research/discover_movies.py` finds candidates (`discover`), or checks named titles (`lookup`) or a local folder (`scan`). It checks G0.1, pre-screens G0.2 and lists trailer links for G0.3. Confirm its tier by hand before writing it in `BRIEF.md`.
 2. **Plan the working title and thumbnail concept together, before the script.** Our title style is a one-sentence premise with no film name, for example *"Soldier Is Forced to Relive the Same Deadly Battle Every Time He Dies"*. That sentence is the promise the video has to keep. Writing it first does three things:
    - The hook (first 30–60 s) is built to pay it off straight away, which keeps the viewers who clicked.
    - It forces a choice of angle: which part of the premise is the click. That choice shapes what the script spends time on.

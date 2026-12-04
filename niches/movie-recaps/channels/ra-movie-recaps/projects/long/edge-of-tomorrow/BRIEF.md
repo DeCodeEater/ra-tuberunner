@@ -1,5 +1,7 @@
 # Project Brief: Edge of Tomorrow (2014) Long-Form Recap (V3)
 
+**Status: FINISHED (2026-12-04).** Marked finished by the user. Final polish was done in CapCut, so later edits outside this repo are not covered by `check.py`.
+
 ## 1. Project & Deliverable Scope
 - **Title**: *Edge of Tomorrow* (2014) — Chronological Extended Action Recap (V3)
 - **Working Directory**: `niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/`

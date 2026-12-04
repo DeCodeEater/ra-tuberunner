@@ -51,6 +51,14 @@ Handoff rules:
 3. **Research lands in playbooks, not brand.** Either agent may propose brand changes. Only the user approves them.
 4. **Copyright gate.** Whoever cuts a video runs `check.py`. The other agent's review never replaces it.
 
+### Media size and proxy rules (Gemini)
+
+Every media file read into context stays attached for subsequent turns and gets re-uploaded on every API call. To prevent upload timeouts and connection resets:
+
+- **Never read raw 1080p MP4s or uncompressed WAVs directly.** Before inspecting a video, transcode a lightweight review proxy (`480p`–`540p`, `15`–`24 fps`, H.264 `crf 30`–`32`, AAC `64k` — typically 3–6 MB for a 3-minute Short). For audio-only checks, convert WAV snippets to MP3/M4A (`64k`–`96k`) first.
+- **Keep total attached media per conversation under 15–20 MB.** Use JPG contact sheets (<1 MB) for framing, darkness, and repeat checks; reserve video proxies strictly for motion, pacing, and audio sync.
+- **Isolate multi-clip reviews in subagents.** When watching multiple chunks, delegate each proxy clip to a subagent that returns text findings only so raw media does not accumulate in the main thread.
+
 ## Workspace layout
 
 | Path | What it holds |

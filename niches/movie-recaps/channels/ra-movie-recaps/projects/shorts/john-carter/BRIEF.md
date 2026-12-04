@@ -1,5 +1,7 @@
 # Project Brief: John Carter (2012), Short
 
+**Status: FINISHED (2026-12-04).** Marked finished by the user. Final polish was done in CapCut, so later edits outside this repo are not covered by `check.py`.
+
 ## 1. Scope
 
 - **Channel / format:** Ra Movie Recaps, Short (Yandou style). Spec: `movie-recaps-shorts` playbook + [brand/short-form.md](../../../brand/short-form.md).
