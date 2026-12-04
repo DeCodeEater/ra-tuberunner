@@ -11,6 +11,7 @@
 
 For Shorts, that means:
 
+- **Script voice (user decision, 2026-12-03):** write in Yandou's voice exactly as the playbook's scripts reference describes it. Ra has no Shorts voice of its own for now. Gate 1 commentary is carried by Yandou-style narrator verdicts ("Clearly…", "This proved…"), never by meta talk about the film.
 - **Shot length:** match Yandou's distribution: median about 1.6 s, ~89% under 3 s. Where Yandou would hold for 5 s or longer (about 4% of their shots, plus climax and outro holds of up to ~17 s), split the hold into pieces under 5 s. Use a ≥ 1.0 s trim or a cutaway between pieces. A Yandou-style forward jump within the same shot (~18% of cuts) needs at least a 1.0 s skip.
 - **Original film audio:** allowed, Yandou-style. Use short 1–2 s film lines or effects in roughly 4/10 videos, usually as a cold-open hook or a closing line, with narration everywhere else. Each film-audio clip must be under 5.0 s.
 - **Freeze frames:** not used. Yandou doesn't use them.

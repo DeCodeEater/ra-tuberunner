@@ -318,7 +318,9 @@ def _build_audio_graph(tl: dict[str, Any], base_dir: Path | None, spans: Sequenc
             ch.append(f"afade=t=out:st={max(0.0, b_dur - fo):.4f}:d={fo:.4f}")
         if b_at > 0:
             ms = int(round(b_at * 1000))
-            ch.append(f"adelay={ms}|{ms}")
+            # Rebuild timestamps from the sample count: after atrim+asetpts, ffmpeg 9.x's adelay leaves the inserted
+            # silence without usable PTS, so the closing atrim dropped it and a late bgm item played from 0 s instead.
+            ch.append(f"adelay={ms}|{ms},asetpts=N/SR/TB")
         bw = [(n["at"], n["end"], min(b_gain, float(duck.get("bgm_under_narration", 0.12)))) for n in narrs]
         if "bgm_under_orig" in duck:  # also duck under original-dialogue clips (those carrying keep_windows)
             lv = min(b_gain, float(duck["bgm_under_orig"]))
@@ -343,12 +345,16 @@ def _build_audio_graph(tl: dict[str, Any], base_dir: Path | None, spans: Sequenc
         a_parts.append(_delay_bus(in_i, float(sfx.get("at", 0.0)), float(sfx.get("gain", 0.8)), total_dur, lbl))
         buses.append(lbl)
 
+    pre_master = str((tl.get("mix") or {}).get("pre_master_af") or "")  # e.g. a bus compressor, measured before loudnorm
+    mix_lbl = "[amix_pre]" if pre_master else "[amix_raw]"
     if not buses:
-        a_parts.append(f"anullsrc=r=48000:cl=stereo:d={total_dur:.6f}[amix_raw]")
+        a_parts.append(f"anullsrc=r=48000:cl=stereo:d={total_dur:.6f}{mix_lbl}")
     elif len(buses) == 1:
-        a_parts.append(f"{buses[0]}anull[amix_raw]")
+        a_parts.append(f"{buses[0]}anull{mix_lbl}")
     else:
-        a_parts.append(f"{''.join(buses)}amix=inputs={len(buses)}:duration=first:normalize=0[amix_raw]")
+        a_parts.append(f"{''.join(buses)}amix=inputs={len(buses)}:duration=first:normalize=0{mix_lbl}")
+    if pre_master:
+        a_parts.append(f"[amix_pre]{pre_master}[amix_raw]")
     return a_parts, has_audio
 
 
@@ -469,9 +475,22 @@ def render_timeline(
             cur_v = v_concat[0] if len(v_concat) == 1 else "[vcat]"
             if len(v_concat) > 1:
                 v_parts.append(f"{''.join(v_concat)}concat=n={len(v_concat)}:v=1:a=0[vcat]")
+            post_vf = timeline.get("post_vf")  # optional ffmpeg chain on the joined picture (grade, timed tmix smears)
+            if post_vf:
+                v_parts.append(f"{cur_v}{post_vf}[vpost]")
+                cur_v = "[vpost]"
             cur_v = _overlay_filters(cur_v, timeline.get("overlays") or (), timeline, base_dir, cw, ch, inputs, v_parts)
             subs = timeline.get("subtitles") or []
-            if subs:
+            ass_file = timeline.get("subtitles_ass")  # pre-built ASS (e.g. animated wipe captions) burned as-is
+            if ass_file:
+                ass_p = resolve_source(timeline, str(ass_file), base_dir)
+                if not ass_p.is_file():
+                    raise FileNotFoundError(f"subtitles_ass not found: {ass_p}")
+                ff = (timeline.get("subtitle_style") or {}).get("font_file")
+                fdir = f":fontsdir='{_esc_path(resolve_source(timeline, str(ff), base_dir).parent)}'" if ff else ""
+                v_parts.append(f"{cur_v}ass='{_esc_path(ass_p)}'{fdir}[vsub]")
+                cur_v = "[vsub]"
+            elif subs:
                 st = timeline.get("subtitle_style") or {}
                 ass_p = write_ass(subs, {"width": cw, "height": ch}, tmp / "subtitles.ass", style=st, safe_y=st.get("safe_y"))
                 if out_srt:

@@ -15,7 +15,7 @@
 
 What makes us *us* rather than a Movie Recaps clone:
 
-1. **Our narrator's point of view.** Every video carries a thesis and commentary beats (rulebook G1.1/G1.2), with occasional Spotter-style observations used sparingly (intro, a couple of act turns, ending).
+1. **Script voice: Movie Recaps' style for now (user decision, 2026-12-03).** Write long-form scripts in the `movie-recaps-longform` playbook's native voice (scripts reference). Ra's own voice, including "The Spotter" persona and its dry-humor beats, is **retired** until the user designs a new one. Gate 1 still applies: every video carries a thesis and about one commentary beat per 60 s (rulebook G1.1/G1.2), written as calm narrator analysis in the same voice, not jokes.
 2. **Our own identity elements:** name, watermark, end card, chapter cards, accent color and music bed. Never reuse the competitor's watermark text, end-card asset, outro audio, or music loop.
 
 ---

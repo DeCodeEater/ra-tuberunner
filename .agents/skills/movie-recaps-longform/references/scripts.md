@@ -4,6 +4,8 @@
 
 > **How to read this file:** Gemini wrote it (2026-12-03) as a blueprint for a separate `ra-longform-scriptwriter` skill. This file now *is* that content, as the scripts reference of the `movie-recaps-longform` playbook. Wherever it says `ra-longform-scriptwriter`, read "this playbook's scripts reference". Its Ra-specific override columns follow the niche copyright rules (Gate 1), so they apply to any channel in the niche; voice details still come from the channel's brand file.
 
+> **Ra update (user decision, 2026-12-03): no Spotter beats.** Ra now writes long-form in Movie Recaps' own voice, and The Spotter persona is retired. Wherever this file asks for Spotter beats, `[SPOTTER]` cues or `COMMENTARY_VOICE.md`, skip them. Meet Gate 1 with the calm analytical commentary beats only (about one per 60 s), and score rubric item 10 without the Spotter count. See Ra's [brand/long-form.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md) §1.
+
 **Competitor Analyzed:** Movie Recaps (https://www.youtube.com/@movierecapsofficial/videos)
 **Target Channel:** Ra Movie Recaps ([CHANNEL.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md))
 **Audience:** Claude Code agents creating a dedicated long-form scriptwriter skill (`.agents/skills/ra-longform-scriptwriter/SKILL.md`) for Ra Movie Recaps, harmonized with [COPYRIGHT_SAFETY.md](../../../../niches/movie-recaps/COPYRIGHT_SAFETY.md), [brand/long-form.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md), [COMMENTARY_VOICE.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/COMMENTARY_VOICE.md), [movie-recaps-longform titles reference](titles.md), and [movie-recaps-longform](../SKILL.md).

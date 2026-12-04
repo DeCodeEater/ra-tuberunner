@@ -52,6 +52,10 @@ Where Yandou holds a shot for 5 s or longer, split it with a ≥ 1.0 s trim or a
 
 **Cutting-rule targets relaxed for Shorts:** rule 3's ~2 s target is replaced by Yandou's distribution (median ~1.6 s), and rule 4 is relaxed to Yandou-style 1–2 s film lines, which must still be under 5.0 s.
 
+## Script voice (user decision, 2026-12-03)
+
+Ra has no script voice of its own for now. **Shorts** follow Yandou's voice (`movie-recaps-shorts` scripts reference). **Long-form** follows Movie Recaps' voice (`movie-recaps-longform` scripts reference). The Spotter persona is retired. Gate 1 commentary is still required in both, written in the competitor's own voice. This stands until the user designs a Ra voice.
+
 ## Long-form (brand style, editing, thumbnails)
 
 For any long-form 16:9 recap script, edit, packaging, or thumbnail, read [brand/long-form.md](brand/long-form.md) and use the `movie-recaps-longform` playbook ([SKILL.md](../../../../.agents/skills/movie-recaps-longform/SKILL.md)) for the craft: scripts, titles, thumbnails, description and tags, visual editing, audio. The Next Prime Recap thumbnail guide is retired; don't recreate it. Precedence: copyright rules > brand/long-form.md > playbook.
