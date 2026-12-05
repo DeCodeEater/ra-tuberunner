@@ -32,7 +32,7 @@
 
 Same-scene jump % = share of cuts that jump forward within the same shot. R−B = mean red minus mean blue; positive means warm.
 
-> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 5-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
+> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 2-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
 
 ---
 

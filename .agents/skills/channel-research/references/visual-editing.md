@@ -66,7 +66,7 @@ Outputs land under `niches/<niche>/research/videos/<channel_slug>/` (gitignored)
 Record a median and range for each, and compare top-watched with most-recent:
 
 - **Format:** aspect ratio and canvas (16:9, scope bars, 1:1 square), fps, runtime.
-- **Rhythm:** cuts/min, median shot, P10/P25/P75/P90, % under 1 s / under 3 s / 5 s or longer, longest shot, pacing arc (first 15–30 s, quartiles, last 15 s).
+- **Rhythm:** cuts/min, median shot, P10/P25/P75/P90, % under 1 s / under 3 s / 2 s or longer / 5 s or longer, longest shot, pacing arc (first 15–30 s, quartiles, last 15 s).
 - **Cut types:** hard cuts vs dissolves, fades, motion-blur, whip or zoom transitions; same-scene forward jumps (%); cuts on sentence boundaries vs mid-sentence.
 - **Camera:** punch-in zooms or Ken Burns, speed changes, mirroring, freeze frames.
 - **Footage mix:** % source film vs A-roll, stock, memes, UI, maps; how many sources per video.
@@ -75,4 +75,4 @@ Record a median and range for each, and compare top-watched with most-recent:
 - **Censorship:** how gore, nudity and burned-in logos are handled (B&W, blur, mosaic) and how often.
 - **Branding and CTAs:** intros, logos, subscribe prompts, end screens.
 
-**Copyright note for the playbook:** where the competitor holds shots of 5 s or longer, write the copyright-safe target next to their number (rulebook H1/H2).
+**Copyright note for the playbook:** where the competitor holds shots of 2 s or longer, write the copyright-safe target next to their number (rulebook H1/H2).

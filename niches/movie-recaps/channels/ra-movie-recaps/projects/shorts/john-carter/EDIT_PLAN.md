@@ -91,6 +91,10 @@ Full list with source times and crops: `SHOTS` in [build_timeline.py](build_time
 | G2.7 Logos / credits | PASS | All footage is mid-film (1101–2442 s). No logo, title card or credit frame. Re-checked on the render contact sheet (G4.3). |
 | G2.8 Timeline checks | PASS | `copyright_cut_safety` and `duplicate_source_clips` on the timeline: 0 clips ≥ 5 s, 0 runs ≥ 5 s, 0 overlapping source pairs. |
 
+**Re-check, 2026-12-05 (CapCut draft, new rules): FAIL.** The 2-second rule (clips < 2.0 s, user decision 2026-12-05) and the 3.0 s forward skip (2026-12-04) were run on the CapCut draft with `capcut_check.py`: 10 clips ≥ 2.0 s and 47 forward skips < 3.0 s. Gemini's visual check (`research/2026-12-05-john-carter-visual-copyright/findings.md`) found no logos (H6 pass) and 5 trailer shots, none next to each other (G2.6 pass). Fixes: [CAPCUT_FIX_LIST_2S.md](CAPCUT_FIX_LIST_2S.md). The table above reflects the old 5 s / 1 s rules.
+
+**Fixed, 2026-12-05: PASS.** Claude edited the CapCut draft directly (log: [CAPCUT_EDIT_LOG_2026-12-05.md](CAPCUT_EDIT_LOG_2026-12-05.md)). `capcut_check.py`: 154 clips, 0 clips ≥ 2.0 s, 0 forward skips < 3.0 s, 0 reused intervals. Still to do: watch-through in CapCut, export, G5.1 Private upload and Checks, and a Gemini watch of the new export.
+
 ## Copyright Gate 3 (audio, before final render)
 
 | Item | Result | Notes |

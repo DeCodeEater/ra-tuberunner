@@ -1,6 +1,6 @@
 # Title System Research & Skill Blueprint: Yandou Stories (烟斗侃故事)
 
-> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 5-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
+> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 2-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
 
 > **How to read this file:** Gemini wrote it (2026-12-03) as a blueprint for a separate Yandou Shorts title skill. This file now *is* that content, as the titles reference of the `movie-recaps-shorts` playbook. Wherever it proposes `ra-shorts-title-style`, read "this playbook's titles reference".
 

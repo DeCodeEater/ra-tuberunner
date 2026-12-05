@@ -12,7 +12,7 @@
 |---|---|
 | [../../COPYRIGHT_SAFETY.md](../../COPYRIGHT_SAFETY.md) | Niche level: the movie/TV copyright rulebook and its Gate 0–5 checklists |
 | [brand/long-form.md](brand/long-form.md) | Long-form brand tokens: colors, fonts, watermark, chapter cards, end card, loudness |
-| [brand/short-form.md](brand/short-form.md) | Ra's Shorts decisions on top of the `movie-recaps-shorts` playbook (5-second rule, film-audio lines, loudness, captions) |
+| [brand/short-form.md](brand/short-form.md) | Ra's Shorts decisions on top of the `movie-recaps-shorts` playbook (2-second rule, film-audio lines, loudness, captions) |
 | [brand/assets/](brand/assets/) | `watermark.png`, `end_card.png` |
 | `projects/long/<film>/` | One folder per long-form recap (`BRIEF.md`, script, `EDIT_PLAN.md`, `timeline.json`; `media/` and `out/` are gitignored) |
 | `projects/shorts/<film>/` | One folder per Short, same shape |
@@ -34,7 +34,8 @@
    - Gate 3: audio, before final render
    - Gate 4: post-render QC, after `render.py` + `check.py`
    - Gate 5: test upload and claim handling
-3. **Treat any FAIL as blocking** until it is fixed or the user explicitly accepts the risk (record that acceptance in the gate log).
+3. **Private-upload test before every publish (user decision, 2026-12-04).** Export the final cut, including any CapCut polish, and upload that exact file as Private. Wait for YouTube Studio's **Checks** to finish and record the result in the Gate 5 log (G5.1). If Checks flags a range, fix it and re-test before publishing. The Edge of Tomorrow video skipped this and was claimed after going public.
+4. **Treat any FAIL as blocking** until it is fixed or the user explicitly accepts the risk (record that acceptance in the gate log).
 
 The cutting rules in [policies/copyright-core.md](../../../../policies/copyright-core.md) are the automated core of that rulebook. If the two disagree, the stricter rule wins.
 
@@ -42,15 +43,15 @@ The cutting rules in [policies/copyright-core.md](../../../../policies/copyright
 
 For Shorts, the `movie-recaps-shorts` playbook ([SKILL.md](../../../../.agents/skills/movie-recaps-shorts/SKILL.md), measured from Yandou) is the complete editing, audio, caption, and thumbnail spec, with Ra's decisions in [brand/short-form.md](brand/short-form.md). Where it conflicts with [brand/long-form.md](brand/long-form.md) or the rulebook items listed under "Shorts scope" in COPYRIGHT_SAFETY.md, **the Shorts playbook wins**. For example, short original film audio lines are allowed, and mix loudness follows the guide.
 
-**The 5-second rule still applies to Shorts** (user decision, 2026-12-03). Cutting rules 1, 2, and 5 apply:
+**The 2-second rule still applies to Shorts** (user decision, 2026-12-03; ceiling lowered from 5 s to 2 s on 2026-12-05). Cutting rules 1, 2, and 5 apply:
 
-- Every clip is under 5.0 s.
-- A forward jump within the same shot needs at least a 1.0 s source skip.
+- Every clip is under 2.0 s.
+- Any forward jump within the same source needs at least a 3.0 s source skip (raised from 1.0 s on 2026-12-04 after the Edge of Tomorrow claim).
 - `check.py` `copyright_cut_safety` must pass.
 
-Where Yandou holds a shot for 5 s or longer, split it with a ≥ 1.0 s trim or a cutaway. Rulebook items the playbook doesn't cover still apply (Gate 0, logos, no reused footage, licensed music, script gates).
+Where Yandou holds a shot for 2 s or longer, split it with a cutaway, or a forward skip of ≥ 3.0 s. Rulebook items the playbook doesn't cover still apply (Gate 0, logos, no reused footage, licensed music, script gates).
 
-**Cutting-rule targets relaxed for Shorts:** rule 3's ~2 s target is replaced by Yandou's distribution (median ~1.6 s), and rule 4 is relaxed to Yandou-style 1–2 s film lines, which must still be under 5.0 s.
+**Cutting-rule targets relaxed for Shorts:** rule 3's ~1.5 s target is replaced by Yandou's distribution (median ~1.6 s), capped below 2.0 s, and rule 4 allows Yandou-style short film lines, which must still be under 2.0 s.
 
 ## Script voice (user decision, 2026-12-03)
 

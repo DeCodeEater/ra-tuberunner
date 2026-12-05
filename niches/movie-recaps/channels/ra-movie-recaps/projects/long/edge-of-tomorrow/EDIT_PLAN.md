@@ -291,3 +291,10 @@ Backup: `out/capcut_backup_2026-12-02_pre_style_fix/` (whole draft folder). Writ
   - G3.3 license record for the AI-generated music
   - G0.3 trailer inventory
   - export and run Gate 4 (`check.py`) on the render
+
+## Content ID claim (2026-12-04)
+- Published video claimed by Warner Bros. Films ("Edge of Tomorrow (2014) ASSET Full Movie Master"). Copyright, Visual; no strike, no reach impact. Not disputed (G5.3). The user chose to leave the video up.
+- Matched 10 ranges, 356 s (41%): 1:44–3:04, 3:35–4:35, 5:07–5:10, 6:07–6:55, 7:37–7:41, 8:03–8:34, 10:25–11:15, 11:52–12:34, 13:04–13:13, 13:46–14:15.
+- Cause: forward source skips of about 1.05 s (Fix 11 slot splits) and under 1 s were bridged by Content ID, on top of 100% raw footage from a High-tier studio. No CapCut-only regressions. G5.1 test upload was skipped. Study: `niches/movie-recaps/research/2026-12-04-eot-content-id-claim/` (Gemini findings + Claude verification).
+- Re-run with the new `check.py` rule: 129 forward skips < 3.0 s (the old check passed with 0 violations).
+- Rule changes made: H2 skip raised to ≥ 3.0 s (copyright-core rule 2, `forward_skip_lt_3s`), G5.1 Private-upload Checks made mandatory, G2.4 ≤ 70% raw footage can't be waived for High-tier studios.

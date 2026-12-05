@@ -14,19 +14,19 @@
 
 ## 0. Shorts scope (user decision, 2026-12-02)
 
-For **Shorts** on Ra Movie Recaps, the Yandou-style [`movie-recaps-shorts` playbook](../../.agents/skills/movie-recaps-shorts/SKILL.md), as adopted in Ra's [brand/short-form.md](channels/ra-movie-recaps/brand/short-form.md), is the complete editing, audio, caption, and thumbnail spec. The user accepted the added Content ID risk on 2026-12-02. **The 5-second rule is not exempt** (user decision, 2026-12-03). H1, H2, G2.2, G2.8, and G4.1 (`copyright_cut_safety`) apply to Shorts exactly as to long-form. Where Yandou holds a shot for 5 s or longer, split it with a ≥ 1.0 s trim or a cutaway. In Shorts gate logs, mark the items below `N/A (Shorts: Yandou guide)` and follow the guide instead:
+For **Shorts** on Ra Movie Recaps, the Yandou-style [`movie-recaps-shorts` playbook](../../.agents/skills/movie-recaps-shorts/SKILL.md), as adopted in Ra's [brand/short-form.md](channels/ra-movie-recaps/brand/short-form.md), is the complete editing, audio, caption, and thumbnail spec. The user accepted the added Content ID risk on 2026-12-02. **The 2-second rule is not exempt** (user decision, 2026-12-03; ceiling lowered from 5 s to 2 s on 2026-12-05). H1, H2, G2.2, G2.8, and G4.1 (`copyright_cut_safety`) apply to Shorts exactly as to long-form. Where Yandou holds a shot for 2 s or longer, split it with a cutaway, or a forward skip of ≥ 3.0 s (H2, tightened 2026-12-04). In Shorts gate logs, mark the items below `N/A (Shorts: Yandou guide)` and follow the guide instead:
 
 | Item | Replaced for Shorts by |
 |---|---|
-| G2.1 median and B-roll targets (the `< 5.0 s` ceiling still applies) | Yandou shot distribution: median ~1.6 s, ~89% < 3 s |
-| H3, G1.6 `orig` clip length/gap (each clip still `< 5.0 s`) | Short 1–2 s film lines in some videos (cold-open hook or closing line) |
+| G2.1 median and B-roll targets (the `< 2.0 s` ceiling still applies) | Yandou shot distribution: median ~1.6 s, ~89% < 3 s |
+| H3, G1.6 `orig` clip length/gap (each clip still `< 2.0 s`) | Short 1–2 s film lines in some videos (cold-open hook or closing line) |
 | H5, G3.1 narration bed muted | Ra brand/short-form.md audio mix (bed 12–14 dB under the voice while narrating; film-audio bursts allowed) |
 | G2.3 shot order, G2.4 footage density, G2.5 framing | 100% film footage, square subject-centred crops, no zoom keyframes |
 | G3.2 stem separation | Not required |
 | G3.4 loudness / BGM level | About −8 to −9 LUFS integrated, true peak ≤ −1 dBTP |
 | G4.4 re-confirm G2.3/G2.4 | N/A |
 
-**Still required for Shorts:** H1/H2 5-second rule and middle trim (G2.2, G2.8, G4.1), Gate 0 (release window, studio risk tier, trailer inventory), H4 (no reused source footage), H6/G2.7 (no logos or credits), G2.6 (trailer overlap), G3.3 (own or licensed music only), Gate 1 script items other than G1.6, and Gate 5.
+**Still required for Shorts:** H1/H2 2-second rule and middle trim (G2.2, G2.8, G4.1), Gate 0 (release window, studio risk tier, trailer inventory), H4 (no reused source footage), H6/G2.7 (no logos or credits), G2.6 (trailer overlap), G3.3 (own or licensed music only), Gate 1 script items other than G1.6, and Gate 5.
 
 ---
 
@@ -36,9 +36,9 @@ These copy and extend the cutting rules in [policies/copyright-core.md](../../po
 
 | # | Rule | Threshold | Enforced |
 |---|---|---|---|
-| H1 | No single unbroken source clip (video **or** original audio) reaches 5.0 s | `< 5.0 s`; narration B-roll target `1.5–2.5 s`, essential reveals `≤ 4.5 s` | **[auto]** `copyright_cut_safety` |
-| H2 | Splitting a long scene requires a real middle trim | `next.in − prev.out ≥ 1.0 s` (prefer `≥ 1.5–2.0 s`) for consecutive forward clips from the same source | **[auto]** `copyright_cut_safety` |
-| H3 | Original-dialogue (`orig`) clips stay short and clean | `2.0–4.5 s`, each `< 5.0 s`, cut on sentence or silence boundaries, never mid-word, `≥ 1.0 s` source skip between kept lines | **[auto]** duration/gap; **[manual]** word boundaries (check `edge_speech_truncation` hints) |
+| H1 | No single unbroken source clip (video **or** original audio) reaches 2.0 s | `< 2.0 s` (lowered from 5.0 s, 2026-12-05); narration B-roll target `1.0–1.9 s`, median about `1.5 s` | **[auto]** `copyright_cut_safety` |
+| H2 | Every forward step within one source skips a real chunk of it | `next.in − prev.out ≥ 3.0 s` for **every** consecutive forward pair from the same source (raised from 1.0 s on 2026-12-04 after the Edge of Tomorrow claim, §8) | **[auto]** `copyright_cut_safety` (`forward_skip_lt_3s`) |
+| H3 | Original-dialogue (`orig`) clips stay short and clean | `1.0–1.9 s`, each `< 2.0 s`, cut on sentence or silence boundaries, never mid-word, `≥ 3.0 s` source skip between kept lines (H2) | **[auto]** duration/gap; **[manual]** word boundaries (check `edge_speech_truncation` hints) |
 | H4 | Never reuse the same source footage | No overlapping source `[in, out]` intervals anywhere in the timeline | **[auto]** `duplicate_source_clips` |
 | H5 | Original movie audio is **fully muted** under narration (no ducking) | Narration B-roll clips: `audio = mute`. Never "duck to 10%" | **[manual]**; check `narration_bed_audio_leak` hints |
 | H6 | No studio logos, opening title cards, or end credits | Zero frames | **[manual]** |
@@ -66,7 +66,7 @@ Apply this during drafting and again on the final read-through.
 - [ ] **G1.3 Not a market substitute.** The script does not cover every scene. It selects and skips, and it does not reproduce the full ending beat by beat unless that is needed for the analysis.
 - [ ] **G1.4 Original wording.** No copied sentences from competitor scripts, plot synopses, or Wikipedia. Write in original voice (the Yandou style guide already requires this).
 - [ ] **G1.5 Human-authored structure (YPP "Inauthentic content").** The script is not a generic template fill. It has specific observations, a varied structure, and deliberate pacing, so the video does not read as mass-produced. AI voiceover is allowed. A templated, low-insight script is not.
-- [ ] **G1.6 Original-audio picks are short.** Each planned `orig` line fits in `2.0–4.5 s`. Longer exchanges are split into separate lines with skipped material between them, or bridged with narration (H3).
+- [ ] **G1.6 Original-audio picks are short.** Each planned `orig` line fits in `1.0–1.9 s`. Longer exchanges are split into separate lines with skipped material between them, or bridged with narration (H3).
 - [ ] **G1.7 Avoid trailer money shots.** Planned key visuals are not clustered on shots from the G0.3 trailer inventory. Where a trailer shot is essential, use it briefly (`≤ 2 s`) and not next to other trailer shots.
 - [ ] **G1.8 Metadata hygiene (PROMO.md).** Titles, descriptions, and tags never include "Full Movie", "Watch Free", "Free Download", or similar piracy-style terms.
 
@@ -76,10 +76,10 @@ Apply this during drafting and again on the final read-through.
 
 ## 4. Gate 2: Edit plan and timeline (before render)
 
-- [ ] **G2.1 Clip ceilings.** Every clip is `< 5.0 s`, the median clip is about `2.0 s`, and narration B-roll stays within `1.5–2.5 s` (H1).
-- [ ] **G2.2 Middle trims.** Every same-source forward pair either leaves a gap of `≥ 1.0 s` or has a different scene or angle cut in between. Sub-second micro-trims (for example `0.1 s`) **do not count**, because matching links across them *(community)* (H2).
+- [ ] **G2.1 Clip ceilings.** Every clip is `< 2.0 s`, the median clip is about `1.5 s`, and narration B-roll stays within `1.0–1.9 s` (H1).
+- [ ] **G2.2 Forward skips.** Every consecutive same-source forward pair skips `≥ 3.0 s` of source (H2). Small trims **do not count**: Content ID matched across `1.05 s` skips in the Edge of Tomorrow claim, even where the skip crossed a cut in the film itself *(measured, 1 video, §8)*. To stay longer in a scene, cut away to a different moment instead.
 - [ ] **G2.3 Non-monotonic shot order.** Source timestamps must **not** run strictly forward for long stretches. Inside a scene, cut in reaction shots, establishing or atmosphere shots, and cutaways from earlier or later in the same scene. **[manual] target:** no run of more than **6 consecutive clips** whose source timestamps all increase. Report the longest run you found.
-- [ ] **G2.4 Footage density (60/40–70/30 rule).** At most **~70% of runtime** is raw moving movie footage *(community)*. The rest uses non-matching visuals: freeze frames with a 2.5D pan/zoom and text callouts, motion-graphic chapter cards, transitions, production or context stills, maps, or a presenter or avatar. Report the % in the gate log.
+- [ ] **G2.4 Footage density (60/40–70/30 rule).** At most **~70% of runtime** is raw moving movie footage *(community)*. The rest uses non-matching visuals: freeze frames with a 2.5D pan/zoom and text callouts, motion-graphic chapter cards, transitions, production or context stills, maps, or a presenter or avatar. Report the % in the gate log. **High-tier studios (G0.2) can't be waived** (user decision, 2026-12-04): with 100% raw footage, Edge of Tomorrow (Warner Bros.) had short matches merged into claimed blocks of 29–80 s covering 41% of the video. For Medium/Low-tier films, a shortfall still needs the user's written risk acceptance.
 - [ ] **G2.5 Dynamic framing over static tricks.** Where it is used, zoom/pan is **keyframed and moving** (for example `100% → 112%`). Do **not** rely on static mirroring, static crops, uniform speed-ups, color LUTs, film grain, or shrinking the footage into a PiP border to beat Content ID. Section 8 explains why these don't work. Flip a shot only for eyeline continuity. Change speed only for pacing (`0.85×–1.10×`).
 - [ ] **G2.6 Trailer overlap check.** Cross-check the clip list against the G0.3 trailer inventory. Total trailer-shot time is minimal, and no two trailer shots sit next to each other.
 - [ ] **G2.7 Logos / credits.** No studio logo, title card, or credit frame appears in any clip (H6).
@@ -108,7 +108,7 @@ Apply this during drafting and again on the final read-through.
 
 ## 7. Gate 5: Upload and after upload
 
-- [ ] **G5.1 Test upload first.** Upload the render as **Private/Unlisted** to a separate test channel, wait 1–2 hours for HD processing and YouTube Studio **Checks**, and record the result. If Checks flag a window (for example `04:12–04:19` visual or audio), re-cut or stem-strip that exact window locally and re-test before uploading to the main channel.
+- [ ] **G5.1 Test upload first (mandatory, every video).** Test the **exact file that will be published**, after any final CapCut polish (`check.py` never saw those edits). Upload it as **Private/Unlisted** to a separate test channel (or as Private on the main channel if there is no test channel), wait 1–2 hours for HD processing and YouTube Studio **Checks**, and record the result. If Checks flag a window (for example `04:12–04:19` visual or audio), re-cut or stem-strip that exact window locally and re-test before uploading to the main channel.
 - [ ] **G5.2 Know the limit.** Passing Checks only clears automated matching at upload time. Studios re-scan when they add new reference files, and third-party vendors (Vobile, MarkMonitor, Corsearch, CODA) can file manual claims or DMCA strikes later, often once a video reaches about 10k–100k+ views *(community)*.
 - [ ] **G5.3 Claim response.** Do **not** dispute a claim on a recap with a copy-pasted "Section 107 fair use" notice. On a non-transformative plot summary, a disputed claim can turn into a **copyright strike** (three strikes terminate the channel). Escalate to the user with the claim details. Trim, mute, or remove the flagged segment, or accept the claim.
 
@@ -126,7 +126,7 @@ A match becomes a claim (Monetize / Track / Block) only if the rights holder's p
 | Condition | Measures | Recap impact |
 |---|---|---|
 | Match type | Audio / Video / Audio+Video | Muting audio removes audio-based rules. Video-only rules remain. |
-| Single continuous match | Longest unbroken matched segment | Often reported around 5–10 s *(community)*. This is where the `< 5 s` rule comes from. |
+| Single continuous match | Longest unbroken matched segment | Often reported around 5–10 s *(community)*. The original `< 5 s` rule came from this. The user lowered it to `< 2 s` on 2026-12-05. |
 | User video match amount | **Cumulative** seconds or % of *your* video | Many 3 s clips can still add up to a claim. Hence G2.4 density. |
 | Reference match amount | Seconds or % of the *reference* file | **Trailer trap:** 12 s is 0.16% of a 2 h film but 10% of a 2 min trailer. Hence G0.3, G1.7, and G2.6. |
 | Territory | Per-country actions | Blocks are common where a title's release window is active. |
@@ -142,7 +142,7 @@ Vendors such as Vobile, MarkMonitor, Corsearch, and CODA have manual-claim acces
 
 | Technique | Effect on matching | Verdict |
 |---|---|---|
-| Micro-cuts (`1.5–3.5 s`) + non-linear shot order | High | Primary defense |
+| Micro-cuts (`1.5–3.5 s`) + non-linear shot order, **with ≥ 3 s forward skips** | High | Primary defense. Short clips alone aren't enough (see the case study below). |
 | Vocal stem isolation on `orig` dialogue | High | Required whenever score plays under a line |
 | Freeze frames with 2.5D pan / callouts | High (held segment ≈ no video match) | Use for density breaks |
 | Keyframed moving zoom/pan | Moderate (helper) | Use for polish, not as protection |
@@ -150,6 +150,11 @@ Vendors such as Vobile, MarkMonitor, Corsearch, and CODA have manual-claim acces
 | Uniform speed-up | Low | Pacing only |
 | LUTs / contrast / grain | Very low | Branding only |
 | PiP border / template frame | Ineffective and harmful | Never. Inner frame still matches, and reviewers flag it as spam. |
+| Forward skips under ~3 s within a scene | None *(measured)* | Matched straight across, even across a cut in the film itself. H2 now requires ≥ 3.0 s. |
+| Shuffling adjacent clips inside a scene (G2.3) | Low *(measured)* | Matched and unmatched ranges had the same forward-run stats. Use it alongside wide skips, not instead of them. |
+| B&W desaturation, name tags, watermark | None *(measured)* | Matches ran straight through all three. |
+
+**Case study: Edge of Tomorrow (Warner Bros., claimed 2026-12-04).** The visual claim on the "Full Movie Master" asset covered 10 ranges (356 s, 41% of the 14:27 cut), even though every clip was under 3 s and there was no film audio. Matched ranges had median forward skips of 1.0–4.6 s (9 of 10). Unmatched ranges had 7–28 s (10 of 10). A 50 s static, well-lit dialogue scene with wide skips went unmatched, which points to skip size, not scene type, as the cause. Measured by Gemini, cross-checked by Claude against the draft. One video only, so it shows a correlation and treats the thresholds as safety margins. Study: `research/2026-12-04-eot-content-id-claim/`.
 
 ---
 
@@ -166,7 +171,7 @@ Vendors such as Vobile, MarkMonitor, Corsearch, and CODA have manual-claim acces
 
 | Item | Status |
 |---|---|
-| H1, H2 clip ceiling and middle trim | **[auto]** `check.py` → `copyright_cut_safety` |
+| H1, H2 clip ceiling and ≥ 3.0 s forward skip | **[auto]** `check.py` → `copyright_cut_safety` (`clip_ge_2s`, `contiguous_run_ge_2s`, `forward_skip_lt_3s`) |
 | H4 duplicate source intervals | **[auto]** `check.py` → `duplicate_source_clips` |
 | H3 word boundaries, H5 bed leak | Partial: `review_hints` (`edge_speech_truncation`, `narration_bed_audio_leak`) |
 | G2.3 monotonic shot-order runs | **[manual]**: candidate for a new `check.py` warn |

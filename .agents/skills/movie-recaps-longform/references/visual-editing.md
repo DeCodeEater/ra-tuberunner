@@ -14,10 +14,10 @@
 |---|---|---|
 | Cuts per minute | 36.8 (29.3–41.1) | **35–39** body; **40–48** in the first 30 s |
 | Median shot | 1.50 s (1.33–1.67) | **1.5 s** |
-| P25–P75 band | ~1.0–2.0 s | **1.0–2.0 s** for ~60% of shots |
-| Shots `< 3.0 s` | 94.9% | **≥ 93%** |
-| Longest real shot | ~4.0–4.5 s | **≤ 4.5 s** (rulebook H1 hard ceiling `< 5.0 s`) |
-| Same-scene jump trims | 37.6% of cuts | **~35–40%**; each trim removes **≥ 1.0 s** (H2) |
+| P25–P75 band | ~1.0–2.0 s | **1.0–1.9 s** for ~60% of shots |
+| Shots `< 3.0 s` | 94.9% | **100% `< 2.0 s`** (rulebook H1) |
+| Longest real shot | ~4.0–4.5 s | **≤ 1.9 s** (rulebook H1 hard ceiling `< 2.0 s`, lowered from 5.0 s on 2026-12-05) |
+| Same-scene jump trims | 37.6% of cuts | **~35–40%**; each trim removes **≥ 3.0 s** (H2). Our 1.05 s trims were matched by Content ID [measured, Edge of Tomorrow claim 2026-12-04]. Competitor numbers don't tell us how to stay unclaimed. |
 
 - **Arc:** hook fastest (~41 c/m) → slight settle through Q2–Q3 (~35–37) → mild re-acceleration into the climax (~37–42). Never slow below ~30 c/m except over the end card.
 - **Cut placement:** about half of cuts land in the narrator's ~0.5 s inter-sentence pauses, the rest mid-sentence. The voice always bridges the cut; never wait for a sentence to finish just to cut.
@@ -63,7 +63,8 @@ Implement name tags and the title card as `overlays[]` PNGs with a `rect` (see `
 
 ## 6. Editing QC Checklist (add to the Gate 2 / Gate 4 logs)
 
-- [ ] Median shot ~1.5 s; ≥ 93% of shots < 3 s; no clip ≥ 4.5 s (`check.py` `copyright_cut_safety` passes)
+- [ ] Median shot ~1.5 s; ≥ 93% of shots < 3 s; no clip ≥ 4.5 s; every same-source forward skip ≥ 3.0 s (`check.py` `copyright_cut_safety` passes)
+- [ ] Final export (after the CapCut polish) cleared YouTube Checks as a Private upload
 - [ ] Hook (0–30 s) cut faster than the body
 - [ ] ≥ 96% hard cuts; dissolves ≤ 0.35 s; fades only at open, act breaks, end card
 - [ ] Native aspect and grade kept; no zoom keyframes, mirroring, speed change, LUT, or grain

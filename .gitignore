@@ -13,4 +13,5 @@ check.json
 # Heavy/generated files: source footage, renders (per channel), competitor downloads (per niche)
 niches/*/channels/*/projects/*/*/media/
 niches/*/channels/*/projects/*/*/out/
+niches/*/channels/*/projects/*/*/capcut/backup_*/
 niches/*/research/

@@ -1,12 +1,12 @@
 # Shorts Scripts: Yandou Stories (烟斗侃故事)
 
-> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 5-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
+> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 2-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
 
 A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃故事 (https://www.youtube.com/@Yandou-stories/shorts), ranging from 171K to 13.4M views. Source transcripts: `niches/movie-recaps/research/scripts/yandou-stories-top-50.txt` in the Youtube Script Researcher project (gitignored; if missing, regenerate it with `uv run python tools/research/fetch_competitor_scripts.py`).
 
 Use it to reproduce the *structure, pacing, and voice* of the channel. Never copy the competitor's sentences. Every script must be original wording about the chosen film or story.
 
-> **Copyright Gate 1 applies.** Every script written with this skill must also pass Gate 1 of `niches/movie-recaps/COPYRIGHT_SAFETY.md`. Add at least one commentary or analysis beat (an opinion, a "why it works" point, or a plot-hole observation) to the narration so the script is not a pure plot retelling. Keep each of the 1–4 original-audio lines short, about 1–2 s (Yandou-style; Ra decision 2026-12-03, rulebook Section 0), and always under 5.0 s.
+> **Copyright Gate 1 applies.** Every script written with this skill must also pass Gate 1 of `niches/movie-recaps/COPYRIGHT_SAFETY.md`. Add at least one commentary or analysis beat (an opinion, a "why it works" point, or a plot-hole observation) to the narration so the script is not a pure plot retelling. Keep each of the 1–4 original-audio lines short, about 1–2 s (Yandou-style; Ra decision 2026-12-03, rulebook Section 0), and always under 2.0 s.
 
 > Caveat: the source text is YouTube auto-captions, so punctuation and some words are machine-generated. Sentence-length numbers below are approximate; word counts and durations are reliable.
 
@@ -143,7 +143,7 @@ These connectors are the rhythm of the channel. Rotate them; never use the same 
 
 ## 8. Original movie clips
 
-- Keep 1 to 4 short lines of real dialogue from the film at peaks: a villain taunt, a one-liner joke, a reveal line, a battle cry. Each line is about **1–2 s** (always under 5.0 s), trimmed at a clean word or silence boundary.
+- Keep 1 to 4 short lines of real dialogue from the film at peaks: a villain taunt, a one-liner joke, a reveal line, a battle cry. Each line is about **1–2 s** (always under 2.0 s), trimmed at a clean word or silence boundary.
 - The narration sets up the line, the clip lands it, and the narration resumes instantly without repeating it.
 - Comedic clips are used as release valves in tense scripts (e.g. a one-liner after a big action beat).
 - Mark them in the script as `[CLIP: "exact line"]` on its own line.

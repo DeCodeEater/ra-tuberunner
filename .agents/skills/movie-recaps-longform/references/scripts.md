@@ -105,7 +105,7 @@ Cross-referencing our 10 visually audited scripts against [visual-editing-audit.
 - **Exact visual-to-verbal ratio:**
   - Under native-FPS cutting (`36.84 cpm`): **`6.3 spoken words per shot`**, meaning **1 sentence bridges `~2.6–2.9` visual shots**!
   - Even under coarse scene-change detection (`27.95 cpm`): **`8.23 words/shot`**, or **`1.93` major visual cuts per sentence**.
-- **Craft rule for scriptwriters:** Because the editor cuts every ~1.5 s (`movie-recaps-longform` §2.1) with zero zooms, freeze frames, or captions, **every 15–18 word narration sentence must encode 2–3 distinct visualizable micro-actions** (e.g. `[Character does X] [as Y happens], so [Character reacts with Z]`). Abstract interior monologue sentences starve the editor of footage and force illegal `>= 5.0 s` holds.
+- **Craft rule for scriptwriters:** Because the editor cuts every ~1.5 s (`movie-recaps-longform` §2.1) with zero zooms, freeze frames, or captions, **every 15–18 word narration sentence must encode 2–3 distinct visualizable micro-actions** (e.g. `[Character does X] [as Y happens], so [Character reacts with Z]`). Abstract interior monologue sentences starve the editor of footage and force illegal `>= 2.0 s` holds.
 
 ### 3.4 Performance-Lift Check: The Zero-Variance Retention Machine `[measured + inferred]`
 Splitting the 50 recent videos into **Top 15 vs. Bottom 15 by upload-age-controlled velocity (`views/day`)** and by **raw views** reveals a striking **null result** on mechanical script variables:
@@ -355,7 +355,7 @@ When Claude creates `ra-longform-scriptwriter`, note a **direct conflict** in th
 | **7. Demonetization trigger words OR TikTok algospeak** | Writing `"commits suicide"`, `"raped"`, F-bombs — OR childish `"unalives"`, `"grape"`, `"pew-pew"` | Raw self-harm/SA/profanity triggers yellow-dollar demonetization; TikTok slang ruins deadpan cinema credibility (`unalive` = 0/50). | Use Movie Recaps' exact clinical/euphemism split: `kills/shoots/stabs` for action; `self-delete`, `getting naughty`, `illegal substances`, `abused/take advantage of` for restricted topics. |
 | **8. Cast overload & unanchored names** | Introducing 25 minor names or dropping `"Marcus enters"` with no role context | Forces excessive on-screen name tags and loses audience tracking. | Limit standard films to **8–16 recurring names**, front-load ~75% in Act 1, introduce via `[Role] [FirstName]`, leave extras unnamed. |
 | **9. Announcing TV episode breaks** | *"In Episode 3, the survivors discover..."* | Breaks continuous movie immersion (`0/11` extended Movie Recaps scripts mention episodes). | Erase episode divisions; bridge with time/location anchors (`The next morning`, `Meanwhile`, `A few days later`). |
-| **10. Unfilmable abstract prose** | 3 consecutive sentences of internal philosophy with zero physical action | Leaves the editor with nothing to cut every 1.5 s (`~6.3 words/shot`), causing illegal `>= 5 s` holds. | Anchor every narration sentence to concrete visible actions, expressions, props, or location changes. |
+| **10. Unfilmable abstract prose** | 3 consecutive sentences of internal philosophy with zero physical action | Leaves the editor with nothing to cut every 1.5 s (`~6.3 words/shot`), causing illegal `>= 2 s` holds. | Anchor every narration sentence to concrete visible actions, expressions, props, or location changes. |
 
 ---
 

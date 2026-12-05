@@ -98,7 +98,7 @@ The competitor runs ~100% raw footage in near-chronological order. Our rulebook 
   3. context stills, maps or production stills with a slow fade
   4. trimming footage so narration runs over chapter cards instead of filler shots
 
-  **Freeze frames are not used** (the user rejected them). If a video can't reach the target with these, log the shortfall in the Gate 2 log and ask the user to accept the risk in writing. Don't add other devices across the timeline without approval.
+  **Freeze frames are not used** (the user rejected them). **High-tier studios (Warner Bros., Universal, Sony, Paramount) must reach ≤ ~70%, with no waiver** (user decision, 2026-12-04, after the Edge of Tomorrow claim). Space the non-footage moments every 20–30 s so matches can't merge into long claimed blocks. For other studios, if a video can't reach the target with these, log the shortfall in the Gate 2 log and ask the user to accept the risk in writing. Don't add other devices across the timeline without approval.
 - **H7 / Gate 1 commentary:** required. The minimalist look must never become a pure retelling.
 
 ---

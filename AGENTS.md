@@ -18,11 +18,11 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 
 [policies/copyright-core.md](policies/copyright-core.md) holds the cutting rules for any video that uses third-party footage or audio. Read it before cutting. The summary:
 
-- **No single uninterrupted source clip (video or source audio) may play for 5.0 s or longer.**
-- A forward jump within the same source shot needs at least **1.0 s** skipped in source, so no unbroken segment reaches 5.0 s.
-- `check.py` `copyright_cut_safety` must pass before upload.
+- **No single uninterrupted source clip (video or source audio) may play for 2.0 s or longer** (the 2-second rule; lowered from 5.0 s on 2026-12-05).
+- Any two consecutive clips that step forward in the same source need at least **3.0 s** skipped in source. Content ID matches across smaller skips (Edge of Tomorrow claim, 2026-12-04).
+- `check.py` `copyright_cut_safety` must pass, and the final export must clear YouTube's Checks as a Private upload before it goes public.
 
-Niche rulebooks add gates on top. If any two rules disagree, the stricter one wins. A channel's `CHANNEL.md` records any target it relaxes, and never relaxes the 5-second ceiling.
+Niche rulebooks add gates on top. If any two rules disagree, the stricter one wins. A channel's `CHANNEL.md` records any target it relaxes, and never relaxes the 2-second ceiling.
 
 ## Where knowledge lives (three layers)
 
