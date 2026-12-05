@@ -13,6 +13,7 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 | Niche | Channel | Entry point | Formats |
 |---|---|---|---|
 | [movie-recaps](niches/movie-recaps/NICHE.md) | Ra Movie Recaps | [CHANNEL.md](niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md) | Long-form recaps, Yandou-style Shorts |
+| [documentary](niches/documentary/NICHE.md) | *(none yet)* | [NICHE.md](niches/documentary/NICHE.md) | Long-form archival-dossier documentaries, Shorts |
 
 ## Copyright core (every channel)
 
@@ -67,7 +68,7 @@ Every media file read into context stays attached for subsequent turns and gets 
 | `niches/<niche>/channels/<channel>/` | `CHANNEL.md`, `brand/` (`long-form.md`, `short-form.md`, `assets/`), `projects/long/<name>/`, `projects/shorts/<name>/` |
 | `policies/` | Rules shared by every niche and channel |
 | `tools/research/` | Competitor fetchers. Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
-| `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`) and niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`) |
+| `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`, `documentary-longform`, `documentary-shorts`), and dossier production skills (`dossier-*`) |
 | `tests/` | `uv run pytest` |
 
 ## Adding a niche or channel
