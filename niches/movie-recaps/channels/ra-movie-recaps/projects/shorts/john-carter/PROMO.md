@@ -23,9 +23,19 @@ The spoken hook (script v3: "This man took his very first step in a strange dese
 
 ## Description
 
+Rewritten 2026-12-05 for the final cut (script v4). The v3 description stopped at the Thark camp and didn't cover the guard beast, the one-punch kill or the language twist. 313 characters (Yandou median 252, P10–P90 194–317). A keyword version (actor, author, source novel, "movie recap") was tried and dropped the same day: the user rule is no metadata keywords that could draw the rights holder's attention.
+
 ```text
 John Carter (2012)
-A Civil War veteran is pulled from an Arizona cave to Mars, where the weak gravity turns every step into a giant leap. Captured by a tribe of four-armed Tharks, he becomes their leader's prized discovery, and learns that this tribe has no mercy for the weak.
+A Civil War veteran wakes up on Mars, where the weak gravity lets him leap like a superhero. Captured by four-armed giants, he's shown off as their leader's prized pet. When the warriors beat his guard beast, John kills one with a single punch, then realizes he understands every word they say.
+```
+
+## Tags
+
+The playbook says tags aren't needed (Yandou uses none, 0/46). The user asked for them on 2026-12-05. 10 tags, 132 characters. No studio, actor, author or source-novel names, no "recap" / "explained" terms, no piracy terms, no hashtags (user rule: nothing that could draw the rights holder's attention).
+
+```text
+John Carter, John Carter 2012, John Carter movie, John Carter of Mars, Tars Tarkas, Tharks, Woola, Barsoom, sci-fi movie, Mars movie
 ```
 
 ## Thumbnails (A/B)
@@ -41,4 +51,4 @@ Whichever frames win, those exact source frames must appear in the edit (a Short
 
 ## G1.8 Metadata hygiene
 
-PASS. No "Full Movie", "Watch Free", "Free Download" or similar wording. Zero hashtags.
+PASS. No "Full Movie", "Watch Free", "Free Download" or similar wording. Zero hashtags. Re-checked 2026-12-05 against the v4 description and the tags: still PASS.

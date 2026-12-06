@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import array
+import bisect
 import json
 import math
 import re
@@ -18,7 +19,7 @@ from typing import Any, Sequence
 from _audio import measure_loudness
 from _common import has_tool, load_json, parse_fps, probe_media, run_cmd, save_json, timeline_video_spans
 
-__all__ = ["_check_copyright_cuts", "_check_duplicate_clips", "check_media", "main"]
+__all__ = ["_check_copyright_cuts", "_check_duplicate_clips", "_check_rewinds", "check_media", "main"]
 
 _BLACK_RE = re.compile(r"black_start:(\d+(?:\.\d+)?)\s+black_end:(\d+(?:\.\d+)?)\s+black_duration:(\d+(?:\.\d+)?)")
 _FREEZE_START_RE = re.compile(r"freeze_start:\s*(\d+(?:\.\d+)?)")
@@ -223,8 +224,74 @@ def _check_duplicate_clips(
     return duplicates
 
 
-def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = None, timeline_path: str | Path | None = None) -> dict[str, Any]:
-    """Run all 7 physical-only checks and return check.json v1 payload."""
+REWIND_MAX_BACK_S = 4.0  # without shot cuts: only short jumps back, which are likely inside one shot
+REWIND_NEAR_S = 0.5  # without shot cuts: the later clip must end within this of where the earlier one began
+REWIND_MAX_BACK_WITH_CUTS_S = 10.0  # with shot cuts, pairs in different shots drop out, so look further back
+REWIND_WINDOW_CLIPS = 3  # how many clips ahead to compare: a repeat two or three clips later is still visible
+
+
+def _check_rewinds(
+    spans: Sequence[dict[str, Any]],
+    cuts: Sequence[float] | None = None,
+    max_back_s: float | None = None,
+    window: int = REWIND_WINDOW_CLIPS,
+) -> list[dict[str, Any]]:
+    """Warn when a clip jumps back into footage a clip shortly before it showed from the same shot.
+
+    The copyright rules allow backward jumps, but splitting a long clip as "later half, then earlier half"
+    plays the same shot twice on screen (John Carter Short, user report 2026-12-05). Fix by trimming the
+    clip, using two forward pieces >= 3.0 s apart, or cutting to a different shot.
+
+    cuts: the film's shot-cut times (source seconds). Without them, a pair within `window` clips is reported
+    when the later clip jumps back <= REWIND_MAX_BACK_S and ends within REWIND_NEAR_S of where the earlier
+    clip began (the "later half, then earlier half" pattern; it also catches adjacent shots placed in reverse,
+    which may be fine). With cuts, any jump back <= REWIND_MAX_BACK_WITH_CUTS_S with no cut between the two
+    in-points is reported. Detected cut lists miss some cuts, so confirm hits by eye.
+    Warning only: never fails a check.
+    """
+    cut_list = sorted(float(c) for c in cuts) if cuts else None
+    reach = max_back_s if max_back_s is not None else (REWIND_MAX_BACK_WITH_CUTS_S if cut_list else REWIND_MAX_BACK_S)
+    hits: list[dict[str, Any]] = []
+    for i, a in enumerate(spans):
+        a_in = float(a["in"])
+        for j in range(i + 1, min(i + 1 + window, len(spans))):
+            b = spans[j]
+            if str(b.get("source", "")) != str(a.get("source", "")):
+                continue
+            b_in = float(b["in"])
+            back = a_in - b_in
+            if back <= _CONTINUATION_S or back > reach:
+                continue
+            if cut_list is not None:
+                k = bisect.bisect_right(cut_list, b_in + _CONTINUATION_S)
+                if k < len(cut_list) and cut_list[k] <= a_in + _CONTINUATION_S:
+                    continue  # a shot cut lies between the two in-points: different shots
+            elif a_in - float(b["out"]) > REWIND_NEAR_S:
+                continue  # b ends well before a began: likely an earlier, different shot
+            hits.append({
+                "a_id": str(a.get("id", "")),
+                "b_id": str(b.get("id", "")),
+                "back_s": round(back, 3),
+                "clips_apart": j - i,
+                "b_timeline_s": round(float(b.get("timeline_start", 0.0)), 3),
+                "cuts_checked": cut_list is not None,
+            })
+    return hits
+
+
+def _load_cuts(path: str | Path) -> list[float]:
+    """Shot-cut times from a JSON file ({"cuts": [...]} or a list) or a text file of numbers."""
+    text = Path(path).read_text(encoding="utf-8")
+    try:
+        data = json.loads(text)
+    except json.JSONDecodeError:
+        return [float(x) for x in text.split()]
+    return [float(x) for x in (data.get("cuts", []) if isinstance(data, dict) else data)]
+
+
+def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = None, timeline_path: str | Path | None = None,
+                scene_cuts: Sequence[float] | None = None) -> dict[str, Any]:
+    """Run all physical-only checks and return check.json v1 payload. scene_cuts sharpens the rewind warning."""
     media = Path(media_path)
     limitations = ["Physical checks only: story arc, framing taste, BGM fit, and subtitle prose require Agent or human review."]
     checks: dict[str, dict[str, Any]] = {}
@@ -239,7 +306,7 @@ def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = Non
     info: dict[str, Any] | None = None
     if not media.is_file() or media.stat().st_size == 0:
         checks["container_valid"] = _entry("fail", f"Missing or empty media file: {media}")
-        for key in ("decode_integrity", "geometry_and_cfr", "av_sync", "audio_health", "visual_health", "subtitle_and_timing", "copyright_cut_safety", "duplicate_source_clips"):
+        for key in ("decode_integrity", "geometry_and_cfr", "av_sync", "audio_health", "visual_health", "subtitle_and_timing", "copyright_cut_safety", "duplicate_source_clips", "same_shot_rewinds"):
             checks[key] = _entry("skip", "Skipped because container_valid failed")
         return {"schema_version": 1, "media": str(media), "timeline": str(timeline_path) if timeline_path else None, "ok": False, "checks": checks, "review_hints": review_hints, "telemetry": telemetry, "limitations": limitations}
 
@@ -412,6 +479,19 @@ def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = Non
         else:
             checks["duplicate_source_clips"] = _entry("pass", "0 duplicate/overlapping source clip pairs")
 
+    # 10. same_shot_rewinds (soft warn only: a clip jumping back into a shot shown just before reads as a repeat)
+    if not timeline or not spans:
+        checks["same_shot_rewinds"] = _entry("skip", "No timeline video spans to audit")
+    else:
+        rewinds = _check_rewinds(spans, scene_cuts)
+        review_hints.extend({"check": "same_shot_rewinds", "code": "possible_rewind", **r} for r in rewinds)
+        basis = "shot cuts checked" if scene_cuts else "no shot cuts given, so in-shot status is unconfirmed"
+        checks["same_shot_rewinds"] = _entry(
+            "warn" if rewinds else "pass",
+            f"{len(rewinds)} possible same-shot rewind(s) ({basis})",
+            {"rewinds": rewinds[:20]},
+        )
+
     return {"schema_version": 1, "media": str(media), "timeline": str(timeline_path) if timeline_path else None, "ok": all(row["status"] != "fail" for row in checks.values()), "checks": checks, "review_hints": review_hints, "telemetry": telemetry, "limitations": limitations}
 
 
@@ -420,9 +500,10 @@ def main(argv: Sequence[str] | None = None) -> int:
     parser.add_argument("media", help="Rendered media path.")
     parser.add_argument("--timeline", help="Optional canonical timeline.json to verify geometry/sync/timing against.")
     parser.add_argument("--out", help="Output check.json path (prints to stdout if omitted).")
+    parser.add_argument("--cuts", help="Optional film shot-cut times (JSON {\"cuts\": [...]} or text) to sharpen the same-shot rewind warning.")
     args = parser.parse_args(argv)
     tl = load_json(args.timeline) if args.timeline else None
-    report = check_media(args.media, timeline=tl, timeline_path=args.timeline)
+    report = check_media(args.media, timeline=tl, timeline_path=args.timeline, scene_cuts=_load_cuts(args.cuts) if args.cuts else None)
     save_json(args.out, report) if args.out else sys.stdout.write(json.dumps(report, ensure_ascii=False, indent=2) + "\n")
     return 0 if report["ok"] else 1
 

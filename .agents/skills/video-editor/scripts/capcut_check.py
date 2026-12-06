@@ -3,8 +3,11 @@
 check.py audits our own timeline.json. When the final cut is edited in CapCut, run this on the
 draft's draft_content.json to apply the same rules to what will actually ship:
 clips < MAX_CLIP_S (2-second rule), forward same-source skips >= 3.0 s, no reused source intervals.
+It also warns (without failing) about possible same-shot rewinds: a clip that jumps back into footage a
+clip just before it showed, so the viewer sees the same shot twice. Give the film's shot cuts with
+--cuts (e.g. the project's media/scene_cuts.json) to drop pairs that sit in different shots.
 
-Usage: uv run python .agents/skills/video-editor/scripts/capcut_check.py <draft_content.json> [--json]
+Usage: uv run python .agents/skills/video-editor/scripts/capcut_check.py <draft_content.json> [--json] [--cuts cuts.json]
 Clip ids are cN = Nth clip of the movie track in timeline order, counted from 1.
 
 Upscaled-export workflow (--baseline, --topaz): the old cut was exported from CapCut and upscaled
@@ -26,7 +29,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check import MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips, _check_short_forward_skips  # noqa: E402
+from check import MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips, _check_rewinds, _check_short_forward_skips, _load_cuts  # noqa: E402
 
 _US = 1_000_000
 
@@ -108,6 +111,7 @@ def main() -> int:
     ap.add_argument("--json", action="store_true", help="Print the full result as JSON")
     ap.add_argument("--baseline", type=Path, help="Snapshot of the draft the upscaled export was made from")
     ap.add_argument("--topaz", help="Text in the upscaled export's file path (e.g. Topaz_iris3)")
+    ap.add_argument("--cuts", type=Path, help="Film shot-cut times (JSON {\"cuts\": [...]} or text), to sharpen the rewind warning")
     args = ap.parse_args()
 
     spans = load_spans(args.draft)
@@ -125,12 +129,13 @@ def main() -> int:
     long_clips, runs, stats = _check_copyright_cuts(spans)
     skips = _check_short_forward_skips(spans)
     dups = _check_duplicate_clips(spans)
+    rewinds = _check_rewinds(spans, _load_cuts(args.cuts) if args.cuts else None)  # warning only
     ok = not (long_clips or runs or skips or dups)
 
     if args.json:
         print(json.dumps({"pass": ok, "clips": len(spans), "stats": stats, "long_clips": long_clips,
                           "contiguous_runs": runs, "short_forward_skips": skips, "duplicates": dups,
-                          "topaz_swaps": swaps}, indent=2))
+                          "possible_rewinds": rewinds, "topaz_swaps": swaps}, indent=2))
         return 0 if ok else 1
 
     end = spans[-1]["timeline_start"] + spans[-1]["duration"] if spans else 0.0
@@ -142,6 +147,12 @@ def main() -> int:
         print(f"  SKIP  {k['a_id']:>5} -> {k['b_id']:<5} at {_tc(by_id[k['b_id']]['timeline_start'])}: {k['skip_s']:.3f} s skipped")
     for d in dups:
         print(f"  DUP   {d.get('a_id')} / {d.get('b_id')}")
+    for r in rewinds:
+        later = "" if r["clips_apart"] == 1 else f" ({r['clips_apart']} clips later)"
+        print(f"  REWIND? {r['a_id']:>5} -> {r['b_id']:<5} at {_tc(r['b_timeline_s'])}: jumps back {r['back_s']:.2f} s in the source{later}")
+    if rewinds:
+        print(f"  {len(rewinds)} possible rewind(s): if both clips are the same shot, the viewer sees it twice. "
+              f"Warning only; {'shot cuts checked' if args.cuts else 'add --cuts to drop pairs in different shots'}.")
     if swaps:
         keep = [w for w in swaps if w["from_old"]]
         print(f"Swap list: {len(keep)} film clip(s) can come from the upscaled export, {len(swaps) - len(keep)} stay on the film:")

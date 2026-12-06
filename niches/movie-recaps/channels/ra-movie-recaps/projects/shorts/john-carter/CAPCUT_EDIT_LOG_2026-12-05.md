@@ -2,6 +2,81 @@
 
 Claude edited the CapCut draft `D:/Capcut/Projects/CapCut Drafts/Mars Made Him A God/` directly, with CapCut closed. **Result: PASS.** 154 clips, none 2.0 s or longer, no forward skip under 3.0 s, no reused footage. Runtime is unchanged (176.27 s), and every cut still sits under its narration line. The narration and music tracks were not touched.
 
+## Revision 3 (2026-12-05): hook opens on the action (VidIQ note)
+
+VidIQ's pre-publish analysis of the Private upload said the first 2 s are the weak point: "a slow shot of the man standing", with the launch only at 3 s. It suggested cutting the first 3 s. We didn't, because the narration "This man took his very first step in a strange desert" fills 0.03–2.63 s, and cutting it would open on "…launched him into the air" with no subject. Instead, only the picture changed. Narration, music, captions and runtime are untouched.
+
+| Timeline | Length (s) | Source (film) | Before | Now | Picture from |
+|---|---|---|---|---|---|
+| 0:00.00 | 1.37 | 21:14.70 | John close-up (20:47.90), 1.10 s | **an unused jump from the same scene, in one shot: push-off, flight toward camera, crash into the dust.** Scale 2.4, X 0.275 | movie |
+| 0:01.37 | 0.53 | 20:54.20 | boot step at 0:01.10 | same clip, 8 frames later (still on "step", 1.39 s) | Topaz |
+| 0:01.90 | 0.83 | 20:49.40 | empty desert at 0:01.63, 1.10 s | same clip, tail trimmed | Topaz |
+| 0:02.73 → | | | | unchanged | |
+
+- **Copyright check on the hook:** the new clip is 1.37 s and its footage isn't used anywhere else. Desert → launch skips 4.5 s forward. No same-shot rewind.
+- **Compound clip flattened:** the user had grouped the whole timeline into "Compound clip2" (pre-rendered). Its tracks are back on the main timeline, as in revision 1, because CapCut plays a compound from its cached render and wouldn't show the edit. The text track (hidden auto-captions) and the caption overlay track came across unchanged.
+- **Files:** `capcut/backup_pre_hook_fix_2026-12-05/` (the whole draft folder before this edit, without the compound's render cache) and `capcut/draft_v4_hook_fix_2026-12-05.json` (the hook fix alone). Preview: `out/hook_compare_current_vs_new.mp4`.
+
+### Punch sequence (same revision): `capcut_check.py` PASS
+
+Between revision 2 and this one, the user had reordered the four 0.8 s clips at 2:43.60–2:46.80 into film order, because revision 2's order (flying over the crowd *before* leaping down) looked wrong. Film order plays about 7 s of near-continuous film (40:19.3–40:28.4): 1 contiguous run and 5 forward skips of 0.07–1.20 s. These five clips all come from about 7 s of film, so no film-order arrangement of them alone can reach 3 s skips. One beat had to come from elsewhere.
+
+| Timeline | Length (s) | Source (film) | Clip | Narration over it | Picture from |
+|---|---|---|---|---|---|
+| 2:42.60 | 1.03 (+1 frame) | 40:19.30 | John reacts (shot ends 40:20.335) | "John could have stayed hidden" | movie |
+| 2:43.63 | 0.77 | 40:14.467 | **new: John hiding in the window, beast below** (shot 40:14.454–40:15.246, 23 frames on the 1/30 grid), X −0.1 | "…hidden / instead" | movie |
+| 2:44.40 | 0.80 | 40:21.50 | leap down | "he leapt down" | movie |
+| 2:45.20 | 0.80 | 40:25.32 | punch | "to stop them" | Topaz |
+| 2:46.00 | 0.80 | 40:22.70 | John shouts | "and hit one" | Topaz |
+| 2:46.80 | 1.90 | 40:26.53 | warrior flies back (unchanged) | "…just once" | movie |
+
+- **Dropped:** flying over the crowd (40:23.57). It can't sit next to the leap or the punch without a skip under 3 s.
+- **Skips:** window → leap 6.3 s, leap → punch 3.02 s, punch → shout is backward (different shots), shout → warrior 3.03 s.
+- **Result:** 151 clips, 0 clips ≥ 2.0 s, 0 runs, 0 forward skips < 3.0 s, 0 reused intervals. The 6 rewind warnings are the same as in revision 2, all between different shots.
+- **Files:** `capcut/draft_v5_punch_fix_2026-12-05.json` (what's in CapCut now). Preview: `out/punch_fix_preview_2m41-2m49.mp4`.
+- **After this revision**, the user opened the draft in CapCut, grouped it into "Compound clip3" (not pre-rendered), and decided to keep the cut as it is.
+
+### Captions (same day): dark glow
+
+The caption overlay was re-rendered with a dark glow. That's a drop shadow plus a soft rim and haze, now Ra's Shorts caption style (brand/short-form.md). The new file is `out/alpha_full/full_qtrle_shadow.mov`. It matches `full_qtrle.mov` on length (176.3 s), fps, frames (5289), size and qtrle/argb alpha, and the caption text and timing are the same. **To do (user, in CapCut):** inside Compound clip3, replace `full_qtrle.mov` on the overlay track with `full_qtrle_shadow.mov`. Then export, and do the Private upload and Checks.
+
+## Revision 2 (2026-12-05): repeated footage and the hook launch
+
+The user reported two problems with revision 1: shots that played twice, and the hook skipping from "launched him into the air" straight to John already on the ground. **Result: PASS.** 151 clips (95 from Topaz, 56 from the movie file). Same runtime and narration timing.
+
+- **Cause of the repeats:** to break up a long clip, revision 1 played the later half of the shot first and then jumped back to the earlier half. The rules allow that, but on screen the same shot plays twice. It happened in 8 places. Each one is now:
+  - a single clip (trimmed below 2 s, with neighbours taking the spare time);
+  - two pieces of the shot in forward order, at least 3 s apart; or
+  - a different shot.
+- **Cause of the hook problem:** the boot step runs straight into the launch shot, so the 3 s rule won't let them sit next to each other. Revision 1 moved the launch clip 3 s later, which cut out the jump. The launch is restored (film 20:54.77 to 20:56.57), and the order is now: John close-up (an earlier shot), boot step on "took his very first step", wide desert on "in a strange desert", launch on "and it launched him into the air", then the face in the dirt.
+- **Same fault at 2:33.8:** the leap up to the window (c131) had lost most of the leap. It's restored, and the next clip moved to the crowd shot instead.
+- **Ending:** the first 0.2 s of the last film line was silent. It was a separate John-medium clip that made his shot appear twice, so it's removed and the Tars shot before it is 0.2 s longer. The line now starts 1 frame later, at the very start of the word. Listen at 2:50.5 to confirm it isn't clipped. The ending is now: John looks up, Tars stares, John's shocked close-up.
+- **CapCut rounding:** when it saves, CapCut rounds each film clip's start up to the next 1/30 s. The new draft is already rounded, so a save can't push a skip under 3 s.
+
+| Timeline | Length (s) | Source (film) | What's there now | Picture from |
+|---|---|---|---|---|
+| 0:00.00 | 1.10 | 20:47.90 | John close-up (earlier shot, crop moved left) | movie |
+| 0:01.10 | 0.53 | 20:54.20 | boot step | Topaz |
+| 0:01.63 | 1.10 | 20:49.40 | wide desert | Topaz |
+| 0:02.73 | 1.80 | 20:54.77 | launch, flight, face-first landing (restored) | Topaz |
+| 0:17.73 / 0:19.10 | 1.37 + 1.37 | 21:43.10 / 21:47.50 | close-up, two forward pieces | Topaz / movie |
+| 0:30.87 / 0:32.00 | 1.13 + 1.93 | 23:37.57 / 23:08.00 | c26 +2 frames; the 2.00 s crouch clip trimmed, not split | movie / Topaz |
+| 0:49.97 / 0:51.20 | 1.23 + 1.23 | 25:29.20 / 25:33.47 | John's raised hand, two forward pieces | Topaz / movie |
+| 0:54.40 / 0:55.70 | 1.30 + 1.30 | 25:42.10 / 25:56.37 | Tars walks up (new shot), then Tars reaches toward John | movie |
+| 1:29.80 / 1:30.90 | 1.10 + 1.10 | 26:45.70 / 26:49.83 | Tars riding, two forward pieces | Topaz / movie |
+| 1:38.30 to 1:43.83 | 1.87, 1.90, 1.77 | 27:02.47, 26:57.40, 35:52.70 | mesa; one sack clip (hatchlings, then John); Tars shows John to the tribe | movie |
+| 1:48.93 / 1:50.23 | 1.30 + 1.30 | 36:21.27 / 36:25.60 | wide of John and Tars before the tribe, two forward pieces | movie / Topaz |
+| 2:33.83 / 2:35.03 | 1.20 + 0.97 | 40:02.87 / 40:07.30 | leap to the window (restored); crowd below | Topaz / movie |
+| 2:49.53 to 2:56.27 | 0.97, 1.70, 1.23, 0.93, 1.90 | 40:29.90, 40:33.90, 40:31.97, 40:30.90, 40:39.73 | Tars stares; film line; John looks up; Tars stares; John's shocked close-up | movie, movie, movie, movie, Topaz |
+
+Files added to `capcut/`:
+
+- `draft_v3_rewind_fix_2026-12-05.json`: what's in CapCut now.
+- `draft_v2_live_before_rewind_fix_2026-12-05.json`: revision 1 as CapCut last saved it. Copy it over the 6 draft files to go back to revision 1.
+- `plan_v3_rewind_fix_2026-12-05.json`: the clip plan.
+
+`topaz_swaps.json` is updated. The sections below describe revision 1.
+
 ## What changed in the project
 
 - **No more compound clip.** The clips that were inside "Compound clip1" now sit directly on the main timeline. Playback is the same. This avoids CapCut playing a stale cached render of the compound.

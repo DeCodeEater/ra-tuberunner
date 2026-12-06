@@ -9,7 +9,7 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 ## Precedence (read first)
 
-1. **Copyright:** [policies/copyright-core.md](../../../policies/copyright-core.md), [niches/movie-recaps/COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md) always win. **The 2-second rule applies to Shorts:** every clip under 2.0 s (lowered from 5.0 s on 2026-12-05), at least a 3.0 s source skip on every same-source forward jump, and `check.py copyright_cut_safety` must pass. Where Yandou holds a shot for 2 s or longer, split it.
+1. **Copyright:** [policies/copyright-core.md](../../../policies/copyright-core.md), [niches/movie-recaps/COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md) always win. **The 2-second rule applies to Shorts:** every clip under 2.0 s (lowered from 5.0 s on 2026-12-05), at least a 3.0 s source skip on every same-source forward jump, and `check.py copyright_cut_safety` must pass. Where Yandou holds a shot for 2 s or longer, split it into forward pieces at least 3.0 s apart in the source, trim it, or cut away. Never play the later half and then the earlier half, which shows the same shot twice (see the video-editor `editorial-craft.md`, "No same-shot rewinds").
 2. **The channel's brand file** (Ra Movie Recaps: [brand/short-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)): the channel's decisions on top of this playbook.
 3. **This playbook:** everything else.
 

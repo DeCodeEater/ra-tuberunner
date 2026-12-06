@@ -8,7 +8,7 @@ _SCRIPTS_DIR = Path(__file__).resolve().parent.parent / ".agents" / "skills" / "
 if str(_SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS_DIR))
 
-from check import _check_copyright_cuts, _check_duplicate_clips, _check_short_forward_skips  # noqa: E402
+from check import _check_copyright_cuts, _check_duplicate_clips, _check_rewinds, _check_short_forward_skips  # noqa: E402
 
 
 def _span(cid: str, src_in: float, src_out: float, source: str = "s1", speed: float = 1.0, ts: float = 0.0) -> dict:
@@ -136,6 +136,54 @@ class CopyrightCutCheckTests(unittest.TestCase):
         self.assertEqual(len(dups), 3)
         self.assertTrue(any(d["a_id"] == "n01c0" and d["b_id"] == "n01c1" and d["adjacent"] for d in dups))
         self.assertTrue(any(d["a_id"] == "n01c0" and d["b_id"] == "n50c0" and not d["adjacent"] for d in dups))
+
+
+class RewindCheckTests(unittest.TestCase):
+    """Tests for _check_rewinds: a jump back inside a recent shot plays it twice (warning, 2026-12-05)."""
+
+    def test_split_played_later_half_first_is_flagged(self) -> None:
+        # A 2.73 s clip split as later half, then earlier half: the John Carter repeat the user saw.
+        spans = [_span("c15", 1304.37, 1305.73, ts=17.73), _span("c16", 1303.0, 1304.37, ts=19.1)]
+        hits = _check_rewinds(spans)
+        self.assertEqual(len(hits), 1)
+        self.assertEqual((hits[0]["a_id"], hits[0]["b_id"], hits[0]["back_s"]), ("c15", "c16", 1.37))
+        self.assertFalse(hits[0]["cuts_checked"])
+
+    def test_forward_pieces_of_one_shot_pass(self) -> None:
+        spans = [_span("c15", 1303.1, 1304.47), _span("c16", 1307.5, 1308.87)]
+        self.assertEqual(_check_rewinds(spans), [])
+
+    def test_repeat_two_clips_later_is_flagged(self) -> None:
+        spans = [_span("a", 100.0, 101.2), _span("x", 500.0, 501.0, source="s2"), _span("b", 99.0, 99.8)]
+        hits = _check_rewinds(spans)
+        self.assertEqual([(h["a_id"], h["b_id"], h["clips_apart"]) for h in hits], [("a", "b", 2)])
+
+    def test_jump_back_to_an_earlier_moment_passes_without_cuts(self) -> None:
+        # b ends 2.4 s before a began: most likely an earlier, different shot (it was, in John Carter).
+        spans = [_span("a", 2220.6, 2221.37), _span("b", 2217.6, 2218.2)]
+        self.assertEqual(_check_rewinds(spans), [])
+
+    def test_long_jump_back_and_other_source_pass(self) -> None:
+        spans = [_span("a", 100.0, 101.0), _span("b", 80.0, 81.0), _span("c", 99.0, 99.8, source="s2")]
+        self.assertEqual(_check_rewinds(spans), [])
+
+    def test_exact_continuation_is_not_a_rewind(self) -> None:
+        spans = [_span("a", 100.0, 101.0), _span("b", 101.0, 101.9)]
+        self.assertEqual(_check_rewinds(spans), [])
+
+    def test_shot_cut_between_clears_the_pair(self) -> None:
+        # Adjacent shots placed in reverse order look like a split rewind until the cut list shows the cut.
+        spans = [_span("a", 1572.55, 1573.95), _span("b", 1571.0, 1572.3)]
+        self.assertEqual(len(_check_rewinds(spans)), 1)              # no cuts: reported as possible
+        self.assertEqual(_check_rewinds(spans, cuts=[1572.4]), [])   # a cut between them: different shots
+
+    def test_shot_cuts_extend_the_reach_inside_one_shot(self) -> None:
+        # 6 s back inside one long shot: beyond the 4 s guess, caught once cuts confirm the shot.
+        spans = [_span("a", 2190.5, 2191.9), _span("b", 2184.3, 2185.6)]
+        self.assertEqual(_check_rewinds(spans), [])
+        hits = _check_rewinds(spans, cuts=[2181.01, 2193.53])
+        self.assertEqual(len(hits), 1)
+        self.assertTrue(hits[0]["cuts_checked"])
 
 
 if __name__ == "__main__":
