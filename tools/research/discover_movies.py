@@ -52,7 +52,7 @@ from fetch_competitor_scripts import DEFAULT_NICHE, research_dir
 TMDB_API = "https://api.themoviedb.org/3"
 TMDB_MOVIE_URL = "https://www.themoviedb.org/movie/{id}"
 WIKIDATA_SPARQL = "https://query.wikidata.org/sparql"
-USER_AGENT = "youtube-script-researcher/0.1 (discover_movies.py; personal research script)"
+USER_AGENT = "ra-tuberunner/0.1 (discover_movies.py; personal research script)"
 DEFAULT_MIN_AGE_MONTHS = 6  # G0.1 says 3-6 months; use the strict end
 WIKIDATA_BATCH = 25
 WIKIDATA_PAUSE = 1.0  # seconds between SPARQL batches, to stay polite to the public endpoint

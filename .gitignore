@@ -15,6 +15,7 @@ niches/*/channels/*/projects/*/*/media/
 niches/*/channels/*/projects/*/*/out/
 niches/*/channels/*/projects/*/*/capcut/backup_*/
 niches/*/research/
+niches/*/channels/*/analytics/
 
 # Documentary niche generated/build artifacts
 niches/documentary/engine/public/*

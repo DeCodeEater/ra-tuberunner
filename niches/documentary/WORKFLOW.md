@@ -1,6 +1,6 @@
 # Documentary Production Workflow (Archival Dossier Style)
 
-> Adapted from `MASTER-PROMPT.md` (Documentary Videos studio by RANAsVFX) for the `Youtube Script Researcher` workspace.
+> Adapted from `MASTER-PROMPT.md` (Documentary Videos studio by RANAsVFX) for the `Ra Tuberunner` workspace.
 > Precedence: [AGENTS.md](../../AGENTS.md) and [COPYRIGHT_SAFETY.md](COPYRIGHT_SAFETY.md) > channel `CHANNEL.md` / `brand/` > playbooks > this workflow.
 
 ## 0. Startup (new session or environment check)

@@ -1,4 +1,4 @@
-# YouTube Script Researcher
+# Ra Tuberunner
 
 A multi-channel toolkit for researching competitors, then writing, editing and packaging YouTube videos (long-form and Shorts). Work is organized as **niche > channel > format**. A niche holds what its channels share (the copyright rulebook, competitor research). Each channel holds its own brand and projects, split into long-form and Shorts. The research tools and the editing engine are shared.
 
@@ -140,8 +140,8 @@ Developed and tested on Windows 11. macOS and Linux should work for the core scr
 ## Setup
 
 ```bash
-git clone https://github.com/DeCodeEater/youtube-script-researcher.git
-cd youtube-script-researcher
+git clone https://github.com/DeCodeEater/ra-tuberunner.git
+cd ra-tuberunner
 uv sync                      # creates .venv with Python 3.13 and all Python deps
 cp .env.example .env         # optional: only for cloud TTS/ASR
 uv run pytest                # sanity check

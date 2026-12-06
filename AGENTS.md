@@ -51,6 +51,10 @@ Handoff rules:
 2. **Hand off through the workspace.** Save studies, raw data and analysis scripts to `niches/<niche>/research/<study-name>/` (gitignored), not to an agent-private scratch folder such as `~/.gemini/antigravity/brain/`. Start each study with a short `README.md` saying who ran it, the date, what was measured vs observed, and which playbook reference it should update.
 3. **Research lands in playbooks, not brand.** Either agent may propose brand changes. Only the user approves them.
 4. **Copyright gate.** Whoever cuts a video runs `check.py`. The other agent's review never replaces it.
+5. **Gemini watches, Claude reads text** (user decision, 2026-12-06). Images cost Claude far more context than text, so footage review goes through Gemini:
+   - **Gemini:** for every new segment (a Short, a long-form chapter, a rewrite of a stretch), build the contact sheets and proxies and watch them. Then save a text beat log, `WATCH.md`, in the project folder. Give one row per beat: start–end in source seconds, what happens, who's on screen, the dialogue or key sound, and 1–3 best shots with the subject's position in the frame. Mark anything you can't make out as "unclear" with its timestamp. Tag each claim [measured] or [observed].
+   - **Claude:** write scripts and edit plans from `WATCH.md` and the subtitles, not from full-segment contact sheets. Open frames only to spot-check a moment marked "unclear", or a claim the script depends on (one small, targeted sheet each). That keeps the cross-check above without re-watching the whole segment.
+   - **Claude, subtitles:** don't read a film's whole transcript. Read the chosen segment's range, and search for any setups or payoffs outside it.
 
 ### Media size and proxy rules (Gemini)
 
@@ -69,6 +73,7 @@ Every media file read into context stays attached for subsequent turns and gets 
 | `policies/` | Rules shared by every niche and channel |
 | `tools/research/` | Competitor fetchers. Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
 | `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`, `documentary-longform`, `documentary-shorts`), and dossier production skills (`dossier-*`) |
+| `tools/analytics/` | Our own channels' YouTube analytics (read-only): `youtube_analytics.py` pulls views, retention, traffic and CTR into each channel's `analytics/` (gitignored) and writes a project's `POSTMORTEM.md`. Setup and routine: [tools/analytics/README.md](tools/analytics/README.md) |
 | `tests/` | `uv run pytest` |
 
 ## Adding a niche or channel

@@ -2,7 +2,7 @@
 
 > Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 2-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
 
-A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃故事 (https://www.youtube.com/@Yandou-stories/shorts), ranging from 171K to 13.4M views. Source transcripts: `niches/movie-recaps/research/scripts/yandou-stories-top-50.txt` in the Youtube Script Researcher project (gitignored; if missing, regenerate it with `uv run python tools/research/fetch_competitor_scripts.py`).
+A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃故事 (https://www.youtube.com/@Yandou-stories/shorts), ranging from 171K to 13.4M views. Source transcripts: `niches/movie-recaps/research/scripts/yandou-stories-top-50.txt` in the Ra Tuberunner project (gitignored; if missing, regenerate it with `uv run python tools/research/fetch_competitor_scripts.py`).
 
 Use it to reproduce the *structure, pacing, and voice* of the channel. Never copy the competitor's sentences. Every script must be original wording about the chosen film or story.
 
@@ -63,6 +63,14 @@ Timings are percentages of runtime.
 | 6. Exit | last 1 to 2 sentences | End on an open loop (default), a sting, or a short resolution. | see section 9 |
 
 The script almost never starts at the beginning of the film. It starts at a peak, then back-fills origin through the Reveal beat, then returns to the present and escalates.
+
+**Keep the Reveal short and end it on a live hook.** [measured, n=1: Ra John Carter Short, 2:57, 253K views in the first 21 h, checked in YouTube Studio 2026-12-06] The video's one sharp mid-video drop came during its 12 s backstory reveal (the Arizona cave and the medallion, 1:05–1:13): retention fell from 74.1% to 67.8%, about 4x the rate across the rest of the curve. Viewers came back at the line that tied the backstory to a threat in the present ("...completely unaware that a green hand had just picked it up"). So:
+
+- Keep the Reveal to about 2 sentences (~6 s).
+- Show footage from the main setting during it where you can, not long stretches of the backstory location.
+- Make its last sentence a present threat or open loop that pulls the story back to the main action.
+
+The narration and the footage both changed at that moment, so the cause isn't isolated yet. Re-check this against the next Shorts' retention curves.
 
 ---
 
@@ -250,7 +258,7 @@ DESCRIPTION
 - [ ] Sentence 1 is mid-action or a "This..." pointer with a superlative or impossible fact. No setup, no greeting.
 - [ ] The rule/stakes are stated in one plain sentence within the first 15%.
 - [ ] A reversal ("But", "However", "Just then", a new threat) appears at least every 3 sentences.
-- [ ] There is a Reveal beat ("It turned out" / "What he didn't know") between 40% and 65%.
+- [ ] There is a Reveal beat ("It turned out" / "What he didn't know") between 40% and 65%, about 2 sentences, ending on a present threat or open loop (section 3).
 - [ ] Average sentence is roughly 13 words; none exceed 25.
 - [ ] At least 2 crowd/character reaction beats ("Everyone was stunned").
 - [ ] At least 1 foreshadowing or dramatic-irony line.

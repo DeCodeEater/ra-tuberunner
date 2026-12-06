@@ -16,6 +16,8 @@
 | [brand/assets/](brand/assets/) | `watermark.png`, `end_card.png` |
 | `projects/long/<film>/` | One folder per long-form recap (`BRIEF.md`, script, `EDIT_PLAN.md`, `timeline.json`; `media/` and `out/` are gitignored) |
 | `projects/shorts/<film>/` | One folder per Short, same shape |
+| `projects/*/<film>/youtube.json`, `POSTMORTEM.md` | The uploaded video's id, and its post-mortem (retention drops mapped to the final cut) from [tools/analytics/](../../../../tools/analytics/README.md) |
+| `analytics/` | This channel's pulled YouTube analytics (gitignored): `latest.json`, `history/`, `reach/` CTR reports, `OVERVIEW.md` |
 | `../../research/` | Niche level: competitor downloads from `tools/research/` (gitignored): `videos/`, `titles/`, `scripts/`, `thumbnails/`, `metadata/` |
 
 **Skills:** the niche playbooks `movie-recaps-longform` and `movie-recaps-shorts` (scripts, titles, thumbnails, description and tags, visual editing, audio; one reference file per area) hold the craft. The brand files above hold Ra's own choices. The shared skills are `video-editor` (building the edit), `video-analyzer` and `channel-research` (refreshing the playbooks).
@@ -51,6 +53,8 @@ For Shorts, the `movie-recaps-shorts` playbook ([SKILL.md](../../../../.agents/s
 
 Where Yandou holds a shot for 2 s or longer, split it with a cutaway, or a forward skip of ≥ 3.0 s. Rulebook items the playbook doesn't cover still apply (Gate 0, logos, no reused footage, licensed music, script gates).
 
+When starting a new Short, follow "New Short: order of work" at the end of this file.
+
 **Cutting-rule targets relaxed for Shorts:** rule 3's ~1.5 s target is replaced by Yandou's distribution (median ~1.6 s), capped below 2.0 s, and rule 4 allows Yandou-style short film lines, which must still be under 2.0 s.
 
 ## Script voice (user decision, 2026-12-03)
@@ -76,3 +80,26 @@ User decision, 2026-12-03. Do these steps in this order.
    Record the working title and thumbnail concept in `BRIEF.md`.
 3. **Write the script against that working title.**
 4. **Finalize the title after the script.** Once the script exists there's often a sharper hook or a better twist to lead with. Rewrite the title then and score it against the playbook's titles reference ([titles.md](../../../../.agents/skills/movie-recaps-longform/references/titles.md) §8): 11–17 words, 65–90 characters, Title Case, no colons or question marks. Log the final title in `PROMO.md` with the G1.8 metadata check.
+
+## New Short: order of work
+
+User decision, 2026-12-06. Do these steps in this order. The owner of each step is in brackets, following the AGENTS.md lanes.
+
+1. **Pick the film and run Gate 0** [Claude]. Check the release window and the studio risk tier with `discover_movies.py lookup`, and confirm the tier by hand. Hand the trailer shot inventory (G0.3) to Gemini. Write `BRIEF.md`: source file and specs, subtitle file (check that it lines up with the source), Gate 0 results.
+2. **Pick the segment** [Claude proposes, user picks]. Offer 2–4 segments, each with a one-line hook (scripts reference §12, step 1). Record the pick in `BRIEF.md`.
+3. **Watch the segment** [Gemini]. Write the text beat log `WATCH.md` (AGENTS.md handoff rule 5) and the trailer shot list in `MEDIA_NOTES.md`.
+4. **Write the script** [Claude]. Use Yandou's voice ([scripts.md](../../../../.agents/skills/movie-recaps-shorts/references/scripts.md)), working from `WATCH.md` and the segment's subtitles. Fact-check every claim, spot-checking frames only where needed. Log Gate 1 and the playbook self-check in `SCRIPT_NOTES.md`, with working titles. **The user approves the script before anything else is made.**
+5. **Voice and music.** Voiceover [Gemini]: synthesize it with the channel's Fish voice and settings, and log them in `VO_NOTES.md`. BGM [user]: Google Flow Music, own or licensed only (G3.3).
+6. **Build the edit** [Claude]. Build `timeline.json` to [brand/short-form.md](brand/short-form.md) and the playbook's visual-editing and audio references:
+   - every clip under 2.0 s, and at least 3.0 s skipped between consecutive clips from the same source;
+   - no reused footage, and no logos or credits;
+   - film lines under 2.0 s;
+   - music 12–14 dB under the voice, about −8 to −9 LUFS overall.
+
+   Log Gates 2 and 3 in `EDIT_PLAN.md`. Render the captions with `tools/captions`.
+7. **Render and check (Gate 4)** [Claude]. Run `render.py`, then `check.py`, which must report zero fails, including `copyright_cut_safety`. Then inspect a contact sheet of the render.
+8. **Review the cut** [Gemini watches, Claude fixes]. Gemini confirms the footage matches the narration. Claude makes the fixes in the repo and re-runs `check.py`.
+9. **Final polish** [user, in CapCut]. `check.py` doesn't cover these edits. Run `capcut_check.py` on the draft where possible.
+10. **Package.** Thumbnail [Gemini]: a raw in-video frame (playbook thumbnails reference). Title and description [Claude]: titles.md §10 (5 candidates, ship at 8/10 or above, no film name, no hashtags); description `Title (Year)` plus 2–4 plain sentences. Log the G1.8 check in `PROMO.md`.
+11. **Private-upload test (Gate 5)** [user]. Upload the exact final export as Private, wait for Checks, and log the result. If a range is flagged, fix it and re-test before publishing. Then publish and save the video id in `youtube.json`.
+12. **Post-mortem** [Claude]. Pull analytics with [tools/analytics](../../../../tools/analytics/README.md) and write `POSTMORTEM.md`, which maps the retention drops onto the cut. Feed what you learn back into the Shorts playbook.

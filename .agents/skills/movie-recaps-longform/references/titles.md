@@ -4,7 +4,7 @@
 
 A quantitative and structural title blueprint reverse-engineered from **all 1,215 videos** on **Movie Recaps** (`https://www.youtube.com/@movierecapsofficial/videos`), comparing the full catalog (35,000 to 16,000,000 views; median **417,000**) against the **All-Time Top 100** (2,900,000 to 16,000,000 views; median **4,100,000**) and **Recent 100** uploads (54,000 to 1,100,000 views; median **159,000**).
 
-Source dataset: `niches/movie-recaps/research/titles/movierecapsofficial/` in the Youtube Script Researcher repository (gitignored; regenerate or refresh anytime with `uv run python tools/research/fetch_competitor_titles.py`).
+Source dataset: `niches/movie-recaps/research/titles/movierecapsofficial/` in the Ra Tuberunner repository (gitignored; regenerate or refresh anytime with `uv run python tools/research/fetch_competitor_titles.py`).
 
 Use this reference to replicate the **premise compression, narrative tension, length discipline, and curiosity-gap mechanics** of the channel. Never copy a competitor's title verbatim; always write original wording tailored to your target film and thumbnail.
 
