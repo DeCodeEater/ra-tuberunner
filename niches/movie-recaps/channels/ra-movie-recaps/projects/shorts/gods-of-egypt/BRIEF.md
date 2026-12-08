@@ -1,6 +1,6 @@
 # Project Brief: Gods of Egypt (2016), Short
 
-**Status: SCRIPT v2 APPROVED (user, 2026-12-07); VO with Gemini ([GEMINI_VO.md](GEMINI_VO.md)).** Script and Gate 1 in [SCRIPT_NOTES.md](SCRIPT_NOTES.md). Gate 0 complete; trailer inventory in [MEDIA_NOTES.md](MEDIA_NOTES.md).
+**Status: CUT FIXED after Gemini's review, Gate 4 PASS (`out/final.mp4`, 140.0 s, 103 clips; [EDIT_PLAN.md](EDIT_PLAN.md) Revision 1); re-check with Gemini ([GEMINI_CUT_REVIEW_2.md](GEMINI_CUT_REVIEW_2.md)).** Music: take A1 ([BGM_NOTES.md](BGM_NOTES.md)). VO: [VO_NOTES.md](VO_NOTES.md). Script and Gate 1 in [SCRIPT_NOTES.md](SCRIPT_NOTES.md). Gate 0 complete; trailer inventory in [MEDIA_NOTES.md](MEDIA_NOTES.md).
 
 ## 1. Scope
 
