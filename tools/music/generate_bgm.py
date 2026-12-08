@@ -325,6 +325,14 @@ def request_lyria_generation(
             with contextlib.suppress(Exception):
                 err_body = exc.read().decode("utf-8", errors="replace")
             detail = sanitize_error_text(err_body, (api_key,))
+            is_free_tier_zero_quota = exc.code == 429 and (
+                "limit: 0" in err_body.lower() or "free tier" in err_body.lower()
+            )
+            if is_free_tier_zero_quota:
+                raise RuntimeError(
+                    "Lyria API HTTP 429 (Free Tier has 0 quota for Lyria). "
+                    f"Enable Paid Tier billing in Google AI Studio (https://ai.dev/rate-limit): {detail}"
+                ) from exc
             if exc.code in {429, 500, 502, 503, 504} and attempt < retries:
                 last_err = RuntimeError(f"Lyria API HTTP {exc.code}: {detail}")
                 time.sleep(2.0 * (attempt + 1))

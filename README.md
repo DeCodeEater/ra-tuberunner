@@ -8,6 +8,7 @@ A multi-channel toolkit for researching competitors, then writing, editing and p
 AGENTS.md                        # agent entry point: pick the channel, then read its CHANNEL.md
 policies/copyright-core.md       # cutting rules every channel follows (the 5-second rule)
 tools/research/                  # competitor research tools (titles, thumbnails, metadata, scripts, videos, BGM)
+tools/music/                     # automated BGM generation via Gemini API (Lyria 3.5)
 .agents/skills/
   channel-research/              # METHOD: how to research a channel, one guide per area
   movie-recaps-longform/         # PLAYBOOK: what works in long-form movie recaps, one file per area
@@ -117,6 +118,7 @@ Always run scripts through `uv run ...` so they use `.venv`. Note that `uv sync`
 | **Offline transcription** of footage with no subtitle track (`transcribe.py`) | One of: `openai-whisper`, `faster-whisper`, or whisper.cpp's `whisper-cli` + a model file | `uv run whisper --help` | `uv pip install openai-whisper` (about 2 GB with PyTorch). For whisper.cpp: download a `ggml-*.bin` model and set `WHISPER_MODEL_PATH` in `.env` |
 | **Offline narration voice** (`tts.py --engine local`) | macOS `say` (built in), or `espeak-ng` | `espeak-ng --version` | Windows: `winget install eSpeak-NG.eSpeak-NG` · Linux: `sudo apt install espeak-ng` |
 | **Cloud narration voice** (`tts.py --engine fish/openai/indextts`) | An API key | `.env` filled in | Fish Audio: <https://fish.audio> → API key into `FISH_API_KEY` (and `FISH_VOICE_ID`). OpenAI: `OPENAI_API_KEY` |
+| **Automated BGM generation** (`tools/music/generate_bgm.py`) | Paid Tier Google AI Studio key | `.env` filled in + `--dry-run` | Set `GEMINI_API_KEY` in `.env` (Lyria 3.5: $0.08/song; Lyria 3 Clip: $0.04/clip). See [tools/music/README.md](tools/music/README.md) |
 | **Remote transcription** (`transcribe.py --provider api`) | Any OpenAI-compatible speech-to-text endpoint | `.env` filled in | Set `ASR_API_URL` and `ASR_API_KEY` |
 | **Animated overlays** (`packaging.py remotion-init` / `remotion-render`) | **Node.js 18+** with `npm`/`npx` | `node --version` | Windows: `winget install OpenJS.NodeJS.LTS` · macOS: `brew install node` · Linux: `sudo apt install nodejs npm`. Remotion's npm packages install automatically on first render |
 | **Static overlay fallback** (used only if Pillow fails) | ImageMagick (`magick`) | `magick -version` | Windows: `winget install ImageMagick.ImageMagick` · macOS: `brew install imagemagick` |

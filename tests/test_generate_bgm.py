@@ -262,6 +262,34 @@ class CliEndToEndMockTests(unittest.TestCase):
         self.assertNotIn(secret, err_io.getvalue())
         self.assertIn("<redacted-key>", err_io.getvalue())
 
+    def test_http_429_free_tier_zero_quota_fails_fast_without_retrying(self) -> None:
+        secret = "AQ.FakeTestKey_NoRetry_999999"
+        body = (
+            '{"error":{"message":"Rate limit exceeded for model lyria-3-pro '
+            '(limit: 0 input tokens per minute on Free Tier).","code":"too_many_requests"}}'
+        ).encode("utf-8")
+
+        def _raise_429(req: urllib.request.Request, timeout: float = 0) -> None:
+            raise urllib.error.HTTPError(
+                url=bgm.DEFAULT_INTERACTIONS_URL,
+                code=429,
+                msg="Too Many Requests",
+                hdrs={},
+                fp=io.BytesIO(body),
+            )
+
+        with (
+            mock.patch.dict("os.environ", {"GEMINI_API_KEY": secret}, clear=False),
+            mock.patch("urllib.request.urlopen", side_effect=_raise_429) as mocked_open,
+            mock.patch("time.sleep") as mocked_sleep,
+            mock.patch("sys.stderr", new_callable=io.StringIO) as err_io,
+        ):
+            rc = bgm.main(["--prompt", "Test", "--out", str(Path(tempfile.gettempdir()) / "unused_bgm_429.mp3")])
+        self.assertEqual(rc, 1)
+        self.assertEqual(mocked_open.call_count, 1)
+        mocked_sleep.assert_not_called()
+        self.assertIn("Free Tier has 0 quota for Lyria", err_io.getvalue())
+
 
 if __name__ == "__main__":
     unittest.main()
