@@ -46,3 +46,35 @@ To judge the look before a full render, add `--frames=0-299` (the first 10 s) to
 - `src/WipeCaptions.tsx`: the composition (reveal, ghost, tracking, erase).
 - `src/layout.ts`: text measurement and line breaking (one line up to 790 px, else a bottom-heavy two-line split).
 - `src/style.ts`: calibrated values.
+- `ae/ra_wipe_captions.jsx`: After Effects 2023 ExtendScript generator for live, editable caption layers.
+
+## After Effects 2023 workflow (live editable captions)
+
+Instead of burning a separate Remotion overlay `.mov` for CapCut, you can finish the edit in CapCut and add live, editable Ra-style captions (plus any AE presets) in After Effects 2023 before doing a single final export.
+
+### 1. CapCut to After Effects steps
+
+1. **Finish cut and audio mix in CapCut**, generate `captions.json` with `capcut_to_captions.py` (above), and export a clean caption-free `1080x1080`, `30 fps`, high-bitrate (`20-30 Mbps`) `.mp4` from CapCut.
+2. **Open After Effects 2023**, choose `File > Scripts > Run Script File...`, and select `tools/captions/ae/ra_wipe_captions.jsx`.
+3. **Pick `captions.json`**, then either:
+   - select your exported CapCut `.mp4` when prompted (creates `"RA Short Final"` with `"RA Captions"` overlaid at `0:00`), or
+   - run the script while an existing comp is already open and active (overlays `"RA Captions"` on top of it).
+4. **Review and tweak live:** open `"RA Captions"` to fix any typo, line break, or layer in/out timing directly on the visible Main text layers (the linked shy `[Ghost]` layers update automatically via expression). Leave audio at `0 dB` in `"RA Short Final"` so the `-8 to -9 LUFS / -1 dBTP` CapCut mix stays exact.
+5. **Export once and run Gate 5:** add `"RA Short Final"` to AE 2023's Render Queue (`H.264`), export the final `.mp4`, and run the mandatory Gate 5 Private-upload YouTube Checks test on that exact exported file.
+
+### 2. Saving a reusable `.ffx` Animation Preset
+
+After running `ra_wipe_captions.jsx` once, you can save the Ra caption look as a 1-click AE preset for manual one-off text layers:
+
+1. Open `"RA Captions"` and select any Main caption layer (`C1 ...`).
+2. Hold `Ctrl` and select both `Text > Animators > RA Tracking` and the `Effects` group (`RA Rim`, `RA Drop`, `RA Haze`, `RA Reveal`, `RA Erase`).
+3. Choose `Animation > Save Animation Preset...` and save as `RA_Movie_Recaps_Caption.ffx` in your AE User Presets folder.
+
+Note: a `.ffx` preset transfers the look and tracking/wipe stack onto manual layers, whereas `ra_wipe_captions.jsx` handles bottom-heavy 2-line wrapping and word-timed reveal/ghost curves automatically from `captions.json`.
+
+### 3. Font and PC performance tips
+
+- **Font:** After Effects loads `Futura-BoldOblique` from Windows user fonts (`%LOCALAPPDATA%\Microsoft\Windows\Fonts\futura-bold-oblique.otf`), falling back to `Jost ExtraBold Italic` or `Arial Bold Italic` if absent.
+- **Disk Cache & preview:** Set `Edit > Preferences > Media & Disk Cache` to `D:` (keeping `C:` clear) and scrub timelines at **Half** resolution, switching to **Full** only to inspect shadow/glow legibility on bright frames.
+- **Calibration reference (for Claude review):** `niches/movie-recaps/research/2026-12-08-ae-caption-calibration/README.md` (`sbs_dark.png`, `sbs_sand.png`, and `gods-of-egypt` 89-caption smoke benchmark).
+
