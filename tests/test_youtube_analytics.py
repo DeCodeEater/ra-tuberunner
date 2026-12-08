@@ -169,7 +169,7 @@ class FakeClient:
         if url.endswith("/videos"):
             return {"items": [
                 {"id": "vidLong0001", "snippet": {"title": "Soldier Relives the Same Battle", "publishedAt": "2026-12-01T10:00:00Z"},
-                 "status": {"privacyStatus": "public"}, "contentDetails": {"duration": "PT10M"}, "statistics": {"viewCount": "3000"}},
+                 "status": {"privacyStatus": "public"}, "contentDetails": {"duration": "PT10M"}, "statistics": {"viewCount": "3250"}},
                 {"id": "vidShort001", "snippet": {"title": "He Jumps a Mile", "publishedAt": "2026-12-05T10:00:00Z"},
                  "status": {"privacyStatus": "private"}, "contentDetails": {"duration": "PT58S"}, "statistics": {"viewCount": "0"}},
             ]}
@@ -231,12 +231,36 @@ class PullTests(unittest.TestCase):
         self.assertAlmostEqual(long_v["reach"]["ctr"], 0.042)
         self.assertEqual(short_v["retention"], [])  # no views -> no per-video queries
         self.assertIn("Soldier Relives the Same Battle", overview)
+        self.assertIn("| Live views | Analytics views |", overview)
+        self.assertIn("| 3,250 | 3,000 |", overview)
         self.assertIn("4.2%", overview)
         self.assertIn("He Jumps a Mile (private)", overview)
 
         # Retention for a video only asks for days since it was published.
         ret_calls = [p for u, p in client.calls if p.get("dimensions") == "elapsedVideoTimeRatio"]
         self.assertTrue(all(p["startDate"] == "2026-12-01" and p["endDate"] == "2026-12-06" for p in ret_calls))
+
+    def test_overview_handles_missing_public_stats(self):
+        snap = {
+            "pulled": "now",
+            "range": ["2026-12-01", "2026-12-06"],
+            "channel": {"title": "Ra Movie Recaps", "subscribers": 10, "views": 100},
+            "videos": [
+                {
+                    "id": "v1",
+                    "title": "No Stats",
+                    "published": "2026-12-06T00:00:00Z",
+                    "privacy": "public",
+                    "format": "short",
+                    "format_source": "project",
+                    "project": "projects/shorts/x",
+                    "public_stats": {},
+                    "analytics": {"views": 50},
+                }
+            ],
+        }
+        overview = ya.render_overview(snap)
+        self.assertIn("| – | 50 |", overview)
 
     def test_postmortem_markdown_maps_drops_to_captions(self):
         v = {"id": "vidLong0001", "title": "T", "format": "long", "duration": 600.0, "privacy": "public",

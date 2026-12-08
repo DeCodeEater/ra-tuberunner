@@ -588,8 +588,8 @@ def render_overview(snap: dict[str, Any]) -> str:
         "",
         f"Subscribers {ch['subscribers']:,} · lifetime views {ch['views']:,}",
         "",
-        "| Published | Format | Title | Views | Avg view | Avg % | Hook kept | Impressions | CTR | Subs +/- | Project |",
-        "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---|",
+        "| Published | Format | Title | Live views | Analytics views | Avg view | Avg % | Hook kept | Impressions | CTR | Subs +/- | Project |",
+        "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|",
     ]
     for v in sorted(snap["videos"], key=lambda v: v["published"], reverse=True):
         a, r, rs = v.get("analytics") or {}, v.get("reach") or {}, v.get("retention_summary") or {}
@@ -600,16 +600,19 @@ def render_overview(snap: dict[str, Any]) -> str:
         title = v["title"].replace("|", "/")
         if v["privacy"] != "public":
             title += f" ({v['privacy']})"
+        live = (v.get("public_stats") or {}).get("viewCount")
+        live_txt = f"{live:,}" if live is not None else "–"
         avd = fmt_ts(a["averageViewDuration"]) if a.get("averageViewDuration") is not None else "–"
         avp = f"{a['averageViewPercentage']:.0f}%" if a.get("averageViewPercentage") is not None else "–"
         lines.append(
-            f"| {v['published'][:10]} | {fmt} | {title} | {a.get('views', 0):,} | {avd} | {avp} | {hook_txt} | "
+            f"| {v['published'][:10]} | {fmt} | {title} | {live_txt} | {a.get('views', 0):,} | {avd} | {avp} | {hook_txt} | "
             f"{r.get('impressions', 0):,} | {_pct(r.get('ctr'))} | {subs} | {v['project'] or 'not linked'} |"
         )
     lines += [
         "",
         "`format?` means the format was guessed from length; run `link <project> <video>` to tie a video to its project.",
         "Hook kept = share of viewers still watching at 30 s (long) or 3 s (Shorts); Shorts can pass 100% from replays.",
+        "Live views come from the YouTube Data API (near-realtime); Analytics views and all other metrics come from the Analytics/Reporting APIs (2-3 day lag).",
         "",
     ]
     return "\n".join(lines)
