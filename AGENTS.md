@@ -73,6 +73,7 @@ Every media file read into context stays attached for subsequent turns and gets 
 | `policies/` | Rules shared by every niche and channel |
 | `tools/research/` | Competitor fetchers. Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
 | `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`, `documentary-longform`, `documentary-shorts`), and dossier production skills (`dossier-*`) |
+| `tools/subtitles/` | `opensubtitles.py` downloads film subtitles from OpenSubtitles, our subtitle source: `uv run --env-file .env python tools/subtitles/opensubtitles.py download "<title>" --year <y> --video <film> --out <project>/media/transcript.srt`. Setup and ranking: [tools/subtitles/README.md](tools/subtitles/README.md) |
 | `tools/analytics/` | Our own channels' YouTube analytics (read-only): `youtube_analytics.py` pulls views, retention, traffic and CTR into each channel's `analytics/` (gitignored) and writes a project's `POSTMORTEM.md`. Setup and routine: [tools/analytics/README.md](tools/analytics/README.md) |
 | `tests/` | `uv run pytest` |
 
