@@ -1,6 +1,6 @@
 # Project Brief: The Intouchables (2011), long-form recap
 
-**Status:** Gate 0 passed, working title and thumbnail concept planned (2026-12-08). Source file and aligned English subtitles ready (2026-12-09). Trailer inventory, `WATCH.md` and thumbnail frames done (Gemini, 2026-12-09); facts checked (Claude). Script v1 written (Claude, 2026-12-09): `SCRIPT.md`, Gate 1 log in `SCRIPT_NOTES.md`. Script approved (2026-12-09). Final title chosen (2026-12-09): *Paralyzed Millionaire Hires a Thief Who Only Came to the Interview to Get Rejected* (`PROMO.md`). Next: record the narration, then the edit plan.
+**Status:** Gate 0 passed, working title and thumbnail concept planned (2026-12-08). Source file and aligned English subtitles ready (2026-12-09). Trailer inventory, `WATCH.md` and thumbnail frames done (Gemini, 2026-12-09); facts checked (Claude). Script v1 written (Claude, 2026-12-09): `SCRIPT.md`, Gate 1 log in `SCRIPT_NOTES.md`. Script approved (2026-12-09). Final title set by the user (2026-12-09): *Paralyzed French Millionaire Hires a Thief to Take Care of Him* (`PROMO.md`). Thumbnail: the user switched to Movie Recaps' thumbnail idea with changed details; Gemini brief in `GEMINI_THUMBNAIL.md` (paragliding is now the fallback). Narration synthesized 2026-12-09 (`media/vo/`, 133 lines, 11:30 of speech, 234 wpm; listening check pending). Music: *Warm Horizon* from BGM_PROMPT.md prompt B, a brand exception (warm pad, not dark-ambient), measured usable. Gemini's listening check is done, with 13 fixes applied (`VO_NOTES.md`). Cut v1 is placed in ChatCut (2026-12-09): 487 clips, 12:52, gate 0 fails, mix −14.0 LUFS (`EDIT_PLAN.md`). G2.4 is at 97.7% raw footage and needs the user's decision. User watched cut v1 (2026-12-09): many clips don't match the narration. Cause: the builder picked shots by film position inside wide script ranges, not by content. Gemini wrote per-line shot picks (`media/shot_picks.tsv`); cut v2 rebuilt from those picks only and placed in ChatCut (488 clips, 465 match / 23 close, 0 gate fails; `EDIT_PLAN.md` §2a). User rule (2026-12-09): no narration over the chapter cards; cut v2.1 placed with silent cards (493 clips, 470 match / 23 close, 12:59.6, 0 gate fails). **Copyright test (user decision, 2026-12-09):** this video is now cut 100% in Movie Recaps' 2025–26 editing style, as a Private test of whether that style gets a Content ID claim. See §7. Cut v2.1 is kept as the control. Next: rebuild the cut to the new playbook (`visual-editing.md`), then Gemini re-watches it.
 
 ## 1. Why this film
 
@@ -27,7 +27,7 @@
 | G0.2 Studio risk tier | **PASS: Moderate** (confirmed by hand, 2026-12-08) | Worldwide: Gaumont (independent French studio) with TF1. US: The Weinstein Company bought the rights from Gaumont. After TWC's 2018 bankruptcy its library went to Lantern Entertainment, then Spyglass Media Group, and most of it came under Lionsgate in 2021. I couldn't confirm which side holds this exact title, but every possible US holder is Moderate tier. No Disney, Warner, Universal, Sony, Paramount or CODA connection. `discover_movies.py` agrees (`niches/movie-recaps/research/discovery/2026-12-08-lookup-the-intouchables-voyagers-daybreakers.md`) |
 | G0.3 Trailer inventory | **PASS** (Gemini, 2026-12-09) | Three trailers logged shot by shot in `MEDIA_NOTES.md` §2: dvdJ--DV0Uo and 34WIbmXkewU (the same English cut) and the French Gaumont trailer 0RqDiYnFxTk. Trailer-heavy scenes are listed in §2.1; never put two trailer shots back to back |
 
-**Watch-out [observed]:** Movie Recaps' 16.2M-view video of this film has been up since 2021, so the rights holders haven't taken it down. That doesn't tell us whether it's being claimed. Our Gate 2 rules (2-second clips, ≥ 3 s skips, ≤ ~70% raw footage) still apply in full.
+**Watch-out [observed]:** Movie Recaps' 16.2M-view video of this film has been up since 2021, so the rights holders haven't taken it down. That doesn't tell us whether it's being claimed. This video follows Movie Recaps' style 100% as a Private test (§7), so our Gate 2 cutting rules aren't used.
 
 ## 4. Working title and thumbnail (order of work, step 2)
 
@@ -73,4 +73,32 @@ Found by the user on 2026-12-09.
 - 16:9, 1920×1080, fully narrated, no film audio, no captions.
 - Script voice: Movie Recaps' (scripts reference), 2,600–3,700 story words at 210–230 WPM. Competitor runtime for this film: 14:28.
 - Gate 1 thesis plus about one commentary beat every 60 s. A possible thesis: *the film works because Driss treats Philippe as a man, not a patient; pity is the real disability in the story.*
-- Gate 2: every clip < 2.0 s, same-source forward skips ≥ 3.0 s, ≤ ~70% raw footage (chapter cards and end card count toward the rest), no logos or credits.
+- Gate 2: **Movie Recaps' style 100% (§7).** The edit follows `movie-recaps-longform/references/visual-editing.md` (the 2026-12-09 Movie Recaps version). No logos or credits still applies.
+
+## 7. Movie Recaps style, 100% (user decision, 2026-12-09)
+
+**The decision:** this video follows Movie Recaps' current (2025–26) editing style 100%. The user wants to test that style first and see whether it gets a Content ID claim, because our own editing rules are assumptions until tested.
+
+**The style:** `.agents/skills/movie-recaps-longform/references/visual-editing.md` (rewritten 2026-12-09; the old version is archived in `references/archive/`) and `brand/long-form.md` §5.
+
+**So this video doesn't follow our own cutting rules:**
+- the 2-second clip ceiling
+- the 3.0 s minimum forward skip
+- G2.3 (forward runs of at most 6)
+- G2.4 (raw footage ≤ ~70%)
+
+Clip lengths, skips and shot order follow Movie Recaps instead.
+
+**Kept (user decision):**
+- The brand: chapter cards (silent, with stings), name tags, title card, watermark, end card, fonts, the music bed and its levels.
+- Full narration with no film audio, and footage that matches each line.
+- No logos or credits; black-and-white for gore.
+- **No public release unless the final export clears YouTube Checks as a Private upload.**
+- `check.py` still runs, but to **record** numbers rather than block anything. Log the longest clip, the clips ≥ 2 s, and the forward skips < 3 s in `EDIT_PLAN.md`, so a claim can be traced to its likely cause.
+
+**The test:**
+- Upload the Movie Recaps-style cut and cut v2.1 (the control, built to our rules) as Private, and run Checks on both.
+- Both have the same script, narration and music, so the editing style is the only difference.
+- Log the results here: claims, the matched segments, and the claimants.
+
+**Afterwards:** the user decides what the result means for other videos.

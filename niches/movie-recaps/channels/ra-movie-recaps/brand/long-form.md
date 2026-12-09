@@ -61,7 +61,7 @@ First name, first appearance only, placed next to that character (not on a fixed
 Text: `© Ra Movie Recaps`. Bottom-right **inside the picture**, just above the bottom bar, 2% in from the right edge. **Hidden during the hook**; fades in at ~75 s and stays until the end card.
 
 ### 4.4 Chapter cards (our addition)
-Deep obsidian (`#030304`) with slow-drifting warm `ember` bokeh and subtle film grain, `CHAPTER` overline (`Inter`), `ember` Roman numeral (`Cormorant SC`), glowing `ember` hairline, masked word-by-word `paper` title (`Cormorant Garamond`), and optional act-progress pips (`ACT XX OF YY`). 2.5 s (75 frames @ 30 fps), narration continues over them (no dead air), with a subtle locally synthesized transition sting (`velvet_prestige.wav`, vocal-band 1–3 kHz scooped) tucked under the voice. Use them at act transitions, where the thesis and commentary lines land. They also count toward the rulebook's G2.4 non-footage time.
+Deep obsidian (`#030304`) with slow-drifting warm `ember` bokeh and subtle film grain, `CHAPTER` overline (`Inter`), `ember` Roman numeral (`Cormorant SC`), glowing `ember` hairline, masked word-by-word `paper` title (`Cormorant Garamond`), and optional act-progress pips (`ACT XX OF YY`). 2.5 s (75 frames @ 30 fps), with a subtle locally synthesized transition sting (`velvet_prestige.wav`, vocal-band 1–3 kHz scooped). **No narration over a chapter card** (user decision, 2026-12-09): the card plays with only its sting and the music bed, the previous line ends with the usual ~0.85 s pause before it, and the chapter's first line starts on the card's last frame. Use them at act transitions, where the thesis and commentary lines land. They also count toward the rulebook's G2.4 non-footage time.
 
 ### 4.5 End card
 Pre-rendered once and reused: [`assets/end_card.png`](assets/end_card.png), plus a recorded CTA line by our narrator (still to record; the user approves the line first):
@@ -79,8 +79,11 @@ Pre-rendered once and reused: [`assets/end_card.png`](assets/end_card.png), plus
 
 Follow the playbook's visual-editing reference (§2–3) without exceptions except these brand decisions:
 
-- **Rhythm:** median shot 1.5 s, hook 40–48 cuts/min, body 35–39, no clip over 4.5 s.
-- **Cuts:** ~97% hard cuts; ≤ 0.35 s dissolves only for time passing; fades only at open, act breaks and end card.
+- **Rhythm, transitions, angles and shot order: Movie Recaps' 2025–26 style exactly** (user decision, 2026-12-09), as the playbook's visual-editing §2.1–2.2 and §2.5 set it out:
+  - **Rhythm:** median shot 1.5 s; hook 40–48 cuts/min, body 35–39; lengths vary, with a few 3–6 s holds.
+  - **Transitions:** ~75–80% hard cuts and ~20–25% linear dissolves of 4–5 frames, mid-scene and mid-sentence; fades only at open, act breaks and end card.
+  - **Angles and order:** a new camera angle on almost every cut; travel, action and cause → effect kept in film order.
+  - **Copyright limits still win:** where §6's limits apply, they cap clip length and skips, and the style fits inside them.
 - **Framing:** native aspect ratio and grade; pure black bars; no zooms, mirroring, speed changes or freeze frames.
 - **Censorship:** graphic violence in full-frame B&W; gore kept in color gets a soft feathered blur; never pixelate.
 - **Text:** only the four elements above (name tags, watermark, chapter cards, end card). No film title, subtitles or captions.
@@ -89,14 +92,14 @@ Follow the playbook's visual-editing reference (§2–3) without exceptions exce
 
 ## 6. Copyright Rulebook vs. the Competitor's Look
 
-The competitor runs ~100% raw footage in near-chronological order. Our rulebook overrides that:
+The competitor runs ~100% raw footage, keeping story order wherever the viewer would notice. Our rulebook overrides that on every project except The Intouchables, which follows Movie Recaps' style 100% (user decision, 2026-12-09):
 
-- **G2.3 shot order:** shuffle shots inside scenes (no run of more than 6 forward clips). This doesn't change the look.
+- **G2.3 shot order:** no run of more than 6 forward clips. Get the backward steps where Movie Recaps does: shot/reverse-shot dialogue in one room, reaction inserts, and grouping parallel storylines. **Never reorder travel, arrivals, multi-step action or cause → effect.** Shuffling those breaks the look (Gemini's comparison of Intouchables cut v2.1 with Movie Recaps, 2026-12-09).
 - **G2.4 footage density (≤ ~70% raw footage):** the brand-approved non-footage devices are, in order of preference:
   1. chapter cards (§4.4)
   2. the end card
   3. context stills, maps or production stills with a slow fade
-  4. trimming footage so narration runs over chapter cards instead of filler shots
+  4. ~~trimming footage so narration runs over chapter cards~~ (dropped 2026-12-09: no narration over chapter cards)
 
   **Freeze frames are not used** (the user rejected them). **High-tier studios (Warner Bros., Universal, Sony, Paramount) must reach ≤ ~70%, with no waiver** (user decision, 2026-12-04, after the Edge of Tomorrow claim). Space the non-footage moments every 20–30 s so matches can't merge into long claimed blocks. For other studios, if a video can't reach the target with these, log the shortfall in the Gate 2 log and ask the user to accept the risk in writing. Don't add other devices across the timeline without approval.
 - **H7 / Gate 1 commentary:** required. The minimalist look must never become a pure retelling.
@@ -108,7 +111,7 @@ The competitor runs ~100% raw footage in near-chronological order. Our rulebook 
 | Item | Brand rule |
 |---|---|
 | Original movie audio | **None.** Every clip muted; no `orig` clips |
-| Narration | One consistent narrator voice across all videos, center mono. ~0.5 s median pause, chain ~0.25 s inside a thought, ~0.85 s after big moments, **no silence ≥ 1.0 s** |
+| Narration | One consistent narrator voice across all videos, center mono. ~0.5 s median pause, chain ~0.25 s inside a thought, ~0.85 s after big moments, **no silence ≥ 1.0 s**, except the 2.5 s chapter cards, which carry no narration (§4.4) |
 | Music | **One owned or licensed dark-ambient, non-percussive bed per video**, looped from 0:00, no track changes. Log the source and license (G3.3). Prefer one recurring "signature" bed across videos for recognition |
 | Bed level | Static, **20–24 dB under the narration**, little or no ducking; cut 800–3000 Hz on the bed |
 | SFX | **Chapter-card transition stings only** (locally synthesized, vocal-band 1–3 kHz scooped, tucked ~14–18 dB under narration; user decision, 2026-12-09). **None** over film footage |
@@ -154,4 +157,5 @@ No logo, watermark, `RECAP` badge or border on thumbnails: the brand shows throu
 - [ ] Our end card (10.0 s), not a copied asset; middle area empty
 - [ ] No subtitles, zooms, freeze frames, original movie audio, or SFX over film footage (chapter-card stings only)
 - [ ] −14 LUFS / −1.5 dBTP; bed 20–24 dB under the voice; music license logged
-- [ ] G2.4 density % recorded, plus how it was reached (or the user's risk acceptance)
+- [ ] G2.4 density % recorded, plus how it was reached (or the user's risk acceptance; not needed on The Intouchables, which follows Movie Recaps' style 100%)
+- [ ] Transitions, angles and shot order match the playbook (§5); no 3 same-angle shots in a row
