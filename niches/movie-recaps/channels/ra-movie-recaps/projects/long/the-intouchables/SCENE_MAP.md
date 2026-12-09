@@ -67,7 +67,16 @@ Gate 1 needs about one commentary beat per 60 s, so roughly 14–15 beats across
 
 ## 5. Open items before scripting
 
-- [ ] Source file plus English subtitles (user). Then replace this map's beat order with film timestamps.
-- [ ] Check every *[memory]* scene (beat 6) and the real-life facts (beat 17) against the subtitles or reliable sources.
-- [ ] Gemini: `WATCH.md` for each act, plus the trailer shot inventory (G0.3) in `MEDIA_NOTES.md`.
-- [ ] Find the paragliding and seaside frames for the thumbnail (Gemini, Tier 1).
+- [x] Source file plus English subtitles (user, 2026-12-09). Film timestamps for every beat are in `WATCH.md` §2.
+- [x] Beat 6 confirmed on frames (Gemini): hot tea from a silver teapot, 28:12–28:33; M&M's in the gallery, 32:28–34:18.
+- [x] Beat 17 checked (Claude, 2026-12-09): Philippe Pozzo di Borgo died on 1 June 2023 in Marrakesh, aged 72 (Paris Match, le360, Wikipedia). The film's end cards (2011) say he lives in Morocco and that the two stayed friends.
+- [x] Gemini: `WATCH.md` (whole film) and the G0.3 trailer inventory in `MEDIA_NOTES.md` (three trailers; two are the same English cut).
+- [x] Thumbnail frames (Gemini): lead `media/thumbnails/thumb_para_4977_launch.png` (luma 128.4), backup `thumb_sea_6175_dawn.png` (luma 141.8, needs pulling down).
+
+### Corrections from `WATCH.md` and the subtitle check (2026-12-09)
+
+- **Beat 10: the egg is not returned at the café.** Philippe asks for it back (48:25, "It's a gift from Alice… I have 25 of them") and Driss denies taking it ("I didn't do it"). It comes back only at the seaside restaurant (106:21, "I took my time, but I found it"). In between, Mina is questioned about it at school (49:50). So the egg is a setup and payoff across the whole film; keep both ends.
+- **Beat 8: the wording.** The relative: "guys from the suburbs have no mercy" (CHD) / "These street guys have no pity" (NODLABS). Philippe: "That's what I want. No pity." (35:42, NODLABS). This is the thesis line. Narrate it in our own words; don't quote the trailer's subtitle.
+- **Unclear on frames, so the script must not depend on them:** the moment Driss pockets the egg in the interview; Adama getting out of a car (beat 3); weapons in Driss's bag (beat 5: nothing in the subtitles either, so drop it); the woman in the window being his mother (beat 13); the wheelchair photo inside Yvonne's folder (beat 14).
+- **Names:** Driss's sister is Mina (the CHD file spells her "Nina"). Driss's birth name, Bakary, and his move from Senegal at 8 are at 87:46–88:00.
+- **Footage to avoid:** 0–25 s (logo), 315–462 s (credits and title cards), 6455–6503 s (archival epilogue with French text), 6507 s to the end (credits). For beat 1, use the story-order drive at 100:30, not the opening.

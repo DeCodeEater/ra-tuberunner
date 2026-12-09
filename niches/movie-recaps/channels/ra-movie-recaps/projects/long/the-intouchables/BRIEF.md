@@ -1,6 +1,6 @@
 # Project Brief: The Intouchables (2011), long-form recap
 
-**Status:** Gate 0 passed, working title and thumbnail concept planned (2026-12-08). Source file and aligned English subtitles ready (2026-12-09). Next: trailer inventory and `WATCH.md` (Gemini), script (Claude).
+**Status:** Gate 0 passed, working title and thumbnail concept planned (2026-12-08). Source file and aligned English subtitles ready (2026-12-09). Trailer inventory, `WATCH.md` and thumbnail frames done (Gemini, 2026-12-09); facts checked (Claude). Script v1 written (Claude, 2026-12-09): `SCRIPT.md`, Gate 1 log in `SCRIPT_NOTES.md`. Script approved (2026-12-09). Final title chosen (2026-12-09): *Paralyzed Millionaire Hires a Thief Who Only Came to the Interview to Get Rejected* (`PROMO.md`). Next: record the narration, then the edit plan.
 
 ## 1. Why this film
 
@@ -25,7 +25,7 @@
 |---|---|---|
 | G0.1 Release window | **PASS** | France 2011-11-02; US (The Weinstein Company) 2012-05-25. About 15 years old |
 | G0.2 Studio risk tier | **PASS: Moderate** (confirmed by hand, 2026-12-08) | Worldwide: Gaumont (independent French studio) with TF1. US: The Weinstein Company bought the rights from Gaumont. After TWC's 2018 bankruptcy its library went to Lantern Entertainment, then Spyglass Media Group, and most of it came under Lionsgate in 2021. I couldn't confirm which side holds this exact title, but every possible US holder is Moderate tier. No Disney, Warner, Universal, Sony, Paramount or CODA connection. `discover_movies.py` agrees (`niches/movie-recaps/research/discovery/2026-12-08-lookup-the-intouchables-voyagers-daybreakers.md`) |
-| G0.3 Trailer inventory | **OPEN** (Gemini) | Trailer found: https://www.youtube.com/watch?v=dvdJ--DV0Uo. Also check the US subtitled trailer. Log trailer shots with rough source timestamps in `MEDIA_NOTES.md` |
+| G0.3 Trailer inventory | **PASS** (Gemini, 2026-12-09) | Three trailers logged shot by shot in `MEDIA_NOTES.md` §2: dvdJ--DV0Uo and 34WIbmXkewU (the same English cut) and the French Gaumont trailer 0RqDiYnFxTk. Trailer-heavy scenes are listed in §2.1; never put two trailer shots back to back |
 
 **Watch-out [observed]:** Movie Recaps' 16.2M-view video of this film has been up since 2021, so the rights holders haven't taken it down. That doesn't tell us whether it's being claimed. Our Gate 2 rules (2-second clips, ≥ 3 s skips, ≤ ~70% raw footage) still apply in full.
 
