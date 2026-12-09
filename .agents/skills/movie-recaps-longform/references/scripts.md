@@ -152,6 +152,29 @@ Reading the opening 90 seconds of `#01`, `#02`, `#03`, `#05`, `#11`, and `#47` s
 3. **`1:00–1:30` (~115–120 words) — Point-of-No-Return Trigger:**
    - The protagonist commits to the main plot conflict (`Robin snaps and fights the tax knight, sparking the revolt`; `the Unabomber task force launches its newspaper trap`; `Dima is electrocuted and wakes up on the alien-planet subway base as monsters attack the gate`).
 
+### 4.2.1 Our own retention data: a late premise loses the audience `[measured, Ra analytics]`
+
+This section comes from our own channel's YouTube Analytics, not from the competitor corpus. Source: [edge-of-tomorrow/POSTMORTEM.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/POSTMORTEM.md) (pulled 2026-12-09, 2,201 views, 14:27 runtime). It is **one video (n = 1)**: re-check it against each new long-form post-mortem.
+
+| Window | Viewers still watching | What the narration was doing |
+|---|---|---|
+| 0:00–0:11 | 99% → ~85% | Hook line stating the premise ("Every time this man dies, the day resets") |
+| 0:11–0:29 | → 65% by 0:26 | Backstory block (meteor, the alien war, Verdun, Rita's legend) |
+| 0:35–1:27 | −19 pts, the worst window | One dialogue scene in an office (General Brigham vs. Cage) |
+| 1:35–2:53 | −8 pts | Arrest, base, squad, suit-up |
+| 4:23 | ~25% left | **First time the premise happens** (first death and reset) |
+| 4:00 → end | 25% → 20%, nearly flat | The loops, the training, the climax |
+
+- **Relative retention** (YouTube's comparison with videos of similar length) was **0.26–0.31 for the first 1:30**, the bottom third. **After 4:00 it was 0.43–0.56**, above the median. The body worked; the opening didn't. `[measured]`
+- **Stating the premise in the hook didn't hold viewers** when the script then went back into ~4 minutes of setup (30% of the runtime) before showing it. The competitor's beat map (§4.3) has the inciting incident locked in by 8–25% of the runtime, and the premise rule in action by 0:30–1:00 (§4.2). `[observed mapping: lines matched to drops by script time, ±10 s; why viewers left is unconfirmed until the cut is watched]`
+
+**Rules that follow** `[inferred]`:
+
+1. **The title's premise has to be visibly happening by ~1:00.** Promising it in a line at 0:05 doesn't count.
+2. **Before the premise lands, no stretch of more than ~20 s of talk in one room.** Compress the film's setup scenes to one or two sentences each.
+3. **Move backstory and world-building to where it pays off,** after the premise or at the act turn that needs it. Don't stack it at 0:10.
+4. **If the film itself takes a long time to reach its premise, the recap shouldn't.** Compress the pre-premise act much harder than the rest.
+
 ### 4.3 Macro Beat Map (Standard 15-Minute Film Recap) `[observed]`
 
 | Act / Phase | Runtime Share | Typical Word Budget (3,450w Film) | Narrative Function in Movie Recaps |
@@ -356,6 +379,7 @@ When Claude creates `ra-longform-scriptwriter`, note a **direct conflict** in th
 | **8. Cast overload & unanchored names** | Introducing 25 minor names or dropping `"Marcus enters"` with no role context | Forces excessive on-screen name tags and loses audience tracking. | Limit standard films to **8–16 recurring names**, front-load ~75% in Act 1, introduce via `[Role] [FirstName]`, leave extras unnamed. |
 | **9. Announcing TV episode breaks** | *"In Episode 3, the survivors discover..."* | Breaks continuous movie immersion (`0/11` extended Movie Recaps scripts mention episodes). | Erase episode divisions; bridge with time/location anchors (`The next morning`, `Meanwhile`, `A few days later`). |
 | **10. Unfilmable abstract prose** | 3 consecutive sentences of internal philosophy with zero physical action | Leaves the editor with nothing to cut every 1.5 s (`~6.3 words/shot`), causing illegal `>= 2 s` holds. | Anchor every narration sentence to concrete visible actions, expressions, props, or location changes. |
+| **11. Late premise (setup drag)** | A hook line promises the premise, then backstory plus minutes of setup dialogue before it happens (Edge of Tomorrow: first reset at 4:23) | Our own measured drop: 65% left by 0:26, 50% by 0:43, ~25% by the premise (§4.2.1). | Show the title's premise happening by ~1:00; no >20 s one-room talk before it; move backstory to where it pays off. |
 
 ---
 
@@ -429,7 +453,7 @@ COMPANION DESCRIPTION (1-Sentence Movie Recaps Standard)
 ```
 
 ### 10.4 The 12-Point `ra-longform-scriptwriter` Quality Rubric (Ship Only >= 10/12 + Zero Gate 1 FAILs)
-1. **Zero-drag slugline opening:** Opens immediately (`<= 0.5 s`) on location/era/time anchor + concrete situation; zero greeting, zero spoken movie title, first character named within first ~15 s.
+1. **Zero-drag slugline opening:** Opens immediately (`<= 0.5 s`) on location/era/time anchor + concrete situation; zero greeting, zero spoken movie title, first character named within first ~15 s; **the title's premise is visibly happening by ~1:00**, with no backstory block or >20 s one-room talk before it (§4.2.1).
 2. **Word budget & WPM discipline:** Hits target word count for runtime (`~215–225 WPM` -> `~3,100–3,500w` for 15m film); no dead-air pauses `>= 1.0 s`.
 3. **Present-tense integrity:** Primary timeline stays strictly present tense; past tense appears only inside cleanly bracketed flashbacks (`A flashback shows...` -> `In the present, ...`) or true-story epilogues.
 4. **Causal sentence architecture:** 65%+ of narration sentences are `12–22 words` (median `~16w`), chaining concrete beats via `", but "`, `", so "`, `", which "`, `before/after + -ing`, and zero `"in order to"` bloat.

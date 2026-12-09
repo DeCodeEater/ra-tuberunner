@@ -16,7 +16,7 @@ Use it to reproduce the *structure, pacing, and voice* of the channel. Never cop
 
 | Property | Competitor pattern | Target for new scripts |
 |---|---|---|
-| Content | Narrated recap of one act / one set piece of a fantasy, sci-fi, superhero, or mythology film, played over the footage | Same |
+| Content | Narrated recap of one continuous stretch of a fantasy, sci-fi, superhero, or mythology film, played over the footage. The stretch runs from a single set piece to most of the film: median 18% of the plot, 70% of them within one act [measured, structure study, n=56 films; see section 10] | One stretch, sized to the story. No act limit (section 10) |
 | Duration | 61s to 180s, median 139s | 100s to 180s (60 to 90s for a single gag or single power reveal) |
 | Word count | 194 to 645, median ~490 | Duration in seconds x 3.5 (e.g. 140s = ~490 words) |
 | Narration pace | ~210 words/minute (range 167 to 236) | Write for fast, flat, energetic TTS or voiceover |
@@ -55,14 +55,14 @@ Timings are percentages of runtime.
 
 | Beat | Share | What happens | Typical wording |
 |---|---|---|---|
-| 1. Hook | 0 to 5% (first 1 to 2 sentences) | Open on the most visually extreme or strangest moment of the segment, in progress. No setup, no greeting. | see section 4 |
+| 1. Hook | 0 to 5% (first 1 to 2 sentences) | Open on the most visually extreme or strangest moment of the segment, in progress, as long as the story escalates past it. Never the segment's biggest payoff (see below). No setup, no greeting. | see section 4 |
 | 2. Rule / stakes | 5 to 15% | State the power, curse, law, or contest in one plain sentence so the viewer knows the game. | "Anything it touches freezes instantly." / "Whoever gives up first loses." / "Only the true king could pull the sword from the stone." |
 | 3. Escalation ladder | 15 to 55% | 3 to 6 rounds of the But-loop. Each round raises danger, scale, or emotional cost. Insert crowd-reaction beats. | "Just then...", "At that moment...", "Before he could react..." |
-| 4. Reveal | 40 to 65% | Drop the backstory or hidden truth as a twist, not as chronology. This is where context lives. | "It turned out...", "The truth is...", "What he didn't know was...", "Only then did he realize..." |
+| 4. Reveal (optional) | often 40 to 65% | Drop the backstory or hidden truth as a twist, not as chronology. This is where context lives. [measured, structure study] About a third of Yandou's Shorts have one (21 of 65 spend words on backstory). Its position varies: 9 of 25 reveals fall between 40% and 65%, and 7 open the Short. | "It turned out...", "The truth is...", "What he didn't know was...", "Only then did he realize..." |
 | 5. Climax push | 65 to 95% | Biggest action, sacrifice, betrayal, or transformation. Shortest sentences of the script. | "In an instant...", "The next second...", "At this critical moment..." |
 | 6. Exit | last 1 to 2 sentences | End on an open loop (default), a sting, or a short resolution. | see section 9 |
 
-The script almost never starts at the beginning of the film. It starts at a peak, then back-fills origin through the Reveal beat, then returns to the present and escalates.
+Tell the stretch in film order by default, starting mid-action at its first strong moment. [measured, structure study, n=65] Yandou tells 58 of 65 Shorts in film order. 6 of 65 open cold on a later peak, then go back and fill in. 11 of 56 film Shorts start at the film's opening, and 22 start after act 1 has ended.
 
 **Keep the Reveal short and end it on a live hook.** [measured, n=1: Ra John Carter Short, 2:57, 253K views in the first 21 h, checked in YouTube Studio 2026-12-06] The video's one sharp mid-video drop came during its 12 s backstory reveal (the Arizona cave and the medallion, 1:05–1:13): retention fell from 74.1% to 67.8%, about 4x the rate across the rest of the curve. Viewers came back at the line that tied the backstory to a threat in the present ("...completely unaware that a green hand had just picked it up"). So:
 
@@ -70,7 +70,20 @@ The script almost never starts at the beginning of the film. It starts at a peak
 - Show footage from the main setting during it where you can, not long stretches of the backstory location.
 - Make its last sentence a present threat or open loop that pulls the story back to the main action.
 
-The narration and the footage both changed at that moment, so the cause isn't isolated yet. Re-check this against the next Shorts' retention curves.
+The narration and the footage both changed at that moment, so the cause isn't isolated yet. Re-check this against the next Shorts' retention curves. [measured, 2026-12-08] Our Analytics API curve for the same video's first 6 h shows the same dip: 1:04–1:14, 7.4 points.
+
+**Don't spend the climax on the hook.** [measured, first 6 h: YouTube Studio and our Analytics pull, 2026-12-08] Ra's Gods of Egypt Short (2:21) kept viewers through the opening as well as John Carter did (stayed to watch 80.5% vs 81.5%). It lost them mid-video: 52.4% average viewed vs 67.1%, an average view of 1:13 vs 1:58, and a quarter of the Shorts-feed views (1,429 vs 5,588). [observed] Its hook told the climax ("his own uncle ripped both eyes out of his skull"), which then only played at 1:58 (84%). John Carter's hook was its first strange moment, shown at once, and every later beat went past it. So:
+
+- Hook on an extreme moment that the story escalates past. If the segment's most extreme moment is its climax, hook on an earlier extreme moment or on the stakes, and keep the climax for the climax push.
+- The ending's open loop doesn't make up for a climax spent in sentence 1.
+- **Lead: previewing the peak can work, under three conditions.** [measured, structure study] 62 of Yandou's 65 coded Shorts don't preview their own peak in the hook (Gemini's blind re-code agreed with Claude's on this for 10 of 10). Three open with a one-line preview of their peak and then build back up to it. Two of those were big hits: The Hobbit's molten-gold trap (2.9M views, 6.9× his neighbouring uploads) and Hobbs & Shaw's helicopter (5.4×). The third, Iron Man's escape, flopped (0.1×). [observed, n=3] The lead is weak. About 1 in 5 of his Shorts reach 5× their neighbours, so 2 of 3 would happen by luck about 1 time in 9, and none of his 8 biggest Shorts uses the device. Ra's Gods of Egypt previewed its peak too and lost viewers mid-video, though it also covered just one scene. Use it only as a deliberate test, and only when all three conditions hold:
+  1. The peak is a visual spectacle (a vehicle stunt, a giant trap, a monster's arrival), not a plot twist, a death or a mutilation. The two hits previewed spectacle; Iron Man previewed a plot payoff, and Gods of Egypt an eye-gouging.
+  2. The title and the first line promise the same moment.
+  3. The build toward it starts at once and keeps escalating, and the payoff plays bigger than the preview.
+
+  Afterwards, check the retention curve: did viewers stay to the payoff? The Hobbit Short also narrates the film's ending beat by beat; Copyright G1.3 rules that part out.
+
+Yandou handled the same story this way. [measured: Gemini's watch log, cross-checked by Claude against the burned-in captions on 4 frames, 2026-12-08] Yandou's Gods of Egypt Short ("The God Who Got His Eye Stolen.", 2:18, 160K views in its first 14 h) names the eye theft in its title but not in its hook. It opens on Horus's power ("He stands over twenty-six feet tall… a god who can turn into any creature he wants") and gouges the eye at 0:45 (33%). Then it keeps going: a dungeon, Set's tyranny, a three-trap vault heist, a chariot chase, the underworld and a Sphinx cliffhanger. The coronation coup, the whole of Ra's Short, takes it 37 seconds. A title can name an early event, as this one does; the hook shouldn't spend the climax. Re-check against the Gods of Egypt retention curve once it lands (~2026-12-10).
 
 ---
 
@@ -160,13 +173,13 @@ These connectors are the rhythm of the channel. Rotate them; never use the same 
 
 ## 9. Endings
 
-Observed distribution across the 50 scripts (approximate, by reading):
+Distribution across 65 coded Shorts [measured, structure study]. One more, an epilogue after the story, appeared once. Cliffhanger endings had no view advantage over the others: median 0.74× vs 1.18× their neighbouring uploads, p=0.18 [observed, age window n=61].
 
 | Ending type | Share | Pattern |
 |---|---|---|
-| Open loop / cliffhanger (default) | ~50% | Cut at the highest-tension moment, sometimes mid-sentence. "But just then," / "everyone was left stunned by the overwhelming presence that emerged." / "But there's a problem: his father can't swim." |
-| Sting / twist | ~20% | A one-line dark, ironic, or comedic twist. "Instead, Lisa impaled the cat with her tail... It was too late." / "...before the fuel gauge went completely empty." |
-| Short resolution | ~30% | Wrap in 1 to 2 sentences, often with a power payoff or a moral. "From that moment on, he swore he would never let greed rule him again." |
+| Open loop / cliffhanger (default) | 62% (40 of 65) | Cut at the highest-tension moment, sometimes mid-sentence. "But just then," / "everyone was left stunned by the overwhelming presence that emerged." / "But there's a problem: his father can't swim." |
+| Sting / twist | 17% (11) | A one-line dark, ironic, or comedic twist. "Instead, Lisa impaled the cat with her tail... It was too late." / "...before the fuel gauge went completely empty." |
+| Short resolution | 20% (13) | Wrap in 1 to 2 sentences, often with a power payoff or a moral. "From that moment on, he swore he would never let greed rule him again." |
 
 Rules:
 - Never summarize or recap at the end.
@@ -177,10 +190,28 @@ Rules:
 
 ## 10. Story and segment selection
 
-- Pick films with strong visual spectacle and a clear power, curse, or rule: fantasy, mythology, superhero, sci-fi invasion, monster, post-apocalyptic, historical war epics.
-- Pick the segment, not the whole film: one act, one battle, one power awakening, one betrayal. A 2 to 3 minute Short covers roughly one act.
+- **The lane:** films with strong visual spectacle and a clear power, curse, or rule: fantasy, mythology, superhero, sci-fi invasion, monster, post-apocalyptic, historical war epics. [observed: every Yandou pick sits in this lane, so the study below compares films inside it, not against other genres]
+- **Choosing the film inside the lane.** [measured: Yandou film-selection study, 134 of his 137 Shorts matched to TMDB, Wikidata and Wikipedia-traffic data, views relative to his 10 nearest uploads, 2026-12-08; `niches/movie-recaps/research/2026-12-08-yandou-film-selection/README.md`] Copyright Gate 0 (release window, studio tier) comes first. This only ranks films that pass it.
+  - **Prefer films critics were lukewarm on.**
+    - Films scored 70% or more on Rotten Tomatoes did worst: median 0.32× his neighbouring uploads, and 13% reached 3× (n=23, age window).
+    - Under 40%: median 1.49× (n=17).
+    - 40–69%: 0.75×, with the most 3× hits (38%, n=21).
+    - The pattern held across his whole catalogue and film by film, and Metacritic shows it too. Film age and fame don't explain it.
+    - Acclaimed flops: Iron Man 0.10×, Terminator 2 0.08× and 0.10×, Snowpiercer 0.22×, Avengers: Infinity War 0.05×.
+    - Panned or mixed hits: The Mummy Returns 39×, King Arthur: Legend of the Sword 15.6×, The Chronicles of Riddick 13.5×, Ghost Rider 11.2×.
+    - Why is untested. Acclaimed films may already be clipped all over the feed, or a panned spectacle film's simple premise may survive the cut to two minutes better.
+  - **Don't pick for fame.** Box office, TMDB rating counts and Wikipedia traffic before upload made no significant difference in any sample (largest ρ −0.18, p=0.15). Films that belong to a film series did reach 3× more often (38% vs 11% of window Shorts), though their typical Short did no better [observed; this test was chosen after seeing the data].
+  - **Leads, not rules** [observed]:
+    - Mythology and legend films (gods, demigods, legendary heroes) did better in the age window (median 3.2× vs 0.9×; half reached 3×, n=16), but less clearly across his whole catalogue.
+    - Older films did a little better: released 12+ years before upload, median 1.62×; under 7 years, 0.57×. All four films under 18 months old underperformed.
+    - No reliable difference: TV seasons, non-English films, sci-fi, horror, comedy, superhero and monster films, and buzz in the month before upload (a sequel or a trailer).
+  - **The film sets the odds, not the outcome.** The same film gave Kalki 2898-AD 0.46× and 14.9×, and Pinocchio 0.82× and 14.6×. A repeat Short on a film did no reliably better than a first one [observed, 14 films with 2+ Shorts]. The stretch, hook and title still decide much of it.
+  - **His film list can't be copied.** 61 of his 76 window Shorts are films from Extreme- or High-tier studios (G0.2). Apply the traits to films that pass Gate 0. Gods of Egypt (Lionsgate, RT 14%, mythology, 10 years old) fits all of them, and Yandou's two Shorts on it drew 7.3× and 1.4×.
+- Pick a stretch of the film, not the whole film, and size it to the story. There is no act limit. [measured: Yandou structure study, 65 of his 137 Shorts hand-coded by Claude against Wikipedia plot summaries, 2026-12-08. Gemini's blind re-code of 10 agreed on span 10/10, acts 8/10 and order 9/10; `niches/movie-recaps/research/2026-12-08-yandou-structure/README.md`] His film Shorts cover a median 18% of the plot (quartiles 12–31%). 12% stay inside one scene (under 5% of the plot), 25% cover 5–14%, 41% cover 15–34% and 21% cover 35% or more. 70% stay within one act (2a and 2b counted as one act 2), 29% cross into a second and 2% touch all three. A one-act Short usually covers a large share of its act: median 42% of it. Act 3 on its own is as common as act 2 on its own (11 and 10 of 56).
+- Neither span width nor act count predicted views. [observed, age window n=61, views relative to the 10 nearest uploads] Shorts covering 15% or more of the plot and those covering less had the same median (0.99×), and one act vs two or more made no clear difference. A single set piece can carry a Short when it's self-contained: two final-battle Shorts were among his best (3–5× their neighbours), and two mid-film fights with no setup were among his worst (under a tenth).
+- Splitting one film into back-to-back parts: in all 3 of Yandou's pairs uploaded within a week, part 2 drew fewer views than part 1 (69K vs 88K, 206K vs 2.9M, 22K vs 69K). [observed, n=3]
 - The best segments contain: an impossible event in the first seconds, a rule that can be stated in one line, a reversal, a hidden truth, and a moment of overwhelming scale.
-- Franchises that the channel returns to repeatedly: Percy Jackson, The Hobbit (Smaug), Ghost Rider, The Boys, X-Men, Marvel, King Arthur, Men in Black, Gods of Egypt, 300. Popular IP with built-in fandom is a proven lane.
+- Between candidate segments, prefer the one with several set pieces or settings over one long scene. [measured, 2026-12-08] John Carter's Short covered 19.4 film-minutes in 2:56 (desert, eggs, riders, camp, fight) and held 67% average viewed in its first 6 h. Gods of Egypt covered 7.1 film-minutes in 2:20, all in one coronation, and held 52%. [observed, n=1 pair] The hook also differed (section 3), so the two causes aren't separated yet. [measured, 2026-12-08] Yandou's own Gods of Egypt Short covered about 32 film-minutes in detail (Horus's morning to Bek's bargain, film 5–37 min) before jumping to the Sphinx (~80 min), all in 2:18. It spent 37 s on the coup that filled Ra's whole Short. By the plot's proportions, that's all of act 1 (plot 0–22%) told end to end, plus a jump to a cliffhanger at 46%: one act, covered fully, not two. Ra's Short covered plot 0–7%, one scene. The gap was how much of the act, not how many acts. [measured, structure study] Across Yandou's Shorts, those with only 1–2 settings did worse (median 0.56× their neighbours, n=13) than those with 3–4 (1.07×, n=37), though span width itself made no difference. [observed, weak]
 
 ---
 
@@ -214,7 +245,7 @@ Run the [titles.md](titles.md) §10 workflow: 5 candidates, one per archetype, e
 ## 12. Workflow (follow every time)
 
 1. **Confirm inputs.** Film or story, which segment/scene, target duration (default 140s), tense and POV if the user has a preference. If the segment is not given, propose 2 to 3 candidate segments with a one-line hook each and let the user pick.
-2. **Find the hook frame.** Identify the single most extreme or strange moment of the segment. That becomes sentence 1.
+2. **Find the hook frame.** Identify the single most extreme or strange moment of the segment that comes before its climax, so the story can escalate past it (section 3). That becomes sentence 1.
 3. **Write the one-line rule.** The power, curse, contest, or stakes in plain words.
 4. **Outline the beat ladder.** List 4 to 7 escalation beats, mark where the Reveal lands, mark the climax, choose the exit type.
 5. **Pick clip moments.** 1 to 4 real lines from the film, placed at peaks.
@@ -256,9 +287,11 @@ DESCRIPTION
 ## 14. Self-check checklist
 
 - [ ] Sentence 1 is mid-action or a "This..." pointer with a superlative or impossible fact. No setup, no greeting.
+- [ ] By default the hook doesn't give away the climax: the story escalates past it, and the biggest payoff comes in the climax push. A one-line preview of the peak is allowed only as a deliberate test that meets all three conditions in section 3 (spectacle peak, title and hook promise the same moment, the payoff plays bigger than the preview).
 - [ ] The rule/stakes are stated in one plain sentence within the first 15%.
 - [ ] A reversal ("But", "However", "Just then", a new threat) appears at least every 3 sentences.
-- [ ] There is a Reveal beat ("It turned out" / "What he didn't know") between 40% and 65%, about 2 sentences, ending on a present threat or open loop (section 3).
+- [ ] If there is a Reveal beat ("It turned out" / "What he didn't know"), it's about 2 sentences and ends on a present threat or open loop (section 3). It's optional: about a third of Yandou's Shorts have one.
+- [ ] The stretch is sized to the story, not to "one act" (section 10), and it doesn't tell the ending beat by beat (Copyright G1.3).
 - [ ] Average sentence is roughly 13 words; none exceed 25.
 - [ ] At least 2 crowd/character reaction beats ("Everyone was stunned").
 - [ ] At least 1 foreshadowing or dramatic-irony line.
@@ -276,7 +309,7 @@ DESCRIPTION
 ## 15. Common mistakes to avoid
 
 - Starting with background ("In a world where...", "Long ago...") instead of the peak moment. Backstory belongs in the Reveal beat.
-- Telling the whole movie. One act is enough; leave the rest as an open loop.
+- Telling the whole movie, or its ending beat by beat. Copyright G1.3 rules out reproducing the full ending beat by beat: stop before the resolution, or give the outcome in a line or two. [measured, structure study] Yandou tells the ending in 10 of 65 Shorts, 5 of them beat by beat. Ra doesn't copy those.
 - Long descriptive sentences or literary prose. This voice is fast, blunt, and spoken.
 - Stacking adjectives. Use one strong verb instead.
 - Letting tension plateau for more than 3 sentences.

@@ -23,7 +23,7 @@ Fast, invisible editing that never looks "edited": **hard cuts every ~1.5 s**, n
 
 | Area | File | What's in it |
 |---|---|---|
-| Scripts & narration | [references/scripts.md](references/scripts.md) | Runtime and word budgets, WPM and pause cadence, slugline opening, 0:00–1:30 hook window, beat map, flashback and TV-season rules, connectors, indirect speech, cast economy, monetization-safe euphemisms, Gate 1 commentary overrides (50 transcripts) |
+| Scripts & narration | [references/scripts.md](references/scripts.md) | Runtime and word budgets, WPM and pause cadence, slugline opening, 0:00–1:30 hook window, our own retention data (premise by ~1:00, §4.2.1), beat map, flashback and TV-season rules, connectors, indirect speech, cast economy, monetization-safe euphemisms, Gate 1 commentary overrides (50 transcripts) |
 | Titles | [references/titles.md](references/titles.md) | 5 archetypes, anatomy, connectors, numbers, formatting, title–thumbnail pairing, draft-and-score workflow (1,215 titles) |
 | Thumbnails | [references/thumbnails.md](references/thumbnails.md) | Text-free cinema still: non-negotiables, composition archetypes, color/exposure targets, production tiers, deliverable format, checklist |
 | Description & tags | [references/description-tags.md](references/description-tags.md) | Description length and structure, template lines, links, tags, hashtags, chapters |

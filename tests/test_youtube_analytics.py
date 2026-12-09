@@ -34,6 +34,13 @@ class ParsingTests(unittest.TestCase):
         with self.assertRaises(SystemExit):
             ya.parse_video_id("not a video")
 
+    def test_analytics_day_is_pacific(self):
+        # Analytics days run on Pacific Time: 01:41 UTC is still the day before there.
+        self.assertEqual(ya.analytics_day("2026-12-06T01:41:25Z"), "2026-12-05")
+        self.assertEqual(ya.analytics_day("2026-12-06T07:59:59Z"), "2026-12-05")
+        self.assertEqual(ya.analytics_day("2026-12-06T08:00:00Z"), "2026-12-06")
+        self.assertEqual(ya.analytics_day("2026-12-07T19:47:04Z"), "2026-12-07")
+
     def test_analytics_rows(self):
         resp = {"columnHeaders": [{"name": "video"}, {"name": "views"}], "rows": [["a", 3], ["b", 1]]}
         self.assertEqual(ya.analytics_rows(resp), [{"video": "a", "views": 3}, {"video": "b", "views": 1}])
@@ -240,6 +247,27 @@ class PullTests(unittest.TestCase):
         ret_calls = [p for u, p in client.calls if p.get("dimensions") == "elapsedVideoTimeRatio"]
         self.assertTrue(all(p["startDate"] == "2026-12-01" and p["endDate"] == "2026-12-06" for p in ret_calls))
 
+    def test_per_video_queries_start_on_the_pacific_day(self):
+        # Published 01:41 UTC = the evening before in Pacific Time, where the first data lands.
+        # Starting from the UTC date returned no curve for the John Carter Short (2026-12-08).
+        client = FakeClient()
+        real_get = client.get_json
+
+        def get_json(url, params=None):
+            resp = real_get(url, params)
+            if url.endswith("/videos"):
+                resp["items"][0]["snippet"]["publishedAt"] = "2026-12-02T01:41:25Z"
+            return resp
+
+        client.get_json = get_json
+        with tempfile.TemporaryDirectory() as td:
+            snap = ya.pull_channel(client, "ra-movie-recaps", Path(td), today=date(2026, 12, 6))
+        per_video = [p for u, p in client.calls
+                     if p.get("dimensions") in ("elapsedVideoTimeRatio", "insightTrafficSourceType")]
+        self.assertTrue(per_video)
+        self.assertEqual({p["startDate"] for p in per_video}, {"2026-12-01"})
+        self.assertEqual(len(snap["videos"][0]["retention"]), 100)
+
     def test_overview_handles_missing_public_stats(self):
         snap = {
             "pulled": "now",
@@ -272,6 +300,34 @@ class PullTests(unittest.TestCase):
         self.assertIn("THEN THE ALIENS WIN", md)
         self.assertIn("Warning:", md)  # draft length 640 s vs upload 600 s
         self.assertIn("ffmpeg -ss 0.0", md)
+
+    def test_postmortem_reads_burned_in_captions_when_draft_has_no_text(self):
+        # Captions rendered by tools/captions as an overlay video leave the CapCut draft with no text track.
+        with tempfile.TemporaryDirectory() as td:
+            ch_dir = Path(td) / "niches" / "movie-recaps" / "channels" / "ra-movie-recaps"
+            proj = ch_dir / "projects" / "shorts" / "gods-of-egypt"
+            (proj / "capcut").mkdir(parents=True)
+            (proj / "captions").mkdir()
+            (ch_dir / "analytics").mkdir()
+            (proj / "youtube.json").write_text(json.dumps({"video_id": "vidShort001"}), encoding="utf-8")
+            (proj / "capcut" / "draft_v2.json").write_text(json.dumps(
+                {"duration": 60_000_000, "tracks": [{"type": "video", "segments": []}], "materials": {"texts": []}}),
+                encoding="utf-8")
+            (proj / "captions" / "captions.json").write_text(json.dumps(
+                {"duration": 60.0, "captions": [{"start": 29.0, "end": 31.5, "text": "THEN HE TORE OUT  BOTH EYES"}]}),
+                encoding="utf-8")
+            video = {"id": "vidShort001", "title": "Never Accept Your Uncle's Gift", "duration": 60.0,
+                     "privacy": "public", "published": "2026-12-07T19:47:04Z", "analytics": {"views": 900},
+                     "reach": None, "traffic": {},
+                     "retention": _curve(lambda r: 1 - 0.1 * r - (0.2 if r >= 0.5 else 0))}
+            (ch_dir / "analytics" / "latest.json").write_text(json.dumps(
+                {"pulled": "now", "reach_ctr_scale": "fraction", "videos": [video]}), encoding="utf-8")
+
+            self.assertEqual(ya.main(["postmortem", str(proj)]), 0)
+            md = (proj / "POSTMORTEM.md").read_text(encoding="utf-8")
+        self.assertIn("Lines on screen come from `captions.json`", md)
+        self.assertIn("THEN HE TORE OUT BOTH EYES", md)
+        self.assertNotIn("Warning:", md)  # the draft's 60 s matches the upload
 
 
 if __name__ == "__main__":

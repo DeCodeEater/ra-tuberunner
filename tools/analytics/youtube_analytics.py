@@ -31,7 +31,7 @@ import os
 import re
 import sys
 import time
-from datetime import date, datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterable, Protocol
 
@@ -225,6 +225,19 @@ def parse_iso_duration(s: str) -> float:
     return int(d or 0) * 86400 + int(h or 0) * 3600 + int(mi or 0) * 60 + float(sec or 0)
 
 
+def analytics_day(published: str) -> str:
+    """The YouTube Analytics date a video's first data lands on.
+
+    Analytics days run on Pacific Time (UTC-8, or UTC-7 in summer), so a video published before
+    08:00 UTC starts its data on the previous UTC date. Querying from the UTC date drops that first
+    day: for a Short whose only reported day so far is its first, the curve comes back empty
+    (John Carter, published 01:41 UTC, 2026-12-08 pull). UTC-8 is used all year; in summer that can
+    ask for one day before the upload, which holds no data and does no harm.
+    """
+    dt = datetime.fromisoformat(published.replace("Z", "+00:00"))
+    return (dt - timedelta(hours=8)).date().isoformat()
+
+
 def analytics_rows(resp: dict[str, Any]) -> list[dict[str, Any]]:
     names = [h["name"] for h in resp.get("columnHeaders", [])]
     return [dict(zip(names, row)) for row in resp.get("rows") or []]
@@ -376,6 +389,20 @@ def load_draft_captions(draft: Path) -> tuple[list[dict[str, Any]], float]:
     caps.sort(key=lambda c: c["start"])
     duration = d.get("duration", 0) / US
     return caps, duration or (caps[-1]["end"] if caps else 0.0)
+
+
+def load_caption_file(path: Path) -> tuple[list[dict[str, Any]], float]:
+    """Lines (start, end, text) of a tools/captions `captions.json`, and its duration in seconds.
+
+    The fallback when captions were burned in as an overlay video (Gods of Egypt Short): the CapCut
+    draft then has no text track to read lines from.
+    """
+    d = json.loads(path.read_text(encoding="utf-8"))
+    caps = [{"start": float(c["start"]), "end": float(c["end"]), "text": " ".join(str(c["text"]).split()),
+             "subtitle": False}
+            for c in d.get("captions", []) if str(c.get("text", "")).strip()]
+    caps.sort(key=lambda c: c["start"])
+    return caps, float(d.get("duration") or (caps[-1]["end"] if caps else 0.0))
 
 
 def captions_between(caps: list[dict[str, Any]], t0: float, t1: float, pad: float = 1.0) -> list[dict[str, Any]]:
@@ -545,7 +572,7 @@ def pull_channel(client: Client, channel: str, ch_dir: Path, today: date | None 
         v["retention"], v["traffic"] = [], {}
         if not v["analytics"].get("views"):
             continue
-        vstart = v["published"][:10] or start
+        vstart = analytics_day(v["published"]) if v["published"] else start
         v["retention"] = fetch_retention(client, v["id"], vstart, end)
         v["traffic"] = fetch_traffic(client, v["id"], vstart, end)
         v["retention_summary"] = analyze_retention(v["retention"], v["duration"], v["format"])
@@ -759,14 +786,21 @@ def cmd_postmortem(args) -> int:
     v["retention_summary"] = analyze_retention(v.get("retention", []), v["duration"], ctx["format"])
 
     draft = args.draft or newest_draft(project)
-    caps, ddur = (None, None)
+    caps, ddur, source = None, None, draft
     if draft:
         caps, ddur = load_draft_captions(draft)
         if not args.draft:
             print(f"Using the newest CapCut draft in capcut/: {draft.name}. Pass --draft if the upload came from another.")
+    cap_file = project / "captions" / "captions.json"
+    if not caps and cap_file.exists():
+        # Burned-in caption overlay: the draft has no text track, so read the lines tools/captions rendered.
+        # The draft's length (the exported timeline) still drives the length check when there is one.
+        caps, cap_dur = load_caption_file(cap_file)
+        ddur, source = ddur or cap_dur, cap_file
+        print(f"No caption text in the draft; reading lines from {cap_file.relative_to(project).as_posix()}.")
     out = project / "POSTMORTEM.md"
     existing = out.read_text(encoding="utf-8") if out.exists() else None
-    out.write_text(merge_generated(existing, render_postmortem(v, snap, caps, draft, ddur), ctx["name"]), encoding="utf-8")
+    out.write_text(merge_generated(existing, render_postmortem(v, snap, caps, source, ddur), ctx["name"]), encoding="utf-8")
     print(f"Wrote {out}")
     return 0
 

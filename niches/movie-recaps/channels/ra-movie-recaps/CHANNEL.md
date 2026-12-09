@@ -36,7 +36,7 @@
    - Gate 3: audio, before final render
    - Gate 4: post-render QC, after `render.py` + `check.py`
    - Gate 5: test upload and claim handling
-3. **Private-upload test before every publish (user decision, 2026-12-04).** Export the final cut, including any CapCut polish, and upload that exact file as Private. Wait for YouTube Studio's **Checks** to finish and record the result in the Gate 5 log (G5.1). If Checks flags a range, fix it and re-test before publishing. The Edge of Tomorrow video skipped this and was claimed after going public.
+3. **Private-upload test before every publish (user decision, 2026-12-04).** Export the final cut, including any CapCut polish and (for Shorts) the After Effects captions, and upload that exact file as Private. Wait for YouTube Studio's **Checks** to finish and record the result in the Gate 5 log (G5.1). If Checks flags a range, fix it and re-test before publishing. The Edge of Tomorrow video skipped this and was claimed after going public.
 4. **Treat any FAIL as blocking** until it is fixed or the user explicitly accepts the risk (record that acceptance in the gate log).
 
 The cutting rules in [policies/copyright-core.md](../../../../policies/copyright-core.md) are the automated core of that rulebook. If the two disagree, the stricter rule wins.
@@ -96,10 +96,14 @@ User decision, 2026-12-06. Do these steps in this order. The owner of each step 
    - film lines under 2.0 s;
    - music 12–14 dB under the voice, about −8 to −9 LUFS overall.
 
-   Log Gates 2 and 3 in `EDIT_PLAN.md`. Render the captions with `tools/captions`.
-7. **Render and check (Gate 4)** [Claude]. Run `render.py`, then `check.py`, which must report zero fails, including `copyright_cut_safety`. Then inspect a contact sheet of the render.
+   Log Gates 2 and 3 in `EDIT_PLAN.md`. Write the caption timings to `captions/captions.json` ([tools/captions](../../../../tools/captions/README.md)). Don't render a caption overlay: captions go on live in After Effects at step 10 (user decision, 2026-12-08).
+7. **Render and check (Gate 4)** [Claude]. Run `render.py` (the render has no captions), then `check.py`, which must report zero fails, including `copyright_cut_safety`. Then inspect a contact sheet of the render.
 8. **Review the cut** [Gemini watches, Claude fixes]. Gemini confirms the footage matches the narration. Claude makes the fixes in the repo and re-runs `check.py`.
-9. **Final polish** [user, in CapCut]. `check.py` doesn't cover these edits. Run `capcut_check.py` on the draft where possible.
-10. **Package.** Thumbnail [Gemini]: a raw in-video frame (playbook thumbnails reference). Title and description [Claude]: titles.md §10 (5 candidates, ship at 8/10 or above, no film name, no hashtags); description `Title (Year)` plus 2–4 plain sentences. Log the G1.8 check in `PROMO.md`.
-11. **Private-upload test (Gate 5)** [user]. Upload the exact final export as Private, wait for Checks, and log the result. If a range is flagged, fix it and re-test before publishing. Then publish and save the video id in `youtube.json`.
-12. **Post-mortem** [Claude]. Pull analytics with [tools/analytics](../../../../tools/analytics/README.md) and write `POSTMORTEM.md`, which maps the retention drops onto the cut. Feed what you learn back into the Shorts playbook.
+9. **Final polish** [user, in CapCut]. `check.py` doesn't cover these edits. Run `capcut_check.py` on the draft where possible. Export a caption-free 1080x1080, 30 fps, 20–30 Mbps `.mp4` with the final audio mix.
+10. **Captions in After Effects** [Claude: JSON and loudness check; user: AE] (user decision, 2026-12-08).
+    - If the polish changed any narration timing, Claude rebuilds `captions.json` from the CapCut draft with `capcut_to_captions.py`. Otherwise the step 6 file stands.
+    - The user runs `tools/captions/ae/ra_wipe_captions.jsx` in After Effects 2023 on `captions.json` and the CapCut export, fixes captions live in `RA Captions`, leaves the audio at 0 dB, and exports the final H.264 `.mp4` once from the Render Queue.
+    - AE re-encodes the audio, so Claude measures that export (`ffmpeg -af ebur128=peak=true`): about −8 to −9 LUFS integrated, true peak at or below −1 dBTP.
+11. **Package.** Thumbnail [Gemini]: a raw in-video frame (playbook thumbnails reference). Title and description [Claude]: titles.md §10 (5 candidates, ship at 8/10 or above, no film name, no hashtags); description `Title (Year)` plus 2–4 plain sentences. Log the G1.8 check in `PROMO.md`.
+12. **Private-upload test (Gate 5)** [user]. Upload the exact After Effects export from step 10 as Private, wait for Checks, and log the result. If a range is flagged, fix it and re-test before publishing. Then publish and save the video id in `youtube.json`.
+13. **Post-mortem** [Claude]. Pull analytics with [tools/analytics](../../../../tools/analytics/README.md) and write `POSTMORTEM.md`, which maps the retention drops onto the cut. Feed what you learn back into the Shorts playbook.

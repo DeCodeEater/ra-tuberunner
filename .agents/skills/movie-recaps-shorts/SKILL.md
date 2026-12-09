@@ -43,7 +43,7 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 | Area | File | What's in it |
 |---|---|---|
-| Scripts & narration | [references/scripts.md](references/scripts.md) | The "But" engine, beat map, hook formulas, transitions, language rules, original-clip use, endings, workflow, output format, self-check (top 50 Shorts) |
+| Scripts & narration | [references/scripts.md](references/scripts.md) | The "But" engine, beat map, hook formulas, transitions, language rules, original-clip use, endings, film and stretch selection, workflow, output format, self-check (top 50 Shorts) |
 | Titles | [references/titles.md](references/titles.md) | Title eras, archetypes and performance lifts, length sweet spot, formatting, title–hook–thumbnail division of labour (135 Shorts) |
 | Thumbnails | [references/thumbnails.md](references/thumbnails.md) | Raw in-video frame: which frame, expressions, palette |
 | Description & tags | [references/description-tags.md](references/description-tags.md) | Description format, hashtags, tags |
@@ -52,9 +52,10 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 ## Workflow
 
-1. **Script:** [references/scripts.md](references/scripts.md) (Copyright Gate 1 applies).
-2. **Edit:** build with the `video-editor` skill using [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md), then apply the channel brand file's exceptions. Log Copyright Gates 2–4.
-3. **Package:** write titles with the [references/titles.md](references/titles.md) §10 workflow (5 archetype candidates, 10-point rubric, ship at 8/10 or above): 5–8-word taglines, no film or franchise names, **zero hashtags**. The description is `Official Title (Year)` plus 2–4 sentences ([references/description-tags.md](references/description-tags.md)). Thumbnail: [references/thumbnails.md](references/thumbnails.md).
+1. **Pick the film:** Copyright Gate 0 first (release window, studio tier). Then rank the films that pass by the evidence in [references/scripts.md](references/scripts.md) §10: prefer films critics were lukewarm on, and don't pick for fame.
+2. **Script:** [references/scripts.md](references/scripts.md) (Copyright Gate 1 applies).
+3. **Edit:** build with the `video-editor` skill using [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md), then apply the channel brand file's exceptions. Log Copyright Gates 2–4.
+4. **Package:** write titles with the [references/titles.md](references/titles.md) §10 workflow (5 archetype candidates, 10-point rubric, ship at 8/10 or above): 5–8-word taglines, no film or franchise names, **zero hashtags**. The description is `Official Title (Year)` plus 2–4 sentences ([references/description-tags.md](references/description-tags.md)). Thumbnail: [references/thumbnails.md](references/thumbnails.md).
 
 ## Sources and refresh
 

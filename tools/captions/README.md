@@ -1,80 +1,96 @@
-# Wipe captions (Remotion)
+# Wipe captions
 
-Renders Yandou-style captions as a transparent 1080×1080 video to lay over a CapCut edit. The look was calibrated on Yandou's 1080p frames (2026-12-05); the findings are in `niches/movie-recaps/research/2026-12-05-yandou-caption-calibration/README.md` and the `movie-recaps-shorts` playbook's visual-editing reference.
+Yandou-style captions for Ra Shorts at 1080×1080. **The default is After Effects 2023** (user decision, 2026-12-08). `ae/ra_wipe_captions.jsx` turns a `captions.json` into live, editable text layers over the CapCut export, and the final `.mp4` comes out of AE's Render Queue. The older Remotion renderer, which burns a transparent overlay `.mov` for CapCut, is kept as a fallback (see the end of this file).
 
-- Futura Bold Oblique, all caps, white, cap top fixed at y ≈ 627, second line 36 px below.
-- A dark shadow/glow behind the text, in three soft black layers with no hard outline: a drop shadow down-right (2 px, 4 px blur, 60%), a tight rim that hugs the glyph edges (2 px blur, opacity 1.8) and a wide haze (14 px blur, 90%). An opacity above 1 stacks copies of that layer, which makes it denser without making it harder. Opacity 0 turns a layer off. The values are `shadow*`, `rim*` and `glow*` in `src/style.ts`. The drop shadow alone washed out on bright sand, so the rim and haze were added to match Yandou's darker edge (2026-12-05).
-- Each line reveals with a soft left-to-right front, with a ~50% "ghost" of the next words ahead of it. The reveal follows each caption's word timings, starting in step with the voice and finishing ~70% of the way through the caption.
-- Letter spacing widens 0 → 4.2 px while the caption is up. At the end it wipes out left to right, line by line.
+Ra's caption look is recorded in [brand/short-form.md](../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md); the order of work is in that channel's `CHANNEL.md` ("New Short", steps 6, 9, 10). Calibration studies:
 
-Style values live in `src/style.ts`. A project can override any of them with a `"style": {...}` object in its captions JSON.
+- `niches/movie-recaps/research/2026-12-05-yandou-caption-calibration/`: the geometry, measured from Yandou's 1080p frames.
+- `niches/movie-recaps/research/2026-12-08-ae-caption-calibration/`: AE against Remotion, and the approved grey glow.
 
-## Font
+## The look (After Effects defaults)
 
-Futura is a commercial typeface, so it is not in the repo. Put a copy you're licensed to use at `public/fonts/futura-bold-oblique.otf` (the folder is gitignored). Without it, the renderer warns and falls back to Jost ExtraBold Italic (a free Futura revival, OFL), sized to the same cap height.
+These are `DEFAULT_STYLE` in `ae/ra_wipe_captions.jsx`. A project can override any of them with a `"style": {...}` object in its `captions.json`. Values are for a 1080-wide comp and scale with comp width.
 
-## Use
+- **Text:** Futura Bold Oblique (`Futura-BoldOblique`), all caps, white, 31.3 px. A 0.55 px `Simple Choker` (`RA Stroke Slim`) slims the stems a little.
+- **Placement:** line 1's cap top at y = 626.5, centred at x = 540, second line 36 px below. One line up to 790 px wide, otherwise a bottom-heavy two-line split (the same rule as `src/layout.ts`).
+- **Glow:** dark grey `#3D3D3D` with no hard outline, built from stacked `Drop Shadow` effects. It matches CapCut's glow at Intensity 80% and Range 90%.
 
-From the repo root, with CapCut **closed or the draft copied out first**:
+  | Effect | Distance | Softness | Opacity | `style` keys |
+  |---|---|---|---|---|
+  | `RA Glow Core` | 0 | 12 px | 100% | `rimBlur`, `rimOpacity` |
+  | `RA Drop` | 2.83 px at 135° (2 px right, 2 px down) | 7 px | 85% | `shadowX/Y`, `shadowBlur`, `shadowOpacity` |
+  | `RA Glow Range 1` + `2` | 0 | 46 px | 100% + 55% | `glowBlur`, `glowOpacity` (1.55) |
+
+  An opacity above 1 adds another full-strength copy of that layer, so the glow gets denser without getting harder. Opacity 0 turns a layer off.
+- **Motion:**
+  - **Grow:** each caption scales smoothly from 100% to 108% while it's up (`scaleGrow`). In two-line captions the line pitch grows with it.
+  - **Letter spacing:** widens from 1.2 to 4.2 px per character (`trackStart`, `trackEnd`) through the `RA Tracking` text animator.
+  - **Reveal:** a soft left-to-right front, timed to each caption's words, with a ~50% ghost of the next words ahead of it. It finishes about 72% of the way through the caption.
+  - **Erase:** wipes out left to right, line by line.
+
+## After Effects 2023 workflow (default)
+
+1. **Get `captions.json`.** For a new edit, Claude writes it with the edit (the project's caption builder, or `capcut_to_captions.py` below). If the CapCut polish changed any narration timing, rebuild it from the polished draft with `capcut_to_captions.py`.
+2. **Export from CapCut:** a clean, caption-free 1080×1080, 30 fps, 20–30 Mbps `.mp4` with the final mix (about −8 to −9 LUFS, −1 dBTP). Hide CapCut's auto-caption track first.
+3. **In After Effects 2023**, choose `File > Scripts > Run Script File...` and pick `tools/captions/ae/ra_wipe_captions.jsx`. Pick `captions.json`, then either:
+   - pick the CapCut `.mp4` when asked; this builds the `RA Short Final` comp with `RA Captions` on top at 0:00; or
+   - cancel that dialog to get a captions-only comp; or
+   - have a comp open and active before running the script; `RA Captions` goes on top of it.
+4. **Review and fix in `RA Captions`.** Each caption line is a Main text layer (`C12 ...`, or `C12_L1` / `C12_L2` for two lines) with a shy, locked `[Ghost]` layer just below it. The ghost copies the Main layer's text by expression.
+   - **Safe to change live:** a typo that keeps the line about the same width, and a layer's in or out point.
+   - **Re-run the script instead:** for a reworded line, a different line break, or a timing change of more than a frame or two. The reveal and erase keyframes are computed from each line's measured width and word times, so they won't follow a big text change. Fix the text in `captions.json` or `overrides.json` and run the script again.
+   - **Don't reorder or insert layers inside `RA Captions`.** Each ghost reads the layer directly above it (`index - 1`), so a layer moved between them makes the ghost show the wrong text.
+5. **Keep the audio at 0 dB** in `RA Short Final` so the CapCut mix passes through unchanged.
+6. **Export once:** add `RA Short Final` to the Render Queue as H.264 and render the final `.mp4`. AE re-encodes the audio, so check its loudness (`ffmpeg -i final.mp4 -af ebur128=peak=true -f null -`): about −8 to −9 LUFS integrated, true peak at or below −1 dBTP. That exact file is the one that goes to the Gate 5 Private-upload test.
+
+A full Short builds in about 25 s ([measured]: Gods of Egypt, 89 captions, 127 lines, 254 layers). The Remotion overlay took about 15 minutes.
+
+### Saving an `.ffx` preset for one-off text
+
+The script handles line wrapping and word-timed reveals. For a single hand-made text layer you can carry the look over with a preset:
+
+1. Run the script once, open `RA Captions` and select a Main layer.
+2. Ctrl-select `Text > Animators > RA Tracking`, the effects (`RA Stroke Slim`, `RA Glow Core`, `RA Drop`, `RA Glow Range 1`, `RA Glow Range 2`, `RA Reveal`, `RA Erase`) and, for the grow, `Transform > Scale` and `Position`.
+3. Choose `Animation > Save Animation Preset...` and save it as `RA_Movie_Recaps_Caption.ffx` in your AE User Presets folder.
+
+The tracking, reveal, erase and grow keyframes come over at that caption's timing, so stretch them to the new layer's length. The reveal stays a plain wipe, not word-timed.
+
+### Font and performance
+
+- **Font:** Futura is a commercial typeface and isn't in the repo. AE loads `Futura-BoldOblique` from the Windows user fonts (`%LOCALAPPDATA%\Microsoft\Windows\Fonts\futura-bold-oblique.otf`). If it's missing, the script falls back to Jost ExtraBold Italic, then Arial Bold Italic; the closing alert names the font it used, so check it.
+- **Disk cache and preview:** set `Edit > Preferences > Media & Disk Cache` to `D:` to keep `C:` clear. Scrub at Half resolution, and switch to Full only to check the glow on bright frames.
+
+## `capcut_to_captions.py`: caption timings from a CapCut draft
+
+From the repo root, with CapCut **closed or the draft copied out first**. `overrides.json` is optional; it holds drops and text fixes.
 
 ```bash
-# 1. Caption timings from the CapCut draft (auto-captions). overrides.json is optional: drops and text fixes.
 uv run python tools/captions/capcut_to_captions.py "<draft folder>/draft_content.json" \
   --out <project>/captions/captions.json --overrides <project>/captions/overrides.json
+```
 
-# 2. Transparent overlay (ProRes 4444 with alpha, settings in remotion.config.ts). Use absolute paths.
+It takes each caption's start and end from CapCut, and uses CapCut's word timings for the rhythm inside a caption. Where those timings are stale (CapCut doesn't update them when it splits a caption), they're re-based, scaled, or replaced by an even split, and the script logs which.
+
+## Remotion overlay (fallback)
+
+Use this only when After Effects isn't available. It renders a transparent 1080×1080 overlay to lay over the CapCut edit. **It still has the 2026-12-05 look** (`src/style.ts`): three black layers (a drop shadow at 2 px, 4 px blur, 60%; a rim at 2 px blur, 1.8; a haze at 14 px blur, 90%), letter spacing 0 → 4.2 px, and no grow or stroke trim. It doesn't match the current brand look.
+
+Without a licensed Futura at `public/fonts/futura-bold-oblique.otf` (gitignored), it falls back to Jost ExtraBold Italic sized to the same cap height.
+
+```bash
+# Transparent overlay (ProRes 4444 with alpha, settings in remotion.config.ts). Use absolute paths.
 cd tools/captions && npm install   # first time only
 npx remotion render src/index.ts WipeCaptions "<abs project>/out/captions_overlay_prores4444.mov" --props="<abs project>/captions/captions.json"
 
-# 3. The CapCut copy: QuickTime Animation (qtrle, argb), same size, fps and length.
+# The CapCut copy: QuickTime Animation (qtrle, argb), same size, fps and length.
 ffmpeg -i "<abs project>/out/captions_overlay_prores4444.mov" -map 0 -c:v qtrle -pix_fmt argb -c:a aac \
   "<abs project>/out/alpha_full/full_qtrle.mov"
 ```
 
-Then in CapCut, put the qtrle `.mov` on a track above the video at 0:00 and hide the auto-caption track.
-
-To judge the look before a full render, add `--frames=0-299` (the first 10 s) to step 2 and lay the result over the picture: `ffmpeg -i <picture> -i <overlay.mov> -filter_complex "[0:v]scale=1080:1080[b];[b][1:v]overlay=shortest=1" ...`.
-
-- The captions are baked into the overlay. To change a word or a timing, edit the captions in CapCut (or `overrides.json`) and run all three steps again. A 3-minute Short takes about 15 minutes to render on 4 cores.
-- If the narration timing changes, the overlay has to be re-rendered.
-
-`npx remotion studio` previews the composition with demo captions.
+In CapCut, put the qtrle `.mov` on a track above the video at 0:00 and hide the auto-caption track. The captions are baked in: any word or timing change means rendering again, which takes about 15 minutes for a 3-minute Short on 4 cores. Add `--frames=0-299` to render only the first 10 s. `npx remotion studio` previews the composition with demo captions.
 
 ## Files
 
-- `capcut_to_captions.py`: draft → props JSON. It uses each caption's start and end from CapCut. CapCut's word timings set the rhythm inside a caption. Where they're stale (CapCut doesn't update them when it splits a caption), they're re-based, scaled, or replaced by an even split, and the script logs which.
-- `src/WipeCaptions.tsx`: the composition (reveal, ghost, tracking, erase).
-- `src/layout.ts`: text measurement and line breaking (one line up to 790 px, else a bottom-heavy two-line split).
-- `src/style.ts`: calibrated values.
-- `ae/ra_wipe_captions.jsx`: After Effects 2023 ExtendScript generator for live, editable caption layers.
-
-## After Effects 2023 workflow (live editable captions)
-
-Instead of burning a separate Remotion overlay `.mov` for CapCut, you can finish the edit in CapCut and add live, editable Ra-style captions (plus any AE presets) in After Effects 2023 before doing a single final export.
-
-### 1. CapCut to After Effects steps
-
-1. **Finish cut and audio mix in CapCut**, generate `captions.json` with `capcut_to_captions.py` (above), and export a clean caption-free `1080x1080`, `30 fps`, high-bitrate (`20-30 Mbps`) `.mp4` from CapCut.
-2. **Open After Effects 2023**, choose `File > Scripts > Run Script File...`, and select `tools/captions/ae/ra_wipe_captions.jsx`.
-3. **Pick `captions.json`**, then either:
-   - select your exported CapCut `.mp4` when prompted (creates `"RA Short Final"` with `"RA Captions"` overlaid at `0:00`), or
-   - run the script while an existing comp is already open and active (overlays `"RA Captions"` on top of it).
-4. **Review and tweak live:** open `"RA Captions"` to fix any typo, line break, or layer in/out timing directly on the visible Main text layers (the linked shy `[Ghost]` layers update automatically via expression). Leave audio at `0 dB` in `"RA Short Final"` so the `-8 to -9 LUFS / -1 dBTP` CapCut mix stays exact.
-5. **Export once and run Gate 5:** add `"RA Short Final"` to AE 2023's Render Queue (`H.264`), export the final `.mp4`, and run the mandatory Gate 5 Private-upload YouTube Checks test on that exact exported file.
-
-### 2. Saving a reusable `.ffx` Animation Preset
-
-After running `ra_wipe_captions.jsx` once, you can save the Ra caption look as a 1-click AE preset for manual one-off text layers:
-
-1. Open `"RA Captions"` and select any Main caption layer (`C1 ...`).
-2. Hold `Ctrl` and select both `Text > Animators > RA Tracking` and the `Effects` group (`RA Rim`, `RA Drop`, `RA Haze`, `RA Reveal`, `RA Erase`).
-3. Choose `Animation > Save Animation Preset...` and save as `RA_Movie_Recaps_Caption.ffx` in your AE User Presets folder.
-
-Note: a `.ffx` preset transfers the look and tracking/wipe stack onto manual layers, whereas `ra_wipe_captions.jsx` handles bottom-heavy 2-line wrapping and word-timed reveal/ghost curves automatically from `captions.json`.
-
-### 3. Font and PC performance tips
-
-- **Font:** After Effects loads `Futura-BoldOblique` from Windows user fonts (`%LOCALAPPDATA%\Microsoft\Windows\Fonts\futura-bold-oblique.otf`), falling back to `Jost ExtraBold Italic` or `Arial Bold Italic` if absent.
-- **Disk Cache & preview:** Set `Edit > Preferences > Media & Disk Cache` to `D:` (keeping `C:` clear) and scrub timelines at **Half** resolution, switching to **Full** only to inspect shadow/glow legibility on bright frames.
-- **Calibration reference (for Claude review):** `niches/movie-recaps/research/2026-12-08-ae-caption-calibration/README.md` (`sbs_dark.png`, `sbs_sand.png`, and `gods-of-egypt` 89-caption smoke benchmark).
-
+- `ae/ra_wipe_captions.jsx`: the After Effects 2023 generator (ExtendScript, ES3).
+- `capcut_to_captions.py`: CapCut draft → `captions.json`.
+- `src/WipeCaptions.tsx`, `src/layout.ts`, `src/style.ts`: the Remotion fallback (composition, line breaking, 2026-12-05 style values).
