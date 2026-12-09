@@ -52,13 +52,13 @@ The style changed between eras. Their 2021 videos were 98.9% hard cuts with no d
 - **Keep the native aspect ratio.** Scope films keep their `2.35:1` pure `#000000` bars (132 px top and bottom at 1080p). Never crop scope to fill 16:9 and never use blurred sidebars.
 - **No global LUT, no added grain or vignette.** Leave each film's grade alone.
 - **No artificial zoom keyframes, no mirroring, native `1.00×` speed.** (Rulebook G2.5 allows moving zooms for polish; the brand look doesn't use them. Mirroring is allowed only for eyeline continuity.)
-- **No freeze frames** as filler (the user rejected them; see memory). Density breaks come from the brand-approved devices in brand/long-form.md §6.
+- **No freeze frames** (the user rejected them).
 
 ### 2.4 Censorship FX (monetization safety)
 
 - **Graphic violence, blood, corpses:** convert the whole shot to **0% saturation black-and-white** for exactly that shot (`hue=s=0`), cutting back to color on the next safe shot. Expect ~16 segments / ~3–4% of runtime on a typical thriller, up to ~12% on zombie/gore titles.
 - **Gore you want to keep in color:** a **soft feathered Gaussian spot blur** (oval or freeform mask) over the wound or body. **Never pixelate/mosaic.**
-- **Tooling gap:** `render.py` has no per-clip color or blur filter yet. Apply these in the CapCut/JianYing draft (`export_jianying.py`) or pre-render the affected clip with ffmpeg (`-vf hue=s=0`) and point the timeline at that file. Log every censored window in `EDIT_PLAN.md`.
+- **How:** apply the B&W or blur on the clip in ChatCut, or pre-render the affected clip with ffmpeg (`-vf hue=s=0`) and place that file. Log every censored window in `EDIT_PLAN.md`.
 
 ### 2.5 Shot order and camera angles
 
@@ -85,20 +85,20 @@ No captions, no word-by-word subtitles, no lower-third bars, no callout boxes, n
 
 | Element | Content | Position (1080p) | Timing |
 |---|---|---|---|
-| **1. Intro title card** | `Movie Title (YYYY)`, Title Case | Centered inside the bottom letterbox bar (`y ≈ 93.8%`); ~54 px | Fade in from 0.5 s over 0.4 s, hold, fade out by ~4.0 s. No motion. |
+| **1. Intro title card** (competitor only; Ra removed it 2026-12-09, no film name in the video) | `Movie Title (YYYY)`, Title Case | Centered inside the bottom letterbox bar (`y ≈ 93.8%`); ~54 px | Fade in from 0.5 s over 0.4 s, hold, fade out by ~4.0 s. No motion. |
 | **2. Character name tags** | First name only, first appearance only | **Anchored next to that character** (shoulder/torso/chin), not a fixed subtitle line; two characters get two tags at their own positions | 0.25 s opacity fade-in **on the exact word** the narrator says the name; exit on the shot cut. |
 | **3. Corner watermark** | Brand watermark (brand/long-form.md) | Bottom-right **inside the picture** (just above the bottom bar, ~2% right inset) | **Withheld for the hook**; appears ~60–90 s in and stays until the end card. |
 | **4. End card** | Brand end card (brand/long-form.md) | Solid black; middle 21–78% of the height left empty for YouTube end-screen elements | ~9–10 s; the final clip fades to black into it. |
 
-Implement name tags and the title card as `overlays[]` PNGs with a `rect` (see `video-editor/references/timeline-schema.md`) or directly in CapCut. Verify placement on a `frames.py` contact sheet: tags must not cover faces.
+Ra builds name tags in Remotion (`brand/motion/`) as transparent overlays placed in ChatCut. Tags must not cover faces (Gemini checks on its watch).
 
 ---
 
 ## 6. Editing QC Checklist (add to the Gate 2 / Gate 4 logs)
 
 - [ ] Median shot ~1.5 s; ~75–80% < 2 s; ~94% < 3 s; a few 3–6 s holds, not a uniform 1–2 s grid
-- [ ] Copyright gate run: `check.py` `copyright_cut_safety` passes, **or**, on The Intouchables (100% Movie Recaps style), its numbers (longest clip, skips under 3 s) are logged in `EDIT_PLAN.md`
-- [ ] Final export (after the CapCut polish) cleared YouTube Checks as a Private upload
+- [ ] Copyright gate run: `chatcut_check.py` passes on the ChatCut timeline, **or**, on The Intouchables (100% Movie Recaps style), its `--report-only` numbers are logged in `EDIT_PLAN.md`
+- [ ] Final ChatCut export cleared YouTube Checks as a Private upload
 - [ ] Hook (0–30 s) cut faster than the body
 - [ ] ~75–80% hard cuts, ~20–25% 4–5 frame dissolves (mid-scene, mid-sentence); nothing ≥ 0.5 s; fades only at open, act breaks, end card
 - [ ] Camera angle changes on ~94% of cuts; no 3 same-angle shots in a row; travel, action and cause → effect in film order
@@ -108,7 +108,7 @@ Implement name tags and the title card as `overlays[]` PNGs with a `rect` (see `
 - [ ] Watermark absent during the hook, present after
 - [ ] No original movie audio; one licensed bed 20–24 dB under the voice; no SFX; no silence ≥ 1.0 s
 - [ ] Loudness per brand/long-form.md §7
-- [ ] COPYRIGHT_SAFETY Gates 2–4 logged (G2.3 shot order and G2.4 density; not on The Intouchables, which follows Movie Recaps' style 100%)
+- [ ] COPYRIGHT_SAFETY Gates 2–4 logged
 
 ## 7. Anti-Patterns (the competitor never does these)
 

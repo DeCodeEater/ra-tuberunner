@@ -30,17 +30,17 @@ These are `DEFAULT_STYLE` in `ae/ra_wipe_captions.jsx`. A project can override a
 
 ## After Effects 2023 workflow (default)
 
-1. **Get `captions.json`.** For a new edit, Claude writes it with the edit (the project's caption builder, or `capcut_to_captions.py` below). If the CapCut polish changed any narration timing, rebuild it from the polished draft with `capcut_to_captions.py`.
-2. **Export from CapCut:** a clean, caption-free 1080×1080, 30 fps, 20–30 Mbps `.mp4` with the final mix (about −8 to −9 LUFS, −1 dBTP). Hide CapCut's auto-caption track first.
+1. **Get `captions.json`.** Claude writes it with the edit (the project's caption builder). If the user's ChatCut pass moved any narration, Claude re-times it to the narration clips' new start frames on the ChatCut timeline. (`capcut_to_captions.py` below rebuilds it from an old CapCut draft.)
+2. **Export from ChatCut** (the editor of record since 2026-12-09): a clean, caption-free 1080×1080, 30 fps, 20–30 Mbps `.mp4` with the final mix (about −8 to −9 LUFS, −1 dBTP). Make sure no caption track is enabled.
 3. **In After Effects 2023**, choose `File > Scripts > Run Script File...` and pick `tools/captions/ae/ra_wipe_captions.jsx`. Pick `captions.json`, then either:
-   - pick the CapCut `.mp4` when asked; this builds the `RA Short Final` comp with `RA Captions` on top at 0:00; or
+   - pick the exported `.mp4` when asked; this builds the `RA Short Final` comp with `RA Captions` on top at 0:00; or
    - cancel that dialog to get a captions-only comp; or
    - have a comp open and active before running the script; `RA Captions` goes on top of it.
 4. **Review and fix in `RA Captions`.** Each caption line is a Main text layer (`C12 ...`, or `C12_L1` / `C12_L2` for two lines) with a shy, locked `[Ghost]` layer just below it. The ghost copies the Main layer's text by expression.
    - **Safe to change live:** a typo that keeps the line about the same width, and a layer's in or out point.
    - **Re-run the script instead:** for a reworded line, a different line break, or a timing change of more than a frame or two. The reveal and erase keyframes are computed from each line's measured width and word times, so they won't follow a big text change. Fix the text in `captions.json` or `overrides.json` and run the script again.
    - **Don't reorder or insert layers inside `RA Captions`.** Each ghost reads the layer directly above it (`index - 1`), so a layer moved between them makes the ghost show the wrong text.
-5. **Keep the audio at 0 dB** in `RA Short Final` so the CapCut mix passes through unchanged.
+5. **Keep the audio at 0 dB** in `RA Short Final` so the exported mix passes through unchanged.
 6. **Export once:** add `RA Short Final` to the Render Queue as H.264 and render the final `.mp4`. AE re-encodes the audio, so check its loudness (`ffmpeg -i final.mp4 -af ebur128=peak=true -f null -`): about −8 to −9 LUFS integrated, true peak at or below −1 dBTP. That exact file is the one that goes to the Gate 5 Private-upload test.
 
 A full Short builds in about 25 s ([measured]: Gods of Egypt, 89 captions, 127 lines, 254 layers). The Remotion overlay took about 15 minutes.

@@ -90,11 +90,11 @@ Found by the user on 2026-12-09.
 Clip lengths, skips and shot order follow Movie Recaps instead.
 
 **Kept (user decision):**
-- The brand: chapter cards (silent, with stings), name tags, title card, watermark, end card, fonts, the music bed and its levels.
+- The brand: chapter cards (silent, with stings), name tags, watermark, end card, fonts, the music bed and its levels. No title card (no film name anywhere in the video, user 2026-12-09).
 - Full narration with no film audio, and footage that matches each line.
 - No logos or credits; black-and-white for gore.
 - **No public release unless the final export clears YouTube Checks as a Private upload.**
-- `check.py` still runs, but to **record** numbers rather than block anything. Log the longest clip, the clips ≥ 2 s, and the forward skips < 3 s in `EDIT_PLAN.md`, so a claim can be traced to its likely cause.
+- `chatcut_check.py --report-only` still runs, but to **record** numbers rather than block anything. Log the longest clip, the clips ≥ 2 s, and the forward skips < 3 s in `EDIT_PLAN.md`, so a claim can be traced to its likely cause.
 
 **The test:**
 - Upload the Movie Recaps-style cut and cut v2.1 (the control, built to our rules) as Private, and run Checks on both.

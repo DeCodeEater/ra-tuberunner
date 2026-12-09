@@ -23,6 +23,6 @@ Example (labelled competitor text; don't reuse): *"In a post-apocalyptic world, 
 
 - **Line 1:** one original, spoiler-free premise sentence, ~150–170 characters, so it fits above "...more". It complements the title instead of repeating it.
 - **Then:** the channel's own links (channel brand decides which).
-- **Film identification:** the competitor omits it here and shows `Movie Title (YYYY)` on the intro title card instead (see [visual-editing.md](visual-editing.md) §3). Whether to add it to the description is a channel brand decision.
+- **Film identification:** the competitor omits it here and shows `Movie Title (YYYY)` on an intro title card instead (Ra has no title card: no film name anywhere in the video) (see [visual-editing.md](visual-editing.md) §3). Whether to add it to the description is a channel brand decision.
 - **Hashtags, tags, chapters:** not needed to compete in this niche. Leave them out unless the channel brand says otherwise.
 - **Copyright (G1.8):** never "Full Movie", "Watch Free", "Free Download", or similar piracy-style terms in the title, description, or tags.

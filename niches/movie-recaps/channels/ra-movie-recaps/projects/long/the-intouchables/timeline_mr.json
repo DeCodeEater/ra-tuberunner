@@ -1,0 +1,6181 @@
+{
+ "schema_version": 1,
+ "meta": {
+  "title": "The Intouchables (2011) long-form, Movie Recaps-style cut",
+  "built_by": "build_timeline_mr.py",
+  "editor": "ChatCut desktop (picture V1, narration A1, music A2)"
+ },
+ "canvas": {
+  "width": 1920,
+  "height": 1080,
+  "fps": "30/1",
+  "viewport": {
+   "x": 0.0,
+   "y": 0.0,
+   "w": 1.0,
+   "h": 1.0,
+   "fit": "cover"
+  }
+ },
+ "sources": {
+  "s1": "D:\\Movies\\Movies\\The Intouchables 2011 1080p 10bit BluRay x265 HEVC Hindi.mkv"
+ },
+ "video": [
+  {
+   "id": "v000",
+   "source": "s1",
+   "in": 483.3333,
+   "out": 484.8,
+   "timeline_start": 0.0,
+   "audio": "mute",
+   "row": "h01"
+  },
+  {
+   "id": "v001",
+   "source": "s1",
+   "in": 485.5,
+   "out": 486.8,
+   "timeline_start": 1.4667,
+   "audio": "mute",
+   "row": "h01"
+  },
+  {
+   "id": "v002",
+   "source": "s1",
+   "in": 492.75,
+   "out": 493.95,
+   "timeline_start": 2.7667,
+   "audio": "mute",
+   "row": "h01"
+  },
+  {
+   "id": "v003",
+   "source": "s1",
+   "in": 496.7083,
+   "out": 498.775,
+   "timeline_start": 3.9667,
+   "audio": "mute",
+   "row": "h01"
+  },
+  {
+   "id": "v004",
+   "source": "s1",
+   "in": 502.0,
+   "out": 502.8667,
+   "timeline_start": 6.0333,
+   "audio": "mute",
+   "row": "h02"
+  },
+  {
+   "id": "v005",
+   "source": "s1",
+   "in": 514.7083,
+   "out": 515.8416,
+   "timeline_start": 6.9,
+   "audio": "mute",
+   "row": "h02"
+  },
+  {
+   "id": "v006",
+   "source": "s1",
+   "in": 529.4167,
+   "out": 530.8834,
+   "timeline_start": 8.0333,
+   "audio": "mute",
+   "row": "h02"
+  },
+  {
+   "id": "v007",
+   "source": "s1",
+   "in": 546.2083,
+   "out": 547.5416,
+   "timeline_start": 9.5,
+   "audio": "mute",
+   "row": "h02"
+  },
+  {
+   "id": "v008",
+   "source": "s1",
+   "in": 531.9167,
+   "out": 533.05,
+   "timeline_start": 10.8333,
+   "audio": "mute",
+   "row": "h03"
+  },
+  {
+   "id": "v009",
+   "source": "s1",
+   "in": 524.7917,
+   "out": 525.7917,
+   "timeline_start": 11.9667,
+   "audio": "mute",
+   "row": "h03"
+  },
+  {
+   "id": "v010",
+   "source": "s1",
+   "in": 526.7083,
+   "out": 528.5083,
+   "timeline_start": 12.9667,
+   "audio": "mute",
+   "row": "h03"
+  },
+  {
+   "id": "v011",
+   "source": "s1",
+   "in": 533.4583,
+   "out": 534.7583,
+   "timeline_start": 14.7667,
+   "audio": "mute",
+   "row": "h03"
+  },
+  {
+   "id": "v012",
+   "source": "s1",
+   "in": 535.8333,
+   "out": 537.4666,
+   "timeline_start": 16.0667,
+   "audio": "mute",
+   "row": "h03"
+  },
+  {
+   "id": "v013",
+   "source": "s1",
+   "in": 585.625,
+   "out": 587.125,
+   "timeline_start": 17.7,
+   "audio": "mute",
+   "row": "h04"
+  },
+  {
+   "id": "v014",
+   "source": "s1",
+   "in": 579.0833,
+   "out": 580.1833,
+   "timeline_start": 19.2,
+   "audio": "mute",
+   "row": "h04"
+  },
+  {
+   "id": "v015",
+   "source": "s1",
+   "in": 581.625,
+   "out": 582.625,
+   "timeline_start": 20.3,
+   "audio": "mute",
+   "row": "h04"
+  },
+  {
+   "id": "v016",
+   "source": "s1",
+   "in": 592.4167,
+   "out": 593.7167,
+   "timeline_start": 21.3,
+   "audio": "mute",
+   "row": "h04"
+  },
+  {
+   "id": "v017",
+   "source": "s1",
+   "in": 598.2083,
+   "out": 600.2083,
+   "timeline_start": 22.6,
+   "audio": "mute",
+   "row": "h05"
+  },
+  {
+   "id": "v018",
+   "source": "s1",
+   "in": 606.5,
+   "out": 607.2,
+   "timeline_start": 24.6,
+   "audio": "mute",
+   "row": "h05"
+  },
+  {
+   "id": "v019",
+   "source": "s1",
+   "in": 611.625,
+   "out": 613.225,
+   "timeline_start": 25.3,
+   "audio": "mute",
+   "row": "h05"
+  },
+  {
+   "id": "v020",
+   "source": "s1",
+   "in": 614.0,
+   "out": 615.1333,
+   "timeline_start": 26.9,
+   "audio": "mute",
+   "row": "h05"
+  },
+  {
+   "id": "v021",
+   "source": "s1",
+   "in": 621.2083,
+   "out": 621.975,
+   "timeline_start": 28.0333,
+   "audio": "mute",
+   "row": "h05"
+  },
+  {
+   "id": "v022",
+   "source": "s1",
+   "in": 686.2083,
+   "out": 687.2083,
+   "timeline_start": 28.8,
+   "audio": "mute",
+   "row": "h06"
+  },
+  {
+   "id": "v023",
+   "source": "s1",
+   "in": 688.2083,
+   "out": 690.2083,
+   "timeline_start": 29.8,
+   "audio": "mute",
+   "row": "h06"
+  },
+  {
+   "id": "v024",
+   "source": "s1",
+   "in": 702.2083,
+   "out": 704.0083,
+   "timeline_start": 31.8,
+   "audio": "mute",
+   "row": "h06"
+  },
+  {
+   "id": "v025",
+   "source": "s1",
+   "in": 695.3333,
+   "out": 696.1333,
+   "timeline_start": 33.6,
+   "audio": "mute",
+   "row": "h06"
+  },
+  {
+   "id": "v026",
+   "source": "s1",
+   "in": 631.625,
+   "out": 632.725,
+   "timeline_start": 34.4,
+   "audio": "mute",
+   "row": "h07"
+  },
+  {
+   "id": "v027",
+   "source": "s1",
+   "in": 634.625,
+   "out": 636.025,
+   "timeline_start": 35.5,
+   "audio": "mute",
+   "row": "h07"
+  },
+  {
+   "id": "v028",
+   "source": "s1",
+   "in": 645.2083,
+   "out": 646.5083,
+   "timeline_start": 36.9,
+   "audio": "mute",
+   "row": "h07"
+  },
+  {
+   "id": "v029",
+   "source": "s1",
+   "in": 710.2083,
+   "out": 711.4083,
+   "timeline_start": 38.2,
+   "audio": "mute",
+   "row": "h07"
+  },
+  {
+   "id": "v030",
+   "source": "s1",
+   "in": 713.3333,
+   "out": 714.4333,
+   "timeline_start": 39.4,
+   "audio": "mute",
+   "row": "h07"
+  },
+  {
+   "id": "v031",
+   "source": "s1",
+   "in": 721.5417,
+   "out": 722.8417,
+   "timeline_start": 40.5,
+   "audio": "mute",
+   "row": "h08"
+  },
+  {
+   "id": "v032",
+   "source": "s1",
+   "in": 735.9167,
+   "out": 736.6167,
+   "timeline_start": 41.8,
+   "audio": "mute",
+   "row": "h08"
+  },
+  {
+   "id": "v033",
+   "source": "s1",
+   "in": 750.7083,
+   "out": 752.5083,
+   "timeline_start": 42.5,
+   "audio": "mute",
+   "row": "h08"
+  },
+  {
+   "id": "v034",
+   "source": "s1",
+   "in": 756.125,
+   "out": 757.3917,
+   "timeline_start": 44.3,
+   "audio": "mute",
+   "row": "h08"
+  },
+  {
+   "id": "v035",
+   "source": "s1",
+   "in": 778.7917,
+   "out": 779.4917,
+   "timeline_start": 45.5667,
+   "audio": "mute",
+   "row": "h09"
+  },
+  {
+   "id": "v036",
+   "source": "s1",
+   "in": 780.625,
+   "out": 781.7583,
+   "timeline_start": 46.2667,
+   "audio": "mute",
+   "row": "h09"
+  },
+  {
+   "id": "v037",
+   "source": "s1",
+   "in": 813.625,
+   "out": 814.325,
+   "timeline_start": 47.4,
+   "audio": "mute",
+   "row": "h09"
+  },
+  {
+   "id": "v038",
+   "source": "s1",
+   "in": 823.9167,
+   "out": 824.9167,
+   "timeline_start": 48.1,
+   "audio": "mute",
+   "row": "h09"
+  },
+  {
+   "id": "v039",
+   "source": "s1",
+   "in": 923.125,
+   "out": 925.125,
+   "timeline_start": 49.1,
+   "audio": "mute",
+   "row": "h09"
+  },
+  {
+   "id": "v040",
+   "source": "s1",
+   "in": 925.625,
+   "out": 926.2583,
+   "timeline_start": 51.1,
+   "audio": "mute",
+   "row": "h09"
+  },
+  {
+   "id": "v041",
+   "source": "s1",
+   "in": 939.0833,
+   "out": 940.0833,
+   "timeline_start": 51.7333,
+   "audio": "mute",
+   "row": "h10"
+  },
+  {
+   "id": "v042",
+   "source": "s1",
+   "in": 941.5417,
+   "out": 942.4084,
+   "timeline_start": 52.7333,
+   "audio": "mute",
+   "row": "h10"
+  },
+  {
+   "id": "v043",
+   "source": "s1",
+   "in": 956.4167,
+   "out": 958.0167,
+   "timeline_start": 53.6,
+   "audio": "mute",
+   "row": "h10"
+  },
+  {
+   "id": "v044",
+   "source": "s1",
+   "in": 1010.625,
+   "out": 1012.225,
+   "timeline_start": 55.2,
+   "audio": "mute",
+   "row": "h10"
+  },
+  {
+   "id": "v045",
+   "source": "s1",
+   "in": 1165.2083,
+   "out": 1166.5083,
+   "timeline_start": 56.8,
+   "audio": "mute",
+   "row": "h11"
+  },
+  {
+   "id": "v046",
+   "source": "s1",
+   "in": 1172.8333,
+   "out": 1174.4333,
+   "timeline_start": 58.1,
+   "audio": "mute",
+   "row": "h11"
+  },
+  {
+   "id": "v047",
+   "source": "s1",
+   "in": 1184.3333,
+   "out": 1185.4666,
+   "timeline_start": 59.7,
+   "audio": "mute",
+   "row": "h11"
+  },
+  {
+   "id": "v048",
+   "source": "s1",
+   "in": 1200.2083,
+   "out": 1201.575,
+   "timeline_start": 60.8333,
+   "audio": "mute",
+   "row": "h11"
+  },
+  {
+   "id": "v049",
+   "source": "s1",
+   "in": 1214.0417,
+   "out": 1215.175,
+   "timeline_start": 62.2,
+   "audio": "mute",
+   "row": "h12"
+  },
+  {
+   "id": "v050",
+   "source": "s1",
+   "in": 1226.2083,
+   "out": 1228.2083,
+   "timeline_start": 63.3333,
+   "audio": "mute",
+   "row": "h12"
+  },
+  {
+   "id": "v051",
+   "source": "s1",
+   "in": 1263.7917,
+   "out": 1264.7917,
+   "timeline_start": 65.3333,
+   "audio": "mute",
+   "row": "h12"
+  },
+  {
+   "id": "v052",
+   "source": "s1",
+   "in": 1270.8333,
+   "out": 1272.4333,
+   "timeline_start": 66.3333,
+   "audio": "mute",
+   "row": "h12"
+  },
+  {
+   "id": "v053",
+   "source": "s1",
+   "in": 1277.0417,
+   "out": 1278.1084,
+   "timeline_start": 67.9333,
+   "audio": "mute",
+   "row": "h12"
+  },
+  {
+   "id": "v054",
+   "source": "s1",
+   "in": 1289.5,
+   "out": 1290.8,
+   "timeline_start": 69.0,
+   "audio": "mute",
+   "row": "h13"
+  },
+  {
+   "id": "v055",
+   "source": "s1",
+   "in": 1291.125,
+   "out": 1292.2583,
+   "timeline_start": 70.3,
+   "audio": "mute",
+   "row": "h13"
+  },
+  {
+   "id": "v056",
+   "source": "s1",
+   "in": 1300.3333,
+   "out": 1301.6333,
+   "timeline_start": 71.4333,
+   "audio": "mute",
+   "row": "h13"
+  },
+  {
+   "id": "v057",
+   "source": "s1",
+   "in": 1304.8333,
+   "out": 1306.0666,
+   "timeline_start": 72.7333,
+   "audio": "mute",
+   "row": "h13"
+  },
+  {
+   "id": "v058",
+   "source": "s1",
+   "in": 1294.9167,
+   "out": 1296.05,
+   "timeline_start": 73.9667,
+   "audio": "mute",
+   "row": "h14"
+  },
+  {
+   "id": "v059",
+   "source": "s1",
+   "in": 1309.2083,
+   "out": 1310.8083,
+   "timeline_start": 75.1,
+   "audio": "mute",
+   "row": "h14"
+  },
+  {
+   "id": "v060",
+   "source": "s1",
+   "in": 1316.3333,
+   "out": 1317.3333,
+   "timeline_start": 76.7,
+   "audio": "mute",
+   "row": "h14"
+  },
+  {
+   "id": "v061",
+   "source": "s1",
+   "in": 1313.8333,
+   "out": 1314.9333,
+   "timeline_start": 77.7,
+   "audio": "mute",
+   "row": "h14"
+  },
+  {
+   "id": "v062",
+   "source": "s1",
+   "in": 1330.2083,
+   "out": 1332.0083,
+   "timeline_start": 78.8,
+   "audio": "mute",
+   "row": "h15"
+  },
+  {
+   "id": "v063",
+   "source": "s1",
+   "in": 1327.125,
+   "out": 1328.125,
+   "timeline_start": 80.6,
+   "audio": "mute",
+   "row": "h15"
+  },
+  {
+   "id": "v064",
+   "source": "s1",
+   "in": 1332.4167,
+   "out": 1333.7167,
+   "timeline_start": 81.6,
+   "audio": "mute",
+   "row": "h15"
+  },
+  {
+   "id": "v065",
+   "source": "s1",
+   "in": 1328.5,
+   "out": 1329.8667,
+   "timeline_start": 82.9,
+   "audio": "mute",
+   "row": "h15"
+  },
+  {
+   "id": "v066",
+   "source": "s1",
+   "in": 1334.7083,
+   "out": 1337.6083,
+   "timeline_start": 84.2667,
+   "audio": "mute",
+   "row": "h16"
+  },
+  {
+   "id": "v067",
+   "source": "s1",
+   "in": 553.0,
+   "out": 554.4667,
+   "timeline_start": 87.1667,
+   "audio": "mute",
+   "row": "h16"
+  },
+  {
+   "id": "v068",
+   "source": "s1",
+   "in": 1349.0,
+   "out": 1350.2,
+   "timeline_start": 88.6333,
+   "audio": "mute",
+   "row": "h16"
+  },
+  {
+   "id": "v069",
+   "source": "s1",
+   "in": 1365.9583,
+   "out": 1367.5583,
+   "timeline_start": 89.8333,
+   "audio": "mute",
+   "row": "h17"
+  },
+  {
+   "id": "v070",
+   "source": "s1",
+   "in": 1368.5417,
+   "out": 1369.5417,
+   "timeline_start": 91.4333,
+   "audio": "mute",
+   "row": "h17"
+  },
+  {
+   "id": "v071",
+   "source": "s1",
+   "in": 1374.0417,
+   "out": 1376.6417,
+   "timeline_start": 92.4333,
+   "audio": "mute",
+   "row": "h17"
+  },
+  {
+   "id": "v072",
+   "source": "s1",
+   "in": 1382.2083,
+   "out": 1383.4083,
+   "timeline_start": 95.0333,
+   "audio": "mute",
+   "row": "h17"
+  },
+  {
+   "id": "v073",
+   "source": "s1",
+   "in": 1409.3333,
+   "out": 1411.3333,
+   "timeline_start": 96.2333,
+   "audio": "mute",
+   "row": "h18"
+  },
+  {
+   "id": "v074",
+   "source": "s1",
+   "in": 1437.5,
+   "out": 1438.5,
+   "timeline_start": 98.2333,
+   "audio": "mute",
+   "row": "h18"
+  },
+  {
+   "id": "v075",
+   "source": "s1",
+   "in": 1448.625,
+   "out": 1449.925,
+   "timeline_start": 99.2333,
+   "audio": "mute",
+   "row": "h18"
+  },
+  {
+   "id": "v076",
+   "source": "s1",
+   "in": 1457.5,
+   "out": 1459.4,
+   "timeline_start": 100.5333,
+   "audio": "mute",
+   "row": "h18"
+  },
+  {
+   "id": "v077",
+   "source": "s1",
+   "in": 1476.9167,
+   "out": 1478.5167,
+   "timeline_start": 102.4333,
+   "audio": "mute",
+   "row": "h19"
+  },
+  {
+   "id": "v078",
+   "source": "s1",
+   "in": 1484.8333,
+   "out": 1486.6333,
+   "timeline_start": 104.0333,
+   "audio": "mute",
+   "row": "h19"
+  },
+  {
+   "id": "v079",
+   "source": "s1",
+   "in": 1488.3333,
+   "out": 1489.9333,
+   "timeline_start": 105.8333,
+   "audio": "mute",
+   "row": "h19"
+  },
+  {
+   "id": "v080",
+   "source": "s1",
+   "in": 1493.5417,
+   "out": 1494.975,
+   "timeline_start": 107.4333,
+   "audio": "mute",
+   "row": "h19"
+  },
+  {
+   "id": "v081",
+   "source": "s1",
+   "in": 1535.0,
+   "out": 1535.7,
+   "timeline_start": 108.8667,
+   "audio": "mute",
+   "row": "h20"
+  },
+  {
+   "id": "v082",
+   "source": "s1",
+   "in": 1536.0,
+   "out": 1537.3,
+   "timeline_start": 109.5667,
+   "audio": "mute",
+   "row": "h20"
+  },
+  {
+   "id": "v083",
+   "source": "s1",
+   "in": 1542.0417,
+   "out": 1544.7084,
+   "timeline_start": 110.8667,
+   "audio": "mute",
+   "row": "h20"
+  },
+  {
+   "id": "v084",
+   "source": "s1",
+   "in": 1559.625,
+   "out": 1561.425,
+   "timeline_start": 113.5333,
+   "audio": "mute",
+   "row": "h21"
+  },
+  {
+   "id": "v085",
+   "source": "s1",
+   "in": 1565.625,
+   "out": 1567.525,
+   "timeline_start": 115.3333,
+   "audio": "mute",
+   "row": "h21"
+  },
+  {
+   "id": "v086",
+   "source": "s1",
+   "in": 1571.2083,
+   "out": 1573.0083,
+   "timeline_start": 117.2333,
+   "audio": "mute",
+   "row": "h21"
+  },
+  {
+   "id": "v087",
+   "source": "s1",
+   "in": 1594.7083,
+   "out": 1596.4083,
+   "timeline_start": 119.0333,
+   "audio": "mute",
+   "row": "h21"
+  },
+  {
+   "id": "v088",
+   "source": "s1",
+   "in": 1628.4583,
+   "out": 1629.5916,
+   "timeline_start": 120.7333,
+   "audio": "mute",
+   "row": "h22"
+  },
+  {
+   "id": "v089",
+   "source": "s1",
+   "in": 1630.7083,
+   "out": 1632.7083,
+   "timeline_start": 121.8667,
+   "audio": "mute",
+   "row": "h22"
+  },
+  {
+   "id": "v090",
+   "source": "s1",
+   "in": 1634.2083,
+   "out": 1634.9083,
+   "timeline_start": 123.8667,
+   "audio": "mute",
+   "row": "h22"
+  },
+  {
+   "id": "v091",
+   "source": "s1",
+   "in": 1642.625,
+   "out": 1644.8917,
+   "timeline_start": 124.5667,
+   "audio": "mute",
+   "row": "h22"
+  },
+  {
+   "id": "v092",
+   "source": "s1",
+   "in": 1651.7917,
+   "out": 1653.2584,
+   "timeline_start": 129.3333,
+   "audio": "mute",
+   "row": "n01"
+  },
+  {
+   "id": "v093",
+   "source": "s1",
+   "in": 1659.125,
+   "out": 1660.425,
+   "timeline_start": 130.8,
+   "audio": "mute",
+   "row": "n01"
+  },
+  {
+   "id": "v094",
+   "source": "s1",
+   "in": 1669.3333,
+   "out": 1670.8,
+   "timeline_start": 132.1,
+   "audio": "mute",
+   "row": "n01"
+  },
+  {
+   "id": "v095",
+   "source": "s1",
+   "in": 1671.125,
+   "out": 1672.425,
+   "timeline_start": 133.5667,
+   "audio": "mute",
+   "row": "n01"
+  },
+  {
+   "id": "v096",
+   "source": "s1",
+   "in": 1664.4167,
+   "out": 1666.7167,
+   "timeline_start": 134.8667,
+   "audio": "mute",
+   "row": "n01"
+  },
+  {
+   "id": "v097",
+   "source": "s1",
+   "in": 1682.7083,
+   "out": 1684.175,
+   "timeline_start": 137.1667,
+   "audio": "mute",
+   "row": "n02"
+  },
+  {
+   "id": "v098",
+   "source": "s1",
+   "in": 1685.0417,
+   "out": 1687.0417,
+   "timeline_start": 138.6333,
+   "audio": "mute",
+   "row": "n02"
+  },
+  {
+   "id": "v099",
+   "source": "s1",
+   "in": 1693.3333,
+   "out": 1694.8,
+   "timeline_start": 140.6333,
+   "audio": "mute",
+   "row": "n02"
+  },
+  {
+   "id": "v100",
+   "source": "s1",
+   "in": 1696.3333,
+   "out": 1697.5333,
+   "timeline_start": 142.1,
+   "audio": "mute",
+   "row": "n02"
+  },
+  {
+   "id": "v101",
+   "source": "s1",
+   "in": 1701.0,
+   "out": 1702.8,
+   "timeline_start": 143.3,
+   "audio": "mute",
+   "row": "n03"
+  },
+  {
+   "id": "v102",
+   "source": "s1",
+   "in": 1705.625,
+   "out": 1707.0917,
+   "timeline_start": 145.1,
+   "audio": "mute",
+   "row": "n03"
+  },
+  {
+   "id": "v103",
+   "source": "s1",
+   "in": 1710.8333,
+   "out": 1712.6333,
+   "timeline_start": 146.5667,
+   "audio": "mute",
+   "row": "n03"
+  },
+  {
+   "id": "v104",
+   "source": "s1",
+   "in": 1753.75,
+   "out": 1755.75,
+   "timeline_start": 148.3667,
+   "audio": "mute",
+   "row": "n04"
+  },
+  {
+   "id": "v105",
+   "source": "s1",
+   "in": 1756.875,
+   "out": 1758.0083,
+   "timeline_start": 150.3667,
+   "audio": "mute",
+   "row": "n04"
+  },
+  {
+   "id": "v106",
+   "source": "s1",
+   "in": 1760.2083,
+   "out": 1762.0083,
+   "timeline_start": 151.5,
+   "audio": "mute",
+   "row": "n04"
+  },
+  {
+   "id": "v107",
+   "source": "s1",
+   "in": 1764.8333,
+   "out": 1765.7666,
+   "timeline_start": 153.3,
+   "audio": "mute",
+   "row": "n04"
+  },
+  {
+   "id": "v108",
+   "source": "s1",
+   "in": 1805.8333,
+   "out": 1806.7,
+   "timeline_start": 154.2333,
+   "audio": "mute",
+   "row": "n05"
+  },
+  {
+   "id": "v109",
+   "source": "s1",
+   "in": 1817.0,
+   "out": 1819.3,
+   "timeline_start": 155.1,
+   "audio": "mute",
+   "row": "n05"
+  },
+  {
+   "id": "v110",
+   "source": "s1",
+   "in": 1824.8333,
+   "out": 1826.8333,
+   "timeline_start": 157.4,
+   "audio": "mute",
+   "row": "n05"
+  },
+  {
+   "id": "v111",
+   "source": "s1",
+   "in": 1828.4167,
+   "out": 1830.5834,
+   "timeline_start": 159.4,
+   "audio": "mute",
+   "row": "n05"
+  },
+  {
+   "id": "v112",
+   "source": "s1",
+   "in": 1850.9167,
+   "out": 1852.3834,
+   "timeline_start": 161.5667,
+   "audio": "mute",
+   "row": "n06"
+  },
+  {
+   "id": "v113",
+   "source": "s1",
+   "in": 1847.8333,
+   "out": 1848.9666,
+   "timeline_start": 163.0333,
+   "audio": "mute",
+   "row": "n06"
+  },
+  {
+   "id": "v114",
+   "source": "s1",
+   "in": 1853.3333,
+   "out": 1855.3333,
+   "timeline_start": 164.1667,
+   "audio": "mute",
+   "row": "n06"
+  },
+  {
+   "id": "v115",
+   "source": "s1",
+   "in": 1855.7083,
+   "out": 1857.0083,
+   "timeline_start": 166.1667,
+   "audio": "mute",
+   "row": "n06"
+  },
+  {
+   "id": "v116",
+   "source": "s1",
+   "in": 1860.3333,
+   "out": 1861.9333,
+   "timeline_start": 167.4667,
+   "audio": "mute",
+   "row": "n07"
+  },
+  {
+   "id": "v117",
+   "source": "s1",
+   "in": 1864.625,
+   "out": 1866.425,
+   "timeline_start": 169.0667,
+   "audio": "mute",
+   "row": "n07"
+  },
+  {
+   "id": "v118",
+   "source": "s1",
+   "in": 1871.0,
+   "out": 1873.0,
+   "timeline_start": 170.8667,
+   "audio": "mute",
+   "row": "n07"
+  },
+  {
+   "id": "v119",
+   "source": "s1",
+   "in": 1874.2083,
+   "out": 1875.6416,
+   "timeline_start": 172.8667,
+   "audio": "mute",
+   "row": "n07"
+  },
+  {
+   "id": "v120",
+   "source": "s1",
+   "in": 1877.2083,
+   "out": 1878.075,
+   "timeline_start": 174.3,
+   "audio": "mute",
+   "row": "n08"
+  },
+  {
+   "id": "v121",
+   "source": "s1",
+   "in": 1891.0417,
+   "out": 1893.6417,
+   "timeline_start": 175.1667,
+   "audio": "mute",
+   "row": "n08"
+  },
+  {
+   "id": "v122",
+   "source": "s1",
+   "in": 1879.3333,
+   "out": 1880.1333,
+   "timeline_start": 177.7667,
+   "audio": "mute",
+   "row": "n08"
+  },
+  {
+   "id": "v123",
+   "source": "s1",
+   "in": 1900.2083,
+   "out": 1902.2083,
+   "timeline_start": 178.5667,
+   "audio": "mute",
+   "row": "n09"
+  },
+  {
+   "id": "v124",
+   "source": "s1",
+   "in": 1905.0,
+   "out": 1906.8,
+   "timeline_start": 180.5667,
+   "audio": "mute",
+   "row": "n09"
+  },
+  {
+   "id": "v125",
+   "source": "s1",
+   "in": 1907.125,
+   "out": 1908.5917,
+   "timeline_start": 182.3667,
+   "audio": "mute",
+   "row": "n09"
+  },
+  {
+   "id": "v126",
+   "source": "s1",
+   "in": 1910.0,
+   "out": 1910.7,
+   "timeline_start": 183.8333,
+   "audio": "mute",
+   "row": "n09"
+  },
+  {
+   "id": "v127",
+   "source": "s1",
+   "in": 1912.0,
+   "out": 1912.6667,
+   "timeline_start": 184.5333,
+   "audio": "mute",
+   "row": "n09"
+  },
+  {
+   "id": "v128",
+   "source": "s1",
+   "in": 1914.9167,
+   "out": 1916.2167,
+   "timeline_start": 185.2,
+   "audio": "mute",
+   "row": "n10"
+  },
+  {
+   "id": "v129",
+   "source": "s1",
+   "in": 1920.2083,
+   "out": 1921.3416,
+   "timeline_start": 186.5,
+   "audio": "mute",
+   "row": "n10"
+  },
+  {
+   "id": "v130",
+   "source": "s1",
+   "in": 1924.5,
+   "out": 1927.1,
+   "timeline_start": 187.6333,
+   "audio": "mute",
+   "row": "n10"
+  },
+  {
+   "id": "v131",
+   "source": "s1",
+   "in": 1928.9167,
+   "out": 1930.35,
+   "timeline_start": 190.2333,
+   "audio": "mute",
+   "row": "n10"
+  },
+  {
+   "id": "v132",
+   "source": "s1",
+   "in": 1945.5,
+   "out": 1947.5,
+   "timeline_start": 191.6667,
+   "audio": "mute",
+   "row": "n11"
+  },
+  {
+   "id": "v133",
+   "source": "s1",
+   "in": 1948.3333,
+   "out": 1949.8,
+   "timeline_start": 193.6667,
+   "audio": "mute",
+   "row": "n11"
+  },
+  {
+   "id": "v134",
+   "source": "s1",
+   "in": 1952.5,
+   "out": 1954.1,
+   "timeline_start": 195.1333,
+   "audio": "mute",
+   "row": "n11"
+  },
+  {
+   "id": "v135",
+   "source": "s1",
+   "in": 1956.0,
+   "out": 1957.8667,
+   "timeline_start": 196.7333,
+   "audio": "mute",
+   "row": "n11"
+  },
+  {
+   "id": "v136",
+   "source": "s1",
+   "in": 1962.3333,
+   "out": 1963.0333,
+   "timeline_start": 198.6,
+   "audio": "mute",
+   "row": "n12"
+  },
+  {
+   "id": "v137",
+   "source": "s1",
+   "in": 1967.0,
+   "out": 1967.8667,
+   "timeline_start": 199.3,
+   "audio": "mute",
+   "row": "n12"
+  },
+  {
+   "id": "v138",
+   "source": "s1",
+   "in": 1971.9167,
+   "out": 1973.9167,
+   "timeline_start": 200.1667,
+   "audio": "mute",
+   "row": "n12"
+  },
+  {
+   "id": "v139",
+   "source": "s1",
+   "in": 1977.125,
+   "out": 1980.025,
+   "timeline_start": 202.1667,
+   "audio": "mute",
+   "row": "n12"
+  },
+  {
+   "id": "v140",
+   "source": "s1",
+   "in": 1974.5,
+   "out": 1975.1333,
+   "timeline_start": 205.0667,
+   "audio": "mute",
+   "row": "n12"
+  },
+  {
+   "id": "v141",
+   "source": "s1",
+   "in": 1980.5417,
+   "out": 1983.1417,
+   "timeline_start": 205.7,
+   "audio": "mute",
+   "row": "n13"
+  },
+  {
+   "id": "v142",
+   "source": "s1",
+   "in": 1989.2083,
+   "out": 1991.5083,
+   "timeline_start": 208.3,
+   "audio": "mute",
+   "row": "n13"
+  },
+  {
+   "id": "v143",
+   "source": "s1",
+   "in": 1995.7083,
+   "out": 1996.475,
+   "timeline_start": 210.6,
+   "audio": "mute",
+   "row": "n13"
+  },
+  {
+   "id": "v144",
+   "source": "s1",
+   "in": 2000.8333,
+   "out": 2002.8333,
+   "timeline_start": 211.3667,
+   "audio": "mute",
+   "row": "n14"
+  },
+  {
+   "id": "v145",
+   "source": "s1",
+   "in": 2008.3333,
+   "out": 2009.9333,
+   "timeline_start": 213.3667,
+   "audio": "mute",
+   "row": "n14"
+  },
+  {
+   "id": "v146",
+   "source": "s1",
+   "in": 2010.8333,
+   "out": 2012.1,
+   "timeline_start": 214.9667,
+   "audio": "mute",
+   "row": "n14"
+  },
+  {
+   "id": "v147",
+   "source": "s1",
+   "in": 2021.2083,
+   "out": 2023.2083,
+   "timeline_start": 216.2333,
+   "audio": "mute",
+   "row": "n15"
+  },
+  {
+   "id": "v148",
+   "source": "s1",
+   "in": 2027.625,
+   "out": 2028.925,
+   "timeline_start": 218.2333,
+   "audio": "mute",
+   "row": "n15"
+  },
+  {
+   "id": "v149",
+   "source": "s1",
+   "in": 2032.8333,
+   "out": 2034.6333,
+   "timeline_start": 219.5333,
+   "audio": "mute",
+   "row": "n15"
+  },
+  {
+   "id": "v150",
+   "source": "s1",
+   "in": 2036.3333,
+   "out": 2038.0,
+   "timeline_start": 221.3333,
+   "audio": "mute",
+   "row": "n15"
+  },
+  {
+   "id": "v151",
+   "source": "s1",
+   "in": 2045.8333,
+   "out": 2048.4333,
+   "timeline_start": 223.0,
+   "audio": "mute",
+   "row": "n16"
+  },
+  {
+   "id": "v152",
+   "source": "s1",
+   "in": 2049.8333,
+   "out": 2050.9666,
+   "timeline_start": 225.6,
+   "audio": "mute",
+   "row": "n16"
+  },
+  {
+   "id": "v153",
+   "source": "s1",
+   "in": 2053.0417,
+   "out": 2053.9084,
+   "timeline_start": 226.7333,
+   "audio": "mute",
+   "row": "n16"
+  },
+  {
+   "id": "v154",
+   "source": "s1",
+   "in": 2057.0,
+   "out": 2059.3,
+   "timeline_start": 227.6,
+   "audio": "mute",
+   "row": "n17"
+  },
+  {
+   "id": "v155",
+   "source": "s1",
+   "in": 2060.2083,
+   "out": 2061.2083,
+   "timeline_start": 229.9,
+   "audio": "mute",
+   "row": "n17"
+  },
+  {
+   "id": "v156",
+   "source": "s1",
+   "in": 2070.8333,
+   "out": 2072.2666,
+   "timeline_start": 230.9,
+   "audio": "mute",
+   "row": "n17"
+  },
+  {
+   "id": "v157",
+   "source": "s1",
+   "in": 2083.2083,
+   "out": 2084.3416,
+   "timeline_start": 232.3333,
+   "audio": "mute",
+   "row": "n18"
+  },
+  {
+   "id": "v158",
+   "source": "s1",
+   "in": 2088.0833,
+   "out": 2091.2833,
+   "timeline_start": 233.4667,
+   "audio": "mute",
+   "row": "n18"
+  },
+  {
+   "id": "v159",
+   "source": "s1",
+   "in": 2107.9167,
+   "out": 2108.55,
+   "timeline_start": 236.6667,
+   "audio": "mute",
+   "row": "n18"
+  },
+  {
+   "id": "v160",
+   "source": "s1",
+   "in": 2113.2083,
+   "out": 2114.5083,
+   "timeline_start": 237.3,
+   "audio": "mute",
+   "row": "n19"
+  },
+  {
+   "id": "v161",
+   "source": "s1",
+   "in": 2122.7083,
+   "out": 2125.6083,
+   "timeline_start": 238.6,
+   "audio": "mute",
+   "row": "n19"
+  },
+  {
+   "id": "v162",
+   "source": "s1",
+   "in": 2125.9167,
+   "out": 2126.8834,
+   "timeline_start": 241.5,
+   "audio": "mute",
+   "row": "n19"
+  },
+  {
+   "id": "v163",
+   "source": "s1",
+   "in": 2137.4167,
+   "out": 2138.1167,
+   "timeline_start": 242.4667,
+   "audio": "mute",
+   "row": "n20"
+  },
+  {
+   "id": "v164",
+   "source": "s1",
+   "in": 2142.5,
+   "out": 2145.4,
+   "timeline_start": 243.1667,
+   "audio": "mute",
+   "row": "n20"
+  },
+  {
+   "id": "v165",
+   "source": "s1",
+   "in": 2150.0,
+   "out": 2150.8667,
+   "timeline_start": 246.0667,
+   "audio": "mute",
+   "row": "n20"
+  },
+  {
+   "id": "v166",
+   "source": "s1",
+   "in": 2146.2083,
+   "out": 2147.075,
+   "timeline_start": 246.9333,
+   "audio": "mute",
+   "row": "n20"
+  },
+  {
+   "id": "v167",
+   "source": "s1",
+   "in": 2153.8333,
+   "out": 2155.6333,
+   "timeline_start": 247.8,
+   "audio": "mute",
+   "row": "n21"
+  },
+  {
+   "id": "v168",
+   "source": "s1",
+   "in": 2166.0,
+   "out": 2168.0,
+   "timeline_start": 249.6,
+   "audio": "mute",
+   "row": "n21"
+  },
+  {
+   "id": "v169",
+   "source": "s1",
+   "in": 2163.625,
+   "out": 2164.925,
+   "timeline_start": 251.6,
+   "audio": "mute",
+   "row": "n21"
+  },
+  {
+   "id": "v170",
+   "source": "s1",
+   "in": 2168.2083,
+   "out": 2170.0083,
+   "timeline_start": 252.9,
+   "audio": "mute",
+   "row": "n21"
+  },
+  {
+   "id": "v171",
+   "source": "s1",
+   "in": 2247.875,
+   "out": 2250.475,
+   "timeline_start": 254.7,
+   "audio": "mute",
+   "row": "n22"
+  },
+  {
+   "id": "v172",
+   "source": "s1",
+   "in": 2251.5,
+   "out": 2253.8,
+   "timeline_start": 257.3,
+   "audio": "mute",
+   "row": "n22"
+  },
+  {
+   "id": "v173",
+   "source": "s1",
+   "in": 2261.7083,
+   "out": 2262.4416,
+   "timeline_start": 259.6,
+   "audio": "mute",
+   "row": "n22"
+  },
+  {
+   "id": "v174",
+   "source": "s1",
+   "in": 2287.5,
+   "out": 2289.1,
+   "timeline_start": 260.3333,
+   "audio": "mute",
+   "row": "n23"
+  },
+  {
+   "id": "v175",
+   "source": "s1",
+   "in": 2296.9583,
+   "out": 2298.7583,
+   "timeline_start": 261.9333,
+   "audio": "mute",
+   "row": "n23"
+  },
+  {
+   "id": "v176",
+   "source": "s1",
+   "in": 2299.7083,
+   "out": 2300.8416,
+   "timeline_start": 263.7333,
+   "audio": "mute",
+   "row": "n23"
+  },
+  {
+   "id": "v177",
+   "source": "s1",
+   "in": 2303.125,
+   "out": 2304.8917,
+   "timeline_start": 264.8667,
+   "audio": "mute",
+   "row": "n23"
+  },
+  {
+   "id": "v178",
+   "source": "s1",
+   "in": 2393.2917,
+   "out": 2394.8917,
+   "timeline_start": 266.6333,
+   "audio": "mute",
+   "row": "n24"
+  },
+  {
+   "id": "v179",
+   "source": "s1",
+   "in": 2398.3333,
+   "out": 2399.2,
+   "timeline_start": 268.2333,
+   "audio": "mute",
+   "row": "n24"
+  },
+  {
+   "id": "v180",
+   "source": "s1",
+   "in": 2403.9167,
+   "out": 2406.2167,
+   "timeline_start": 269.1,
+   "audio": "mute",
+   "row": "n24"
+  },
+  {
+   "id": "v181",
+   "source": "s1",
+   "in": 2418.3333,
+   "out": 2419.8,
+   "timeline_start": 271.4,
+   "audio": "mute",
+   "row": "n25"
+  },
+  {
+   "id": "v182",
+   "source": "s1",
+   "in": 2426.625,
+   "out": 2427.925,
+   "timeline_start": 272.8667,
+   "audio": "mute",
+   "row": "n25"
+  },
+  {
+   "id": "v183",
+   "source": "s1",
+   "in": 2457.4583,
+   "out": 2458.5916,
+   "timeline_start": 274.1667,
+   "audio": "mute",
+   "row": "n25"
+  },
+  {
+   "id": "v184",
+   "source": "s1",
+   "in": 2482.4167,
+   "out": 2484.45,
+   "timeline_start": 275.3,
+   "audio": "mute",
+   "row": "n25"
+  },
+  {
+   "id": "v185",
+   "source": "s1",
+   "in": 2497.8333,
+   "out": 2499.4333,
+   "timeline_start": 277.3333,
+   "audio": "mute",
+   "row": "n25b"
+  },
+  {
+   "id": "v186",
+   "source": "s1",
+   "in": 2513.2083,
+   "out": 2515.2083,
+   "timeline_start": 278.9333,
+   "audio": "mute",
+   "row": "n25b"
+  },
+  {
+   "id": "v187",
+   "source": "s1",
+   "in": 2516.0,
+   "out": 2518.0333,
+   "timeline_start": 280.9333,
+   "audio": "mute",
+   "row": "n25b"
+  },
+  {
+   "id": "v188",
+   "source": "s1",
+   "in": 2546.0,
+   "out": 2547.3,
+   "timeline_start": 282.9667,
+   "audio": "mute",
+   "row": "n26"
+  },
+  {
+   "id": "v189",
+   "source": "s1",
+   "in": 2561.8333,
+   "out": 2564.4333,
+   "timeline_start": 284.2667,
+   "audio": "mute",
+   "row": "n26"
+  },
+  {
+   "id": "v190",
+   "source": "s1",
+   "in": 2567.125,
+   "out": 2568.925,
+   "timeline_start": 286.8667,
+   "audio": "mute",
+   "row": "n26"
+  },
+  {
+   "id": "v191",
+   "source": "s1",
+   "in": 2575.5,
+   "out": 2576.6667,
+   "timeline_start": 288.6667,
+   "audio": "mute",
+   "row": "n26"
+  },
+  {
+   "id": "v192",
+   "source": "s1",
+   "in": 2579.8333,
+   "out": 2581.6333,
+   "timeline_start": 289.8333,
+   "audio": "mute",
+   "row": "n27"
+  },
+  {
+   "id": "v193",
+   "source": "s1",
+   "in": 2611.0,
+   "out": 2612.4667,
+   "timeline_start": 291.6333,
+   "audio": "mute",
+   "row": "n27"
+  },
+  {
+   "id": "v194",
+   "source": "s1",
+   "in": 2615.5,
+   "out": 2616.8,
+   "timeline_start": 293.1,
+   "audio": "mute",
+   "row": "n27"
+  },
+  {
+   "id": "v195",
+   "source": "s1",
+   "in": 2617.125,
+   "out": 2618.6917,
+   "timeline_start": 294.4,
+   "audio": "mute",
+   "row": "n27"
+  },
+  {
+   "id": "v196",
+   "source": "s1",
+   "in": 2657.0,
+   "out": 2657.7,
+   "timeline_start": 295.9667,
+   "audio": "mute",
+   "row": "n28"
+  },
+  {
+   "id": "v197",
+   "source": "s1",
+   "in": 2658.0,
+   "out": 2660.9,
+   "timeline_start": 296.6667,
+   "audio": "mute",
+   "row": "n28"
+  },
+  {
+   "id": "v198",
+   "source": "s1",
+   "in": 2663.2083,
+   "out": 2664.375,
+   "timeline_start": 299.5667,
+   "audio": "mute",
+   "row": "n28"
+  },
+  {
+   "id": "v199",
+   "source": "s1",
+   "in": 2767.8333,
+   "out": 2769.3,
+   "timeline_start": 300.7333,
+   "audio": "mute",
+   "row": "n29"
+  },
+  {
+   "id": "v200",
+   "source": "s1",
+   "in": 2769.625,
+   "out": 2771.225,
+   "timeline_start": 302.2,
+   "audio": "mute",
+   "row": "n29"
+  },
+  {
+   "id": "v201",
+   "source": "s1",
+   "in": 2780.75,
+   "out": 2782.55,
+   "timeline_start": 303.8,
+   "audio": "mute",
+   "row": "n29"
+  },
+  {
+   "id": "v202",
+   "source": "s1",
+   "in": 2783.7083,
+   "out": 2785.475,
+   "timeline_start": 305.6,
+   "audio": "mute",
+   "row": "n29"
+  },
+  {
+   "id": "v203",
+   "source": "s1",
+   "in": 2696.5833,
+   "out": 2697.8833,
+   "timeline_start": 307.3667,
+   "audio": "mute",
+   "row": "n30"
+  },
+  {
+   "id": "v204",
+   "source": "s1",
+   "in": 2705.3333,
+   "out": 2707.2333,
+   "timeline_start": 308.6667,
+   "audio": "mute",
+   "row": "n30"
+  },
+  {
+   "id": "v205",
+   "source": "s1",
+   "in": 2718.8333,
+   "out": 2720.8333,
+   "timeline_start": 310.5667,
+   "audio": "mute",
+   "row": "n31"
+  },
+  {
+   "id": "v206",
+   "source": "s1",
+   "in": 2715.4167,
+   "out": 2717.7167,
+   "timeline_start": 312.5667,
+   "audio": "mute",
+   "row": "n31"
+  },
+  {
+   "id": "v207",
+   "source": "s1",
+   "in": 2731.4583,
+   "out": 2732.1583,
+   "timeline_start": 314.8667,
+   "audio": "mute",
+   "row": "n31"
+  },
+  {
+   "id": "v208",
+   "source": "s1",
+   "in": 2733.8333,
+   "out": 2734.6666,
+   "timeline_start": 315.5667,
+   "audio": "mute",
+   "row": "n31"
+  },
+  {
+   "id": "v209",
+   "source": "s1",
+   "in": 2748.9167,
+   "out": 2750.8834,
+   "timeline_start": 316.4,
+   "audio": "mute",
+   "row": "n32"
+  },
+  {
+   "id": "v210",
+   "source": "s1",
+   "in": 2800.9583,
+   "out": 2801.9583,
+   "timeline_start": 318.3667,
+   "audio": "mute",
+   "row": "n33"
+  },
+  {
+   "id": "v211",
+   "source": "s1",
+   "in": 2804.3333,
+   "out": 2806.9333,
+   "timeline_start": 319.3667,
+   "audio": "mute",
+   "row": "n33"
+  },
+  {
+   "id": "v212",
+   "source": "s1",
+   "in": 2811.7083,
+   "out": 2813.5416,
+   "timeline_start": 321.9667,
+   "audio": "mute",
+   "row": "n33"
+  },
+  {
+   "id": "v213",
+   "source": "s1",
+   "in": 2816.3333,
+   "out": 2818.3333,
+   "timeline_start": 323.8,
+   "audio": "mute",
+   "row": "n34"
+  },
+  {
+   "id": "v214",
+   "source": "s1",
+   "in": 2824.9583,
+   "out": 2826.425,
+   "timeline_start": 325.8,
+   "audio": "mute",
+   "row": "n34"
+  },
+  {
+   "id": "v215",
+   "source": "s1",
+   "in": 2828.9583,
+   "out": 2830.5583,
+   "timeline_start": 327.2667,
+   "audio": "mute",
+   "row": "n34"
+  },
+  {
+   "id": "v216",
+   "source": "s1",
+   "in": 2838.625,
+   "out": 2839.825,
+   "timeline_start": 328.8667,
+   "audio": "mute",
+   "row": "n34"
+  },
+  {
+   "id": "v217",
+   "source": "s1",
+   "in": 2859.0,
+   "out": 2860.3,
+   "timeline_start": 330.0667,
+   "audio": "mute",
+   "row": "n35"
+  },
+  {
+   "id": "v218",
+   "source": "s1",
+   "in": 2854.5,
+   "out": 2855.9667,
+   "timeline_start": 331.3667,
+   "audio": "mute",
+   "row": "n35"
+  },
+  {
+   "id": "v219",
+   "source": "s1",
+   "in": 2856.625,
+   "out": 2858.4583,
+   "timeline_start": 332.8333,
+   "audio": "mute",
+   "row": "n35"
+  },
+  {
+   "id": "v220",
+   "source": "s1",
+   "in": 2861.0,
+   "out": 2862.0,
+   "timeline_start": 334.6667,
+   "audio": "mute",
+   "row": "n36"
+  },
+  {
+   "id": "v221",
+   "source": "s1",
+   "in": 2867.3333,
+   "out": 2868.8,
+   "timeline_start": 335.6667,
+   "audio": "mute",
+   "row": "n36"
+  },
+  {
+   "id": "v222",
+   "source": "s1",
+   "in": 2865.0,
+   "out": 2866.3,
+   "timeline_start": 337.1333,
+   "audio": "mute",
+   "row": "n36"
+  },
+  {
+   "id": "v223",
+   "source": "s1",
+   "in": 2871.2083,
+   "out": 2873.0083,
+   "timeline_start": 338.4333,
+   "audio": "mute",
+   "row": "n36"
+  },
+  {
+   "id": "v224",
+   "source": "s1",
+   "in": 2873.3333,
+   "out": 2874.3,
+   "timeline_start": 340.2333,
+   "audio": "mute",
+   "row": "n36"
+  },
+  {
+   "id": "v225",
+   "source": "s1",
+   "in": 2886.3333,
+   "out": 2887.4666,
+   "timeline_start": 341.2,
+   "audio": "mute",
+   "row": "n37"
+  },
+  {
+   "id": "v226",
+   "source": "s1",
+   "in": 2879.2083,
+   "out": 2880.675,
+   "timeline_start": 342.3333,
+   "audio": "mute",
+   "row": "n37"
+  },
+  {
+   "id": "v227",
+   "source": "s1",
+   "in": 2883.4167,
+   "out": 2885.2167,
+   "timeline_start": 343.8,
+   "audio": "mute",
+   "row": "n37"
+  },
+  {
+   "id": "v228",
+   "source": "s1",
+   "in": 2888.3333,
+   "out": 2889.8333,
+   "timeline_start": 345.6,
+   "audio": "mute",
+   "row": "n37"
+  },
+  {
+   "id": "v229",
+   "source": "s1",
+   "in": 2892.5,
+   "out": 2893.8,
+   "timeline_start": 347.1,
+   "audio": "mute",
+   "row": "n38"
+  },
+  {
+   "id": "v230",
+   "source": "s1",
+   "in": 2895.8333,
+   "out": 2897.8333,
+   "timeline_start": 348.4,
+   "audio": "mute",
+   "row": "n38"
+  },
+  {
+   "id": "v231",
+   "source": "s1",
+   "in": 2898.2083,
+   "out": 2900.0416,
+   "timeline_start": 350.4,
+   "audio": "mute",
+   "row": "n38"
+  },
+  {
+   "id": "v232",
+   "source": "s1",
+   "in": 2910.7083,
+   "out": 2913.0083,
+   "timeline_start": 352.2333,
+   "audio": "mute",
+   "row": "n39"
+  },
+  {
+   "id": "v233",
+   "source": "s1",
+   "in": 2913.4167,
+   "out": 2915.2167,
+   "timeline_start": 354.5333,
+   "audio": "mute",
+   "row": "n39"
+  },
+  {
+   "id": "v234",
+   "source": "s1",
+   "in": 2917.8333,
+   "out": 2919.4666,
+   "timeline_start": 356.3333,
+   "audio": "mute",
+   "row": "n39"
+  },
+  {
+   "id": "v235",
+   "source": "s1",
+   "in": 2922.4167,
+   "out": 2923.7167,
+   "timeline_start": 357.9667,
+   "audio": "mute",
+   "row": "n40"
+  },
+  {
+   "id": "v236",
+   "source": "s1",
+   "in": 2919.75,
+   "out": 2921.4833,
+   "timeline_start": 359.2667,
+   "audio": "mute",
+   "row": "n40"
+  },
+  {
+   "id": "v237",
+   "source": "s1",
+   "in": 2900.5,
+   "out": 2901.2,
+   "timeline_start": 361.0,
+   "audio": "mute",
+   "row": "n41"
+  },
+  {
+   "id": "v238",
+   "source": "s1",
+   "in": 2906.0,
+   "out": 2908.0,
+   "timeline_start": 361.7,
+   "audio": "mute",
+   "row": "n41"
+  },
+  {
+   "id": "v239",
+   "source": "s1",
+   "in": 2908.3333,
+   "out": 2909.9333,
+   "timeline_start": 363.7,
+   "audio": "mute",
+   "row": "n41"
+  },
+  {
+   "id": "v240",
+   "source": "s1",
+   "in": 2923.875,
+   "out": 2925.2083,
+   "timeline_start": 365.3,
+   "audio": "mute",
+   "row": "n41"
+  },
+  {
+   "id": "v241",
+   "source": "s1",
+   "in": 2953.9583,
+   "out": 2955.0916,
+   "timeline_start": 366.6333,
+   "audio": "mute",
+   "row": "n42"
+  },
+  {
+   "id": "v242",
+   "source": "s1",
+   "in": 2958.9583,
+   "out": 2959.6583,
+   "timeline_start": 367.7667,
+   "audio": "mute",
+   "row": "n42"
+  },
+  {
+   "id": "v243",
+   "source": "s1",
+   "in": 2962.0833,
+   "out": 2965.2833,
+   "timeline_start": 368.4667,
+   "audio": "mute",
+   "row": "n42"
+  },
+  {
+   "id": "v244",
+   "source": "s1",
+   "in": 2977.0,
+   "out": 2978.0667,
+   "timeline_start": 371.6667,
+   "audio": "mute",
+   "row": "n42"
+  },
+  {
+   "id": "v245",
+   "source": "s1",
+   "in": 2987.5417,
+   "out": 2988.8417,
+   "timeline_start": 372.7333,
+   "audio": "mute",
+   "row": "n43"
+  },
+  {
+   "id": "v246",
+   "source": "s1",
+   "in": 2991.4167,
+   "out": 2993.2167,
+   "timeline_start": 374.0333,
+   "audio": "mute",
+   "row": "n43"
+  },
+  {
+   "id": "v247",
+   "source": "s1",
+   "in": 2994.0,
+   "out": 2995.4333,
+   "timeline_start": 375.8333,
+   "audio": "mute",
+   "row": "n43"
+  },
+  {
+   "id": "v248",
+   "source": "s1",
+   "in": 3006.5,
+   "out": 3008.5,
+   "timeline_start": 377.2667,
+   "audio": "mute",
+   "row": "n44"
+  },
+  {
+   "id": "v249",
+   "source": "s1",
+   "in": 3009.7083,
+   "out": 3011.5083,
+   "timeline_start": 379.2667,
+   "audio": "mute",
+   "row": "n44"
+  },
+  {
+   "id": "v250",
+   "source": "s1",
+   "in": 3012.9167,
+   "out": 3014.15,
+   "timeline_start": 381.0667,
+   "audio": "mute",
+   "row": "n44"
+  },
+  {
+   "id": "v251",
+   "source": "s1",
+   "in": 3024.2083,
+   "out": 3026.0083,
+   "timeline_start": 382.3,
+   "audio": "mute",
+   "row": "n45"
+  },
+  {
+   "id": "v252",
+   "source": "s1",
+   "in": 3032.7083,
+   "out": 3034.0083,
+   "timeline_start": 384.1,
+   "audio": "mute",
+   "row": "n45"
+  },
+  {
+   "id": "v253",
+   "source": "s1",
+   "in": 3039.3333,
+   "out": 3040.9333,
+   "timeline_start": 385.4,
+   "audio": "mute",
+   "row": "n45"
+  },
+  {
+   "id": "v254",
+   "source": "s1",
+   "in": 3046.625,
+   "out": 3047.7583,
+   "timeline_start": 389.5,
+   "audio": "mute",
+   "row": "l01"
+  },
+  {
+   "id": "v255",
+   "source": "s1",
+   "in": 3087.2083,
+   "out": 3088.5083,
+   "timeline_start": 390.6333,
+   "audio": "mute",
+   "row": "l01"
+  },
+  {
+   "id": "v256",
+   "source": "s1",
+   "in": 3079.2083,
+   "out": 3081.2083,
+   "timeline_start": 391.9333,
+   "audio": "mute",
+   "row": "l01"
+  },
+  {
+   "id": "v257",
+   "source": "s1",
+   "in": 3089.1667,
+   "out": 3090.8667,
+   "timeline_start": 393.9333,
+   "audio": "mute",
+   "row": "l01"
+  },
+  {
+   "id": "v258",
+   "source": "s1",
+   "in": 3096.1667,
+   "out": 3097.1667,
+   "timeline_start": 395.6333,
+   "audio": "mute",
+   "row": "l02"
+  },
+  {
+   "id": "v259",
+   "source": "s1",
+   "in": 3116.7083,
+   "out": 3119.0083,
+   "timeline_start": 396.6333,
+   "audio": "mute",
+   "row": "l02"
+  },
+  {
+   "id": "v260",
+   "source": "s1",
+   "in": 3106.5,
+   "out": 3107.9667,
+   "timeline_start": 398.9333,
+   "audio": "mute",
+   "row": "l02"
+  },
+  {
+   "id": "v261",
+   "source": "s1",
+   "in": 3137.9167,
+   "out": 3139.0834,
+   "timeline_start": 400.4,
+   "audio": "mute",
+   "row": "l02"
+  },
+  {
+   "id": "v262",
+   "source": "s1",
+   "in": 3190.125,
+   "out": 3191.5917,
+   "timeline_start": 401.5667,
+   "audio": "mute",
+   "row": "l03"
+  },
+  {
+   "id": "v263",
+   "source": "s1",
+   "in": 3199.2083,
+   "out": 3201.8083,
+   "timeline_start": 403.0333,
+   "audio": "mute",
+   "row": "l03"
+  },
+  {
+   "id": "v264",
+   "source": "s1",
+   "in": 3211.5417,
+   "out": 3213.1417,
+   "timeline_start": 405.6333,
+   "audio": "mute",
+   "row": "l03"
+  },
+  {
+   "id": "v265",
+   "source": "s1",
+   "in": 3227.625,
+   "out": 3229.425,
+   "timeline_start": 407.2333,
+   "audio": "mute",
+   "row": "l04"
+  },
+  {
+   "id": "v266",
+   "source": "s1",
+   "in": 3243.4583,
+   "out": 3245.0583,
+   "timeline_start": 409.0333,
+   "audio": "mute",
+   "row": "l04"
+  },
+  {
+   "id": "v267",
+   "source": "s1",
+   "in": 3256.4167,
+   "out": 3258.35,
+   "timeline_start": 410.6333,
+   "audio": "mute",
+   "row": "l04"
+  },
+  {
+   "id": "v268",
+   "source": "s1",
+   "in": 3353.3333,
+   "out": 3355.6333,
+   "timeline_start": 412.5667,
+   "audio": "mute",
+   "row": "l05"
+  },
+  {
+   "id": "v269",
+   "source": "s1",
+   "in": 3360.125,
+   "out": 3361.725,
+   "timeline_start": 414.8667,
+   "audio": "mute",
+   "row": "l05"
+  },
+  {
+   "id": "v270",
+   "source": "s1",
+   "in": 3372.5,
+   "out": 3373.5,
+   "timeline_start": 416.4667,
+   "audio": "mute",
+   "row": "l05"
+  },
+  {
+   "id": "v271",
+   "source": "s1",
+   "in": 3362.2917,
+   "out": 3363.9917,
+   "timeline_start": 417.4667,
+   "audio": "mute",
+   "row": "l05"
+  },
+  {
+   "id": "v272",
+   "source": "s1",
+   "in": 3391.0,
+   "out": 3392.8,
+   "timeline_start": 419.1667,
+   "audio": "mute",
+   "row": "l06"
+  },
+  {
+   "id": "v273",
+   "source": "s1",
+   "in": 3397.5,
+   "out": 3398.6333,
+   "timeline_start": 420.9667,
+   "audio": "mute",
+   "row": "l06"
+  },
+  {
+   "id": "v274",
+   "source": "s1",
+   "in": 3408.7083,
+   "out": 3410.7083,
+   "timeline_start": 422.1,
+   "audio": "mute",
+   "row": "l06"
+  },
+  {
+   "id": "v275",
+   "source": "s1",
+   "in": 3419.4167,
+   "out": 3420.5834,
+   "timeline_start": 424.1,
+   "audio": "mute",
+   "row": "l06"
+  },
+  {
+   "id": "v276",
+   "source": "s1",
+   "in": 3442.0833,
+   "out": 3443.6833,
+   "timeline_start": 425.2667,
+   "audio": "mute",
+   "row": "l07"
+  },
+  {
+   "id": "v277",
+   "source": "s1",
+   "in": 3453.8333,
+   "out": 3454.5333,
+   "timeline_start": 426.8667,
+   "audio": "mute",
+   "row": "l07"
+  },
+  {
+   "id": "v278",
+   "source": "s1",
+   "in": 3462.2083,
+   "out": 3464.8083,
+   "timeline_start": 427.5667,
+   "audio": "mute",
+   "row": "l07"
+  },
+  {
+   "id": "v279",
+   "source": "s1",
+   "in": 3455.125,
+   "out": 3456.4917,
+   "timeline_start": 430.1667,
+   "audio": "mute",
+   "row": "l07"
+  },
+  {
+   "id": "v280",
+   "source": "s1",
+   "in": 3491.8333,
+   "out": 3493.6333,
+   "timeline_start": 431.5333,
+   "audio": "mute",
+   "row": "l08"
+  },
+  {
+   "id": "v281",
+   "source": "s1",
+   "in": 3494.875,
+   "out": 3496.0083,
+   "timeline_start": 433.3333,
+   "audio": "mute",
+   "row": "l08"
+  },
+  {
+   "id": "v282",
+   "source": "s1",
+   "in": 3499.5,
+   "out": 3500.5,
+   "timeline_start": 434.4667,
+   "audio": "mute",
+   "row": "l08"
+  },
+  {
+   "id": "v283",
+   "source": "s1",
+   "in": 3504.8333,
+   "out": 3507.5666,
+   "timeline_start": 435.4667,
+   "audio": "mute",
+   "row": "l08"
+  },
+  {
+   "id": "v284",
+   "source": "s1",
+   "in": 3511.7083,
+   "out": 3513.7083,
+   "timeline_start": 438.2,
+   "audio": "mute",
+   "row": "l09"
+  },
+  {
+   "id": "v285",
+   "source": "s1",
+   "in": 3516.7083,
+   "out": 3518.0083,
+   "timeline_start": 440.2,
+   "audio": "mute",
+   "row": "l09"
+  },
+  {
+   "id": "v286",
+   "source": "s1",
+   "in": 3523.8333,
+   "out": 3525.6333,
+   "timeline_start": 441.5,
+   "audio": "mute",
+   "row": "l09"
+  },
+  {
+   "id": "v287",
+   "source": "s1",
+   "in": 3514.125,
+   "out": 3515.725,
+   "timeline_start": 443.3,
+   "audio": "mute",
+   "row": "l10"
+  },
+  {
+   "id": "v288",
+   "source": "s1",
+   "in": 3519.0833,
+   "out": 3520.55,
+   "timeline_start": 444.9,
+   "audio": "mute",
+   "row": "l10"
+  },
+  {
+   "id": "v289",
+   "source": "s1",
+   "in": 3521.9583,
+   "out": 3523.225,
+   "timeline_start": 446.3667,
+   "audio": "mute",
+   "row": "l10"
+  },
+  {
+   "id": "v290",
+   "source": "s1",
+   "in": 3526.0,
+   "out": 3526.8667,
+   "timeline_start": 447.6333,
+   "audio": "mute",
+   "row": "l11"
+  },
+  {
+   "id": "v291",
+   "source": "s1",
+   "in": 3508.7083,
+   "out": 3510.3083,
+   "timeline_start": 448.5,
+   "audio": "mute",
+   "row": "l11"
+  },
+  {
+   "id": "v292",
+   "source": "s1",
+   "in": 3527.0,
+   "out": 3529.3,
+   "timeline_start": 450.1,
+   "audio": "mute",
+   "row": "l11"
+  },
+  {
+   "id": "v293",
+   "source": "s1",
+   "in": 3520.8333,
+   "out": 3521.7,
+   "timeline_start": 452.4,
+   "audio": "mute",
+   "row": "l11"
+  },
+  {
+   "id": "v294",
+   "source": "s1",
+   "in": 3544.75,
+   "out": 3545.9833,
+   "timeline_start": 453.2667,
+   "audio": "mute",
+   "row": "l11"
+  },
+  {
+   "id": "v295",
+   "source": "s1",
+   "in": 3529.625,
+   "out": 3531.925,
+   "timeline_start": 454.5,
+   "audio": "mute",
+   "row": "l12"
+  },
+  {
+   "id": "v296",
+   "source": "s1",
+   "in": 3540.0,
+   "out": 3542.0,
+   "timeline_start": 456.8,
+   "audio": "mute",
+   "row": "l12"
+  },
+  {
+   "id": "v297",
+   "source": "s1",
+   "in": 3542.625,
+   "out": 3544.0917,
+   "timeline_start": 458.8,
+   "audio": "mute",
+   "row": "l12"
+  },
+  {
+   "id": "v298",
+   "source": "s1",
+   "in": 3536.3333,
+   "out": 3537.3,
+   "timeline_start": 460.2667,
+   "audio": "mute",
+   "row": "l12"
+  },
+  {
+   "id": "v299",
+   "source": "s1",
+   "in": 3570.5,
+   "out": 3572.1,
+   "timeline_start": 461.2333,
+   "audio": "mute",
+   "row": "l13"
+  },
+  {
+   "id": "v300",
+   "source": "s1",
+   "in": 3575.2917,
+   "out": 3576.7584,
+   "timeline_start": 462.8333,
+   "audio": "mute",
+   "row": "l13"
+  },
+  {
+   "id": "v301",
+   "source": "s1",
+   "in": 3578.2083,
+   "out": 3580.275,
+   "timeline_start": 464.3,
+   "audio": "mute",
+   "row": "l13"
+  },
+  {
+   "id": "v302",
+   "source": "s1",
+   "in": 3680.3333,
+   "out": 3682.6333,
+   "timeline_start": 466.3667,
+   "audio": "mute",
+   "row": "l14"
+  },
+  {
+   "id": "v303",
+   "source": "s1",
+   "in": 3750.0,
+   "out": 3751.0,
+   "timeline_start": 468.6667,
+   "audio": "mute",
+   "row": "l14"
+  },
+  {
+   "id": "v304",
+   "source": "s1",
+   "in": 3764.2083,
+   "out": 3766.8083,
+   "timeline_start": 469.6667,
+   "audio": "mute",
+   "row": "l14"
+  },
+  {
+   "id": "v305",
+   "source": "s1",
+   "in": 3783.5417,
+   "out": 3784.4084,
+   "timeline_start": 472.2667,
+   "audio": "mute",
+   "row": "l14"
+  },
+  {
+   "id": "v306",
+   "source": "s1",
+   "in": 3876.6667,
+   "out": 3877.6667,
+   "timeline_start": 473.1333,
+   "audio": "mute",
+   "row": "l15"
+  },
+  {
+   "id": "v307",
+   "source": "s1",
+   "in": 3879.2083,
+   "out": 3880.3416,
+   "timeline_start": 474.1333,
+   "audio": "mute",
+   "row": "l15"
+  },
+  {
+   "id": "v308",
+   "source": "s1",
+   "in": 3890.2083,
+   "out": 3891.2083,
+   "timeline_start": 475.2667,
+   "audio": "mute",
+   "row": "l15"
+  },
+  {
+   "id": "v309",
+   "source": "s1",
+   "in": 3909.125,
+   "out": 3912.025,
+   "timeline_start": 476.2667,
+   "audio": "mute",
+   "row": "l15"
+  },
+  {
+   "id": "v310",
+   "source": "s1",
+   "in": 4048.5,
+   "out": 4049.9667,
+   "timeline_start": 479.1667,
+   "audio": "mute",
+   "row": "l16"
+  },
+  {
+   "id": "v311",
+   "source": "s1",
+   "in": 4052.2083,
+   "out": 4054.5083,
+   "timeline_start": 480.6333,
+   "audio": "mute",
+   "row": "l16"
+  },
+  {
+   "id": "v312",
+   "source": "s1",
+   "in": 4056.4583,
+   "out": 4057.925,
+   "timeline_start": 482.9333,
+   "audio": "mute",
+   "row": "l16"
+  },
+  {
+   "id": "v313",
+   "source": "s1",
+   "in": 4065.5417,
+   "out": 4067.5417,
+   "timeline_start": 484.4,
+   "audio": "mute",
+   "row": "l16"
+  },
+  {
+   "id": "v314",
+   "source": "s1",
+   "in": 4176.0417,
+   "out": 4177.8417,
+   "timeline_start": 486.4,
+   "audio": "mute",
+   "row": "l17"
+  },
+  {
+   "id": "v315",
+   "source": "s1",
+   "in": 4188.3333,
+   "out": 4190.3333,
+   "timeline_start": 488.2,
+   "audio": "mute",
+   "row": "l17"
+  },
+  {
+   "id": "v316",
+   "source": "s1",
+   "in": 4178.8333,
+   "out": 4179.7,
+   "timeline_start": 490.2,
+   "audio": "mute",
+   "row": "l17"
+  },
+  {
+   "id": "v317",
+   "source": "s1",
+   "in": 4233.7083,
+   "out": 4235.875,
+   "timeline_start": 491.0667,
+   "audio": "mute",
+   "row": "l17"
+  },
+  {
+   "id": "v318",
+   "source": "s1",
+   "in": 4284.125,
+   "out": 4285.425,
+   "timeline_start": 493.2333,
+   "audio": "mute",
+   "row": "l18"
+  },
+  {
+   "id": "v319",
+   "source": "s1",
+   "in": 4290.4167,
+   "out": 4291.55,
+   "timeline_start": 494.5333,
+   "audio": "mute",
+   "row": "l18"
+  },
+  {
+   "id": "v320",
+   "source": "s1",
+   "in": 4295.8333,
+   "out": 4297.1333,
+   "timeline_start": 495.6667,
+   "audio": "mute",
+   "row": "l18"
+  },
+  {
+   "id": "v321",
+   "source": "s1",
+   "in": 4337.8333,
+   "out": 4340.2,
+   "timeline_start": 496.9667,
+   "audio": "mute",
+   "row": "l18"
+  },
+  {
+   "id": "v322",
+   "source": "s1",
+   "in": 4346.4167,
+   "out": 4349.0167,
+   "timeline_start": 499.3333,
+   "audio": "mute",
+   "row": "l19"
+  },
+  {
+   "id": "v323",
+   "source": "s1",
+   "in": 4350.2083,
+   "out": 4351.2083,
+   "timeline_start": 501.9333,
+   "audio": "mute",
+   "row": "l19"
+  },
+  {
+   "id": "v324",
+   "source": "s1",
+   "in": 4367.4167,
+   "out": 4368.55,
+   "timeline_start": 502.9333,
+   "audio": "mute",
+   "row": "l19"
+  },
+  {
+   "id": "v325",
+   "source": "s1",
+   "in": 4371.5,
+   "out": 4373.4,
+   "timeline_start": 504.0667,
+   "audio": "mute",
+   "row": "l19"
+  },
+  {
+   "id": "v326",
+   "source": "s1",
+   "in": 4406.9167,
+   "out": 4409.5167,
+   "timeline_start": 505.9667,
+   "audio": "mute",
+   "row": "l20"
+  },
+  {
+   "id": "v327",
+   "source": "s1",
+   "in": 4411.7083,
+   "out": 4412.575,
+   "timeline_start": 508.5667,
+   "audio": "mute",
+   "row": "l20"
+  },
+  {
+   "id": "v328",
+   "source": "s1",
+   "in": 4416.9167,
+   "out": 4417.6167,
+   "timeline_start": 509.4333,
+   "audio": "mute",
+   "row": "l20"
+  },
+  {
+   "id": "v329",
+   "source": "s1",
+   "in": 4419.9167,
+   "out": 4422.2834,
+   "timeline_start": 510.1333,
+   "audio": "mute",
+   "row": "l20"
+  },
+  {
+   "id": "v330",
+   "source": "s1",
+   "in": 4532.375,
+   "out": 4534.175,
+   "timeline_start": 512.5,
+   "audio": "mute",
+   "row": "l21"
+  },
+  {
+   "id": "v331",
+   "source": "s1",
+   "in": 4537.0,
+   "out": 4539.0,
+   "timeline_start": 514.3,
+   "audio": "mute",
+   "row": "l21"
+  },
+  {
+   "id": "v332",
+   "source": "s1",
+   "in": 4546.8333,
+   "out": 4548.3,
+   "timeline_start": 516.3,
+   "audio": "mute",
+   "row": "l21"
+  },
+  {
+   "id": "v333",
+   "source": "s1",
+   "in": 4573.2083,
+   "out": 4576.1083,
+   "timeline_start": 517.7667,
+   "audio": "mute",
+   "row": "l22"
+  },
+  {
+   "id": "v334",
+   "source": "s1",
+   "in": 4577.0,
+   "out": 4578.6,
+   "timeline_start": 520.6667,
+   "audio": "mute",
+   "row": "l22"
+  },
+  {
+   "id": "v335",
+   "source": "s1",
+   "in": 4580.625,
+   "out": 4581.7917,
+   "timeline_start": 522.2667,
+   "audio": "mute",
+   "row": "l22"
+  },
+  {
+   "id": "v336",
+   "source": "s1",
+   "in": 4597.125,
+   "out": 4599.325,
+   "timeline_start": 523.4333,
+   "audio": "mute",
+   "row": "l23"
+  },
+  {
+   "id": "v337",
+   "source": "s1",
+   "in": 4676.5417,
+   "out": 4677.8417,
+   "timeline_start": 525.6333,
+   "audio": "mute",
+   "row": "l24"
+  },
+  {
+   "id": "v338",
+   "source": "s1",
+   "in": 4678.9167,
+   "out": 4679.6167,
+   "timeline_start": 526.9333,
+   "audio": "mute",
+   "row": "l24"
+  },
+  {
+   "id": "v339",
+   "source": "s1",
+   "in": 4690.4583,
+   "out": 4691.7583,
+   "timeline_start": 527.6333,
+   "audio": "mute",
+   "row": "l24"
+  },
+  {
+   "id": "v340",
+   "source": "s1",
+   "in": 4693.9167,
+   "out": 4696.2167,
+   "timeline_start": 528.9333,
+   "audio": "mute",
+   "row": "l24"
+  },
+  {
+   "id": "v341",
+   "source": "s1",
+   "in": 4696.875,
+   "out": 4697.7083,
+   "timeline_start": 531.2333,
+   "audio": "mute",
+   "row": "l24"
+  },
+  {
+   "id": "v342",
+   "source": "s1",
+   "in": 4705.9167,
+   "out": 4707.5167,
+   "timeline_start": 532.0667,
+   "audio": "mute",
+   "row": "l25"
+  },
+  {
+   "id": "v343",
+   "source": "s1",
+   "in": 4715.8333,
+   "out": 4716.9666,
+   "timeline_start": 533.6667,
+   "audio": "mute",
+   "row": "l25"
+  },
+  {
+   "id": "v344",
+   "source": "s1",
+   "in": 4729.4167,
+   "out": 4730.4167,
+   "timeline_start": 534.8,
+   "audio": "mute",
+   "row": "l25"
+  },
+  {
+   "id": "v345",
+   "source": "s1",
+   "in": 4722.625,
+   "out": 4723.925,
+   "timeline_start": 535.8,
+   "audio": "mute",
+   "row": "l25"
+  },
+  {
+   "id": "v346",
+   "source": "s1",
+   "in": 4731.0417,
+   "out": 4733.7417,
+   "timeline_start": 537.1,
+   "audio": "mute",
+   "row": "l25"
+  },
+  {
+   "id": "v347",
+   "source": "s1",
+   "in": 4757.7083,
+   "out": 4759.7083,
+   "timeline_start": 542.3,
+   "audio": "mute",
+   "row": "e01"
+  },
+  {
+   "id": "v348",
+   "source": "s1",
+   "in": 4764.625,
+   "out": 4765.625,
+   "timeline_start": 544.3,
+   "audio": "mute",
+   "row": "e01"
+  },
+  {
+   "id": "v349",
+   "source": "s1",
+   "in": 4761.7083,
+   "out": 4764.3083,
+   "timeline_start": 545.3,
+   "audio": "mute",
+   "row": "e01"
+  },
+  {
+   "id": "v350",
+   "source": "s1",
+   "in": 4765.875,
+   "out": 4767.2083,
+   "timeline_start": 547.9,
+   "audio": "mute",
+   "row": "e01"
+  },
+  {
+   "id": "v351",
+   "source": "s1",
+   "in": 4873.8333,
+   "out": 4876.1333,
+   "timeline_start": 549.2333,
+   "audio": "mute",
+   "row": "e02"
+  },
+  {
+   "id": "v352",
+   "source": "s1",
+   "in": 4877.0,
+   "out": 4878.8,
+   "timeline_start": 551.5333,
+   "audio": "mute",
+   "row": "e02"
+  },
+  {
+   "id": "v353",
+   "source": "s1",
+   "in": 4888.7083,
+   "out": 4889.9083,
+   "timeline_start": 553.3333,
+   "audio": "mute",
+   "row": "e02"
+  },
+  {
+   "id": "v354",
+   "source": "s1",
+   "in": 4918.5,
+   "out": 4920.1,
+   "timeline_start": 554.5333,
+   "audio": "mute",
+   "row": "e03"
+  },
+  {
+   "id": "v355",
+   "source": "s1",
+   "in": 4920.4167,
+   "out": 4921.7167,
+   "timeline_start": 556.1333,
+   "audio": "mute",
+   "row": "e03"
+  },
+  {
+   "id": "v356",
+   "source": "s1",
+   "in": 4928.625,
+   "out": 4930.425,
+   "timeline_start": 557.4333,
+   "audio": "mute",
+   "row": "e03"
+  },
+  {
+   "id": "v357",
+   "source": "s1",
+   "in": 4932.125,
+   "out": 4933.825,
+   "timeline_start": 559.2333,
+   "audio": "mute",
+   "row": "e03"
+  },
+  {
+   "id": "v358",
+   "source": "s1",
+   "in": 4940.7083,
+   "out": 4942.0083,
+   "timeline_start": 560.9333,
+   "audio": "mute",
+   "row": "e04"
+  },
+  {
+   "id": "v359",
+   "source": "s1",
+   "in": 4965.0,
+   "out": 4966.1333,
+   "timeline_start": 562.2333,
+   "audio": "mute",
+   "row": "e04"
+  },
+  {
+   "id": "v360",
+   "source": "s1",
+   "in": 4974.9583,
+   "out": 4975.6583,
+   "timeline_start": 563.3667,
+   "audio": "mute",
+   "row": "e04"
+  },
+  {
+   "id": "v361",
+   "source": "s1",
+   "in": 4979.7083,
+   "out": 4982.375,
+   "timeline_start": 564.0667,
+   "audio": "mute",
+   "row": "e04"
+  },
+  {
+   "id": "v362",
+   "source": "s1",
+   "in": 4997.0417,
+   "out": 4998.3417,
+   "timeline_start": 566.7333,
+   "audio": "mute",
+   "row": "e05"
+  },
+  {
+   "id": "v363",
+   "source": "s1",
+   "in": 4999.4167,
+   "out": 5001.7167,
+   "timeline_start": 568.0333,
+   "audio": "mute",
+   "row": "e05"
+  },
+  {
+   "id": "v364",
+   "source": "s1",
+   "in": 5015.3333,
+   "out": 5016.3666,
+   "timeline_start": 570.3333,
+   "audio": "mute",
+   "row": "e05"
+  },
+  {
+   "id": "v365",
+   "source": "s1",
+   "in": 5024.3333,
+   "out": 5026.9333,
+   "timeline_start": 571.3667,
+   "audio": "mute",
+   "row": "e06"
+  },
+  {
+   "id": "v366",
+   "source": "s1",
+   "in": 5034.9167,
+   "out": 5036.9167,
+   "timeline_start": 573.9667,
+   "audio": "mute",
+   "row": "e06"
+  },
+  {
+   "id": "v367",
+   "source": "s1",
+   "in": 5043.0833,
+   "out": 5043.95,
+   "timeline_start": 575.9667,
+   "audio": "mute",
+   "row": "e06"
+  },
+  {
+   "id": "v368",
+   "source": "s1",
+   "in": 5048.3333,
+   "out": 5049.7666,
+   "timeline_start": 576.8333,
+   "audio": "mute",
+   "row": "e06"
+  },
+  {
+   "id": "v369",
+   "source": "s1",
+   "in": 5071.8333,
+   "out": 5074.4333,
+   "timeline_start": 578.2667,
+   "audio": "mute",
+   "row": "e07"
+  },
+  {
+   "id": "v370",
+   "source": "s1",
+   "in": 5107.75,
+   "out": 5108.45,
+   "timeline_start": 580.8667,
+   "audio": "mute",
+   "row": "e07"
+  },
+  {
+   "id": "v371",
+   "source": "s1",
+   "in": 5113.0,
+   "out": 5114.4667,
+   "timeline_start": 581.5667,
+   "audio": "mute",
+   "row": "e07"
+  },
+  {
+   "id": "v372",
+   "source": "s1",
+   "in": 5130.0417,
+   "out": 5131.775,
+   "timeline_start": 583.0333,
+   "audio": "mute",
+   "row": "e07"
+  },
+  {
+   "id": "v373",
+   "source": "s1",
+   "in": 5145.3333,
+   "out": 5146.4666,
+   "timeline_start": 584.7667,
+   "audio": "mute",
+   "row": "e08"
+  },
+  {
+   "id": "v374",
+   "source": "s1",
+   "in": 5155.375,
+   "out": 5157.175,
+   "timeline_start": 585.9,
+   "audio": "mute",
+   "row": "e08"
+  },
+  {
+   "id": "v375",
+   "source": "s1",
+   "in": 5158.8333,
+   "out": 5160.2,
+   "timeline_start": 587.7,
+   "audio": "mute",
+   "row": "e08"
+  },
+  {
+   "id": "v376",
+   "source": "s1",
+   "in": 5210.2917,
+   "out": 5212.5917,
+   "timeline_start": 589.0667,
+   "audio": "mute",
+   "row": "e09"
+  },
+  {
+   "id": "v377",
+   "source": "s1",
+   "in": 5215.25,
+   "out": 5217.05,
+   "timeline_start": 591.3667,
+   "audio": "mute",
+   "row": "e09"
+  },
+  {
+   "id": "v378",
+   "source": "s1",
+   "in": 5225.9167,
+   "out": 5227.2167,
+   "timeline_start": 593.1667,
+   "audio": "mute",
+   "row": "e09"
+  },
+  {
+   "id": "v379",
+   "source": "s1",
+   "in": 5257.625,
+   "out": 5258.7583,
+   "timeline_start": 594.4667,
+   "audio": "mute",
+   "row": "e10"
+  },
+  {
+   "id": "v380",
+   "source": "s1",
+   "in": 5262.4167,
+   "out": 5265.3167,
+   "timeline_start": 595.6,
+   "audio": "mute",
+   "row": "e10"
+  },
+  {
+   "id": "v381",
+   "source": "s1",
+   "in": 5259.5,
+   "out": 5261.5,
+   "timeline_start": 598.5,
+   "audio": "mute",
+   "row": "e10"
+  },
+  {
+   "id": "v382",
+   "source": "s1",
+   "in": 5269.7083,
+   "out": 5270.9083,
+   "timeline_start": 600.5,
+   "audio": "mute",
+   "row": "e10"
+  },
+  {
+   "id": "v383",
+   "source": "s1",
+   "in": 5277.8333,
+   "out": 5279.1333,
+   "timeline_start": 601.7,
+   "audio": "mute",
+   "row": "e11"
+  },
+  {
+   "id": "v384",
+   "source": "s1",
+   "in": 5283.3333,
+   "out": 5284.8,
+   "timeline_start": 603.0,
+   "audio": "mute",
+   "row": "e11"
+  },
+  {
+   "id": "v385",
+   "source": "s1",
+   "in": 5281.125,
+   "out": 5282.425,
+   "timeline_start": 604.4667,
+   "audio": "mute",
+   "row": "e11"
+  },
+  {
+   "id": "v386",
+   "source": "s1",
+   "in": 5285.375,
+   "out": 5288.3417,
+   "timeline_start": 605.7667,
+   "audio": "mute",
+   "row": "e11"
+  },
+  {
+   "id": "v387",
+   "source": "s1",
+   "in": 5303.125,
+   "out": 5306.325,
+   "timeline_start": 608.7333,
+   "audio": "mute",
+   "row": "e12"
+  },
+  {
+   "id": "v388",
+   "source": "s1",
+   "in": 5298.5417,
+   "out": 5299.4084,
+   "timeline_start": 611.9333,
+   "audio": "mute",
+   "row": "e12"
+  },
+  {
+   "id": "v389",
+   "source": "s1",
+   "in": 5306.8333,
+   "out": 5307.9333,
+   "timeline_start": 612.8,
+   "audio": "mute",
+   "row": "e12"
+  },
+  {
+   "id": "v390",
+   "source": "s1",
+   "in": 5321.7083,
+   "out": 5323.0083,
+   "timeline_start": 613.9,
+   "audio": "mute",
+   "row": "e13"
+  },
+  {
+   "id": "v391",
+   "source": "s1",
+   "in": 5318.6667,
+   "out": 5320.6667,
+   "timeline_start": 615.2,
+   "audio": "mute",
+   "row": "e13"
+  },
+  {
+   "id": "v392",
+   "source": "s1",
+   "in": 5324.7083,
+   "out": 5326.3083,
+   "timeline_start": 617.2,
+   "audio": "mute",
+   "row": "e13"
+  },
+  {
+   "id": "v393",
+   "source": "s1",
+   "in": 5327.7083,
+   "out": 5330.0083,
+   "timeline_start": 618.8,
+   "audio": "mute",
+   "row": "e13"
+  },
+  {
+   "id": "v394",
+   "source": "s1",
+   "in": 5336.0417,
+   "out": 5337.5084,
+   "timeline_start": 621.1,
+   "audio": "mute",
+   "row": "e14"
+  },
+  {
+   "id": "v395",
+   "source": "s1",
+   "in": 5343.125,
+   "out": 5344.725,
+   "timeline_start": 622.5667,
+   "audio": "mute",
+   "row": "e14"
+  },
+  {
+   "id": "v396",
+   "source": "s1",
+   "in": 5341.5,
+   "out": 5342.8,
+   "timeline_start": 624.1667,
+   "audio": "mute",
+   "row": "e14"
+  },
+  {
+   "id": "v397",
+   "source": "s1",
+   "in": 5345.0833,
+   "out": 5346.55,
+   "timeline_start": 625.4667,
+   "audio": "mute",
+   "row": "e14"
+  },
+  {
+   "id": "v398",
+   "source": "s1",
+   "in": 5410.7083,
+   "out": 5412.5083,
+   "timeline_start": 626.9333,
+   "audio": "mute",
+   "row": "e15"
+  },
+  {
+   "id": "v399",
+   "source": "s1",
+   "in": 5419.4167,
+   "out": 5420.55,
+   "timeline_start": 628.7333,
+   "audio": "mute",
+   "row": "e15"
+  },
+  {
+   "id": "v400",
+   "source": "s1",
+   "in": 5431.9167,
+   "out": 5433.5167,
+   "timeline_start": 629.8667,
+   "audio": "mute",
+   "row": "e15"
+  },
+  {
+   "id": "v401",
+   "source": "s1",
+   "in": 5439.125,
+   "out": 5440.3917,
+   "timeline_start": 631.4667,
+   "audio": "mute",
+   "row": "e15"
+  },
+  {
+   "id": "v402",
+   "source": "s1",
+   "in": 5552.0,
+   "out": 5553.4667,
+   "timeline_start": 632.7333,
+   "audio": "mute",
+   "row": "e16"
+  },
+  {
+   "id": "v403",
+   "source": "s1",
+   "in": 5535.8333,
+   "out": 5537.8333,
+   "timeline_start": 634.2,
+   "audio": "mute",
+   "row": "e16"
+  },
+  {
+   "id": "v404",
+   "source": "s1",
+   "in": 5569.2917,
+   "out": 5569.9917,
+   "timeline_start": 636.2,
+   "audio": "mute",
+   "row": "e16"
+  },
+  {
+   "id": "v405",
+   "source": "s1",
+   "in": 5582.4167,
+   "out": 5584.3167,
+   "timeline_start": 636.9,
+   "audio": "mute",
+   "row": "e16"
+  },
+  {
+   "id": "v406",
+   "source": "s1",
+   "in": 5643.3333,
+   "out": 5644.3333,
+   "timeline_start": 638.8,
+   "audio": "mute",
+   "row": "e17"
+  },
+  {
+   "id": "v407",
+   "source": "s1",
+   "in": 5655.0417,
+   "out": 5656.8417,
+   "timeline_start": 639.8,
+   "audio": "mute",
+   "row": "e17"
+  },
+  {
+   "id": "v408",
+   "source": "s1",
+   "in": 5659.4167,
+   "out": 5661.05,
+   "timeline_start": 641.6,
+   "audio": "mute",
+   "row": "e17"
+  },
+  {
+   "id": "v409",
+   "source": "s1",
+   "in": 5698.2083,
+   "out": 5700.0083,
+   "timeline_start": 643.2333,
+   "audio": "mute",
+   "row": "e18"
+  },
+  {
+   "id": "v410",
+   "source": "s1",
+   "in": 5707.8333,
+   "out": 5709.3,
+   "timeline_start": 645.0333,
+   "audio": "mute",
+   "row": "e18"
+  },
+  {
+   "id": "v411",
+   "source": "s1",
+   "in": 5722.3333,
+   "out": 5723.6333,
+   "timeline_start": 646.5,
+   "audio": "mute",
+   "row": "e18"
+  },
+  {
+   "id": "v412",
+   "source": "s1",
+   "in": 5714.9167,
+   "out": 5716.5167,
+   "timeline_start": 647.8,
+   "audio": "mute",
+   "row": "e18"
+  },
+  {
+   "id": "v413",
+   "source": "s1",
+   "in": 5726.5417,
+   "out": 5727.8084,
+   "timeline_start": 649.4,
+   "audio": "mute",
+   "row": "e18"
+  },
+  {
+   "id": "v414",
+   "source": "s1",
+   "in": 5818.4583,
+   "out": 5819.925,
+   "timeline_start": 650.6667,
+   "audio": "mute",
+   "row": "e19"
+  },
+  {
+   "id": "v415",
+   "source": "s1",
+   "in": 5820.9167,
+   "out": 5822.9167,
+   "timeline_start": 652.1333,
+   "audio": "mute",
+   "row": "e19"
+  },
+  {
+   "id": "v416",
+   "source": "s1",
+   "in": 5835.125,
+   "out": 5836.5583,
+   "timeline_start": 654.1333,
+   "audio": "mute",
+   "row": "e19"
+  },
+  {
+   "id": "v417",
+   "source": "s1",
+   "in": 5852.8333,
+   "out": 5853.8333,
+   "timeline_start": 655.5667,
+   "audio": "mute",
+   "row": "e20"
+  },
+  {
+   "id": "v418",
+   "source": "s1",
+   "in": 5856.375,
+   "out": 5858.975,
+   "timeline_start": 656.5667,
+   "audio": "mute",
+   "row": "e20"
+  },
+  {
+   "id": "v419",
+   "source": "s1",
+   "in": 5859.9167,
+   "out": 5861.8834,
+   "timeline_start": 659.1667,
+   "audio": "mute",
+   "row": "e20"
+  },
+  {
+   "id": "v420",
+   "source": "s1",
+   "in": 5875.8333,
+   "out": 5878.1333,
+   "timeline_start": 661.1333,
+   "audio": "mute",
+   "row": "e21"
+  },
+  {
+   "id": "v421",
+   "source": "s1",
+   "in": 5879.4167,
+   "out": 5880.4167,
+   "timeline_start": 663.4333,
+   "audio": "mute",
+   "row": "e21"
+  },
+  {
+   "id": "v422",
+   "source": "s1",
+   "in": 5888.125,
+   "out": 5890.125,
+   "timeline_start": 664.4333,
+   "audio": "mute",
+   "row": "e21"
+  },
+  {
+   "id": "v423",
+   "source": "s1",
+   "in": 5884.8333,
+   "out": 5885.7,
+   "timeline_start": 666.4333,
+   "audio": "mute",
+   "row": "e21"
+  },
+  {
+   "id": "v424",
+   "source": "s1",
+   "in": 5891.9167,
+   "out": 5894.2167,
+   "timeline_start": 667.3,
+   "audio": "mute",
+   "row": "e22"
+  },
+  {
+   "id": "v425",
+   "source": "s1",
+   "in": 5902.4167,
+   "out": 5904.2167,
+   "timeline_start": 669.6,
+   "audio": "mute",
+   "row": "e22"
+  },
+  {
+   "id": "v426",
+   "source": "s1",
+   "in": 5906.2083,
+   "out": 5907.3416,
+   "timeline_start": 671.4,
+   "audio": "mute",
+   "row": "e22"
+  },
+  {
+   "id": "v427",
+   "source": "s1",
+   "in": 5909.9167,
+   "out": 5911.4167,
+   "timeline_start": 672.5333,
+   "audio": "mute",
+   "row": "e22"
+  },
+  {
+   "id": "v428",
+   "source": "s1",
+   "in": 5919.0,
+   "out": 5920.0,
+   "timeline_start": 674.0333,
+   "audio": "mute",
+   "row": "e23"
+  },
+  {
+   "id": "v429",
+   "source": "s1",
+   "in": 5928.2083,
+   "out": 5929.5083,
+   "timeline_start": 675.0333,
+   "audio": "mute",
+   "row": "e23"
+  },
+  {
+   "id": "v430",
+   "source": "s1",
+   "in": 5930.4167,
+   "out": 5931.55,
+   "timeline_start": 676.3333,
+   "audio": "mute",
+   "row": "e23"
+  },
+  {
+   "id": "v431",
+   "source": "s1",
+   "in": 5934.4167,
+   "out": 5936.4167,
+   "timeline_start": 677.4667,
+   "audio": "mute",
+   "row": "e23"
+  },
+  {
+   "id": "v432",
+   "source": "s1",
+   "in": 5932.3333,
+   "out": 5933.5666,
+   "timeline_start": 679.4667,
+   "audio": "mute",
+   "row": "e23"
+  },
+  {
+   "id": "v433",
+   "source": "s1",
+   "in": 5951.625,
+   "out": 5953.625,
+   "timeline_start": 680.7,
+   "audio": "mute",
+   "row": "e24"
+  },
+  {
+   "id": "v434",
+   "source": "s1",
+   "in": 5969.4167,
+   "out": 5970.3167,
+   "timeline_start": 682.7,
+   "audio": "mute",
+   "row": "e24"
+  },
+  {
+   "id": "v435",
+   "source": "s1",
+   "in": 5992.9167,
+   "out": 5995.2167,
+   "timeline_start": 683.6,
+   "audio": "mute",
+   "row": "e25"
+  },
+  {
+   "id": "v436",
+   "source": "s1",
+   "in": 6002.4167,
+   "out": 6004.4167,
+   "timeline_start": 685.9,
+   "audio": "mute",
+   "row": "e25"
+  },
+  {
+   "id": "v437",
+   "source": "s1",
+   "in": 6008.375,
+   "out": 6009.075,
+   "timeline_start": 687.9,
+   "audio": "mute",
+   "row": "e25"
+  },
+  {
+   "id": "v438",
+   "source": "s1",
+   "in": 6011.2083,
+   "out": 6012.1416,
+   "timeline_start": 688.6,
+   "audio": "mute",
+   "row": "e25"
+  },
+  {
+   "id": "v439",
+   "source": "s1",
+   "in": 64.25,
+   "out": 65.7167,
+   "timeline_start": 689.5333,
+   "audio": "mute",
+   "row": "e26"
+  },
+  {
+   "id": "v440",
+   "source": "s1",
+   "in": 66.7083,
+   "out": 67.8416,
+   "timeline_start": 691.0,
+   "audio": "mute",
+   "row": "e26"
+  },
+  {
+   "id": "v441",
+   "source": "s1",
+   "in": 155.8333,
+   "out": 157.6333,
+   "timeline_start": 692.1333,
+   "audio": "mute",
+   "row": "e26"
+  },
+  {
+   "id": "v442",
+   "source": "s1",
+   "in": 6040.7083,
+   "out": 6042.2416,
+   "timeline_start": 693.9333,
+   "audio": "mute",
+   "row": "e26"
+  },
+  {
+   "id": "v443",
+   "source": "s1",
+   "in": 178.125,
+   "out": 178.9917,
+   "timeline_start": 695.4667,
+   "audio": "mute",
+   "row": "e27"
+  },
+  {
+   "id": "v444",
+   "source": "s1",
+   "in": 188.0,
+   "out": 189.3,
+   "timeline_start": 696.3333,
+   "audio": "mute",
+   "row": "e27"
+  },
+  {
+   "id": "v445",
+   "source": "s1",
+   "in": 201.7083,
+   "out": 204.3083,
+   "timeline_start": 697.6333,
+   "audio": "mute",
+   "row": "e27"
+  },
+  {
+   "id": "v446",
+   "source": "s1",
+   "in": 209.9167,
+   "out": 211.5167,
+   "timeline_start": 700.2333,
+   "audio": "mute",
+   "row": "e27"
+  },
+  {
+   "id": "v447",
+   "source": "s1",
+   "in": 6061.1667,
+   "out": 6063.1667,
+   "timeline_start": 701.8333,
+   "audio": "mute",
+   "row": "e28"
+  },
+  {
+   "id": "v448",
+   "source": "s1",
+   "in": 6064.125,
+   "out": 6065.5917,
+   "timeline_start": 703.8333,
+   "audio": "mute",
+   "row": "e28"
+  },
+  {
+   "id": "v449",
+   "source": "s1",
+   "in": 6077.3333,
+   "out": 6078.7333,
+   "timeline_start": 705.3,
+   "audio": "mute",
+   "row": "e28"
+  },
+  {
+   "id": "v450",
+   "source": "s1",
+   "in": 6107.2083,
+   "out": 6109.0083,
+   "timeline_start": 706.7,
+   "audio": "mute",
+   "row": "f01"
+  },
+  {
+   "id": "v451",
+   "source": "s1",
+   "in": 6121.5,
+   "out": 6122.8,
+   "timeline_start": 708.5,
+   "audio": "mute",
+   "row": "f01"
+  },
+  {
+   "id": "v452",
+   "source": "s1",
+   "in": 6238.9583,
+   "out": 6240.5583,
+   "timeline_start": 709.8,
+   "audio": "mute",
+   "row": "f02"
+  },
+  {
+   "id": "v453",
+   "source": "s1",
+   "in": 6241.5,
+   "out": 6244.1,
+   "timeline_start": 711.4,
+   "audio": "mute",
+   "row": "f02"
+  },
+  {
+   "id": "v454",
+   "source": "s1",
+   "in": 6253.3333,
+   "out": 6254.2,
+   "timeline_start": 714.0,
+   "audio": "mute",
+   "row": "f02"
+  },
+  {
+   "id": "v455",
+   "source": "s1",
+   "in": 6290.9167,
+   "out": 6291.95,
+   "timeline_start": 714.8667,
+   "audio": "mute",
+   "row": "f02"
+  },
+  {
+   "id": "v456",
+   "source": "s1",
+   "in": 6329.9167,
+   "out": 6330.7834,
+   "timeline_start": 715.9,
+   "audio": "mute",
+   "row": "f03"
+  },
+  {
+   "id": "v457",
+   "source": "s1",
+   "in": 6331.0417,
+   "out": 6333.9417,
+   "timeline_start": 716.7667,
+   "audio": "mute",
+   "row": "f03"
+  },
+  {
+   "id": "v458",
+   "source": "s1",
+   "in": 6345.1667,
+   "out": 6346.3,
+   "timeline_start": 719.6667,
+   "audio": "mute",
+   "row": "f03"
+  },
+  {
+   "id": "v459",
+   "source": "s1",
+   "in": 6348.4167,
+   "out": 6349.1834,
+   "timeline_start": 720.8,
+   "audio": "mute",
+   "row": "f03"
+  },
+  {
+   "id": "v460",
+   "source": "s1",
+   "in": 6353.0417,
+   "out": 6354.5084,
+   "timeline_start": 721.5667,
+   "audio": "mute",
+   "row": "f04"
+  },
+  {
+   "id": "v461",
+   "source": "s1",
+   "in": 6358.2083,
+   "out": 6359.2083,
+   "timeline_start": 723.0333,
+   "audio": "mute",
+   "row": "f04"
+  },
+  {
+   "id": "v462",
+   "source": "s1",
+   "in": 6366.8333,
+   "out": 6369.4333,
+   "timeline_start": 724.0333,
+   "audio": "mute",
+   "row": "f04"
+  },
+  {
+   "id": "v463",
+   "source": "s1",
+   "in": 6376.2083,
+   "out": 6378.2083,
+   "timeline_start": 726.6333,
+   "audio": "mute",
+   "row": "f05"
+  },
+  {
+   "id": "v464",
+   "source": "s1",
+   "in": 6386.8333,
+   "out": 6388.4333,
+   "timeline_start": 728.6333,
+   "audio": "mute",
+   "row": "f05"
+  },
+  {
+   "id": "v465",
+   "source": "s1",
+   "in": 6389.125,
+   "out": 6390.4917,
+   "timeline_start": 730.2333,
+   "audio": "mute",
+   "row": "f05"
+  },
+  {
+   "id": "v466",
+   "source": "s1",
+   "in": 6393.125,
+   "out": 6393.825,
+   "timeline_start": 731.6,
+   "audio": "mute",
+   "row": "f06"
+  },
+  {
+   "id": "v467",
+   "source": "s1",
+   "in": 6410.4167,
+   "out": 6412.0167,
+   "timeline_start": 732.3,
+   "audio": "mute",
+   "row": "f06"
+  },
+  {
+   "id": "v468",
+   "source": "s1",
+   "in": 6434.125,
+   "out": 6435.5917,
+   "timeline_start": 733.9,
+   "audio": "mute",
+   "row": "f06"
+  },
+  {
+   "id": "v469",
+   "source": "s1",
+   "in": 6447.3333,
+   "out": 6449.4333,
+   "timeline_start": 735.3667,
+   "audio": "mute",
+   "row": "f06"
+  },
+  {
+   "id": "v470",
+   "source": "s1",
+   "in": 6431.9167,
+   "out": 6432.9167,
+   "timeline_start": 737.4667,
+   "audio": "mute",
+   "row": "f07"
+  },
+  {
+   "id": "v471",
+   "source": "s1",
+   "in": 6435.7083,
+   "out": 6437.7083,
+   "timeline_start": 738.4667,
+   "audio": "mute",
+   "row": "f07"
+  },
+  {
+   "id": "v472",
+   "source": "s1",
+   "in": 6441.2083,
+   "out": 6443.0083,
+   "timeline_start": 740.4667,
+   "audio": "mute",
+   "row": "f07"
+  },
+  {
+   "id": "v473",
+   "source": "s1",
+   "in": 6449.7083,
+   "out": 6450.8083,
+   "timeline_start": 742.2667,
+   "audio": "mute",
+   "row": "f07"
+  },
+  {
+   "id": "v474",
+   "source": "s1",
+   "in": 4958.5,
+   "out": 4960.1,
+   "timeline_start": 743.3667,
+   "audio": "mute",
+   "row": "f08"
+  },
+  {
+   "id": "v475",
+   "source": "s1",
+   "in": 4967.3333,
+   "out": 4968.6333,
+   "timeline_start": 744.9667,
+   "audio": "mute",
+   "row": "f08"
+  },
+  {
+   "id": "v476",
+   "source": "s1",
+   "in": 4992.7083,
+   "out": 4994.5083,
+   "timeline_start": 746.2667,
+   "audio": "mute",
+   "row": "f08"
+  },
+  {
+   "id": "v477",
+   "source": "s1",
+   "in": 5005.3333,
+   "out": 5007.6333,
+   "timeline_start": 748.0667,
+   "audio": "mute",
+   "row": "f08"
+  },
+  {
+   "id": "v478",
+   "source": "s1",
+   "in": 5017.9167,
+   "out": 5018.55,
+   "timeline_start": 750.3667,
+   "audio": "mute",
+   "row": "f08"
+  },
+  {
+   "id": "v479",
+   "source": "s1",
+   "in": 3633.875,
+   "out": 3635.675,
+   "timeline_start": 751.0,
+   "audio": "mute",
+   "row": "f09"
+  },
+  {
+   "id": "v480",
+   "source": "s1",
+   "in": 3646.4167,
+   "out": 3648.4167,
+   "timeline_start": 752.8,
+   "audio": "mute",
+   "row": "f09"
+  },
+  {
+   "id": "v481",
+   "source": "s1",
+   "in": 3636.5417,
+   "out": 3638.3417,
+   "timeline_start": 754.8,
+   "audio": "mute",
+   "row": "f09"
+  },
+  {
+   "id": "v482",
+   "source": "s1",
+   "in": 3676.4167,
+   "out": 3677.25,
+   "timeline_start": 756.6,
+   "audio": "mute",
+   "row": "f09"
+  },
+  {
+   "id": "v483",
+   "source": "s1",
+   "in": 3686.2083,
+   "out": 3687.5083,
+   "timeline_start": 757.4333,
+   "audio": "mute",
+   "row": "f10"
+  },
+  {
+   "id": "v484",
+   "source": "s1",
+   "in": 6109.3333,
+   "out": 6111.1333,
+   "timeline_start": 758.7333,
+   "audio": "mute",
+   "row": "f10"
+  },
+  {
+   "id": "v485",
+   "source": "s1",
+   "in": 3754.3333,
+   "out": 3755.6333,
+   "timeline_start": 760.5333,
+   "audio": "mute",
+   "row": "f10"
+  },
+  {
+   "id": "v486",
+   "source": "s1",
+   "in": 6194.8333,
+   "out": 6196.9666,
+   "timeline_start": 761.8333,
+   "audio": "mute",
+   "row": "f10"
+  },
+  {
+   "id": "v487",
+   "source": "s1",
+   "in": 3629.4167,
+   "out": 3631.4167,
+   "timeline_start": 763.9667,
+   "audio": "mute",
+   "row": "f11"
+  },
+  {
+   "id": "v488",
+   "source": "s1",
+   "in": 6200.3333,
+   "out": 6202.6333,
+   "timeline_start": 765.9667,
+   "audio": "mute",
+   "row": "f11"
+  },
+  {
+   "id": "v489",
+   "source": "s1",
+   "in": 6301.7083,
+   "out": 6303.0083,
+   "timeline_start": 768.2667,
+   "audio": "mute",
+   "row": "f11"
+  }
+ ],
+ "cards": [
+  {
+   "id": "card_II",
+   "kind": "chapter",
+   "numeral": "II",
+   "title": "No Pity",
+   "start": 126.8333,
+   "end": 129.3333
+  },
+  {
+   "id": "card_III",
+   "kind": "chapter",
+   "numeral": "III",
+   "title": "The Letters",
+   "start": 387.0,
+   "end": 389.5
+  },
+  {
+   "id": "card_IV",
+   "kind": "chapter",
+   "numeral": "IV",
+   "title": "End of the Road",
+   "start": 539.8,
+   "end": 542.3
+  },
+  {
+   "id": "end_card",
+   "kind": "end",
+   "start": 769.5667,
+   "end": 779.5667,
+   "file": "../../../brand/assets/end_card.png"
+  }
+ ],
+ "audio": {
+  "narration": [
+   {
+    "id": "h01",
+    "text": "In a grand Paris mansion, a line of applicants waits to interview for a job as a live-in caregiver.",
+    "file": "media/vo/h01.wav",
+    "at": 0.4,
+    "duration": 5.1232
+   },
+   {
+    "id": "h02",
+    "text": "The man they would look after is Philippe, a rich aristocrat who is paralyzed from the neck down.",
+    "file": "media/vo/h02.wav",
+    "at": 6.0232,
+    "duration": 4.2983
+   },
+   {
+    "id": "h03",
+    "text": "His assistant Magalie asks the questions, and every candidate recites the same speech about helping others and loving disabled people.",
+    "file": "media/vo/h03.wav",
+    "at": 10.8214,
+    "duration": 6.3761
+   },
+   {
+    "id": "h04",
+    "text": "Philippe listens without a smile, because every one of them looks at him the same way, with pity.",
+    "file": "media/vo/h04.wav",
+    "at": 17.6976,
+    "duration": 4.396
+   },
+   {
+    "id": "h05",
+    "text": "Then a young man named Driss cuts the line, pushes past a man who has waited two hours, and drops a form on the desk.",
+    "file": "media/vo/h05.wav",
+    "at": 22.5935,
+    "duration": 5.6979
+   },
+   {
+    "id": "h06",
+    "text": "He doesn't want the job. He only needs a signature proving he was turned down, so he can keep collecting welfare.",
+    "file": "media/vo/h06.wav",
+    "at": 28.7914,
+    "duration": 5.1178
+   },
+   {
+    "id": "h07",
+    "text": "Asked for references, he names two funk bands, mocks Philippe's taste in music, and flirts openly with Magalie.",
+    "file": "media/vo/h07.wav",
+    "at": 34.4092,
+    "duration": 5.589
+   },
+   {
+    "id": "h08",
+    "text": "Philippe refuses to sign on the spot and tells him to return for his paper at nine the next morning.",
+    "file": "media/vo/h08.wav",
+    "at": 40.4983,
+    "duration": 4.5666
+   },
+   {
+    "id": "h09",
+    "text": "That evening, Driss goes home to a crowded apartment in the projects, carrying a jeweled egg he quietly took from the mansion.",
+    "file": "media/vo/h09.wav",
+    "at": 45.5649,
+    "duration": 5.6651
+   },
+   {
+    "id": "h10",
+    "text": "But his mother hasn't heard from him in six months, so she refuses the gift and throws him out for good.",
+    "file": "media/vo/h10.wav",
+    "at": 51.73,
+    "duration": 4.5542
+   },
+   {
+    "id": "h11",
+    "text": "The next morning, Driss shows up for his paper, and the house manager Yvonne reluctantly gives him a tour.",
+    "file": "media/vo/h11.wav",
+    "at": 56.7842,
+    "duration": 4.9246
+   },
+   {
+    "id": "h12",
+    "text": "She warns him most caregivers quit within a week. Then she shows him a bedroom of his own, with a private bathroom and a huge tub.",
+    "file": "media/vo/h12.wav",
+    "at": 62.2088,
+    "duration": 6.2753
+   },
+   {
+    "id": "h13",
+    "text": "Upstairs, Philippe signs the form and asks Driss how it feels to live off other people's work.",
+    "file": "media/vo/h13.wav",
+    "at": 68.9841,
+    "duration": 4.4871
+   },
+   {
+    "id": "h14",
+    "text": "Driss throws the question straight back at him, and for the first time, Philippe actually laughs.",
+    "file": "media/vo/h14.wav",
+    "at": 73.9712,
+    "duration": 4.3264
+   },
+   {
+    "id": "h15",
+    "text": "So instead of sending him away, Philippe hires him on a one-month trial, betting he'll quit within two weeks.",
+    "file": "media/vo/h15.wav",
+    "at": 78.7976,
+    "duration": 4.9615
+   },
+   {
+    "id": "h16",
+    "text": "Philippe had a room full of qualified people. He picked the only one who spoke to him like an ordinary man.",
+    "file": "media/vo/h16.wav",
+    "at": 84.2591,
+    "duration": 4.7351
+   },
+   {
+    "id": "h17",
+    "text": "The next day, a nurse explains that every joint and muscle has to be moved each morning, and Driss nods off halfway through.",
+    "file": "media/vo/h17.wav",
+    "at": 89.8442,
+    "duration": 5.9025
+   },
+   {
+    "id": "h18",
+    "text": "He lifts Philippe into the chair without strapping him in, then washes his hair with foot cream because all the bottles look alike.",
+    "file": "media/vo/h18.wav",
+    "at": 96.2467,
+    "duration": 5.6756
+   },
+   {
+    "id": "h19",
+    "text": "He laughs at the compression stockings, until Philippe explains that without them, his blood stops circulating and he passes out.",
+    "file": "media/vo/h19.wav",
+    "at": 102.4224,
+    "duration": 5.9404
+   },
+   {
+    "id": "h20",
+    "text": "Driss gives in on the stockings, and Philippe teases him about his earring while he pulls them on.",
+    "file": "media/vo/h20.wav",
+    "at": 108.8627,
+    "duration": 4.1857
+   },
+   {
+    "id": "h21",
+    "text": "But he flatly refuses the most intimate part of the routine, calling it a matter of principle. Then he storms off to argue with the nurse over lunch.",
+    "file": "media/vo/h21.wav",
+    "at": 113.5484,
+    "duration": 6.688
+   },
+   {
+    "id": "h22",
+    "text": "That night, he runs into Philippe's teenage daughter Elisa on the roof, and she treats him like part of the furniture.",
+    "file": "media/vo/h22.wav",
+    "at": 120.7364,
+    "duration": 5.2323
+   },
+   {
+    "id": "n01",
+    "text": "Everyone in this house handles Philippe gently, like something that might break. Driss has no idea how to do that, and it turns out to be his best quality.",
+    "file": "media/vo/n01.wav",
+    "at": 129.3333,
+    "duration": 6.9844
+   },
+   {
+    "id": "n02",
+    "text": "One morning, he wonders whether Philippe really feels nothing, so he pours hot tea from a teapot over his bare leg.",
+    "file": "media/vo/n02.wav",
+    "at": 137.1677,
+    "duration": 5.6222
+   },
+   {
+    "id": "n03",
+    "text": "Philippe doesn't react at all, and Driss is calling it an experiment when Yvonne rushes in and stops him.",
+    "file": "media/vo/n03.wav",
+    "at": 143.2898,
+    "duration": 4.5924
+   },
+   {
+    "id": "n04",
+    "text": "At meals, he keeps holding out the phone for Philippe to take. Every single time, he forgets that Philippe can't.",
+    "file": "media/vo/n04.wav",
+    "at": 148.3823,
+    "duration": 5.3375
+   },
+   {
+    "id": "n05",
+    "text": "He soaks in his giant tub with headphones on while Philippe calls for him over the baby monitor. Then he demands chocolate spread instead of fancy jam.",
+    "file": "media/vo/n05.wav",
+    "at": 154.2198,
+    "duration": 6.8451
+   },
+   {
+    "id": "n06",
+    "text": "When it's time to go out, Driss refuses the accessible van, saying he won't load Philippe into the back like a horse.",
+    "file": "media/vo/n06.wav",
+    "at": 161.5649,
+    "duration": 5.4153
+   },
+   {
+    "id": "n07",
+    "text": "He points at the Maserati under a cover instead. Philippe protests that it isn't practical, and that in his condition he has to be pragmatic.",
+    "file": "media/vo/n07.wav",
+    "at": 167.4802,
+    "duration": 6.3306
+   },
+   {
+    "id": "n08",
+    "text": "Driss takes it anyway, and Philippe clearly enjoys every second of the speed.",
+    "file": "media/vo/n08.wav",
+    "at": 174.3108,
+    "duration": 3.7517
+   },
+   {
+    "id": "n09",
+    "text": "Back at the house, a neighbour keeps blocking the gate. Driss pulls him out of his car and makes him read the no-parking sign out loud.",
+    "file": "media/vo/n09.wav",
+    "at": 178.5625,
+    "duration": 6.1538
+   },
+   {
+    "id": "n10",
+    "text": "Nobody asks Philippe whether he wants this done for him. Driss simply treats his problems like anybody else's problems.",
+    "file": "media/vo/n10.wav",
+    "at": 185.2162,
+    "duration": 5.6052
+   },
+   {
+    "id": "n11",
+    "text": "At a gallery, Philippe admires a white canvas with a few red splashes, and Driss is stunned to hear it costs thirty thousand euros.",
+    "file": "media/vo/n11.wav",
+    "at": 191.6714,
+    "duration": 6.4388
+   },
+   {
+    "id": "n12",
+    "text": "Philippe explains that art is the only thing people leave behind, while Driss eats candy and says he could paint one himself for fifty bucks.",
+    "file": "media/vo/n12.wav",
+    "at": 198.6102,
+    "duration": 6.5976
+   },
+   {
+    "id": "n13",
+    "text": "When Philippe asks for a piece of candy, Driss pulls the bag away and makes a joke about him having no legs.",
+    "file": "media/vo/n13.wav",
+    "at": 205.7078,
+    "duration": 5.1615
+   },
+   {
+    "id": "n14",
+    "text": "Philippe plays offended, Driss insists it's a classic, and then he hands one over anyway.",
+    "file": "media/vo/n14.wav",
+    "at": 211.3693,
+    "duration": 4.3668
+   },
+   {
+    "id": "n15",
+    "text": "Any other caregiver would be fired for that joke. But it's the first thing in years that treats the wheelchair as something other than a tragedy.",
+    "file": "media/vo/n15.wav",
+    "at": 216.2361,
+    "duration": 5.9032
+   },
+   {
+    "id": "n16",
+    "text": "In the end, the painting turns out to cost even more, and Philippe buys it without blinking.",
+    "file": "media/vo/n16.wav",
+    "at": 222.9893,
+    "duration": 4.1132
+   },
+   {
+    "id": "n17",
+    "text": "Soon, a worried relative meets Philippe at a café to warn him about his new caregiver.",
+    "file": "media/vo/n17.wav",
+    "at": 227.6025,
+    "duration": 4.2174
+   },
+   {
+    "id": "n18",
+    "text": "He has asked around, and Driss just got out of prison after six months for robbing a jewelry store.",
+    "file": "media/vo/n18.wav",
+    "at": 232.3198,
+    "duration": 4.487
+   },
+   {
+    "id": "n19",
+    "text": "He warns that guys from the street have no pity, and Philippe answers that this is exactly what he wants.",
+    "file": "media/vo/n19.wav",
+    "at": 237.3069,
+    "duration": 4.6605
+   },
+   {
+    "id": "n20",
+    "text": "He explains that Driss often holds out the phone to him because he simply forgets, and Philippe likes him for it.",
+    "file": "media/vo/n20.wav",
+    "at": 242.4673,
+    "duration": 4.8362
+   },
+   {
+    "id": "n21",
+    "text": "That's the whole film in one conversation. The relative sees a criminal, and Philippe sees the only person who has stopped looking at the chair.",
+    "file": "media/vo/n21.wav",
+    "at": 247.8036,
+    "duration": 6.0302
+   },
+   {
+    "id": "n22",
+    "text": "Back home, Driss catches Philippe dictating a long, flowery letter full of quotes from famous poets.",
+    "file": "media/vo/n22.wav",
+    "at": 254.6838,
+    "duration": 5.1392
+   },
+   {
+    "id": "n23",
+    "text": "Yvonne explains that Philippe has been writing to a woman named Eléonore for months. They have never met, or even spoken.",
+    "file": "media/vo/n23.wav",
+    "at": 260.323,
+    "duration": 5.802
+   },
+   {
+    "id": "n24",
+    "text": "One night, the baby monitor wakes Driss, and he finds Philippe gasping for breath in bed.",
+    "file": "media/vo/n24.wav",
+    "at": 266.625,
+    "duration": 4.2585
+   },
+   {
+    "id": "n25",
+    "text": "He calms him down, and when Philippe begs for air, Driss dresses him and wheels him out into Paris at four in the morning.",
+    "file": "media/vo/n25.wav",
+    "at": 271.3836,
+    "duration": 5.4607
+   },
+   {
+    "id": "n25b",
+    "text": "Anyone else would call a doctor. Driss does what Philippe actually asked for, and takes him outside.",
+    "file": "media/vo/n25b.wav",
+    "at": 277.3443,
+    "duration": 4.7848
+   },
+   {
+    "id": "n26",
+    "text": "Along the river, Philippe explains that his medication causes phantom pains. He feels nothing below the neck, and yet it burns.",
+    "file": "media/vo/n26.wav",
+    "at": 282.9791,
+    "duration": 6.3694
+   },
+   {
+    "id": "n27",
+    "text": "Driss asks whether he can still be intimate with women, and Philippe explains that his ears have become extremely sensitive.",
+    "file": "media/vo/n27.wav",
+    "at": 289.8485,
+    "duration": 5.6237
+   },
+   {
+    "id": "n28",
+    "text": "Then Driss lights up something a lot stronger than tobacco, and the two of them share it by the water.",
+    "file": "media/vo/n28.wav",
+    "at": 295.9722,
+    "duration": 4.2523
+   },
+   {
+    "id": "n29",
+    "text": "At an all-night café, Driss complains to the waiter that his chocolate cake was runny inside, and orders an apple tart instead.",
+    "file": "media/vo/n29.wav",
+    "at": 300.7245,
+    "duration": 6.1386
+   },
+   {
+    "id": "n30",
+    "text": "Then Philippe finally talks about his late wife, Alice.",
+    "file": "media/vo/n30.wav",
+    "at": 307.3631,
+    "duration": 2.716
+   },
+   {
+    "id": "n31",
+    "text": "They met when they were twenty. She had five miscarriages, and then doctors told them she didn't have much time left.",
+    "file": "media/vo/n31.wav",
+    "at": 310.5792,
+    "duration": 5.3261
+   },
+   {
+    "id": "n32",
+    "text": "They adopted a daughter anyway.",
+    "file": "media/vo/n32.wav",
+    "at": 316.4053,
+    "duration": 1.4566
+   },
+   {
+    "id": "n33",
+    "text": "Philippe always loved speed and danger, and paragliding made him feel like he was standing on top of the world.",
+    "file": "media/vo/n33.wav",
+    "at": 318.3618,
+    "duration": 4.9526
+   },
+   {
+    "id": "n34",
+    "text": "Then, on a day of bad weather, with Alice dying, he went up anyway. He crashed and broke two vertebrae in his neck.",
+    "file": "media/vo/n34.wav",
+    "at": 323.8144,
+    "duration": 5.7488
+   },
+   {
+    "id": "n35",
+    "text": "He tells Driss that his real disability isn't the wheelchair. It's having to live without her.",
+    "file": "media/vo/n35.wav",
+    "at": 330.0632,
+    "duration": 4.1044
+   },
+   {
+    "id": "n36",
+    "text": "With massages and medicine, the doctors can keep him alive until seventy. It's expensive, he jokes, but he's a rich man.",
+    "file": "media/vo/n36.wav",
+    "at": 334.6676,
+    "duration": 6.0411
+   },
+   {
+    "id": "n37",
+    "text": "The man everyone pities has already decided where his real wound is, and it isn't the one they keep staring at.",
+    "file": "media/vo/n37.wav",
+    "at": 341.2087,
+    "duration": 5.054
+   },
+   {
+    "id": "n38",
+    "text": "Then Philippe checks the date and realizes the trial month is over. Driss is officially hired.",
+    "file": "media/vo/n38.wav",
+    "at": 347.1127,
+    "duration": 4.6138
+   },
+   {
+    "id": "n39",
+    "text": "His first request is the golden egg. Alice gave him one every year they were together, and he has twenty-five of them.",
+    "file": "media/vo/n39.wav",
+    "at": 352.2264,
+    "duration": 5.2295
+   },
+   {
+    "id": "n40",
+    "text": "Driss looks him in the eye and swears he never touched it.",
+    "file": "media/vo/n40.wav",
+    "at": 357.9559,
+    "duration": 2.5386
+   },
+   {
+    "id": "n41",
+    "text": "So Driss keeps the job and the egg. Remember that egg, because the story comes back to it at the very end.",
+    "file": "media/vo/n41.wav",
+    "at": 360.9945,
+    "duration": 4.8032
+   },
+   {
+    "id": "n42",
+    "text": "Meanwhile, Driss picks up his little sister Mina from school, and she admits she faked their mother's voice when the police called.",
+    "file": "media/vo/n42.wav",
+    "at": 366.6477,
+    "duration": 5.5885
+   },
+   {
+    "id": "n43",
+    "text": "He asks whether she found the egg at home, but she hasn't, and she couldn't care less about it.",
+    "file": "media/vo/n43.wav",
+    "at": 372.7363,
+    "duration": 4.0277
+   },
+   {
+    "id": "n44",
+    "text": "Then he catches his younger brother Adama, just released after being caught with illegal substances.",
+    "file": "media/vo/n44.wav",
+    "at": 377.264,
+    "duration": 4.5387
+   },
+   {
+    "id": "n45",
+    "text": "Driss offers him a ride, but Adama refuses to get in the car and walks away.",
+    "file": "media/vo/n45.wav",
+    "at": 382.3026,
+    "duration": 3.862
+   },
+   {
+    "id": "l01",
+    "text": "Driss has dragged Philippe back out into the world. The question now is whether Philippe will let anyone see him in it.",
+    "file": "media/vo/l01.wav",
+    "at": 389.5,
+    "duration": 5.2844
+   },
+   {
+    "id": "l02",
+    "text": "Bored of the poetry, Driss points out that Eléonore could be anyone, since Philippe has never even seen her face.",
+    "file": "media/vo/l02.wav",
+    "at": 395.6344,
+    "duration": 5.4393
+   },
+   {
+    "id": "l03",
+    "text": "He snatches her latest letter, spots a phone number she wrote at the bottom, and dials before Philippe can stop him.",
+    "file": "media/vo/l03.wav",
+    "at": 401.5737,
+    "duration": 5.1557
+   },
+   {
+    "id": "l04",
+    "text": "Philippe panics, but within a minute he is talking to Eléonore, while Driss shouts advice in the background.",
+    "file": "media/vo/l04.wav",
+    "at": 407.2294,
+    "duration": 4.8369
+   },
+   {
+    "id": "l05",
+    "text": "Next, they agree to exchange photos. Driss suggests one where the wheelchair is visible, but not the first thing she sees.",
+    "file": "media/vo/l05.wav",
+    "at": 412.5664,
+    "duration": 6.0887
+   },
+   {
+    "id": "l06",
+    "text": "At the opera, Driss bursts out laughing at a singer dressed as a tree, then learns the show lasts four hours.",
+    "file": "media/vo/l06.wav",
+    "at": 419.1551,
+    "duration": 5.6097
+   },
+   {
+    "id": "l07",
+    "text": "Back home, they go through old albums, and Driss picks a recent picture where you can see the chair and Philippe still looks good.",
+    "file": "media/vo/l07.wav",
+    "at": 425.2648,
+    "duration": 5.7793
+   },
+   {
+    "id": "l08",
+    "text": "Inspired by the gallery, Driss has started painting in his room. When Elisa barges in and mocks him, they end up screaming at each other.",
+    "file": "media/vo/l08.wav",
+    "at": 431.5441,
+    "duration": 6.1707
+   },
+   {
+    "id": "l09",
+    "text": "Meanwhile, Philippe quietly tells Yvonne to swap the photo for an old one from before the accident.",
+    "file": "media/vo/l09.wav",
+    "at": 438.2148,
+    "duration": 4.5729
+   },
+   {
+    "id": "l10",
+    "text": "She has to mail it herself, without telling anyone, and throw the other picture away.",
+    "file": "media/vo/l10.wav",
+    "at": 443.2877,
+    "duration": 3.8612
+   },
+   {
+    "id": "l11",
+    "text": "This is the quiet turn in the film. Driss stopped pitying Philippe weeks ago, but Philippe still hasn't stopped pitying himself.",
+    "file": "media/vo/l11.wav",
+    "at": 447.6489,
+    "duration": 6.0043
+   },
+   {
+    "id": "l12",
+    "text": "Driss storms in to complain about Elisa. He reminds Philippe that he's supposed to be his arms and legs, and offers to be his hands too.",
+    "file": "media/vo/l12.wav",
+    "at": 454.5032,
+    "duration": 6.227
+   },
+   {
+    "id": "l13",
+    "text": "Philippe calms him down and agrees that his daughter needs, as he puts it, a light admonition.",
+    "file": "media/vo/l13.wav",
+    "at": 461.2302,
+    "duration": 4.6472
+   },
+   {
+    "id": "l14",
+    "text": "Over the next weeks, Driss keeps him moving: walks in the snow, races with the chair at full speed, and ear massages.",
+    "file": "media/vo/l14.wav",
+    "at": 466.3774,
+    "duration": 6.2702
+   },
+   {
+    "id": "l15",
+    "text": "For Philippe's birthday, the family throws a formal party with a live orchestra, and Driss arrives in a tailored suit.",
+    "file": "media/vo/l15.wav",
+    "at": 473.1476,
+    "duration": 5.5273
+   },
+   {
+    "id": "l16",
+    "text": "Meanwhile, Philippe sells one of Driss's paintings to his relative for eleven thousand euros, calling it the work of a rising artist from Berlin.",
+    "file": "media/vo/l16.wav",
+    "at": 479.1749,
+    "duration": 6.7244
+   },
+   {
+    "id": "l17",
+    "text": "During the concert, Driss only recognizes the pieces from commercials and cartoons, and he says music you can't dance to isn't music.",
+    "file": "media/vo/l17.wav",
+    "at": 486.3993,
+    "duration": 6.3374
+   },
+   {
+    "id": "l18",
+    "text": "So he puts on his own record, an old funk song, and dances until the whole room, staff included, is on its feet.",
+    "file": "media/vo/l18.wav",
+    "at": 493.2367,
+    "duration": 5.5891
+   },
+   {
+    "id": "l19",
+    "text": "For one night, nobody at Philippe's party is taking care of him. It's just a party, and he's the happiest person in the room.",
+    "file": "media/vo/l19.wav",
+    "at": 499.3257,
+    "duration": 5.7948
+   },
+   {
+    "id": "l20",
+    "text": "Later, Driss brings him a late present: Eléonore's photo has arrived, she's beautiful, and she's coming to Paris next week.",
+    "file": "media/vo/l20.wav",
+    "at": 505.9705,
+    "duration": 6.0359
+   },
+   {
+    "id": "l21",
+    "text": "Driss also catches Elisa's boyfriend outside and makes him apologize to her, with croissants.",
+    "file": "media/vo/l21.wav",
+    "at": 512.5064,
+    "duration": 4.7444
+   },
+   {
+    "id": "l22",
+    "text": "When the day comes, Philippe waits in a café with Yvonne, takes off his hat, and checks the time every minute.",
+    "file": "media/vo/l22.wav",
+    "at": 517.7508,
+    "duration": 5.1847
+   },
+   {
+    "id": "l23",
+    "text": "He orders a whisky, then a double.",
+    "file": "media/vo/l23.wav",
+    "at": 523.4355,
+    "duration": 1.6985
+   },
+   {
+    "id": "l24",
+    "text": "Then, just before Eléonore is due, he loses his nerve, phones Driss, and tells him they're going somewhere for fresh air.",
+    "file": "media/vo/l24.wav",
+    "at": 525.634,
+    "duration": 5.9276
+   },
+   {
+    "id": "l25",
+    "text": "Eléonore only knows the man in the old photo, and Philippe can't face how she might look at the real one. It's pity again, this time from the inside.",
+    "file": "media/vo/l25.wav",
+    "at": 532.0615,
+    "duration": 6.8858
+   },
+   {
+    "id": "e01",
+    "text": "To clear his head, Philippe takes Driss on a private jet and hands him an envelope: eleven thousand euros, the price of his painting.",
+    "file": "media/vo/e01.wav",
+    "at": 542.3,
+    "duration": 6.4415
+   },
+   {
+    "id": "e02",
+    "text": "When the plane jolts, Philippe tells him it was very nice knowing him, and Driss begs him to stop joking.",
+    "file": "media/vo/e02.wav",
+    "at": 549.2415,
+    "duration": 4.7863
+   },
+   {
+    "id": "e03",
+    "text": "Then they drive up into the snowy Alps, and Philippe gets strapped into a tandem paraglider, the same sport that broke his neck.",
+    "file": "media/vo/e03.wav",
+    "at": 554.5278,
+    "duration": 5.9133
+   },
+   {
+    "id": "e04",
+    "text": "Driss swears he won't do it, tries to back out at the last second, and then an instructor runs him straight off the slope.",
+    "file": "media/vo/e04.wav",
+    "at": 560.9411,
+    "duration": 5.305
+   },
+   {
+    "id": "e05",
+    "text": "He yells the whole way up, while Philippe glides beside him over the mountains, smiling.",
+    "file": "media/vo/e05.wav",
+    "at": 566.7461,
+    "duration": 4.1363
+   },
+   {
+    "id": "e06",
+    "text": "The man everyone treats as fragile goes back to the sport that paralyzed him. The tough guy from the projects is the one screaming.",
+    "file": "media/vo/e06.wav",
+    "at": 571.3824,
+    "duration": 6.035
+   },
+   {
+    "id": "e07",
+    "text": "Back in Paris, Adama turns up at the mansion, hurt after a fight he refuses to explain, so Driss hides him in his room.",
+    "file": "media/vo/e07.wav",
+    "at": 578.2674,
+    "duration": 6.0153
+   },
+   {
+    "id": "e08",
+    "text": "Mina calls in tears, and Driss realizes his family can't manage without him.",
+    "file": "media/vo/e08.wav",
+    "at": 584.7827,
+    "duration": 3.7777
+   },
+   {
+    "id": "e09",
+    "text": "That night, Philippe mentions how much Adama looks like him, and Driss admits Adama isn't really his brother.",
+    "file": "media/vo/e09.wav",
+    "at": 589.0605,
+    "duration": 4.8977
+   },
+   {
+    "id": "e10",
+    "text": "The people who raised him are really his uncle and aunt. Unable to have children of their own, they took him from his father in Senegal at the age of eight.",
+    "file": "media/vo/e10.wav",
+    "at": 594.4582,
+    "duration": 6.7534
+   },
+   {
+    "id": "e11",
+    "text": "His real name is Bakary, but there were too many Bakarys in the neighbourhood, so the family started calling him Idriss, which turned into Driss.",
+    "file": "media/vo/e11.wav",
+    "at": 601.7116,
+    "duration": 6.534
+   },
+   {
+    "id": "e12",
+    "text": "After his uncle died, his aunt had more children, and Driss became the oldest of a growing family.",
+    "file": "media/vo/e12.wav",
+    "at": 608.7457,
+    "duration": 4.6518
+   },
+   {
+    "id": "e13",
+    "text": "Philippe asks whether Adama might need a light admonition. Then he gently lets Driss go, saying he was never meant to push a wheelchair forever.",
+    "file": "media/vo/e13.wav",
+    "at": 613.8975,
+    "duration": 6.7142
+   },
+   {
+    "id": "e14",
+    "text": "It's the most generous thing Philippe does in the film, and the first time he puts someone else's needs ahead of his own.",
+    "file": "media/vo/e14.wav",
+    "at": 621.1117,
+    "duration": 4.9855
+   },
+   {
+    "id": "e15",
+    "text": "On his last day, Driss makes one more pass at Magalie, and she introduces him to her partner, Frédérique.",
+    "file": "media/vo/e15.wav",
+    "at": 626.9472,
+    "duration": 5.2872
+   },
+   {
+    "id": "e16",
+    "text": "On the way out, he makes a driver move his car from the no-parking spot. He isn't even driving. It's a matter of principle.",
+    "file": "media/vo/e16.wav",
+    "at": 632.7343,
+    "duration": 5.5671
+   },
+   {
+    "id": "e17",
+    "text": "Back in the projects, he walks into his mother's apartment and Adama comes home with him.",
+    "file": "media/vo/e17.wav",
+    "at": 638.8014,
+    "duration": 3.9267
+   },
+   {
+    "id": "e18",
+    "text": "Without Driss, Philippe falls apart. His new caregiver is polite and careful, and Philippe tells him the scrubs make the house feel like an asylum.",
+    "file": "media/vo/e18.wav",
+    "at": 643.2281,
+    "duration": 6.9499
+   },
+   {
+    "id": "e19",
+    "text": "He stops eating, grows a long beard, and screams at a man sent to give him a head massage.",
+    "file": "media/vo/e19.wav",
+    "at": 650.678,
+    "duration": 4.3781
+   },
+   {
+    "id": "e20",
+    "text": "Meanwhile, Driss applies for a driving job, and the only word on his self-evaluation is pragmatic.",
+    "file": "media/vo/e20.wav",
+    "at": 655.5561,
+    "duration": 5.0856
+   },
+   {
+    "id": "e21",
+    "text": "When the interviewer points at the company slogan, Driss notices it has twelve syllables, like a line of classic poetry.",
+    "file": "media/vo/e21.wav",
+    "at": 661.1417,
+    "duration": 5.6501
+   },
+   {
+    "id": "e22",
+    "text": "He recognizes the melting clocks on the poster as a Dalí, says he likes Goya, and the interviewer confuses the painter with a pop singer.",
+    "file": "media/vo/e22.wav",
+    "at": 667.2918,
+    "duration": 6.2504
+   },
+   {
+    "id": "e23",
+    "text": "The man who once mixed up Berlioz with his housing block now counts syllables and names painters better than the person hiring him.",
+    "file": "media/vo/e23.wav",
+    "at": 674.0422,
+    "duration": 5.8027
+   },
+   {
+    "id": "e24",
+    "text": "Then Yvonne calls him: Philippe isn't doing well.",
+    "file": "media/vo/e24.wav",
+    "at": 680.6949,
+    "duration": 2.4136
+   },
+   {
+    "id": "e25",
+    "text": "Driss shows up that night, jokes that the beard makes him look like a famous dead writer, and tells him he needs a shave.",
+    "file": "media/vo/e25.wav",
+    "at": 683.6085,
+    "duration": 5.4389
+   },
+   {
+    "id": "e26",
+    "text": "He loads him into the Maserati and speeds through Paris, and when a police car follows, Driss bets he can lose it.",
+    "file": "media/vo/e26.wav",
+    "at": 689.5474,
+    "duration": 5.4169
+   },
+   {
+    "id": "e27",
+    "text": "Boxed in, he tells the officers Philippe is having a stroke, so instead of a ticket, they get a police escort to the hospital.",
+    "file": "media/vo/e27.wav",
+    "at": 695.4642,
+    "duration": 5.8647
+   },
+   {
+    "id": "e28",
+    "text": "Then they slip away, and Driss tells Philippe that from now on, he's the one making the decisions.",
+    "file": "media/vo/e28.wav",
+    "at": 701.829,
+    "duration": 4.3639
+   },
+   {
+    "id": "f01",
+    "text": "They drive all night and reach a house by the sea at dawn.",
+    "file": "media/vo/f01.wav",
+    "at": 706.6929,
+    "duration": 2.6048
+   },
+   {
+    "id": "f02",
+    "text": "Driss shaves off the beard, stopping at every ridiculous moustache along the way until Philippe can't stop laughing.",
+    "file": "media/vo/f02.wav",
+    "at": 709.7977,
+    "duration": 5.5923
+   },
+   {
+    "id": "f03",
+    "text": "Then he takes him to a restaurant by the sea, gives the name on a reservation, and sits him at a table by the window.",
+    "file": "media/vo/f03.wav",
+    "at": 715.89,
+    "duration": 5.1711
+   },
+   {
+    "id": "f04",
+    "text": "Driss tells him he isn't staying for lunch, because Philippe has a date, and this time he can't run away.",
+    "file": "media/vo/f04.wav",
+    "at": 721.5611,
+    "duration": 4.5881
+   },
+   {
+    "id": "f05",
+    "text": "Before he leaves, Driss sets down the golden egg. He took his time, but he found it.",
+    "file": "media/vo/f05.wav",
+    "at": 726.6492,
+    "duration": 4.4343
+   },
+   {
+    "id": "f06",
+    "text": "Then Eléonore walks in and says hello, and outside, Driss smiles through the window and walks away.",
+    "file": "media/vo/f06.wav",
+    "at": 731.5835,
+    "duration": 5.3948
+   },
+   {
+    "id": "f07",
+    "text": "Driss's last job is the one Philippe couldn't do for himself: letting someone see him exactly as he is.",
+    "file": "media/vo/f07.wav",
+    "at": 737.4783,
+    "duration": 5.0234
+   },
+   {
+    "id": "f08",
+    "text": "The film is based on real people. Philippe Pozzo di Borgo, a French businessman, was paralyzed in a paragliding accident in 1993.",
+    "file": "media/vo/f08.wav",
+    "at": 743.3517,
+    "duration": 7.1351
+   },
+   {
+    "id": "f09",
+    "text": "His real caregiver was Abdel Sellou, a young man born in Algeria, and the two stayed friends for the rest of their lives.",
+    "file": "media/vo/f09.wav",
+    "at": 750.9868,
+    "duration": 5.9617
+   },
+   {
+    "id": "f10",
+    "text": "Philippe later remarried, raised two daughters in Morocco, and died there in 2023, at the age of seventy-two.",
+    "file": "media/vo/f10.wav",
+    "at": 757.4484,
+    "duration": 6.0096
+   },
+   {
+    "id": "f11",
+    "text": "In real life, just like on screen, the man who saved him was the one who never felt sorry for him.",
+    "file": "media/vo/f11.wav",
+    "at": 763.958,
+    "duration": 4.7674
+   },
+   {
+    "id": "cta",
+    "text": "Subscribe to Ra Movie Recaps for the next one. Thanks for watching.",
+    "file": "media/vo/cta.wav",
+    "at": 770.3667,
+    "duration": 3.3198
+   }
+  ],
+  "bgm": [
+   {
+    "file": "media/bgm/warm_horizon.mp3",
+    "loop_in": 1.0,
+    "loop_out": 176.0,
+    "crossfade": 4.0,
+    "from": 0.0,
+    "to": 779.5667,
+    "fade_out": 4.0,
+    "note": "level by measurement, 20-24 dB under VO"
+   }
+  ]
+ },
+ "subtitles": [],
+ "mix": {
+  "target_lufs": -14.0,
+  "true_peak_dbtp": -1.5,
+  "duck": {
+   "bgm_under_narration": 1.0
+  }
+ },
+ "transitions": [
+  {
+   "type": "cross_dissolve",
+   "out": "v000",
+   "in": "v001",
+   "frames": 3,
+   "at": 1.4667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v005",
+   "in": "v006",
+   "frames": 5,
+   "at": 8.0333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v010",
+   "in": "v011",
+   "frames": 4,
+   "at": 14.7667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v017",
+   "in": "v018",
+   "frames": 4,
+   "at": 24.6
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v022",
+   "in": "v023",
+   "frames": 5,
+   "at": 29.8
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v028",
+   "in": "v029",
+   "frames": 4,
+   "at": 38.2
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v033",
+   "in": "v034",
+   "frames": 3,
+   "at": 44.3
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v038",
+   "in": "v039",
+   "frames": 5,
+   "at": 49.1
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v039",
+   "in": "v040",
+   "frames": 5,
+   "at": 51.1
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v046",
+   "in": "v047",
+   "frames": 4,
+   "at": 59.7
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v051",
+   "in": "v052",
+   "frames": 5,
+   "at": 66.3333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v058",
+   "in": "v059",
+   "frames": 3,
+   "at": 75.1
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v063",
+   "in": "v064",
+   "frames": 5,
+   "at": 81.6
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v066",
+   "in": "v067",
+   "frames": 3,
+   "at": 87.1667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v067",
+   "in": "v068",
+   "frames": 5,
+   "at": 88.6333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v073",
+   "in": "v074",
+   "frames": 4,
+   "at": 98.2333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v078",
+   "in": "v079",
+   "frames": 5,
+   "at": 105.8333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v084",
+   "in": "v085",
+   "frames": 4,
+   "at": 115.3333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v085",
+   "in": "v086",
+   "frames": 5,
+   "at": 117.2333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v086",
+   "in": "v087",
+   "frames": 3,
+   "at": 119.0333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v093",
+   "in": "v094",
+   "frames": 5,
+   "at": 132.1
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v094",
+   "in": "v095",
+   "frames": 4,
+   "at": 133.5667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v095",
+   "in": "v096",
+   "frames": 4,
+   "at": 134.8667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v101",
+   "in": "v102",
+   "frames": 3,
+   "at": 145.1
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v106",
+   "in": "v107",
+   "frames": 4,
+   "at": 153.3
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v108",
+   "in": "v109",
+   "frames": 3,
+   "at": 155.1
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v109",
+   "in": "v110",
+   "frames": 5,
+   "at": 157.4
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v110",
+   "in": "v111",
+   "frames": 4,
+   "at": 159.4
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v113",
+   "in": "v114",
+   "frames": 5,
+   "at": 164.1667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v116",
+   "in": "v117",
+   "frames": 5,
+   "at": 169.0667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v120",
+   "in": "v121",
+   "frames": 3,
+   "at": 175.1667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v121",
+   "in": "v122",
+   "frames": 5,
+   "at": 177.7667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v124",
+   "in": "v125",
+   "frames": 4,
+   "at": 182.3667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v129",
+   "in": "v130",
+   "frames": 5,
+   "at": 187.6333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v136",
+   "in": "v137",
+   "frames": 3,
+   "at": 199.3
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v141",
+   "in": "v142",
+   "frames": 5,
+   "at": 208.3
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v148",
+   "in": "v149",
+   "frames": 4,
+   "at": 219.5333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v154",
+   "in": "v155",
+   "frames": 5,
+   "at": 229.9
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v161",
+   "in": "v162",
+   "frames": 5,
+   "at": 241.5
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v167",
+   "in": "v168",
+   "frames": 4,
+   "at": 249.6
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v171",
+   "in": "v172",
+   "frames": 5,
+   "at": 257.3
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v172",
+   "in": "v173",
+   "frames": 3,
+   "at": 259.6
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v175",
+   "in": "v176",
+   "frames": 3,
+   "at": 263.7333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v182",
+   "in": "v183",
+   "frames": 5,
+   "at": 274.1667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v188",
+   "in": "v189",
+   "frames": 4,
+   "at": 284.2667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v194",
+   "in": "v195",
+   "frames": 5,
+   "at": 294.4
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v200",
+   "in": "v201",
+   "frames": 3,
+   "at": 303.8
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v203",
+   "in": "v204",
+   "frames": 5,
+   "at": 308.6667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v207",
+   "in": "v208",
+   "frames": 5,
+   "at": 315.5667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v215",
+   "in": "v216",
+   "frames": 4,
+   "at": 328.8667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v218",
+   "in": "v219",
+   "frames": 4,
+   "at": 332.8333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v222",
+   "in": "v223",
+   "frames": 5,
+   "at": 338.4333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v229",
+   "in": "v230",
+   "frames": 5,
+   "at": 348.4
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v235",
+   "in": "v236",
+   "frames": 4,
+   "at": 359.2667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v242",
+   "in": "v243",
+   "frames": 3,
+   "at": 368.4667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v243",
+   "in": "v244",
+   "frames": 3,
+   "at": 371.6667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v248",
+   "in": "v249",
+   "frames": 5,
+   "at": 379.2667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v249",
+   "in": "v250",
+   "frames": 4,
+   "at": 381.0667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v252",
+   "in": "v253",
+   "frames": 5,
+   "at": 385.4
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v258",
+   "in": "v259",
+   "frames": 4,
+   "at": 396.6333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v265",
+   "in": "v266",
+   "frames": 5,
+   "at": 409.0333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v270",
+   "in": "v271",
+   "frames": 3,
+   "at": 417.4667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v277",
+   "in": "v278",
+   "frames": 5,
+   "at": 427.5667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v282",
+   "in": "v283",
+   "frames": 4,
+   "at": 435.4667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v288",
+   "in": "v289",
+   "frames": 5,
+   "at": 446.3667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v290",
+   "in": "v291",
+   "frames": 4,
+   "at": 448.5
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v291",
+   "in": "v292",
+   "frames": 5,
+   "at": 450.1
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v292",
+   "in": "v293",
+   "frames": 5,
+   "at": 452.4
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v293",
+   "in": "v294",
+   "frames": 3,
+   "at": 453.2667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v300",
+   "in": "v301",
+   "frames": 5,
+   "at": 464.3
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v306",
+   "in": "v307",
+   "frames": 4,
+   "at": 474.1333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v312",
+   "in": "v313",
+   "frames": 3,
+   "at": 484.4
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v318",
+   "in": "v319",
+   "frames": 5,
+   "at": 494.5333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v324",
+   "in": "v325",
+   "frames": 4,
+   "at": 504.0667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v330",
+   "in": "v331",
+   "frames": 5,
+   "at": 514.3
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v337",
+   "in": "v338",
+   "frames": 3,
+   "at": 526.9333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v343",
+   "in": "v344",
+   "frames": 3,
+   "at": 534.8
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v345",
+   "in": "v346",
+   "frames": 5,
+   "at": 537.1
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v347",
+   "in": "v348",
+   "frames": 5,
+   "at": 544.3
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v352",
+   "in": "v353",
+   "frames": 4,
+   "at": 553.3333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v359",
+   "in": "v360",
+   "frames": 5,
+   "at": 563.3667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v365",
+   "in": "v366",
+   "frames": 5,
+   "at": 573.9667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v369",
+   "in": "v370",
+   "frames": 4,
+   "at": 580.8667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v371",
+   "in": "v372",
+   "frames": 4,
+   "at": 583.0333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v379",
+   "in": "v380",
+   "frames": 3,
+   "at": 595.6
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v384",
+   "in": "v385",
+   "frames": 5,
+   "at": 604.4667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v391",
+   "in": "v392",
+   "frames": 4,
+   "at": 617.2
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v396",
+   "in": "v397",
+   "frames": 4,
+   "at": 625.4667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v402",
+   "in": "v403",
+   "frames": 5,
+   "at": 634.2
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v403",
+   "in": "v404",
+   "frames": 3,
+   "at": 636.2
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v406",
+   "in": "v407",
+   "frames": 3,
+   "at": 639.8
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v407",
+   "in": "v408",
+   "frames": 3,
+   "at": 641.6
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v412",
+   "in": "v413",
+   "frames": 5,
+   "at": 649.4
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v418",
+   "in": "v419",
+   "frames": 4,
+   "at": 659.1667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v425",
+   "in": "v426",
+   "frames": 5,
+   "at": 671.4
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v430",
+   "in": "v431",
+   "frames": 5,
+   "at": 677.4667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v437",
+   "in": "v438",
+   "frames": 4,
+   "at": 688.6
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v448",
+   "in": "v449",
+   "frames": 3,
+   "at": 705.3
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v461",
+   "in": "v462",
+   "frames": 5,
+   "at": 724.0333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v462",
+   "in": "v463",
+   "frames": 5,
+   "at": 726.6333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v463",
+   "in": "v464",
+   "frames": 4,
+   "at": 728.6333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v464",
+   "in": "v465",
+   "frames": 5,
+   "at": 730.2333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v471",
+   "in": "v472",
+   "frames": 4,
+   "at": 740.4667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v476",
+   "in": "v477",
+   "frames": 5,
+   "at": 748.0667
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v483",
+   "in": "v484",
+   "frames": 5,
+   "at": 758.7333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v484",
+   "in": "v485",
+   "frames": 4,
+   "at": 760.5333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v485",
+   "in": "v486",
+   "frames": 5,
+   "at": 761.8333
+  },
+  {
+   "type": "cross_dissolve",
+   "out": "v487",
+   "in": "v488",
+   "frames": 5,
+   "at": 765.9667
+  }
+ ]
+}

@@ -6,8 +6,11 @@ A multi-channel toolkit for researching competitors, then writing, editing and p
 
 ```text
 AGENTS.md                        # agent entry point: pick the channel, then read its CHANNEL.md
-policies/copyright-core.md       # cutting rules every channel follows (the 5-second rule)
+policies/copyright-core.md       # cutting rules every channel follows (2-second clips, 3-second forward skips)
 tools/research/                  # competitor research tools (titles, thumbnails, metadata, scripts, videos, BGM)
+tools/subtitles/                 # film subtitles from OpenSubtitles
+tools/analytics/                 # our own channels' YouTube analytics and post-mortems
+tools/captions/                  # Shorts captions (After Effects script, Remotion fallback)
 .agents/skills/
   channel-research/              # METHOD: how to research a channel, one guide per area
   movie-recaps-longform/         # PLAYBOOK: what works in long-form movie recaps, one file per area
@@ -15,7 +18,7 @@ tools/research/                  # competitor research tools (titles, thumbnails
   documentary-longform/          # PLAYBOOK: long-form documentary baseline and competitor research
   documentary-shorts/            # PLAYBOOK: documentary Shorts scaffold
   dossier-*/                     # PRODUCTION: Remotion archival-dossier script, style, sync, toolkit, pipeline
-  video-editor/  video-analyzer/ # editing engine and reference-video analysis
+  video-editor/  video-analyzer/ # edit checks (chatcut_check, check), TTS, renderer; reference-video analysis
 niches/
   movie-recaps/
     NICHE.md                     # what the niche shares, which channels are in it
@@ -57,7 +60,7 @@ Knowledge sits in three layers: **method** (how to research: `channel-research`)
 - **`.agents/skills/movie-recaps-longform/`** (playbook): long-form movie/TV recaps, measured from Movie Recaps (`@movierecapsofficial`). One reference file per area, plus the full forensic visual audit in `references/evidence/`.
 - **`.agents/skills/movie-recaps-shorts/`** (playbook): movie-recap Shorts, measured from 烟斗侃故事 (Yandou Stories). One reference file per area.
 - **`.agents/skills/documentary-longform/` & `documentary-shorts/`** (playbooks) + **`dossier-*`** (`dossier-script`, `dossier-style`, `dossier-voice-sync`, `dossier-creative-toolkit`, `dossier-pipeline`): archival-dossier documentary workflow, Remotion components, voice sync, and build pipeline.
-- **`.agents/skills/video-editor/`**: an AI-agent skill plus command-line scripts that turn source footage and a script into a finished, subtitled, voiced video. The single source of truth is a `timeline.json` file.
+- **`.agents/skills/video-editor/`**: the edit's tools. `chatcut_check.py` runs the copyright cutting rules on a ChatCut timeline (the editor of record), `check.py` does the same plus render QC on a `timeline.json`, `tts.py` synthesizes and measures narration, and `render.py` is an optional ffmpeg renderer.
 - **`.agents/skills/video-analyzer/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
 
 **Documentary niche** ([NICHE.md](niches/documentary/NICHE.md)):
@@ -67,7 +70,7 @@ Knowledge sits in three layers: **method** (how to research: `channel-research`)
 **Ra Movie Recaps** ([CHANNEL.md](niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md)):
 
 - **[`brand/long-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)**: the channel's brand tokens (colors, fonts, watermark, chapter cards, end card, loudness) and where we deliberately differ from the competitor.
-- **[`brand/short-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)**: Ra's Shorts decisions on top of the Shorts playbook (5-second rule, film-audio lines, loudness, captions).
+- **[`brand/short-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)**: Ra's Shorts decisions on top of the Shorts playbook (film-audio lines, loudness, captions).
 
 **Movie Recaps niche** ([NICHE.md](niches/movie-recaps/NICHE.md)), shared by every channel in it:
 
@@ -75,7 +78,7 @@ Knowledge sits in three layers: **method** (how to research: `channel-research`)
 
 To add a niche or channel, follow "Adding a niche or channel" in [AGENTS.md](AGENTS.md).
 
-The skills are written to be driven by an AI coding agent (Claude Code, Codex, and similar tools). Open this folder in the agent and ask it to, for example, "use the video-editor skill to make a 60s recap from `niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/my-film/media/source.mp4`". You can also run every script by hand (see below).
+The workspace is driven by two AI agents, Claude Code and Gemini (Antigravity), with the user approving the script and the hook and making the picture pass in ChatCut. Who does what: [AGENTS.md](AGENTS.md); the order of work: the channel's `CHANNEL.md`. You can also run every script by hand (see below).
 
 ## Dependencies (install checklist for humans and AI agents)
 
@@ -104,7 +107,7 @@ ffmpeg -hide_banner -encoders | grep -E "libx264|libvpx-vp9"
 `uv sync` installs everything in [pyproject.toml](pyproject.toml) into `.venv/`:
 
 - `yt-dlp`: downloads YouTube metadata and transcripts (`fetch_competitor_scripts.py`)
-- `pillow`: draws title cards and overlays (`packaging.py`), thumbnail contact sheets, and BGM level plots
+- `pillow`: thumbnail contact sheets and BGM level plots
 - `numpy`: audio analysis in `analyze_audio_bgm.py`
 - `pytest` (dev): the test suite
 
@@ -114,15 +117,11 @@ Always run scripts through `uv run ...` so they use `.venv`. Note that `uv sync`
 
 | Feature | Dependency | Verify | Install |
 | --- | --- | --- | --- |
-| **Offline transcription** of footage with no subtitle track (`transcribe.py`) | One of: `openai-whisper`, `faster-whisper`, or whisper.cpp's `whisper-cli` + a model file | `uv run whisper --help` | `uv pip install openai-whisper` (about 2 GB with PyTorch). For whisper.cpp: download a `ggml-*.bin` model and set `WHISPER_MODEL_PATH` in `.env` |
 | **Offline narration voice** (`tts.py --engine local`) | macOS `say` (built in), or `espeak-ng` | `espeak-ng --version` | Windows: `winget install eSpeak-NG.eSpeak-NG` · Linux: `sudo apt install espeak-ng` |
 | **Cloud narration voice** (`tts.py --engine fish/openai/indextts`) | An API key | `.env` filled in | Fish Audio: <https://fish.audio> → API key into `FISH_API_KEY` (and `FISH_VOICE_ID`). OpenAI: `OPENAI_API_KEY` |
-| **Remote transcription** (`transcribe.py --provider api`) | Any OpenAI-compatible speech-to-text endpoint | `.env` filled in | Set `ASR_API_URL` and `ASR_API_KEY` |
-| **Animated overlays** (`packaging.py remotion-init` / `remotion-render`) | **Node.js 18+** with `npm`/`npx` | `node --version` | Windows: `winget install OpenJS.NodeJS.LTS` · macOS: `brew install node` · Linux: `sudo apt install nodejs npm`. Remotion's npm packages install automatically on first render |
-| **Static overlay fallback** (used only if Pillow fails) | ImageMagick (`magick`) | `magick -version` | Windows: `winget install ImageMagick.ImageMagick` · macOS: `brew install imagemagick` |
+| **Remotion** (chapter cards in `brand/motion/`, caption fallback in `tools/captions/`) | **Node.js 18+** with `npm`/`npx` | `node --version` | Windows: `winget install OpenJS.NodeJS.LTS` · macOS: `brew install node` · Linux: `sudo apt install nodejs npm` |
+| **ChatCut desktop** (the editor of record) | ChatCut app with its MCP server | n/a | Install from ChatCut; agents use the `chatcut_desktop` MCP tools |
 | **Chinese/CJK text** in overlays and subtitles | A CJK font | n/a | Windows and macOS: built in (Microsoft YaHei / PingFang). Linux: `sudo apt install fonts-noto-cjk` |
-| **JianYing/CapCut draft export** (`export_jianying.py`) | JianYing or CapCut desktop app | n/a | Install from the official site; drafts are written as files, no app needed to export |
-| **Editing `.docx` scripts** in `niches/movie-recaps/channels/ra-movie-recaps/projects/` | Word, LibreOffice, or Google Docs | n/a | Any; the `.md` versions hold the same text |
 
 ### 4. Verify the whole setup
 
@@ -155,7 +154,7 @@ uv run python tools/research/fetch_competitor_scripts.py   # -> niches/movie-rec
 
 ### API keys (optional)
 
-With no keys set, everything runs locally. To use cloud voices (Fish Audio, OpenAI) or remote transcription, fill in `.env`. The scripts read environment variables but don't load `.env` themselves, so run them with:
+With no keys set, everything runs locally. To use cloud voices (Fish Audio, OpenAI), OpenSubtitles or the analytics tool, fill in `.env`. The scripts read environment variables but don't load `.env` themselves, so run them with:
 
 ```bash
 uv run --env-file .env python .agents/skills/video-editor/scripts/tts.py ...
@@ -215,30 +214,23 @@ Run it on a folder created by `fetch_competitor_videos.py` (or on a single video
 
 ### Make a video
 
-Each video lives in its own folder under `niches/<niche>/channels/<channel>/projects/long/<name>/` or `.../projects/shorts/<name>/`. Put source footage in `media/` inside it; renders land in `out/`. Both folders are gitignored. [`niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/`](niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/) is a worked example.
-
-The typical flow (scripts are in `.agents/skills/video-editor/scripts/`):
+Each video lives in its own folder under `niches/<niche>/channels/<channel>/projects/long/<name>/` or `.../projects/shorts/<name>/` (`media/` and `out/` inside it are gitignored). The order of work and the project's file set are in the channel's `CHANNEL.md`. In short: Gemini watches and picks shots, Claude places the hook and the rough cut in a ChatCut project, the user approves the hook and makes the picture pass there, and Claude checks the result:
 
 ```bash
 S=.agents/skills/video-editor/scripts
-uv run python $S/probe.py media/source.mp4 --scenes --silence --out media/probe.json
-uv run python $S/transcribe.py media/source.mp4 --provider auto --out media/transcript.json
-uv run python $S/frames.py media/source.mp4 --grid 4x4 --out media/contact.jpg
-# ...write BRIEF.md, EDIT_PLAN.md, timeline.json (see references/timeline-schema.md)...
-uv run python $S/tts.py --timeline timeline.json --out-dir media/vo --engine local --update-timeline --sync-subtitles --out media/measure.json
-uv run python $S/render.py timeline.json --out out/preview.mp4 --preview
-uv run python $S/render.py timeline.json --out out/final.mp4
-uv run python $S/check.py out/final.mp4 --timeline timeline.json --out check.json
+uv run --env-file .env python tools/subtitles/opensubtitles.py download "<title>" --year <y> --video <film> --out <project>/media/transcript.srt
+uv run --env-file .env python $S/tts.py --timeline timeline.json --out-dir media/vo --engine fish --update-timeline --out media/measure.json
+uv run python $S/chatcut_check.py <ChatCut projectId>      # copyright rules on the timeline as it really is
 ```
 
-Run those commands from inside the project folder (adjust `S` to a relative or absolute path). The full workflow is in [video-editor/SKILL.md](.agents/skills/video-editor/SKILL.md).
+`render.py` and `check.py` still work on a `timeline.json` (see [timeline-schema.md](.agents/skills/video-editor/references/timeline-schema.md)) if you want an ffmpeg render instead.
 
 ## Copyright-safe cutting rules
 
-Every timeline must keep each uninterrupted source clip **under 5 seconds**, skip **at least 1 second** between kept pieces of the same scene, and aim for about 2-second cuts overall. `check.py` enforces this (`copyright_cut_safety`) and fails the render QC if a clip breaks the rule. See [policies/copyright-core.md](policies/copyright-core.md); each channel's `COPYRIGHT_SAFETY.md` adds its own gates.
+Every cut must keep each uninterrupted source clip **under 2 seconds**, skip **at least 3 seconds** of source between consecutive forward clips from the same source, and aim for about 1.5-second cuts overall. `chatcut_check.py` (ChatCut timelines) and `check.py` (`timeline.json`) enforce this, and every final export goes through YouTube's Checks as a Private upload before it is published. See [policies/copyright-core.md](policies/copyright-core.md); each channel's `COPYRIGHT_SAFETY.md` adds its own gates.
 
 These rules reduce automated Content ID matches. They are not legal advice and don't make any use of copyrighted footage automatically fair use.
 
 ## Licenses
 
-The `video-editor` and `video-analyzer` skills are adapted from PiteChen's `video-recap` and `video-reference` skills (Zen Story AI) and are MIT-licensed (see their `LICENSE` files). JianYing templates are credited in `references/jianying/SOURCE.md`.
+The `video-editor` and `video-analyzer` skills are adapted from PiteChen's `video-recap` and `video-reference` skills (Zen Story AI) and are MIT-licensed (see their `LICENSE` files). 

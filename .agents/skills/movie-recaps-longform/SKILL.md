@@ -11,13 +11,13 @@ What works in long-form movie/TV recaps, measured from competitors. This is **ni
 
 This playbook describes **what the competitor does** and the copyright-safe way to do it. What we ship is decided in this order:
 
-1. **Copyright:** [policies/copyright-core.md](../../../policies/copyright-core.md), [niches/movie-recaps/COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md) always win. The competitor runs ~100% raw footage in near-chronological order with zero commentary. Our rulebook still requires G2.3 (shuffled shot order), G2.4 (footage density) and H7/G1 (commentary). Run the gates as usual.
+1. **Copyright:** [policies/copyright-core.md](../../../policies/copyright-core.md), [niches/movie-recaps/COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md) always win. The competitor runs ~100% raw footage in near-chronological order with zero commentary. We match that inside copyright-core's cutting limits (2-second clips, 3-second forward skips), and our rulebook still requires H7/G1 commentary. Run the gates as usual.
 2. **The channel's brand file** (Ra Movie Recaps: [brand/long-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)): name, watermark, end card, fonts, accent, loudness, narrator voice. When a reference file says "brand/long-form.md §N", it means the active channel's long-form brand file. Never copy a competitor's watermark text, end card asset, or music bed.
 3. **This playbook:** everything else. In the reference tables, "our target / our rule" means the copyright-safe default for any channel in this niche.
 
 ## The style in one paragraph
 
-Fast, invisible editing that never looks "edited": **hard cuts every ~1.5 s**, native film framing and color left untouched, **no captions, no zooms, no SFX, no graphics**, a single calm narrator over one quiet dark-ambient bed, graphic violence turned **black-and-white**, four tiny text elements (title card, name tags, watermark, end card), and **text-free thumbnails that look like one bright, impossible frame from a big-budget film**. The script is a continuous, chronological, indirect-speech retelling that opens on a screenplay-style slugline ("In 2035, ...") with zero dead air.
+Fast, invisible editing that never looks "edited": **a cut every ~1.5 s, about 1 in 4 a 4–5-frame dissolve**, native film framing and color left untouched, **no captions, no zooms, no SFX, no graphics**, a single calm narrator over one quiet dark-ambient bed, graphic violence turned **black-and-white**, four tiny text elements (the competitor's title card, name tags, watermark, end card; Ra drops the title card and adds chapter cards), and **text-free thumbnails that look like one bright, impossible frame from a big-budget film**. The script is a continuous, chronological, indirect-speech retelling that opens on a screenplay-style slugline ("In 2035, ...") with zero dead air.
 
 ## Reference files (load only the one you need)
 
@@ -33,8 +33,8 @@ Fast, invisible editing that never looks "edited": **hard cuts every ~1.5 s**, n
 
 ## Workflow
 
-1. **Script:** follow [references/scripts.md](references/scripts.md) §10: the 6-stage workflow (10.2), the output and inline-cue format (10.3), and the 12-point rubric (10.4; ship at 10/12 or above with zero Gate 1 FAILs). The engine is continuous, present-tense, indirect-speech narration with **no original film audio**. Don't use `.agents/skills/video-editor/references/long-form-script.md` here: it is only for long-form videos that keep original dialogue. Gate 1 still comes from the niche rulebook: thesis, a commentary beat about every 60 s, selective compression. Commentary voice follows the channel (Ra, since 2026-12-03: Movie Recaps' own calm narrator voice, no Spotter beats; skip every Spotter instruction in the scripts reference).
-2. **Edit:** build the timeline with the `video-editor` skill. [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md) set the style. Log Copyright Gates 2–4.
+1. **Script:** follow [references/scripts.md](references/scripts.md) §10: the 6-stage workflow (10.2), the output and inline-cue format (10.3), and the 12-point rubric (10.4; ship at 10/12 or above with zero Gate 1 FAILs). The engine is continuous, present-tense, indirect-speech narration with **no original film audio**. Gate 1 still comes from the niche rulebook: thesis, a commentary beat about every 60 s, selective compression. Commentary voice follows the channel (Ra, since 2026-12-03: Movie Recaps' own calm narrator voice).
+2. **Edit:** follow the channel's order of work (Ra: CHANNEL.md, "How we edit": the cut lives in ChatCut). [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md) set the style. Log Copyright Gates 2–4.
 3. **Package:** [references/titles.md](references/titles.md) §8 workflow (5 archetype candidates, 10-point score), [references/thumbnails.md](references/thumbnails.md), and a one-sentence spoiler-free description ([references/description-tags.md](references/description-tags.md)). The title, thumbnail and opening 60 s must not repeat each other.
 
 ## Sources and refresh

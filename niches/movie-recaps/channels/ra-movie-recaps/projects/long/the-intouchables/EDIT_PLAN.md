@@ -1,4 +1,6 @@
-# Edit Plan: The Intouchables (2011), long-form cut v2.1
+# Edit Plan: The Intouchables (2011), long-form cut v2.1 and the Movie Recaps-style cut
+
+**Two cuts (BRIEF §7):** this video follows Movie Recaps' current editing style 100%. That cut is in §5. Cut v2.1 (§1–§4) is built to our own rules and is the control for the Content ID test.
 
 **Built by:** Claude, 2026-12-09, from [build_timeline.py](build_timeline.py) (cut list) and [build_bed.py](build_bed.py) (music bed). **Status:** cut v2.1 placed in ChatCut (2026-12-09), built only from Gemini's shot picks ([media/shot_picks.tsv](media/shot_picks.tsv), brief [GEMINI_SHOT_MATCH.md](GEMINI_SHOT_MATCH.md)). v2.1 = v2 with **no narration over the chapter cards** (user, 2026-12-09): each card plays alone for 2.5 s and its chapter's first line starts on the card's last frame, so the video is 7.5 s longer. Awaiting Gemini's re-watch of the rows listed in §2a, the name tags, and the user's G2.4 decision.
 
@@ -63,3 +65,63 @@
 4. **Gemini:** re-watch cut v2.1, `close` rows first (§2a; list in [GEMINI_SHOT_MATCH.md](GEMINI_SHOT_MATCH.md) round 2). Fixes come back as edits to the picks file or `PINS`, then a re-run of the gate and a re-placement.
 5. **Name tags** (Remotion, ProRes 4444) beside the faces Gemini marked in the picks file (`face` column).
 6. **Before public:** the full-length export must clear YouTube's Checks as a Private upload.
+7. **Movie Recaps-style cut:** its own open items are in §5.
+
+## 5. Movie Recaps-style cut (Content ID test, 2026-12-09)
+
+**Same as v2.1:** the script, narration, music bed, chapter cards and stings, watermark and end card. **Different:** only the film clips on V1, which follow Movie Recaps' style ([visual-editing.md](../../../../../../../.agents/skills/movie-recaps-longform/references/visual-editing.md), brand `long-form.md` §5).
+
+- **Builder:** [build_timeline_mr.py](build_timeline_mr.py) (uses the helpers in build_timeline.py; `--write` writes [timeline_mr.json](timeline_mr.json), `media/cutlist_mr.json` and `media/cut_rows_mr.tsv`). Like v2.1, it takes clips only from Gemini's shot picks. The camera-setup labels it uses to change angle at each cut are in [GEMINI_ANGLES.md](GEMINI_ANGLES.md); Gemini started them and Claude finished them when Gemini's quota ran out.
+- **ChatCut:** same project, timeline `b8c35ce8-1cf1-4d43-8753-127406b5f556` ("Cut MR style (Content ID test)"). It is a duplicate of v2.1's "Timeline" with V1 replaced.
+- **Placement check:** the timeline file was read back:
+  - all 490 V1 clips match the cut list on start frame, duration and source-in;
+  - picture only, with 0 film-audio items;
+  - 108 cross dissolves sit on the planned cuts;
+  - every other track is identical to v2.1, over the same 0–779.57 s span and the same card slots.
+
+| Measure | This cut | Movie Recaps |
+|---|---|---|
+| Clip length | median 1.47 s (P25–P75 1.13–1.90 s, max 3.20 s) | median 1.52 s |
+| Under 1 s / 2 s / 3 s | 12% / 76% / 99% | 13% / 76% / 94% |
+| Cuts per minute | hook 47.2, body 37.2 | — |
+| Cut changes camera setup or scene | 97.8% (11 same-setup cuts, one run of 3) | ~94% |
+| Cross dissolves | 108 = 22.1% of cuts (51 × 5 f, 33 × 4 f, 24 × 3 f), 107 mid-sentence; the rest are hard cuts | ~22%, 3–5 f, 89% mid-sentence |
+| Steps back in film time | 52 (11%), 38 inside one scene, longest 87.1 s | ~30%, mostly under 15 s |
+
+The cut steps back in film time less often than Movie Recaps does. The builder keeps film order unless a line's picks need otherwise.
+
+**Copyright record (measured, not enforced on this video, BRIEF §7).** Source: `check.py`'s timeline checks, run on timeline_mr.json with the film's shot cuts.
+
+| Check | Result |
+|---|---|
+| Longest clip | 3.20 s |
+| Clips ≥ 2.0 s | 118 |
+| Same-source runs ≥ 2.0 s | 39 |
+| Forward skips < 3.0 s | 121 |
+| Longest run of rising clips | 34 |
+| Raw footage share | 97.8% (762.1 s), same as v2.1 |
+| Duplicate source clips | 0 |
+| Same-shot rewinds | 0 |
+
+The rest of `check.py` (decode, geometry, sync, loudness) needs the exported file.
+
+**Builder notes (Gemini checks these rows first):**
+
+- **Previous line re-cut so the next one opens in film order:** h11 (for h12), l11 (for l12), f09 (for f10).
+- **n30** opens with a step back in film time (2783.7 → 2696.6 s), because the script tells the café scene out of film order.
+- **Borrowed picks from earlier rows in the same scene:** h07, n41.
+- **n44:** 3 clips in a row from one camera setup; the picks offer no other angle.
+- **Rows with `close` clips:**
+  - h07 (1 of 5), n06 (1 of 4), n08 (1 of 3), n41 (4 of 4);
+  - l11 (1 of 5), e16 (2 of 4), e17 (1 of 3);
+  - f10 (4 of 4: the epilogue, cutting between the winter montage and the seaside).
+
+**Review fixes (2026-12-09):** the ChatCut Claude checked segment 1 (h01–h22). Five rows were re-cut by hand: h01, h04, h07, h18 and h21. The fixes are pinned in `ROW_PINS`, rebuilt with 0 fails and placed in ChatCut, and the timeline file was read back with all 490 clips matching. The findings and verdicts are in [CUT_REVIEW_MR.md](CUT_REVIEW_MR.md). The numbers above are after the fixes.
+
+**Transitions changed in ChatCut (found 2026-12-09, 17:56):** every cut now has a 6-frame transition: 330 cross dissolves, 63 luma blends, 63 optical blurs and 31 light-leak dissolves. The builder's 108 dissolves (3–5 frames, ~22% of cuts) are what Movie Recaps measured. timeline_mr.json still records the 108. **User:** keep the ChatCut transitions, or go back to Movie Recaps' 22%?
+
+**Open items (this cut):**
+
+1. **Gemini:** watch the cut, starting with the rows above.
+2. **Name tags,** as for v2.1 (§4 item 5).
+3. **User:** export both cuts and upload them as Private, run Checks on both, and log the claims, matched segments and claimants in BRIEF §7.

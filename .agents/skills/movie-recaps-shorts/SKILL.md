@@ -9,7 +9,7 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 ## Precedence (read first)
 
-1. **Copyright:** [policies/copyright-core.md](../../../policies/copyright-core.md), [niches/movie-recaps/COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md) always win. **The 2-second rule applies to Shorts:** every clip under 2.0 s (lowered from 5.0 s on 2026-12-05), at least a 3.0 s source skip on every same-source forward jump, and `check.py copyright_cut_safety` must pass. Where Yandou holds a shot for 2 s or longer, split it into forward pieces at least 3.0 s apart in the source, trim it, or cut away. Never play the later half and then the earlier half, which shows the same shot twice (see the video-editor `editorial-craft.md`, "No same-shot rewinds").
+1. **Copyright:** [policies/copyright-core.md](../../../policies/copyright-core.md), [niches/movie-recaps/COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md) always win. **copyright-core's cutting rules apply to Shorts** (2-second clips, 3-second forward skips). Where Yandou holds a shot for 2 s or longer, split it with a cutaway or a wide forward skip, or trim it. Never play the later half and then the earlier half, which shows the same shot twice (video-editor `editorial-craft.md`, "No same-shot rewinds").
 2. **The channel's brand file** (Ra Movie Recaps: [brand/short-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)): the channel's decisions on top of this playbook.
 3. **This playbook:** everything else.
 
@@ -23,7 +23,7 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 5. **One caption style:** small, white, bold italic, all-caps geometric sans with a soft shadow; 2 lines max; centred at 60–64% of frame height; revealed by a feathered left-to-right wipe synced to the voice (10/10).
 6. **Wall-to-wall single narration:** pauses cut to ~0.10–0.15 s, speech fills ~76–92% of runtime, fast ~200+ wpm delivery (10/10).
 7. **Loud, flat master:** about −8 LUFS, LRA ≤2 LU (9/10; zMpEn is −11.4 LUFS with LRA 6.7), true peak above 0 dBTP (10/10).
-8. **Quiet, unducked music bed** about 18 dB below the voice; near-mono mix (10/10). *Re-measured 2026-12-03: the bed sits about 12–13 dB under the voice once its mono part is counted, and is about 6 dB louder in non-narrated stretches. See [references/audio-bgm.md](references/audio-bgm.md).*
+8. **Quiet, unducked music bed** about 12–13 dB under the voice once its mono part is counted, about 6 dB louder in non-narrated stretches; near-mono mix (10/10, re-measured 2026-12-03; [references/audio-bgm.md](references/audio-bgm.md)).
 9. **Soft "edit grade":** lifted blacks (p5 > 20), no vignette, moderate saturation, AI-style sharpening (10/10).
 10. **Fastest cutting in the first 15–30 s**, steadier through the middle (8/10).
 11. **Thumbnail = raw in-video frame**, centre-weighted, no added design (10/10). It is usually a shocked close-up or a glowing spectacle shot with a warm palette (8/10).
@@ -54,7 +54,7 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 1. **Pick the film:** Copyright Gate 0 first (release window, studio tier). Then rank the films that pass by the evidence in [references/scripts.md](references/scripts.md) §10: prefer films critics were lukewarm on, and don't pick for fame.
 2. **Script:** [references/scripts.md](references/scripts.md) (Copyright Gate 1 applies).
-3. **Edit:** build with the `video-editor` skill using [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md), then apply the channel brand file's exceptions. Log Copyright Gates 2–4.
+3. **Edit:** follow the channel's order of work (Ra: CHANNEL.md, "How we edit": the cut lives in ChatCut), using [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md), then the channel brand file's exceptions. Log Copyright Gates 2–4.
 4. **Package:** write titles with the [references/titles.md](references/titles.md) §10 workflow (5 archetype candidates, 10-point rubric, ship at 8/10 or above): 5–8-word taglines, no film or franchise names, **zero hashtags**. The description is `Official Title (Year)` plus 2–4 sentences ([references/description-tags.md](references/description-tags.md)). Thumbnail: [references/thumbnails.md](references/thumbnails.md).
 
 ## Sources and refresh

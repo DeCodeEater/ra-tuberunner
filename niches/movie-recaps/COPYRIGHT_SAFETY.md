@@ -8,6 +8,10 @@
 - Any `FAIL` blocks the next phase until it is fixed or the user explicitly accepts the risk in writing. If the user accepts a risk, record that in the gate log.
 - Items tagged **[auto]** are enforced by `check.py`. Items tagged **[manual]** have no automated check yet. The agent must verify them itself and say how it did so.
 
+> **Dropped (user decision, 2026-12-09):** the old G2.3 (shuffled shot order, at most 6 forward clips in a row) and G2.4 (raw footage at most ~70% of runtime). The Edge of Tomorrow study found shuffling made no difference to matching, and forcing it put story beats out of order. G2.4 couldn't be met without freeze frames, which the brand rejects. The item numbers are kept so old gate logs still read.
+>
+> **The Intouchables (Ra Movie Recaps):** that video follows Movie Recaps' style 100% as a Private test of whether that style is claimed (user decision, 2026-12-09; its BRIEF §7). Its gate log records the cutting numbers instead of gating on them. Every other video follows this rulebook.
+>
 > **Confidence note:** YouTube does not publish Content ID thresholds. Numbers marked *(community)* come from creator testing and forum reports, not official documentation. Treat them as safety margins, not guarantees. Passing every gate lowers claim risk. It does **not** make a recap legal or guarantee it stays monetized (see Section 9).
 
 ---
@@ -21,10 +25,9 @@ For **Shorts** on Ra Movie Recaps, the Yandou-style [`movie-recaps-shorts` playb
 | G2.1 median and B-roll targets (the `< 2.0 s` ceiling still applies) | Yandou shot distribution: median ~1.6 s, ~89% < 3 s |
 | H3, G1.6 `orig` clip length/gap (each clip still `< 2.0 s`) | Short 1–2 s film lines in some videos (cold-open hook or closing line) |
 | H5, G3.1 narration bed muted | Ra brand/short-form.md audio mix (bed 12–14 dB under the voice while narrating; film-audio bursts allowed) |
-| G2.3 shot order, G2.4 footage density, G2.5 framing | 100% film footage, square subject-centred crops, no zoom keyframes |
+| G2.5 framing | Square subject-centred crops, no zoom keyframes |
 | G3.2 stem separation | Not required |
 | G3.4 loudness / BGM level | About −8 to −9 LUFS integrated, true peak ≤ −1 dBTP |
-| G4.4 re-confirm G2.3/G2.4 | N/A |
 
 **Still required for Shorts:** H1/H2 2-second rule and middle trim (G2.2, G2.8, G4.1), Gate 0 (release window, studio risk tier, trailer inventory), H4 (no reused source footage), H6/G2.7 (no logos or credits), G2.6 (trailer overlap), G3.3 (own or licensed music only), Gate 1 script items other than G1.6, and Gate 5.
 
@@ -70,20 +73,19 @@ Apply this during drafting and again on the final read-through.
 - [ ] **G1.7 Avoid trailer money shots.** Planned key visuals are not clustered on shots from the G0.3 trailer inventory. Where a trailer shot is essential, use it briefly (`≤ 2 s`) and not next to other trailer shots.
 - [ ] **G1.8 Metadata hygiene (PROMO.md).** Titles, descriptions, and tags never include "Full Movie", "Watch Free", "Free Download", or similar piracy-style terms.
 
-> **Chronology note:** both long-form script guides ([long-form-script.md](../../.agents/skills/video-editor/references/long-form-script.md) for videos that keep original dialogue, and the [movie-recaps-longform scripts reference](../../.agents/skills/movie-recaps-longform/references/scripts.md) for narration-only videos) require the **story** to move forward with no spoilers. That still applies. G2.3 below is about **shot order inside a scene**, not story order: narration keeps moving forward while the pictures under it are shuffled locally.
+> **Chronology note:** the story moves forward with no spoilers ahead (scripts reference). Pictures follow the story too: travel, action and cause → effect stay in film order. To stay longer in a scene, cut away to a different moment rather than stepping forward a little (H2).
 
 ---
 
-## 4. Gate 2: Edit plan and timeline (before render)
+## 4. Gate 2: The cut (before the Private upload)
 
 - [ ] **G2.1 Clip ceilings.** Every clip is `< 2.0 s`, the median clip is about `1.5 s`, and narration B-roll stays within `1.0–1.9 s` (H1).
 - [ ] **G2.2 Forward skips.** Every consecutive same-source forward pair skips `≥ 3.0 s` of source (H2). Small trims **do not count**: Content ID matched across `1.05 s` skips in the Edge of Tomorrow claim, even where the skip crossed a cut in the film itself *(measured, 1 video, §8)*. To stay longer in a scene, cut away to a different moment instead.
-- [ ] **G2.3 Non-monotonic shot order.** Source timestamps must **not** run strictly forward for long stretches. Inside a scene, cut in reaction shots, establishing or atmosphere shots, and cutaways from earlier or later in the same scene. **[manual] target:** no run of more than **6 consecutive clips** whose source timestamps all increase. Report the longest run you found.
-- [ ] **G2.4 Footage density (60/40–70/30 rule).** At most **~70% of runtime** is raw moving movie footage *(community)*. The rest uses non-matching visuals: freeze frames with a 2.5D pan/zoom and text callouts, motion-graphic chapter cards, transitions, production or context stills, maps, or a presenter or avatar. Report the % in the gate log. **High-tier studios (G0.2) can't be waived** (user decision, 2026-12-04): with 100% raw footage, Edge of Tomorrow (Warner Bros.) had short matches merged into claimed blocks of 29–80 s covering 41% of the video. For Medium/Low-tier films, a shortfall still needs the user's written risk acceptance.
-- [ ] **G2.5 Dynamic framing over static tricks.** Where it is used, zoom/pan is **keyframed and moving** (for example `100% → 112%`). Do **not** rely on static mirroring, static crops, uniform speed-ups, color LUTs, film grain, or shrinking the footage into a PiP border to beat Content ID. Section 8 explains why these don't work. Flip a shot only for eyeline continuity. Change speed only for pacing (`0.85×–1.10×`).
+- G2.3 and G2.4: dropped 2026-12-09 (see the note at the top).
+- [ ] **G2.5 No visual tricks as protection.** Don't rely on mirroring, crops, speed changes, LUTs, grain, or a PiP border to beat Content ID. Section 8 explains why they don't work. The channel's brand file decides framing (Ra: no zooms, mirroring or speed changes).
 - [ ] **G2.6 Trailer overlap check.** Cross-check the clip list against the G0.3 trailer inventory. Total trailer-shot time is minimal, and no two trailer shots sit next to each other.
 - [ ] **G2.7 Logos / credits.** No studio logo, title card, or credit frame appears in any clip (H6).
-- [ ] **G2.8 Run the timeline checks.** `copyright_cut_safety` and `duplicate_source_clips` pass on the timeline (run `check.py` on the preview if needed).
+- [ ] **G2.8 Run the cut checks on the editor of record.** The cut builder checks the cut list before placing it, and `chatcut_check.py <projectId>` checks the ChatCut timeline itself, including every change made there by hand: zero `LONG`, `RUN`, `SKIP` and `DUP` lines.
 
 ---
 
@@ -91,24 +93,24 @@ Apply this during drafting and again on the final read-through.
 
 - [ ] **G3.1 Narration B-roll fully muted** (H5). No original score or ambience leaks between words, and there are no `narration_bed_audio_leak` hints.
 - [ ] **G3.2 Stem-separate every `orig` clip.** Run each kept original-dialogue clip through a vocal stem separator (`Demucs` or `Ultimate Vocal Remover`) to remove the film score and ambient bed. Keep only the dry, isolated speech. Music Content ID can catch roughly **1.5–3.5 s** of recognizable score, even when it is ducked to −15 to −25 dB *(community)*. **[manual]**: record which clips were separated and with which model. If separation leaves bad artifacts, cut the line instead of keeping the scored version.
-- [ ] **G3.3 Own or licensed music only.** BGM and SFX are royalty-free or licensed, and the source and license are recorded (`library.py` license audit where available). Never use the film's soundtrack or score.
+- [ ] **G3.3 Own or licensed music only.** BGM and SFX are royalty-free or licensed, and the source and license are recorded (in `EDIT_PLAN.md`). Never use the film's soundtrack or score.
 - [ ] **G3.4 Voiceover dominance.** Narration is continuous, with minimal dead air (`> 1.5 s` spans are flagged as `dead_air`). BGM sits at about `−22 to −28 LUFS` under narration, and the overall mix is `−14 LUFS` integrated. Your original audio should make up about 90%+ of the soundtrack's acoustic content.
 
 ---
 
-## 6. Gate 4: Post-render QC (after `render.py`)
+## 6. Gate 4: Final-cut QC (after the user's ChatCut pass, before export)
 
-- [ ] **G4.1** `check.py out/final.mp4 --timeline timeline.json --out check.json` reports **zero `fail`s**, including `copyright_cut_safety` and `duplicate_source_clips`.
-- [ ] **G4.2** Every `review_hints` entry has been looked at, especially `narration_bed_audio_leak`, `edge_speech_truncation`, `dead_air`, and `freeze_span`. Freeze spans are fine when they are deliberate 2.5D stills.
-- [ ] **G4.3** Contact sheet of the render (`frames.py out/final.mp4 --interval 5`) inspected: no logos or credits, no PiP borders, no mirrored on-screen text.
-- [ ] **G4.4** Re-confirm G2.3 (shot order), G2.4 (density), and G2.6 (trailer overlap) against the **final** timeline, not the plan.
+- [ ] **G4.1** `chatcut_check.py <projectId>` passes on the final ChatCut timeline (zero `LONG`, `RUN`, `SKIP`, `DUP`). Each `REWIND?` line is checked by eye.
+- [ ] **G4.2** If the video was rendered with `render.py`, `check.py out/final.mp4 --timeline timeline.json` reports zero `fail`s and every `review_hints` entry has been looked at (`narration_bed_audio_leak`, `edge_speech_truncation`, `dead_air`, `freeze_span`). N/A for a ChatCut export.
+- [ ] **G4.3** Gemini watches a proxy of the export: no logos or credits, no PiP borders, no mirrored on-screen text, footage matches the narration.
+- [ ] **G4.4** Re-confirm G2.6 (trailer overlap) against the **final** timeline, not the plan.
 - [ ] **G4.5** Re-read the final narration against Gate 1 (G1.1–G1.3). Edits made for timing often cut commentary first, so check that it survived.
 
 ---
 
 ## 7. Gate 5: Upload and after upload
 
-- [ ] **G5.1 Test upload first (mandatory, every video).** Test the **exact file that will be published**, after any final CapCut polish (`check.py` never saw those edits). Upload it as **Private/Unlisted** to a separate test channel (or as Private on the main channel if there is no test channel), wait 1–2 hours for HD processing and YouTube Studio **Checks**, and record the result. If Checks flag a window (for example `04:12–04:19` visual or audio), re-cut or stem-strip that exact window locally and re-test before uploading to the main channel.
+- [ ] **G5.1 Test upload first (mandatory, every video).** Test the **exact file that will be published**, exported from the editor of record (ChatCut) after the user's pass (plus the After Effects captions for Shorts). Upload it as **Private** on the main channel, wait for HD processing and YouTube Studio **Checks** to finish, and record the result. If Checks flag a window (for example `04:12–04:19` visual or audio), re-cut that exact window in ChatCut, re-run `chatcut_check.py`, and re-test before publishing.
 - [ ] **G5.2 Know the limit.** Passing Checks only clears automated matching at upload time. Studios re-scan when they add new reference files, and third-party vendors (Vobile, MarkMonitor, Corsearch, CODA) can file manual claims or DMCA strikes later, often once a video reaches about 10k–100k+ views *(community)*.
 - [ ] **G5.3 Claim response.** Do **not** dispute a claim on a recap with a copy-pasted "Section 107 fair use" notice. On a non-transformative plot summary, a disputed claim can turn into a **copyright strike** (three strikes terminate the channel). Escalate to the user with the claim details. Trim, mute, or remove the flagged segment, or accept the claim.
 
@@ -127,7 +129,7 @@ A match becomes a claim (Monetize / Track / Block) only if the rights holder's p
 |---|---|---|
 | Match type | Audio / Video / Audio+Video | Muting audio removes audio-based rules. Video-only rules remain. |
 | Single continuous match | Longest unbroken matched segment | Often reported around 5–10 s *(community)*. The original `< 5 s` rule came from this. The user lowered it to `< 2 s` on 2026-12-05. |
-| User video match amount | **Cumulative** seconds or % of *your* video | Many 3 s clips can still add up to a claim. Hence G2.4 density. |
+| User video match amount | **Cumulative** seconds or % of *your* video | Many short clips can still add up to a claim; wide forward skips (H2) keep them from merging into long blocks. |
 | Reference match amount | Seconds or % of the *reference* file | **Trailer trap:** 12 s is 0.16% of a 2 h film but 10% of a 2 min trailer. Hence G0.3, G1.7, and G2.6. |
 | Territory | Per-country actions | Blocks are common where a title's release window is active. |
 
@@ -142,16 +144,16 @@ Vendors such as Vobile, MarkMonitor, Corsearch, and CODA have manual-claim acces
 
 | Technique | Effect on matching | Verdict |
 |---|---|---|
-| Micro-cuts (`1.5–3.5 s`) + non-linear shot order, **with ≥ 3 s forward skips** | High | Primary defense. Short clips alone aren't enough (see the case study below). |
+| Micro-cuts (`< 2 s`) **with ≥ 3 s forward skips** | High | Primary defense. Short clips alone aren't enough (see the case study below). |
 | Vocal stem isolation on `orig` dialogue | High | Required whenever score plays under a line |
-| Freeze frames with 2.5D pan / callouts | High (held segment ≈ no video match) | Use for density breaks |
-| Keyframed moving zoom/pan | Moderate (helper) | Use for polish, not as protection |
+| Freeze frames with 2.5D pan / callouts | High (held segment ≈ no video match) | Not used: the user rejected the look (2026-12-02) |
+| Keyframed moving zoom/pan | Moderate (helper) | Not used on Ra (brand: no zooms) |
 | Static horizontal flip | Low / outdated | Eyeline matching only. Mirrored text looks cheap. |
 | Uniform speed-up | Low | Pacing only |
 | LUTs / contrast / grain | Very low | Branding only |
 | PiP border / template frame | Ineffective and harmful | Never. Inner frame still matches, and reviewers flag it as spam. |
 | Forward skips under ~3 s within a scene | None *(measured)* | Matched straight across, even across a cut in the film itself. H2 now requires ≥ 3.0 s. |
-| Shuffling adjacent clips inside a scene (G2.3) | Low *(measured)* | Matched and unmatched ranges had the same forward-run stats. Use it alongside wide skips, not instead of them. |
+| Shuffling adjacent clips inside a scene (old G2.3) | Low *(measured)* | Matched and unmatched ranges had the same forward-run stats. Dropped 2026-12-09; keep story order. |
 | B&W desaturation, name tags, watermark | None *(measured)* | Matches ran straight through all three. |
 
 **Case study: Edge of Tomorrow (Warner Bros., claimed 2026-12-04).** The visual claim on the "Full Movie Master" asset covered 10 ranges (356 s, 41% of the 14:27 cut), even though every clip was under 3 s and there was no film audio. Matched ranges had median forward skips of 1.0–4.6 s (9 of 10). Unmatched ranges had 7–28 s (10 of 10). A 50 s static, well-lit dialogue scene with wide skips went unmatched, which points to skip size, not scene type, as the cause. Measured by Gemini, cross-checked by Claude against the draft. One video only, so it shows a correlation and treats the thresholds as safety margins. Study: `research/2026-12-04-eot-content-id-claim/`.
@@ -171,11 +173,9 @@ Vendors such as Vobile, MarkMonitor, Corsearch, and CODA have manual-claim acces
 
 | Item | Status |
 |---|---|
-| H1, H2 clip ceiling and ≥ 3.0 s forward skip | **[auto]** `check.py` → `copyright_cut_safety` (`clip_ge_2s`, `contiguous_run_ge_2s`, `forward_skip_lt_3s`) |
-| H4 duplicate source intervals | **[auto]** `check.py` → `duplicate_source_clips` |
+| H1, H2 clip ceiling and ≥ 3.0 s forward skip | **[auto]** `chatcut_check.py` on the ChatCut timeline (the editor of record); `check.py` → `copyright_cut_safety` on a `timeline.json`; `capcut_check.py` on an old CapCut draft |
+| H4 duplicate source intervals | **[auto]** same three tools (`DUP`, `duplicate_source_clips`) |
 | H3 word boundaries, H5 bed leak | Partial: `review_hints` (`edge_speech_truncation`, `narration_bed_audio_leak`) |
-| G2.3 monotonic shot-order runs | **[manual]**: candidate for a new `check.py` warn |
-| G2.4 raw-footage density % | **[manual]**: candidate (sum of clip durations ÷ runtime) |
 | G0.3 / G2.6 trailer overlap | **[manual]**: candidate (needs a per-project `trailer_shots` list) |
 | G3.2 stem separation of `orig` clips | **[manual]**: candidate (timeline flag such as `audio_stem: "vocals"`) |
 | Gate 1 commentary density | **[manual]** |

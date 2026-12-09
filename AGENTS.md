@@ -21,7 +21,8 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 
 - **No single uninterrupted source clip (video or source audio) may play for 2.0 s or longer** (the 2-second rule; lowered from 5.0 s on 2026-12-05).
 - Any two consecutive clips that step forward in the same source need at least **3.0 s** skipped in source. Content ID matches across smaller skips (Edge of Tomorrow claim, 2026-12-04).
-- `check.py` `copyright_cut_safety` must pass, and the final export must clear YouTube's Checks as a Private upload before it goes public.
+- `chatcut_check.py` must pass on the ChatCut timeline (`check.py` on a `timeline.json`), and the final export must clear YouTube's Checks as a Private upload before it goes public.
+- **One test project:** Ra Movie Recaps' *The Intouchables* follows Movie Recaps' editing style 100%, as a Private test of whether that style is claimed (user decision, 2026-12-09). Its numbers are logged, not gated, and it isn't published without a clean Checks result. Every other video follows the rules above.
 
 Niche rulebooks add gates on top. If any two rules disagree, the stricter one wins. A channel's `CHANNEL.md` records any target it relaxes, and never relaxes the 2-second ceiling.
 
@@ -35,22 +36,37 @@ Niche rulebooks add gates on top. If any two rules disagree, the stricter one wi
 
 Rule of thumb for any new file: method → generic skill; competitor findings → niche playbook; our own choices → channel brand. Research updates playbooks. **Only the user decides brand.** Precedence: copyright > brand > playbook.
 
+### Each rule lives in one place
+
+A rule stated in several files drifts: one copy gets updated and the others become conflicts. So each rule has one home, and other files link to it instead of restating it.
+
+| Rule | Its home |
+|---|---|
+| Cutting numbers (2-second ceiling, 3-second forward skip, the test project) | [policies/copyright-core.md](policies/copyright-core.md) |
+| Niche copyright gates (Gate 0–5, Shorts scope) | `niches/<niche>/COPYRIGHT_SAFETY.md` |
+| Order of work, project files, how we edit | the channel's `CHANNEL.md` |
+| Look, sound, text elements | the channel's `brand/long-form.md` / `short-form.md` |
+| What competitors do | the niche playbooks |
+
+When the user makes a decision, write it in its home with the date, then search the repo for older copies of the same rule and replace them with a link.
+
 ## Two-agent workflow (Claude + Gemini)
 
 The user splits work between Claude (Claude Code) and Gemini (Antigravity). Both read this file and follow every rule in it. If a request falls in the other agent's lane, say so and suggest handing it over. Do the work anyway if the user asks.
 
 | Lane | Owner | Tasks |
 |---|---|---|
-| **Watching and listening** | Gemini | Competitor video analysis from the actual footage and audio (pacing, shot types, on-screen text, music character); bulk forensics across many downloads; watching our renders to check that footage matches narration; thumbnail image generation and variants |
-| **Rules, writing and repo** | Claude | Turning research into playbook edits (tagging [measured] vs [observed], dropping unsupported claims); narration scripts; edit decision lists and the copyright gate (`check.py`); titles and descriptions; `tools/`, `tests/` and keeping AGENTS.md / CHANNEL.md / skills structure consistent |
-| **Cross-check** | Both | Before anything goes public, the other agent reviews it: Claude checks Gemini's numbers before they become playbook rules, and Gemini watches the cut Claude built to confirm it looks right |
+| **Watching and listening** | Gemini | Competitor video analysis from the actual footage and audio (pacing, shot types, on-screen text, music character); bulk forensics across many downloads; beat logs and per-line shot picks for our projects; the one watch of the user's cut before upload; thumbnail image generation and variants |
+| **Rules, writing and repo** | Claude | Turning research into playbook edits (tagging [measured] vs [observed], dropping unsupported claims); narration scripts; placing the hook and rough cut in ChatCut and the copyright gate (`chatcut_check.py`); titles and descriptions; `tools/`, `tests/` and keeping AGENTS.md / CHANNEL.md / skills structure consistent |
+| **Picture and taste** | The user | Approving the script and the hook's shots; the main picture pass in ChatCut; music; final export and upload (user decision, 2026-12-09) |
+| **Cross-check** | Both | Before anything goes public, the other agent reviews it: Claude checks Gemini's numbers before they become playbook rules, and Gemini watches the user's finished cut once (no review rounds unless the user asks) |
 
 Handoff rules:
 
 1. **One owner per file at a time.** Don't edit a file the other agent is working on. If the work overlaps, use separate git branches.
 2. **Hand off through the workspace.** Save studies, raw data and analysis scripts to `niches/<niche>/research/<study-name>/` (gitignored), not to an agent-private scratch folder such as `~/.gemini/antigravity/brain/`. Start each study with a short `README.md` saying who ran it, the date, what was measured vs observed, and which playbook reference it should update.
 3. **Research lands in playbooks, not brand.** Either agent may propose brand changes. Only the user approves them.
-4. **Copyright gate.** Whoever cuts a video runs `check.py`. The other agent's review never replaces it.
+4. **Copyright gate.** Claude runs `chatcut_check.py` on the ChatCut timeline after every round of changes, the user's included. The other agent's review never replaces it.
 5. **Gemini watches, Claude reads text** (user decision, 2026-12-06). Images cost Claude far more context than text, so footage review goes through Gemini:
    - **Gemini:** for every new segment (a Short, a long-form chapter, a rewrite of a stretch), build the contact sheets and proxies and watch them. Then save a text beat log, `WATCH.md`, in the project folder. Give one row per beat: start–end in source seconds, what happens, who's on screen, the dialogue or key sound, and 1–3 best shots with the subject's position in the frame. Mark anything you can't make out as "unclear" with its timestamp. Tag each claim [measured] or [observed].
    - **Claude:** write scripts and edit plans from `WATCH.md` and the subtitles, not from full-segment contact sheets. Open frames only to spot-check a moment marked "unclear", or a claim the script depends on (one small, targeted sheet each). That keeps the cross-check above without re-watching the whole segment.
@@ -64,6 +80,15 @@ Every media file read into context stays attached for subsequent turns and gets 
 - **Keep total attached media per conversation under 15–20 MB.** Use JPG contact sheets (<1 MB) for framing, darkness, and repeat checks; reserve video proxies strictly for motion, pacing, and audio sync.
 - **Isolate multi-clip reviews in subagents.** When watching multiple chunks, delegate each proxy clip to a subagent that returns text findings only so raw media does not accumulate in the main thread.
 
+### Editing in ChatCut
+
+ChatCut (desktop app, `chatcut_desktop` MCP tools) is the editor of record (user decision, 2026-12-09). Claude places cuts with the MCP tools; the user edits by hand in the app.
+
+- **Placement:** generate it from the project's cut builder so ChatCut matches the checked cut list. Film clips go on V1 as picture only, with `sourceIn` in µs. For a square Short crop, scale by height (1080 / source height) and set left = −x·scale. Narration (and any Short film-line wavs) on A1, the ducking anchor; music on A2, the follower.
+- **Import films with `skipTranscription: true`,** so no copyrighted audio is sent for cloud transcription. Subtitles come from OpenSubtitles.
+- **Slow playback:** ChatCut lags on 10-bit HEVC sources on the user's laptop, and its own proxy encode takes hours. Build a 540p H.264 proxy with ffmpeg (decode `-hwaccel d3d11va`, encode `h264_qsv`) into `D:\Movies\Proxies\`, then link it in `<project>.chatcutproject/cache/proxy/<hash>/info.json` (`externalProxyPath`, `status: "ready"`).
+- **Check what's really there:** ChatCut saves each project under `%APPDATA%\ChatCut\projects\<projectId>\project.chatcutproject\`. `chatcut_check.py <projectId>` reads the timeline from there, so run it after the user's changes, not only after your own. Diff against your last placement before you overwrite anything; the user may have edited in between.
+
 ## Workspace layout
 
 | Path | What it holds |
@@ -75,6 +100,8 @@ Every media file read into context stays attached for subsequent turns and gets 
 | `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`, `documentary-longform`, `documentary-shorts`), and dossier production skills (`dossier-*`) |
 | `tools/subtitles/` | `opensubtitles.py` downloads film subtitles from OpenSubtitles, our subtitle source: `uv run --env-file .env python tools/subtitles/opensubtitles.py download "<title>" --year <y> --video <film> --out <project>/media/transcript.srt`. Setup and ranking: [tools/subtitles/README.md](tools/subtitles/README.md) |
 | `tools/analytics/` | Our own channels' YouTube analytics (read-only): `youtube_analytics.py` pulls views, retention, traffic and CTR into each channel's `analytics/` (gitignored) and writes a project's `POSTMORTEM.md`. Setup and routine: [tools/analytics/README.md](tools/analytics/README.md) |
+| `tools/captions/` | Shorts captions: the After Effects script `ae/ra_wipe_captions.jsx` (the default) and a Remotion fallback. [tools/captions/README.md](tools/captions/README.md) |
+| `.agents/skills/video-editor/scripts/` | The edit's checks and helpers: `chatcut_check.py` (copyright rules on the ChatCut timeline), `check.py` and `render.py` (for a `timeline.json`), `capcut_check.py` (old CapCut drafts), `tts.py`, `probe.py`, `frames.py` |
 | `tests/` | `uv run pytest` |
 
 ## Adding a niche or channel
