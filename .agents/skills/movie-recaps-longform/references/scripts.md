@@ -348,13 +348,13 @@ Therefore, cloning Movie Recaps' 0%-commentary scripts directly would **FAIL** `
 | **1. Transformative Thesis** | Absent (`0/50`) | State a clear **point of view / thematic or craft thesis** in the **intro** (embedded cleanly in sentences 2–4 without killing hook momentum), reinforce it at **act chapter cards**, and resolve/pay it off in the **ending**. | `COPYRIGHT_SAFETY.md` H7, G1.1 |
 | **2. Commentary Density** | Absent (`0/50`) | Include at least **1 commentary/analysis beat every ~60 s of runtime** (~12–15 beats in a 15-min video): mostly crisp 1–2 sentence **craft/psychology/logic observations** in the calm narrator voice, PLUS **1 "Spotter" dry-humor beat every ~3–4 minutes** (3–5 per video, verified strictly on-screen, never sneering). | `COPYRIGHT_SAFETY.md` G1.2; `brand/long-form.md` §1; `COMMENTARY_VOICE.md` |
 | **3. Non-Substitutive Compression** | Near-exhaustive beat-by-beat retelling | **Select and skip** filler subplots; spend word budget on scenes that prove the thesis and carry tension, rather than summarizing every secondary beat mechanically. Avoid generic AI fill-in-the-blank phrasing. | `COPYRIGHT_SAFETY.md` G1.3, G1.4, G1.5 |
-| **4. Chapter-Card Act Bridges** | Zero chapters (`0/50`) | Insert **3–4 solid-black chapter cards** (`[CHAPTER CARD: II — Short Title]`, 2.0–3.0 s each) at major act turns, with continuous narration (thesis/commentary turn) bridging over each card (no dead air). Simultaneously raises G2.4 non-footage density. | `brand/long-form.md` §4.4, §6; `COPYRIGHT_SAFETY.md` G2.4 |
+| **4. Chapter-Card Act Bridges** | Zero chapters (`0/50`) | Insert **3–4 solid-black chapter cards** (`[CHAPTER CARD: II — Short Title]`, 2.0–3.0 s each) at major act turns. **No narration over the card** (Ra Movie Recaps brand, 2026-12-09): the card plays with its sting and the bed, and the thesis/commentary turn opens the chapter's first line right after it. Simultaneously raises G2.4 non-footage density. | `brand/long-form.md` §4.4, §6; `COPYRIGHT_SAFETY.md` G2.4 |
 | **5. Pacing, Name Tags & Outro** | `232.5 WPM`, unnamed markup, Movie Recaps CTA | Target **210–230 WPM (3.5–3.83 wps)**; pause `~0.5 s` between sentences (`~0.3 s` air around Spotter beats, never `>= 1.0 s`); emit inline `[TAG: FirstName]` on first appearances and `[CENSOR: B&W]` flags on graphic violence; close with **Ra Movie Recaps' own 10–14w CTA** over our 10.0 s end card (`brand/long-form.md` §4.5). | `brand/long-form.md` §4.2, §4.5, §7; `COMMENTARY_VOICE.md` §6 |
 
 ### 8.3 How to Blend Commentary Without Breaking Movie Recaps' Hypnotic Flow `[inferred]`
 The risk of tacking commentary onto a Movie Recaps script is making it feel like a clunky video essay that stalls momentum (the exact reason Edge of Tomorrow's joke-heavy v6 draft was retired per `COMMENTARY_VOICE.md` §Lines in use). Follow a **3-tier integration rule**:
 1. **80–85% Pure Movie Recaps Narrative Engine:** Slugline scene-setting, present-tense 15–18w causal sentences, indirect reported speech, zero fluff.
-2. **10–15% Calm Narrator Analytical Beats (every ~60–75 s, 1–2 sentences, 12–25 words):** Delivered in the *exact same calm voice and cadence* — highlighting character irony, structural setups, tactical/plot logic, or why a filmmaking choice works (e.g., pointing out a fatal flaw in a character's plan, why a visual detail foreshadows the twist, or how the script inverts a genre trope). Placed naturally at scene exits or over chapter cards so story velocity never stalls.
+2. **10–15% Calm Narrator Analytical Beats (every ~60–75 s, 1–2 sentences, 12–25 words):** Delivered in the *exact same calm voice and cadence* — highlighting character irony, structural setups, tactical/plot logic, or why a filmmaking choice works (e.g., pointing out a fatal flaw in a character's plan, why a visual detail foreshadows the twist, or how the script inverts a genre trope). Placed naturally at scene exits or as the first line after a chapter card, so story velocity never stalls.
 3. **~3–5% "The Spotter" Dry-Humor Beats (1 every ~3–4 minutes, 2–3 short punchy sentences/fragments, ~10–18 words total):** Grounded strictly in a verified on-screen detail (wardrobe, prop, callback, continuity beat) with `~0.3 s` breathing room on each side (`COMMENTARY_VOICE.md`).
 
 ### 8.4 Reconciling `.agents/skills/video-editor/references/long-form-script.md`
@@ -435,7 +435,7 @@ SCRIPT METADATA
 <Slugline sentence 1 + immediate world/protagonist launch + embedded thesis frame...>
 ... former mechanic [TAG: Hig] lives with his dog ...
 
-[CHAPTER CARD: I — Short Title (2.5s, continuous narration)]
+[CHAPTER CARD: I — Short Title (2.5s, no narration over it)]
 [COMMENTARY] <1-2 sentence thesis/craft turn bridging into Act 2...>
 ...
 [SPOTTER] [PAUSE 0.3s] <Verified on-screen dry-humor + craft insight, 2-3 punchy sentences.> [PAUSE 0.3s]

@@ -114,3 +114,30 @@ All 8 candidates were extracted at native `1920x1040` lossless PNG into `media/t
 | `thumb_mansion_1210.png` | `1210.0 s` (`20:10`) | A (World) | 58.0 | 11.6:1 | `#3B270F` | `#886131` (4.74%) | Too dark/warm-brown without heavy exposure & cool-grade shift. |
 
 **Recommendation for `brand/long-form.md` §8:** Use **`thumb_para_4977_launch.png`** (`4977.0 s` / `82:57`) for Concept 1 (Tier 1 enhanced still): crop `1920x1040` -> `1920x1080` (`16:9` full-bleed), lift P95/P05 micro-contrast on the snowy peaks and ridge, keep the cool slate-blue base (`#547F95`), and slightly boost the orange-red canopy (`#C56020`) so it hits mobile feed CTR cleanly.
+
+---
+
+## 4. Movie Recaps Burn-Test Variants (per `GEMINI_THUMBNAIL.md`)
+
+**Paired final title:** *Paralyzed French Millionaire Hires a Thief to Take Care of Him*
+**Reference only (never copied/traced):** `niches/movie-recaps/research/2026-12-09-intouchables-movierecaps/ZD8J5FBbYIE_thumb.jpg` (`1280x720`, `16.2M` views)
+
+### 4.1 Description of Movie Recaps' Thumbnail (`ZD8J5FBbYIE_thumb.jpg`) `[observed]` / `[measured]`
+- **Who & moment:** Driss (standing left-center in a red polo shirt and jeans) pours hot tea from a silver teapot onto the bare shin of Philippe (lying propped on pillows on the right third in a dark navy polo, **eyes closed**) `[observed]`. Matches the early burn-test pour around `~1692.0 s` (`28:12`) in `s1` `[observed]`.
+- **Framing & setting:** Tighter crop of the cluttered bedroom (bookshelves, framed photo, lamp, bottles/tray behind the bed) `[observed]`. Nobody looks at the camera `[observed]`.
+- **Palette & metrics:** Warm beige/olive interior (`#8D8863` base), red polo + added red leg-scald stain (`#8B1E23`, `10.60%` px), mean luma `107.6`, P95/P05 contrast `6.5:1`, **zero overlaid text or graphics** `[measured]` / `[observed]`.
+
+### 4.2 Equivalent Moment in `s1` `[measured]` / `[observed]`
+- Full burn-test window in `s1` spans **`1691.5–1712.8 s`** (`28:11.5–28:32.8`), inspected at `0.25 s` resolution (`media/sheets/strip_burn_fine.jpg`) `[measured]`:
+  - `1699.55 s` (`ref_awake.png`): Driss holds the teapot high and pours a clear stream onto Philippe's bare shin with faint rising steam while **Philippe's eyes are open looking calmly at Driss** `[observed]`.
+  - `1711.75 s` (`ref_yvonne.png`): **Yvonne** (red-haired housekeeper in a crisp white coat) rushes in beside the bed in alarm while Driss tilts the teapot toward Philippe's leg and Philippe watches calmly `[observed]`.
+
+### 4.3 Our Three `1920x1080` Variants (`media/thumbnails/`)
+
+| Variant (`1920x1080` PNG) | Film time & provenance | Deliberate differences vs. Movie Recaps (`>= 3`) | What it adds beyond the title | Mean luma | Contrast | Base / Accent (% px) | 160 px check & verdict |
+|---|---|---|---|---|---|---|---|
+| **`thumb_mr_v1.png`** | `1711.75 s` (`28:31.75`), **Tier 1** enhanced `s1` pixels (no AI) | 1. Different second & 3-person moment (Yvonne rushing in alarmed + Philippe awake). 2. Tighter `16:9` crop shifting subjects. 3. Cool desaturated slate-teal room grade (`#777B76`) + soft background depth blur. 4. `17.2:1` contrast, no fake red leg stain. | Adds **shocked witness reaction** (Yvonne's panic vs. Philippe's calm). | `99.3` | **`17.2:1`** | `#777B76` / `#8E0100` (`6.62%`) | Clear at 160 px; Driss's forehead is slightly cropped at top edge (native `1711.75 s` framing). |
+| **`thumb_mr_v2.png`** | `1699.55 s` (`28:19.55`), **Tier 2** AI re-staged from `s1` `ref_awake.png` + tone polish | 1. Different moment (`1699.55 s` high pour, Philippe **wide-eyed & calm**). 2. Clear **rising white steam** from teapot & leg so heat reads instantly. 3. Uncluttered slate-teal Parisian bedroom (`#49524B`) + tall French window daylight. 4. `13.3:1` contrast, zero bedroom clutter. | Adds **visceral heat ("steaming") + fearless indifference** (Philippe watches calmly while boiling tea hits his leg). | **`98.6`** | **`13.3:1`** | `#49524B` / `#A3634A` (`7.46%`) | **Cleanest 2-person read at 160 px.** Zero clutter, strong window rim light, natural hands/faces, nobody looking at camera. |
+| **`thumb_mr_v3.png`** | `1711.75 s` (`28:31.75`), **Tier 2** AI re-staged from `s1` `ref_yvonne.png` + tone polish | 1. **3-person witness dynamic** (Yvonne in white coat rushing in mid-stride). 2. **Rising white steam** + full-head framing of Driss. 3. Uncluttered cool-slate Parisian room (`#565849`) with overcast doorway backlighting. 4. `12.7:1` contrast, no clutter or fake burn stain. | Adds **social clash & moral panic** (everyone else panics for Philippe; Driss & Philippe stay completely unfazed). | **`97.3`** | **`12.7:1`** | `#565849` / `#A66849` (`7.20%`) | **LEAD PICK.** Strongest storytelling & contrast between Yvonne's panic and Philippe's calm; reads instantly at 160 px. |
+
+**Recommendation:** Use **`thumb_mr_v3.png`** as the lead thumbnail (and test **`thumb_mr_v2.png`** against it in YouTube's Thumbnail Test & Compare). Side-by-side visual verification saved in `media/thumbnails/thumb_mr_compare.jpg`.

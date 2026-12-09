@@ -18,7 +18,7 @@
 
 ## Hook and setup
 
-`[INTRO TITLE CARD: The Intouchables (2011) @ 0.5–4.0 s | WATERMARK OFF until ~75 s]`
+`[NO TITLE CARD: no film name anywhere in the video (user, 2026-12-09) | WATERMARK OFF until ~75 s]`
 
 | # | Line | Film (s) | Cue |
 |---|---|---|---|

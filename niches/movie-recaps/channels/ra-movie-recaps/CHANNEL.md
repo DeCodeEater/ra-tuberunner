@@ -80,6 +80,7 @@ User decision, 2026-12-03. Do these steps in this order.
    Record the working title and thumbnail concept in `BRIEF.md`.
 3. **Write the script against that working title.**
 4. **Finalize the title after the script.** Once the script exists there's often a sharper hook or a better twist to lead with. Rewrite the title then and score it against the playbook's titles reference ([titles.md](../../../../.agents/skills/movie-recaps-longform/references/titles.md) §8): 11–17 words, 65–90 characters, Title Case, no colons or question marks. Log the final title in `PROMO.md` with the G1.8 metadata check.
+5. **Pick shots by what they show, before building the cut** (user rule, restated 2026-12-09 after cut v1 of *The Intouchables* missed it). Every clip shows what its line says while it's said: the named character, the place or the action. If no such shot is left, use the closest shot from **the same scene**; never a shot from another scene. A film range or a position in the film is not a match. Gemini watches and writes per-line shot picks (`media/shot_picks.tsv`; format in `projects/long/the-intouchables/GEMINI_SHOT_MATCH.md`), and Claude's cut builder takes candidates only from those picks. A line with no usable shot gets rewritten, never covered with unrelated footage. The same rule applies to Shorts.
 
 ## New Short: order of work
 

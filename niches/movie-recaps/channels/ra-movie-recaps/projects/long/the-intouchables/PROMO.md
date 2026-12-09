@@ -1,13 +1,17 @@
 # Promo: The Intouchables (2011)
 
 **Who reads this:** the user (picks the title), then whoever uploads.
-**Status:** title A chosen by the user, 2026-12-09.
+**Status:** final title set by the user, 2026-12-09 (replaces title A, chosen earlier the same day).
 
 ## Final title
 
-> **Paralyzed Millionaire Hires a Thief Who Only Came to the Interview to Get Rejected**
+> **Paralyzed French Millionaire Hires a Thief to Take Care of Him**
 
-Title B stays as the alternative for YouTube's title test (Test & Compare), if you choose to run one.
+- 11 words / 62 characters. Title Case, present tense (our title style), no film or character names, no banned punctuation. Inside the rubric's 11–17 words and 60–90 characters; under CHANNEL.md's 65-character guide by 3.
+- The user's wording, with spelling fixed ("Millionaire"), "care" added, and "hired" put in the present tense.
+- **Close to the competitor's title** ("Real Story!! Paralyzed French Millionaire Hires a Young Immigrant to Take Care of Him"); only the middle phrase differs. User decision, noted 2026-12-09.
+- The hook still pays it off: he's hired by ~1:16 (h15).
+- The table below keeps the earlier candidates for a title test.
 
 ## 1. Title candidates
 
