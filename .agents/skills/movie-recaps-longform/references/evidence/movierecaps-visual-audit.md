@@ -5,6 +5,33 @@
 - **Audit Scope:** 100% visual craft, pacing, framing, transitions, typography, motion graphics, color grading, censorship FX, sound design, audio mastering, and thumbnail graphic architecture. Script structure, copywriting, and title formulas are intentionally excluded.
 - **Measurement Methodology & Bounds:** Every video was analyzed quantitatively (frame-by-frame pixel MAD, RGB/HSV histograms, native-FPS transition and scale/zoom tests, duplicate-frame cadence, full-video B&W saturation scanning, ITU-R BS.1770 / EBU R128 loudness, Mid/Side `(L-R)` stereo separation, spectral Welch PSD, and cross-video audio correlation) and verified qualitatively via native-resolution frame strips, side-by-side thumbnail-to-video frame matching, and direct audio listening (including `+26 dB` side-channel isolation). Because local video copies are `360p` (`640x360`, 98.9-172.5 kbps H.264), sub-pixel font hinting and native film grain cannot be separated from 360p H.264 compression; all typography measurements are reported as verified `360p` pixels, `% of frame height/width`, and proportional `1080p` (`3x`) equivalents.
 
+> **Status of this audit (Claude, 2026-12-09).** Gemini ran this audit and it had no cross-check. Since then:
+>
+> **Superseded by the 2026-12-09 transitions study** ([movierecaps-transitions-angles-2026-12-09.md](movierecaps-transitions-angles-2026-12-09.md)), which measured cuts at native fps and was checked by Claude. Wherever this file disagrees with it, that study wins. Each superseded line below is marked **[superseded]**.
+>
+> - Transitions: this audit says ~98% hard cuts and 2–3% dissolves of 6–12 frames. The study measured 76.3% hard cuts and 22.6% dissolves of a median 5 frames (updated 2026-12-10).
+> - Cut placement: this audit says 52% of cuts land in pauses. The study found ~75% land mid-sentence.
+> - Same-scene jump trims: this audit says 37.6% of cuts. The study found ~6% same-angle cuts. The 37.6% counted every same-scene cut, new angles included.
+> - Longest shot: this audit says real shots stay under ~4.0–4.5 s. The study found the longest shots run 5.8–8.6 s per video.
+>
+> **Rechecked by Claude with ffmpeg** (`niches/movie-recaps/research/2026-12-09-mr-audit-recheck/`, gitignored):
+>
+> - **Confirmed:**
+>   - loudness: −17.8 to −18.0 LUFS in 9/10, LRA 1.6–1.7 LU, true peak −5.8 to −6.0
+>   - narration: no pause of 1.0 s or more in 10/10; median pause 0.40–0.53 s
+>   - black-and-white on graphic shots in 10/10, median 3.3% of runtime in a median 18.5 stretches (corrected 2026-12-10 from 3.9%: the first recheck's test missed dark black-and-white shots and counted low-saturation colour shots; see `niches/movie-recaps/research/2026-12-10-gemini-youtube-check/`)
+>   - native aspect ratio kept, bars constant through each video. 7 of the 8 scope films measure 2.39:1 (138 px bars at 1080p), not 2.35
+>   - an identical dark end card of about 9.7 s, fade included
+> - **Not rechecked:** cut counts across all 10 videos. ffmpeg scene detection matched the study's verified cuts with F1 of only 0.64, so the study's numbers stand.
+>
+> **Rechecked by Gemini Flash watching each video on YouTube, 2026-12-10** (9 of 10 videos; `o4LGkWO0JtY` was refused by Gemini's safety filter). Gemini's black-and-white and end-card answers matched the ffmpeg measurements, as a control. Results are [observed] unless noted (`niches/movie-recaps/research/2026-12-10-gemini-youtube-check/`):
+>
+> - **Agrees:** no editorial SFX (9/9); a music bed throughout (9/9); no mirroring (9/9); normal speed (9/9; one flagged shot rechecked at 10 fps and found natural); name tags next to the character (8/9; `SnAufo-cIao` uses a fixed lower position).
+> - **Agrees, with a correction:** the `© Movie Recaps` watermark, bottom right, absent during the hook, on until the end card (9/9). It first appears at 65–97 s in videos up to ~15 min and at ~170 s in the two ~28 min videos, so "~1–2 min" holds only for the shorter ones.
+> - **Contradicted once:** film audio. `peGehvK_AaM` keeps a 0.55 s actor line at 167.9–168.45 s, with a scream at ~166.5 s [measured: side channel +9 dB there]. None heard in the other 8.
+> - **Not settled:** zooms. None found in 9/9, but watching at 1 fps and low resolution cannot rule out slow push-ins.
+> - **New, not in this audit:** the film title and year on screen at the start (9/9); censorship blurs (`D3tG1bOAKag`, `ozGXHBgCL34`); a "ONE YEAR LATER" card (`SnAufo-cIao`).
+
 ---
 
 ### 1. Editing Style & Post-Production System
@@ -22,18 +49,18 @@
   - `3.0-4.0s`: 1.5-6.5% (median **2.9%**)
   - `4.0-5.0s`: 0.3-3.9% (median **1.2%**)
   - **Cumulative `< 3.0s`:** **93.1% mean / 94.9% median** (range 84.6-96.6%).
-  - **Cumulative `< 5.0s`:** **98.2% mean / 98.7% median** on coarse 6 fps detection. Native-FPS verification of the longest apparent `>= 5.0s` segments confirmed that every apparent 6-35s segment in the movie body was an ultra-dark night sequence (`meanLuma = 6.5-26.3`) containing **2 to 28 hidden dark cuts**, and the only true static `> 5s` hold in any video is the **9.40s** black outro end card. In practice, uninterrupted film clips are strictly capped under ~4.0-4.5s.
+  - **Cumulative `< 5.0s`:** **98.2% mean / 98.7% median** on coarse 6 fps detection. Native-FPS verification of the longest apparent `>= 5.0s` segments confirmed that every apparent 6-35s segment in the movie body was an ultra-dark night sequence (`meanLuma = 6.5-26.3`) containing **2 to 28 hidden dark cuts**, and the only true static `> 5s` hold in any video is the **9.40s** black outro end card. In practice, uninterrupted film clips are strictly capped under ~4.0-4.5s. **[superseded: longest shots run 5.8–8.6 s per video in the 2026-12-09 study]**
 - **Jump-Cut Frequency & Mechanics:**
-  - **Same-scene jump cuts** (adjacent shots sharing high RGB/HSV histogram correlation `r > 0.82` with sharp spatial pixel jump — i.e., micro-trimming 1-2s out of a continuous movie shot or rapid shot/reverse-shot condensation) account for **21.6-66.7%** of all cuts (median **37.6%**, mean **40.9%**).
+  - **Same-scene jump cuts** (adjacent shots sharing high RGB/HSV histogram correlation `r > 0.82` with sharp spatial pixel jump — i.e., micro-trimming 1-2s out of a continuous movie shot or rapid shot/reverse-shot condensation) account for **21.6-66.7%** of all cuts (median **37.6%**, mean **40.9%**). **[superseded: this counts new-angle cuts too; same-angle jump trims are ~6% of cuts, 2026-12-09 study]**
   - They function as **invisible narrative compression + Content ID fragmentation**, keeping scenes chronologically legible while preventing any source shot from running continuously long enough to trigger fingerprint matching.
 - **Transition Mix (Native-FPS Verified on 0-120s of All 10 Videos):**
-  - **1-frame hard cuts:** **87.3-100.0%** (median **98.0%**) of all transitions.
-  - **Micro cross-dissolves (`6-12 frames` / `0.20-0.40s` linear blend):** Present in **6/10 videos** within the first 2 minutes (`1.4-12.7%` of transitions) and visually confirmed across multiple acts (`peGehvK_AaM`, `iASeZzV67JI`, `D3tG1bOAKag`, `b-Gt83Ve1S0`, `lCD7leAyMYo`, `ozGXHBgCL34`). Used exclusively as fast time-passage or montage bridges — never slow 1.0s+ cinematic dissolves.
+  - **1-frame hard cuts:** **87.3-100.0%** (median **98.0%**) of all transitions. **[superseded: 76.3% hard / 22.6% dissolves in the 2026-12-09 study]**
+  - **Micro cross-dissolves (`6-12 frames` / `0.20-0.40s` linear blend):** Present in **6/10 videos** within the first 2 minutes (`1.4-12.7%` of transitions) and visually confirmed across multiple acts (`peGehvK_AaM`, `iASeZzV67JI`, `D3tG1bOAKag`, `b-Gt83Ve1S0`, `lCD7leAyMYo`, `ozGXHBgCL34`). Used exclusively as fast time-passage or montage bridges — never slow 1.0s+ cinematic dissolves. **[superseded: dissolves are a median 5 frames (0.17 s), mostly on angle changes mid-scene, 2026-12-09 study]**
   - **Dip-to-black / fades:** **1.2-7.4%** of transitions (median **3.0%**), concentrated at the opening fade-in (`0.28-1.46s` from pure `#000000`, 10/10 videos), major act transitions, and the closing fade into the black end card (8/10 videos).
   - **Flash-to-white:** Effectively absent (`0.0-0.2%`, incidental source-film flashes only).
 - **J-Cuts & L-Cuts Usage:**
-  - Traditional film-audio J/L-cuts do **not** exist because **100% of original film audio is stripped/muted**.
-  - Instead, the channel runs a **continuous voiceover-over-cuts** architecture: **34.7-51.6%** (median **41.7%**) of visual cuts occur mid-sentence during active narration, while **43.7-60.9%** (median **52.2%**) land during the narrator's tight **0.48-0.50s** inter-sentence micro-pauses. Voiceover audio bridges effortlessly across shot boundaries with zero dead air.
+  - Traditional film-audio J/L-cuts do **not** exist because original film audio is stripped/muted. **[corrected: ~0%, one short exception, see Audio §3]**
+  - Instead, the channel runs a **continuous voiceover-over-cuts** architecture: **34.7-51.6%** (median **41.7%**) of visual cuts occur mid-sentence during active narration, while **43.7-60.9%** (median **52.2%**) land during the narrator's tight **0.48-0.50s** inter-sentence micro-pauses. **[superseded: ~75% of cuts land mid-sentence in the 2026-12-09 study]** Voiceover audio bridges effortlessly across shot boundaries with zero dead air.
 - **Pacing Acceleration / Deceleration Across the Video Arc:**
   - **Hook (`0-30s`):** Fastest segment of the video in **8/10** uploads — median **41.0 cuts/min** (mean **41.4**, peaking at **56.0 c/m** in `D3tG1bOAKag`, **54.0 c/m** in `lzp2qvAGVBc`, **48.0 c/m** in `ozGXHBgCL34`; median shot **1.00-1.58s**).
   - **Q1 (`0-25%`):** Median **39.1 cuts/min** (sustained high opening density).
@@ -61,7 +88,7 @@
 #### B-Roll & Visual Inserts
 - **A-Roll to B-Roll Ratio:** **0:100** (100% edited narrative movie/TV footage; zero studio A-roll, zero stock B-roll, zero external meme clips, zero screen recordings, zero UI pop-ups, zero subscribe-button animations).
 - **Asset Entry/Exit Style:**
-  - Source film clips enter/exit via **hard cuts (~98%)**, selective **0.20-0.40s linear micro-dissolves (~2%)**, and opening/closing **fades from/to black**. No slides, directional wipes, whip-pans, scale pops, light leaks, or glitch transitions exist anywhere.
+  - Source film clips enter/exit via **hard cuts (~98%)**, selective **0.20-0.40s linear micro-dissolves (~2%)**, and opening/closing **fades from/to black** **[superseded: 76.3% / 22.6%, 2026-12-09 study]**. No slides, directional wipes, whip-pans, scale pops, light leaks, or glitch transitions exist anywhere.
 - **Selective Censorship Visual Overlays (10/10 Videos — Major Post-Production Signature):**
   - **Full-Frame Black-and-White Desaturation on Violence/Gore (10/10 videos):** Every single video converts bloody, violent, or corpse-heavy shots to pure monochrome (`chroma < 7 / 255`) for the exact duration of the graphic shot, cutting cleanly back to full color on the next non-graphic cut. Measured volume ranges from **5s (3 segments, 0.6%)** in low-gore drama (`o4LGkWO0JtY`) up to **89s (40 segments, 13.3%)** in `kFk3cAn06Jc` and **112s (41 segments, 11.9%)** in `ozGXHBgCL34` (channel median: **36.5s / 3.6% of runtime across 16 distinct B&W segments per video**).
   - **Localized Gaussian Spot-Blur (Observed in >= 4/10 videos):** Applied selectively over localized gore, wounds, corpses, or weapons when the editor keeps the shot in color (`lCD7leAyMYo` bloody face blur, `lzp2qvAGVBc` burning corpse spot-blur, `o4LGkWO0JtY` crime-scene body blur, `peGehvK_AaM` lower-left weapon/gore blur). Soft feathered oval/freeform mask with heavy Gaussian radius, zero pixelation/mosaic blocks.
@@ -109,7 +136,8 @@ Forensic DSP + Mid/Side separation + direct listening revealed an extraordinaril
 - **Audio Track Architecture (Strictly 2 Stems — 0% Original Movie Audio):**
   1. **Stem 1 — Solo Male Narrator Voiceover (Dead-Center Mono):** Occupies **62.0-64.8%** active speech duty cycle across every video. Edited tightly to remove all long silences: **21.7-25.9** micro-pauses per minute, median pause **`0.48-0.50s`**, absolute maximum pause **`0.73-0.90s`** across all 10 videos (zero silent gaps `>= 1.0s`).
   2. **Stem 2 — Single Shared Looping Dark-Ambient Music Bed (Subtle Stereo):** Cross-video Side-channel `(L-R)` envelope correlation across **all 45/45 video pairs** is **`r = 0.874-0.957` at `lag = 0.00s`**. Every single video uses the **exact same dark-ambient / minimalist cinematic synth-pad drone track**, anchored at `t = 0.00s` on Track A2 and looped continuously for the entire video duration (measured loop period: **`316.1s` / `5m 16s`**, with internal 8-bar harmonic phrase cycles every **`23.4s`** -> **`~82 BPM` / `41 BPM` half-time** non-percussive pulse, repeating in `93.7s` / `187.3s` macro-sections).
-  3. **Original Film Audio (Dialogue, Foley, Film Score):** **0% retained** across all 10 videos. Completely muted to eliminate Content ID audio claims and keep narrator intelligibility at 100%.
+  3. **Original Film Audio (Dialogue, Foley, Film Score):** **~0% retained**: none in 8 of the 9 videos checked, one 0.55 s line in the ninth. [corrected 2026-12-10: one exception found, `peGehvK_AaM` 167.9–168.45 s, a 0.55 s actor line ("What the hell was that?") with a scream at ~166.5 s; heard twice by Gemini, side channel +9 dB peak there (`niches/movie-recaps/research/2026-12-10-gemini-youtube-check/`). 8 other videos checked: none heard; `o4LGkWO0JtY` not checked]
+     *Original claim: 0% retained across all 10 videos.* Completely muted to eliminate Content ID audio claims and keep narrator intelligibility at 100%.
 - **Music Genre, BPM & Energy Shifts:**
   - **Genre:** Dark ambient / brooding low-key cinematic synth pad & sub-bass drone with soft atmospheric shimmer. Zero drums, zero percussion, zero melodic lead hooks, zero tempo ramps.
   - **Spectral Carving of the BGM Bed (Measured on Isolated Pause Segments Across 10/10 Videos):** Naturally or EQ-scooped out of the vocal presence band: **`38.6-47.1%`** sub-bass (`20-100 Hz`), **`9.4-11.3%`** bass (`100-250 Hz`), **`30.8-41.8%`** soft high air (`3-10 kHz`), and only **`2.3-3.4%`** in the critical vocal midrange (`800-3,000 Hz`).
@@ -209,15 +237,15 @@ Every thumbnail (`10/10`) is engineered to look like a **theatrical movie keyfra
 **Video Editing & Post-Production (>= 8/10 to 10/10 Videos):**
 1. **100% Movie Footage / 0% A-Roll (`10/10` — 100%):** Full-canvas narrative movie/TV clips from `0:00` to the outro end card.
 2. **Sub-2-Second Median Shot Rhythm (`10/10` — 100%):** Median shot length `1.33-1.67s`, mean `1.46-2.05s`, `29.3-41.1 cuts/min`, with `93-95%` of all shots `< 3.0s` and `~99%+` of real shots strictly `< 5.0s`.
-3. **Hard-Cut Dominance (`10/10` — 100%):** `87-100%` (median `98%`) crisp 1-frame hard cuts; micro cross-dissolves (`0.20-0.40s`) used only sparingly (`0-13%`) as scene bridges.
-4. **High-Frequency Same-Scene Jump Trims (`10/10` — 100%):** `22-67%` (median `38%`) of cuts are same-scene trims condensing dialogue/action and preventing continuous clips from crossing Content ID duration thresholds.
+3. **Hard-Cut Dominance (`10/10` — 100%):** `87-100%` (median `98%`) crisp 1-frame hard cuts; micro cross-dissolves (`0.20-0.40s`) used only sparingly (`0-13%`) as scene bridges. **[superseded: 76.3% / 22.6%, 2026-12-09 study]**
+4. **High-Frequency Same-Scene Jump Trims (`10/10` — 100%):** `22-67%` (median `38%`) of cuts are same-scene trims condensing dialogue/action and preventing continuous clips from crossing Content ID duration thresholds. **[superseded: ~6% same-angle cuts, 2026-12-09 study]**
 5. **Cold Open with Bottom-Bar Movie Title + Year (`10/10` — 100%):** Starts from `#000000` black fade-in (`0.3-1.5s`) with `Movie Title (YYYY)` in centered Bold Italic white sans-serif inside the bottom letterbox bar (`y ≈ 94%`), fading in around `0.5s` and fading out around `4.0s`.
 6. **Zero Artificial Zooms / Zero Horizontal Flip / Native `1.00x` Speed (`10/10` — 100%):** `0` punch-in jump zooms, `0` artificial Ken Burns zoom keyframes, `0` global mirroring, and native `1.00x` playback speed.
 7. **Native CinemaScope `2.35:1` Letterboxing Preserved (`8/10` — 80%; `9/10` letterboxed including `2.16:1`):** Original scope framing kept intact with pure `#000000` top/bottom bars rather than cropping or zooming to fill 16:9.
 8. **Selective Full-Frame B&W Desaturation for Violence/Gore (`10/10` — 100%):** Graphic shots drop cleanly to `0%` saturation (`3-41` segments, `5-112s` per video), cutting straight back to color on safe shots.
 9. **Delayed Low-Opacity Corner Watermark (`10/10` — 100%):** `© Movie Recaps` in `~15-22%` opacity regular serif anchored bottom-right inside the active frame, withheld during the opening hook (~first 1-2 minutes) and kept on until the outro end card.
 10. **Identical Pre-Rendered `9.40s` Black Outro End Card (`10/10` — 100%):** Solid `#000000` frame, `THANKS FOR WATCHING` (top regular serif ALL-CAPS) + `SUBSCRIBE FOR MORE` (bottom bold serif ALL-CAPS), empty middle `57.5%` safe zone, paired with the identical pre-recorded audio CTA (`r = 0.945-0.998`). (8/10 fade the final film clip to black into it.)
-11. **100% Stripped Original Movie Audio (`10/10` — 100%):** Zero original film dialogue, foley, or movie soundtrack leaks into the mix.
+11. **Stripped Original Movie Audio (`10/10` — 100%):** Zero original film dialogue, foley, or movie soundtrack leaks into the mix. **[corrected: one 0.55 s exception in `peGehvK_AaM`, see Audio §3]**
 12. **Single Shared Continuous Dark-Ambient Drone Bed at `-24 dB` Static Separation (`10/10` — 100%):** Identical looping non-percussive dark-ambient synth pad (`r = 0.87-0.96` across all 45/45 video pairs at `lag = 0.00s`, `316.1s` loop) sitting statically `-24.2 dB` below voice (`~-43.1 dBFS` vs `-18.9 dBFS` VO) with negligible sidechain lift (`+0.4-0.6 dB`) and zero energy shifts across acts.
 13. **Brick-Wall Flat Mastering & Tight Voice Cadence (`9/10` — 90% exact LUFS; `10/10` — 100% LRA & pause rules):** `-17.8` to `-18.0 LUFS`, `LRA = 1.6-1.7 LU`, `-5.8` to `-6.0 dBFS` True Peak, `62-65%` speech duty cycle, median pause `0.48-0.50s`, zero pauses `>= 1.0s`.
 14. **Faster Hook Pacing (`8/10` — 80%):** First 30 seconds cut faster than the overall video average (median `41.0` vs `36.8 cuts/min`).
@@ -245,7 +273,7 @@ Every thumbnail (`10/10`) is engineered to look like a **theatrical movie keyfra
 - **Never** uses blurred pillarbox/letterbox sidebars to pad aspect ratios (always pure `#000000`).
 - **Never** uses pixelated mosaic censoring (always full-frame B&W desaturation or soft feathered Gaussian spot-blur).
 - **Never** globally flips/mirrors footage horizontally or applies noticeable global speed-ups (`1.1x-1.25x`).
-- **Never** retains original movie dialogue, film foley, or original movie soundtrack.
+- **Never** retains original movie dialogue, film foley, or original movie soundtrack. **[corrected: almost never; one 0.55 s line in `peGehvK_AaM`]**
 - **Never** uses editorial sound effects (zero whooshes, risers, bass booms, impacts, clicks, pops, or cut-synced SFX).
 - **Never** uses percussive/upbeat/hip-hop/trailer-braam background music, track-switching between acts, or aggressive sidechain ducking/pumping.
 - **Never** leaves dead silence (`>= 1.0s` gaps) in the narration track.
@@ -263,6 +291,8 @@ Every thumbnail (`10/10`) is engineered to look like a **theatrical movie keyfra
 ### Appendix A: Machine-Actionable Production Spec for Claude Code
 
 Use these exact parameters to replicate or adapt this visual and audio post-production system programmatically (FFmpeg / Python / NLE templates):
+
+> **[superseded]** The `shot_duration_s` ceilings, `same_scene_jump_trim_share` and `transitions` shares below predate the 2026-12-09 study. Use the playbook's visual-editing.md §2.1–2.2 instead.
 
 ```yaml
 video_master:

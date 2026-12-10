@@ -9,7 +9,7 @@ Gate 0 lives in niches/movie-recaps/COPYRIGHT_SAFETY.md. What this tool covers:
   Films whose companies match no rule are tagged "unknown". Confirm the tier by hand and
   write it in BRIEF.md before starting work.
 - G0.3 trailer inventory: partly. Official YouTube trailer links are listed; noting which
-  shots appear in them (MEDIA_NOTES.md) is still manual.
+  shots appear in them (WATCH.md) is still manual.
 
 Modes:
 
@@ -537,7 +537,7 @@ def render_markdown(films: list[Film], heading: str, criteria: list[str], missin
         "",
         "Gate 0 pre-screen only. G0.1 is checked against the release date; the G0.2 tier is matched "
         "from company names, so confirm the distributor and write the tier in BRIEF.md; G0.3 still needs "
-        "the trailer shots noted in MEDIA_NOTES.md.",
+        "the trailer shots noted in WATCH.md.",
         "",
         "| # | Film | Rating (votes) | Box office | Budget | Runtime | Released | G0.1 | Risk tier | Why | Trailers |",
         "|---|---|---|---|---|---|---|---|---|---|---|",

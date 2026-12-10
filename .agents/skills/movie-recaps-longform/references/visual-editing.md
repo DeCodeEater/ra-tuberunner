@@ -37,8 +37,8 @@ Don't make every clip 1–2 s long. Their lengths vary, from sub-second inserts 
 
 The style changed between eras. Their 2021 videos were 98.9% hard cuts with no dissolves; the 2025–26 videos aren't. Follow the current one:
 
-- **~75–80% one-frame hard cuts** (69.7–85.2% per video, median 76%). Use hard cuts on high-motion and action cuts (cut on the action) and on cuts into or out of black-and-white censored shots.
-- **~20–25% micro cross-dissolves** (13.7–29.4% per video):
+- **~75–80% one-frame hard cuts** (69.3–85.2% per video, median 76%). Use hard cuts on high-motion and action cuts (cut on the action) and on cuts into or out of black-and-white censored shots.
+- **~20–25% micro cross-dissolves** (13.7–29.9% per video):
   - **Length:** linear, **4–5 frames at 30 fps (0.13–0.17 s)**. The full range is 3–11 frames; never longer than ~0.35 s.
   - **Where:** mid-scene and mid-sentence (89% fall while the narrator is talking). Mostly on a change of camera angle in the same scene (speaker to speaker, wide to close). They also hide most same-angle jump trims (about 3 of 4), and bridge some scene or time jumps.
   - **Why:** they're too short to slow the pace or read as an effect. They just take the snap off the cut.
@@ -49,7 +49,7 @@ The style changed between eras. Their 2021 videos were 98.9% hard cuts with no d
 ### 2.3 Framing, color, speed
 
 - **No A-roll, no facecam, no stock B-roll, no memes, no UI pop-ups.** The canvas is film footage plus the brand text elements.
-- **Keep the native aspect ratio.** Scope films keep their `2.35:1` pure `#000000` bars (132 px top and bottom at 1080p). Never crop scope to fill 16:9 and never use blurred sidebars.
+- **Keep the native aspect ratio.** Scope films keep their own pure `#000000` bars, whatever the film's ratio (`2.39:1` on 7 of 10 measured, about 138 px top and bottom at 1080p; `2.35:1` gives 132 px) [measured, rechecked 2026-12-09]. Never crop scope to fill 16:9 and never use blurred sidebars.
 - **No global LUT, no added grain or vignette.** Leave each film's grade alone.
 - **No artificial zoom keyframes, no mirroring, native `1.00×` speed.** (Rulebook G2.5 allows moving zooms for polish; the brand look doesn't use them. Mirroring is allowed only for eyeline continuity.)
 - **No freeze frames** (the user rejected them).
@@ -87,7 +87,7 @@ No captions, no word-by-word subtitles, no lower-third bars, no callout boxes, n
 |---|---|---|---|
 | **1. Intro title card** (competitor only; Ra removed it 2026-12-09, no film name in the video) | `Movie Title (YYYY)`, Title Case | Centered inside the bottom letterbox bar (`y ≈ 93.8%`); ~54 px | Fade in from 0.5 s over 0.4 s, hold, fade out by ~4.0 s. No motion. |
 | **2. Character name tags** | First name only, first appearance only | **Anchored next to that character** (shoulder/torso/chin), not a fixed subtitle line; two characters get two tags at their own positions | 0.25 s opacity fade-in **on the exact word** the narrator says the name; exit on the shot cut. |
-| **3. Corner watermark** | Brand watermark (brand/long-form.md) | Bottom-right **inside the picture** (just above the bottom bar, ~2% right inset) | **Withheld for the hook**; appears ~60–90 s in and stays until the end card. |
+| **3. Corner watermark** | Brand watermark (brand/long-form.md) | Bottom-right **inside the picture** (just above the bottom bar, ~2% right inset) | **Withheld for the hook**; appears ~65–100 s in (~170 s on ~28 min videos) and stays until the end card [observed, 9 videos, 2026-12-10]. |
 | **4. End card** | Brand end card (brand/long-form.md) | Solid black; middle 21–78% of the height left empty for YouTube end-screen elements | ~9–10 s; the final clip fades to black into it. |
 
 Ra builds name tags in Remotion (`brand/motion/`) as transparent overlays placed in ChatCut. Tags must not cover faces (Gemini checks on its watch).

@@ -4,7 +4,7 @@
 **When:** read it in full at the start of every recap project, then run the matching **Gate** checklist at each phase below. Gate 1 also applies to stand-alone script writing (Yandou shorts, long-form scripts, rewrites). **Shorts:** read Section 0 first, because the Yandou guide replaces several editing and audio items.
 
 **How to use it:**
-- Each gate is a list of pass/fail items. Before moving to the next phase, write the gate result into the project's `EDIT_PLAN.md` (or `SCRIPT_NOTES.md` for script-only work) under a heading `## Copyright Gate N`. Mark each item `PASS`, `FAIL`, or `N/A (reason)`.
+- Each gate is a list of pass/fail items. Before moving to the next phase, write the gate result into the project file the channel's `CHANNEL.md` names (Ra: Gate 1 in `SCRIPT.md`, the others in `EDIT_PLAN.md`) under a heading `## Copyright Gate N`. Mark each item `PASS`, `FAIL`, or `N/A (reason)`.
 - Any `FAIL` blocks the next phase until it is fixed or the user explicitly accepts the risk in writing. If the user accepts a risk, record that in the gate log.
 - Items tagged **[auto]** are enforced by `check.py`. Items tagged **[manual]** have no automated check yet. The agent must verify them itself and say how it did so.
 
@@ -56,7 +56,7 @@ These copy and extend the cutting rules in [policies/copyright-core.md](../../po
   - **Extreme (stop and ask the user before going ahead):** Japanese studios / anime represented by CODA (Toho, Toei Animation, Studio Ghibli, Kadokawa, Shochiku). Japan has no fair-use doctrine, and "fast movie" uploaders there have faced arrests and a ~¥500M civil judgment (Tokyo District Court, 2022). Also **Disney** (Marvel, Star Wars, Pixar, 20th Century), the Western studio most likely to block worldwide and escalate manually.
   - **High (claims and revenue capture likely):** Warner Bros. Discovery (DC, HBO), Universal, Sony Pictures, Paramount. Use only older catalog titles and the strictest settings.
   - **Moderate / selective:** Lionsgate, A24, Neon, independent and genre distributors (IFC, Magnet, Blumhouse catalog, older European/Korean genre titles), older catalog films.
-- [ ] **G0.3 Trailer inventory.** Find the film's official trailer(s) and note in `MEDIA_NOTES.md` which scenes or shots appear in them (rough source timestamps). Trailers are registered as separate, short reference assets, so a few seconds of trailer shots can be a large % of that reference (see Section 8, "trailer trap").
+- [ ] **G0.3 Trailer inventory.** Find the film's official trailer(s) and note in the project's `WATCH.md` which scenes or shots appear in them (rough source timestamps). Trailers are registered as separate, short reference assets, so a few seconds of trailer shots can be a large % of that reference (see Section 8, "trailer trap").
 
 ---
 

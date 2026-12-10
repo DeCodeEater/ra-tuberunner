@@ -22,12 +22,14 @@ Measured on disk at the native 29.97 fps. A dissolve counts only where the middl
 
 | | 2021 | Recent (625 cuts) |
 |---|---:|---:|
-| One-frame hard cuts | 98.9% | 76.5% (69.7–85.2% per video) |
-| Cross-dissolves | 0% | 22.4% (13.7–29.4%) |
+| One-frame hard cuts | 98.9% | 76.3% (69.3–85.2% per video) |
+| Cross-dissolves | 0% | 22.6% (13.7–29.9%) |
 | Dip to black / fade | 1.1% | 1.2% |
 | Wipes, zooms, flips, speed ramps | 0 | 0 |
 
-- **Dissolve length (n = 140):** median 4.5 frames (0.15 s). 96% are 3–5 frames (0.10–0.17 s); the longest is 11 frames (0.37 s).
+*Updated 2026-12-10: one cut (`lCD7leAyMYo` 12.329 s) relabelled from hard to a 5-frame dissolve after Gemini Flash and Gemini Neon both called it a dissolve and the ffmpeg frame scores agreed (`niches/movie-recaps/research/2026-12-10-gemini-youtube-check/`). Figures above include it; before: 76.5% / 22.4%, lCD7 69.7% / 29.4%, 140 dissolves.*
+
+- **Dissolve length (n = 141):** median 5 frames (0.17 s; 4.5 frames before the 2026-12-10 relabel below). 96% are 3–5 frames (0.10–0.17 s); the longest is 11 frames (0.37 s).
 - **Where dissolves fall:** 89% mid-sentence, 11% in narrator pauses. Hard cuts in recent videos: 72% mid-sentence. In the 2021 video, 53% of cuts land in pauses.
 - **Scene context [observed, hand-checked sample of 53 dissolves]:** 76% mid-scene (68% a new angle in the same scene, 8% the same angle), 24% a new scene or a time jump.
 - **Same-angle jumps [measured]:** in recent videos, 17 of 23 near-identical consecutive frames (NCC ≥ 0.65) are joined by a 3–6 frame dissolve. The 2021 video leaves all 28 of its as raw hard cuts. The sample is small.
