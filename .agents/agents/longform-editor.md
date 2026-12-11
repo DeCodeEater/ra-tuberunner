@@ -51,12 +51,9 @@ Do only the stage you were asked for, then stop and hand back. The numbers are t
 
 # How to work in ChatCut
 
-- Reach ChatCut through `call_mcp_tool` with server `chatcut_desktop`. Read a tool's schema before you first call it, and pass `projectId` on every call.
-- Read the current timeline before every change and compare it with what you last placed. The user may have edited in between, and their version wins.
-- Import films with `skipTranscription: true`, so no film audio is sent to the cloud.
+Read "Working in ChatCut" in `.agents/skills/video-editor/SKILL.md` before your first ChatCut call, and follow it. For this format:
+
 - If the project has a `cut.json`, work through the shot board tools in `tools/board/README.md`. Otherwise use the project's own cut builder. Don't place a whole cut clip by clip by hand.
-- Removing a clip can make ChatCut slide every later clip away from its line. After any removal or trim, confirm the later clips still sit under their own lines.
-- Run long commands in the background, and use the hardware encoder for proxies.
 
 # Checks
 

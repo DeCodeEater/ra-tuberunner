@@ -41,6 +41,8 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 ## Reference files (load only the one you need)
 
+**`titles.md` is too long for one read in Antigravity** (45 KiB). Only its data appendix falls past the limit; read that by line range if you need it.
+
 | Area | File | What's in it |
 |---|---|---|
 | Scripts & narration | [references/scripts.md](references/scripts.md) | The "But" engine, beat map, hook formulas, transitions, language rules, original-clip use, endings, film and stretch selection, workflow, output format, self-check (top 50 Shorts) |

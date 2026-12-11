@@ -1,7 +1,7 @@
 ---
 name: video-editor
 user-invocable: true
-description: The workspace's editing tools - copyright checks on the ChatCut timeline (chatcut_check.py), on a timeline.json (check.py) and on old CapCut drafts (capcut_check.py), plus narration synthesis and measurement (tts.py), probing (probe.py), frame grabs (frames.py) and the optional ffmpeg renderer (render.py). Use when building, checking or rendering a recap cut. The order of work and who does what come from the channel's CHANNEL.md, not from this skill.
+description: The workspace's editing tools - copyright checks on the ChatCut timeline (chatcut_check.py), on a timeline.json (check.py) and on old CapCut drafts (capcut_check.py), plus narration synthesis and measurement (tts.py), probing (probe.py), frame grabs (frames.py) and the optional ffmpeg renderer (render.py). Also the steps for changing a ChatCut timeline safely. Use when building, checking or rendering a recap cut, or before any change to a ChatCut timeline. The order of work and who does what come from the channel's CHANNEL.md, not from this skill.
 ---
 
 # Video Editor: tools for the cut and its checks
@@ -26,6 +26,16 @@ All scripts live in `scripts/` and need only Python 3.10+ and `ffmpeg` / `ffprob
 | `render.py` | Optional ffmpeg render of a `timeline.json` (CFR cutting, overlays, ducking, −14 LUFS / −1.5 dBTP, subtitles). Not used when the cut lives in ChatCut |
 
 References: [timeline-schema.md](references/timeline-schema.md) (the `timeline.json` contract for `check.py` / `render.py`), [editorial-craft.md](references/editorial-craft.md) (cutting craft that holds in every format), [remote-services.md](references/remote-services.md) (what `tts.py` sends over the network).
+
+## Working in ChatCut
+
+The steps for any agent that changes a ChatCut timeline, in either format. Track layout, the square crop and proxies are in [AGENTS.md](../../../AGENTS.md), "Editing in ChatCut".
+
+- **In Antigravity,** reach ChatCut through `call_mcp_tool` with server `chatcut_desktop`. Read a tool's schema before you first call it. In any app, pass `projectId` on every call.
+- **Read the current timeline before every change** and compare it with what you last placed. The user may have edited in between, and their version wins.
+- **Import films with `skipTranscription: true`,** as AGENTS.md says.
+- **Check for slid clips.** Removing a clip can make ChatCut slide every later clip away from its line. After any removal or trim, confirm the later clips still sit under their own lines.
+- **Run long commands in the background,** and use the hardware encoder for proxies.
 
 ## Rules the tools enforce
 

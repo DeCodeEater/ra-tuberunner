@@ -21,6 +21,8 @@ Fast, invisible editing that never looks "edited": **a cut every ~1.5 s, about 1
 
 ## Reference files (load only the one you need)
 
+**Two files are too long for one read in Antigravity** (45 KiB): `scripts.md` and the evidence audit. Read them by line range. In `scripts.md`, the anti-patterns (§9), the workflow and the rubric (§10) are in the last third, so a single read misses them.
+
 | Area | File | What's in it |
 |---|---|---|
 | Scripts & narration | [references/scripts.md](references/scripts.md) | Runtime and word budgets, WPM and pause cadence, slugline opening, 0:00–1:30 hook window, our own retention data (premise by ~1:00, §4.2.1), beat map, flashback and TV-season rules, connectors, indirect speech, cast economy, monetization-safe euphemisms, Gate 1 commentary overrides (50 transcripts) |

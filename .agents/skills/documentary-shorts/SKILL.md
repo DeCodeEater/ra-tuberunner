@@ -1,6 +1,6 @@
 ---
 name: documentary-shorts
-description: Niche playbook for documentary YouTube Shorts in niches/documentary/. Scaffold ready to be populated with competitor findings via channel-research.
+description: Niche playbook for documentary YouTube Shorts in niches/documentary/. Use when writing, editing or packaging a documentary Short. Still a scaffold with no competitor findings yet; fill it with channel-research. Not for movie recaps.
 ---
 # Documentary Shorts Playbook
 

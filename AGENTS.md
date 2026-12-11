@@ -35,6 +35,16 @@ Niche rulebooks add gates on top. If any two rules disagree, the stricter one wi
 
 Rule of thumb for any new file: method → generic skill; competitor findings → niche playbook; our own choices → channel brand. Research updates playbooks. **Only the user decides brand.** Precedence: copyright > brand > playbook.
 
+### Skill or agent?
+
+Checked against Google's Antigravity docs on 2026-12-11.
+
+- **Skill:** knowledge or steps that any agent may need (a playbook, a tool guide). It loads into the chat that needs it.
+- **Agent:** a role that needs its own clean context, its own tools, or several copies at once. Its file holds the role, the stages, the limits and the report, and links to skills and rule files for the craft.
+- **Rule** (this file, `CHANNEL.md`, `policies/`): what must always hold.
+
+Start with a skill. Make an agent only for one of the reasons above. If two agents need the same steps, put the steps in a skill. Say in the `description` when to use it and when not to. Antigravity returns at most 800 lines or 45 KiB per file read, so keep skill files under that, or say in the `SKILL.md` that the file takes more than one read. A full film's `WATCH.md` can pass the limit too: read it by line range until the end.
+
 ### Each rule lives in one place
 
 A rule stated in several files drifts: one copy gets updated and the others become conflicts. So each rule has one home, and other files link to it instead of restating it.
@@ -61,9 +71,9 @@ The user splits work between Claude (Claude Code) and Gemini (Antigravity). Both
 | **Picture and taste** | The user | Approving the script and the hook's shots; the main picture pass in ChatCut; music; final export and upload (user decision, 2026-12-09) |
 | **Cross-check** | Both | Before anything goes public, the other agent reviews it: Claude checks Gemini's numbers before they become playbook rules, and Gemini watches the user's finished cut once (no review rounds unless the user asks) |
 
-**Long-form edits can also go to one agent** (user decision, 2026-12-11): [`longform-editor`](.agents/agents/longform-editor.md), a custom agent in Antigravity. On a project the user gives it, it covers both agents' editing steps in CHANNEL.md (shot picks, hook, rough cut, checks, the one watch), and the lanes above don't block it. Claude still runs `chatcut_check.py` once on the final timeline before export.
+**Edits can also go to one agent** (user decision, 2026-12-11): [`longform-editor`](.agents/agents/longform-editor.md) for long-form and [`shorts-editor`](.agents/agents/shorts-editor.md) for Shorts, both custom agents in Antigravity. On a project the user gives it, the editor covers both agents' editing steps in CHANNEL.md (shot picks, hook, rough cut, checks, the one watch), and the lanes above don't block it. Claude still runs `chatcut_check.py` once on the final timeline before export.
 
-**Two more agents cover the steps before the edit** (user decision, 2026-12-11): [`film-watcher`](.agents/agents/film-watcher.md) (Gemini, in Antigravity) watches the film and writes `WATCH.md` and the film log, and [`script-checker`](.claude/agents/script-checker.md) (Claude Code, read-only) checks a finished script once before the user sees it.
+**Two more agents cover the steps before the edit** (user decision, 2026-12-11): [`film-watcher`](.agents/agents/film-watcher.md) (Gemini, in Antigravity) watches the film and writes `WATCH.md` and the film log, as subagents that the main Gemini chat starts in batches (the channel's `CHANNEL.md`, "Watching a film in parallel"), and [`script-checker`](.claude/agents/script-checker.md) (Claude Code, read-only) checks a finished script once before the user sees it.
 
 Handoff rules:
 
@@ -102,7 +112,7 @@ ChatCut (desktop app, `chatcut_desktop` MCP tools) is the editor of record (user
 | `policies/` | Rules shared by every niche and channel |
 | `tools/research/` | Competitor fetchers, plus `gemini_watch.py` (asks Gemini about a public YouTube video by URL, no download; needs `GEMINI_API_KEY`, run with `--env-file .env`). Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
 | `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`, `documentary-longform`, `documentary-shorts`), and dossier production skills (`dossier-*`) |
-| `.agents/agents/` | Custom Antigravity agents, one `.md` file each: `longform-editor`, `film-watcher` |
+| `.agents/agents/` | Custom Antigravity agents, one `.md` file each: `longform-editor`, `shorts-editor`, `film-watcher` |
 | `.claude/agents/` | Custom Claude Code agents: `script-checker` |
 | `tools/subtitles/` | `opensubtitles.py` downloads film subtitles from OpenSubtitles, our subtitle source: `uv run --env-file .env python tools/subtitles/opensubtitles.py download "<title>" --year <y> --video <film> --out <project>/media/transcript.srt`. Setup and ranking: [tools/subtitles/README.md](tools/subtitles/README.md) |
 | `tools/analytics/` | Our own channels' YouTube analytics (read-only): `youtube_analytics.py` pulls views, retention, traffic and CTR into each channel's `analytics/` (gitignored) and writes a project's `POSTMORTEM.md`. Setup and routine: [tools/analytics/README.md](tools/analytics/README.md) |
