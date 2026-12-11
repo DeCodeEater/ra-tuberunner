@@ -22,6 +22,7 @@ All scripts live in `scripts/` and need only Python 3.10+ and `ffmpeg` / `ffprob
 | `tts.py` | Synthesize narration and measure each line's real length (Fish defaults to `s2.1-pro-free`; never speed-stretch audio): `tts.py --timeline timeline.json --out-dir media/vo --engine fish --update-timeline --out media/measure.json`. Don't pass `--sync-subtitles` for long-form |
 | `probe.py` | Source specs, scene cuts and silences: `probe.py <media> [--scenes] [--silence] --out media/probe.json` |
 | `frames.py` | Contact sheets and crops, for Gemini's watch or Claude's spot-check of one "unclear" moment: `frames.py <video> (--grid 4x4 \| --at t1,t2 \| --interval 5) [--crop x,y,w,h] --out media/frames/` |
+| `shots.py` | Every shot in a film range as a list, plus labelled sheets with at least one picture per shot, for the `film-watcher` agent: `shots.py <film> --start 1980 --end 2580 --out media/watch/part_01` |
 | `render.py` | Optional ffmpeg render of a `timeline.json` (CFR cutting, overlays, ducking, −14 LUFS / −1.5 dBTP, subtitles). Not used when the cut lives in ChatCut |
 
 References: [timeline-schema.md](references/timeline-schema.md) (the `timeline.json` contract for `check.py` / `render.py`), [editorial-craft.md](references/editorial-craft.md) (cutting craft that holds in every format), [remote-services.md](references/remote-services.md) (what `tts.py` sends over the network).

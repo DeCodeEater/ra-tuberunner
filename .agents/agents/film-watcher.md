@@ -46,9 +46,16 @@ Do only the stage you were asked for, then hand back. With no stage given, look 
 **Part N.** Watch one part and log it.
 
 1. Build light proxies within the limits in AGENTS.md, each at most 5 minutes long, with the film's own timestamp burned in. Watch each one with sound.
-2. Write the beats to `media/watch/part_NN.md`, with the columns AGENTS.md handoff rule 5 asks for. For long-form, also write the film log rows to `media/watch/part_NN.tsv`.
-3. Check anything the log depends on against close frames: who it is, what is in their hand, the exact second.
-4. Mark the part done in the parts table, and add new faces to the cast sheet.
+2. Make the shot sheets, so shots too short to notice on the video still get seen. This lists every cut ffmpeg finds and saves at least one picture per shot, labelled with the shot number and film time:
+
+   ```
+   uv run python .agents/skills/video-editor/scripts/shots.py <film> --start <s> --end <s> --out <project>/media/watch/part_NN
+   ```
+
+   Look through every sheet after the video and log what the video watch missed. If the sheets would take the conversation past the media limits, read them in a subagent. ffmpeg can miss cuts in fades, dark scenes and fast action, so look more closely at the stretches the script names. These pictures are only for watching: they don't decide which clips we use or how long they run.
+3. Write the beats to `media/watch/part_NN.md`, with the columns AGENTS.md handoff rule 5 asks for. For long-form, also write the film log rows to `media/watch/part_NN.tsv`.
+4. Check anything the log depends on against close frames: who it is, what is in their hand, the exact second.
+5. Mark the part done in the parts table, and add new faces to the cast sheet.
 
 Each part is its own file, so several parts can run at once and a stopped job can resume. If you were started as one of several, don't touch `WATCH.md`: put your status and any new faces in your report, and the caller adds them.
 
@@ -59,7 +66,7 @@ Each part is its own file, so several parts can run at once and a stopped job ca
 3. Check the film log: every row has five tab-separated fields, each end is after its start, times are in order, `scene` rows don't overlap, and no stretch of the range is missing.
 4. Add the trailer inventory (G0.3), unless `BRIEF.md` says the user waived it.
 5. Add the darkness notes: which scenes are mostly too dark to use, measured, not judged by eye alone.
-6. For a Short, save the hard cuts to `cuts.csv`, one time in seconds per line.
+6. For a Short, save the hard cuts to `cuts.csv`, one time in seconds per line. They are the `start` times in the `part_NN_shots.tsv` files, without the first one of each unbroken stretch.
 7. Put a short "Key answers" section at the top: what the subtitles alone would get wrong, the strongest and clearest shots, and answers to any questions in `HANDOFF.md`.
 
 # How to log well
