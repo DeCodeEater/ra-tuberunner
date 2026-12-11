@@ -1,9 +1,9 @@
 # Evidence: Movie Recaps transitions, camera angles and shot order (2026-12-09)
 
-Summary of two studies whose raw data lives in the gitignored research folder:
+Summary of two studies:
 
-- `niches/movie-recaps/research/2026-12-09-mr-transitions-angles/` (Gemini; `TRANSITIONS.md`, `cuts.csv`, 1,161 cuts)
-- `niches/movie-recaps/research/2026-12-09-intouchables-movierecaps/` (Gemini; `EDIT_MAPPING.md`, `mr_shots_mapped.csv`, 514 shots mapped to the film)
+- `niches/movie-recaps/research/2026-12-09-mr-transitions-angles/` (Gemini, gitignored; `TRANSITIONS.md`, `cuts.csv`, 1,161 cuts)
+- A shot map of `ZD8J5FBbYIE` against its film (Gemini, 514 shots). Its raw data was removed on 2026-12-10, so those figures can't be recomputed from disk.
 
 Claude checked them on 2026-12-09. It recomputed every count below from the CSVs and confirmed the dissolves on one 12-frame strip sheet (the frames show clear double images). It also computed the shot-length figures from `cuts.csv`.
 
@@ -11,7 +11,7 @@ Claude checked them on 2026-12-09. It recomputed every count below from the CSVs
 
 | Video | Era | Coverage | Cuts |
 |---|---|---|---:|
-| `ZD8J5FBbYIE` (*The Intouchables*) | 2021 | full 14:27 | 536 |
+| `ZD8J5FBbYIE` | 2021 | full 14:27 | 536 |
 | `lCD7leAyMYo` (zombie horror) | recent, top-10 #1 | 3 × 2 min (hook, middle, end) | 231 |
 | `SnAufo-cIao` (historical action) | recent, top-10 #2 | 3 × 2 min | 182 |
 | `o4LGkWO0JtY` (crime thriller) | recent, top-10 #6 | 3 × 2 min | 212 |
@@ -57,7 +57,7 @@ Measured on disk at the native 29.97 fps. A dissolve counts only where the middl
 
 The 2021 video measures almost the same: median 1.50 s, 81.6% under 2 s, 96.4% under 3 s, longest 7.7 s, 36.9 cuts/min.
 
-## Shot order and forward skips (2021 *Intouchables* only; the recent films weren't mapped)
+## Shot order and forward skips (`ZD8J5FBbYIE`, 2021, only; the recent films weren't mapped)
 
 - **[measured]** 457 of 514 shots were matched to the film, giving 419 adjacent pairs:
   - **288 forward steps.** Skips: 6 overlap or join, 19 of 0–1 s, 18 of 1–3 s, 44 of 3–10 s, 201 of 10 s or more. The median skip is about 17 s; 15% skip less than 3 s. Accuracy is ±1 s, because the film index is 1 fps.

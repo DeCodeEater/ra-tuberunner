@@ -6,7 +6,7 @@ A multi-channel toolkit for researching competitors, then writing, editing and p
 
 ```text
 AGENTS.md                        # agent entry point: pick the channel, then read its CHANNEL.md
-policies/copyright-core.md       # cutting rules every channel follows (2-second clips, 3-second forward skips)
+policies/copyright-core.md       # cutting rules every channel follows (2-second clips)
 tools/research/                  # competitor research tools (titles, thumbnails, metadata, scripts, videos, BGM)
 tools/subtitles/                 # film subtitles from OpenSubtitles
 tools/analytics/                 # our own channels' YouTube analytics and post-mortems
@@ -227,7 +227,7 @@ uv run python $S/chatcut_check.py <ChatCut projectId>      # copyright rules on 
 
 ## Copyright-safe cutting rules
 
-Every cut must keep each uninterrupted source clip **under 2 seconds**, skip **at least 3 seconds** of source between consecutive forward clips from the same source, and aim for about 1.5-second cuts overall. `chatcut_check.py` (ChatCut timelines) and `check.py` (`timeline.json`) enforce this, and every final export goes through YouTube's Checks as a Private upload before it is published. See [policies/copyright-core.md](policies/copyright-core.md); each channel's `COPYRIGHT_SAFETY.md` adds its own gates.
+Every cut must keep each uninterrupted source clip **under 2 seconds** (Ra long-form: unless the user approved that clip) and aim for about 1.5-second cuts overall. `chatcut_check.py` (ChatCut timelines) and `check.py` (`timeline.json`) enforce this, and every final export goes through YouTube's Checks as a Private upload before it is published. See [policies/copyright-core.md](policies/copyright-core.md); each channel's `COPYRIGHT_SAFETY.md` adds its own gates.
 
 These rules reduce automated Content ID matches. They are not legal advice and don't make any use of copyrighted footage automatically fair use.
 

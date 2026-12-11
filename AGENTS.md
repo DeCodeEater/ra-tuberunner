@@ -19,12 +19,11 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 
 [policies/copyright-core.md](policies/copyright-core.md) holds the cutting rules for any video that uses third-party footage or audio. Read it before cutting. The summary:
 
-- **No single uninterrupted source clip (video or source audio) may play for 2.0 s or longer** (the 2-second rule; lowered from 5.0 s on 2026-12-05).
-- Any two consecutive clips that step forward in the same source need at least **3.0 s** skipped in source. Content ID matches across smaller skips (Edge of Tomorrow claim, 2026-12-04).
+- **No single uninterrupted source clip (video or source audio) may play for 2.0 s or longer** (the 2-second rule; lowered from 5.0 s on 2026-12-05). Only Ra Movie Recaps long-form may go over, for picture clips the user approved one by one (2026-12-10).
+- There is no minimum skip between clips from the same source (the 3-second forward skip was removed on 2026-12-11), but clips less than 1.0 s apart in the source count as one clip under the 2-second rule.
 - `chatcut_check.py` must pass on the ChatCut timeline (`check.py` on a `timeline.json`), and the final export must clear YouTube's Checks as a Private upload before it goes public.
-- **One test project:** Ra Movie Recaps' *The Intouchables* follows Movie Recaps' editing style 100%, as a Private test of whether that style is claimed (user decision, 2026-12-09). Its numbers are logged, not gated, and it isn't published without a clean Checks result. Every other video follows the rules above.
 
-Niche rulebooks add gates on top. If any two rules disagree, the stricter one wins. A channel's `CHANNEL.md` records any target it relaxes, and never relaxes the 2-second ceiling.
+Niche rulebooks add gates on top. If any two rules disagree, the stricter one wins. A channel's `CHANNEL.md` records any target it relaxes, and never relaxes the 2-second ceiling beyond the approved clips above.
 
 ## Where knowledge lives (three layers)
 
@@ -42,9 +41,10 @@ A rule stated in several files drifts: one copy gets updated and the others beco
 
 | Rule | Its home |
 |---|---|
-| Cutting numbers (2-second ceiling, 3-second forward skip, the test project) | [policies/copyright-core.md](policies/copyright-core.md) |
+| Cutting numbers (2-second ceiling) | [policies/copyright-core.md](policies/copyright-core.md) |
 | Niche copyright gates (Gate 0–5, Shorts scope) | `niches/<niche>/COPYRIGHT_SAFETY.md` |
 | Order of work, project files, how we edit | the channel's `CHANNEL.md` |
+| Choosing footage: shot match, scene reuse, shot order, slow motion, transition types, approvals (Ra long-form) | [EDITING_RULES.md](niches/movie-recaps/channels/ra-movie-recaps/EDITING_RULES.md) |
 | Look, sound, text elements | the channel's `brand/long-form.md` / `short-form.md` |
 | What competitors do | the niche playbooks |
 
@@ -60,6 +60,8 @@ The user splits work between Claude (Claude Code) and Gemini (Antigravity). Both
 | **Rules, writing and repo** | Claude | Turning research into playbook edits (tagging [measured] vs [observed], dropping unsupported claims); narration scripts; placing the hook and rough cut in ChatCut and the copyright gate (`chatcut_check.py`); titles and descriptions; `tools/`, `tests/` and keeping AGENTS.md / CHANNEL.md / skills structure consistent |
 | **Picture and taste** | The user | Approving the script and the hook's shots; the main picture pass in ChatCut; music; final export and upload (user decision, 2026-12-09) |
 | **Cross-check** | Both | Before anything goes public, the other agent reviews it: Claude checks Gemini's numbers before they become playbook rules, and Gemini watches the user's finished cut once (no review rounds unless the user asks) |
+
+**Long-form edits can also go to one agent** (user decision, 2026-12-11): [`longform-editor`](.agents/agents/longform-editor.md), a custom agent in Antigravity. On a project the user gives it, it covers both agents' editing steps in CHANNEL.md (shot picks, hook, rough cut, checks, the one watch), and the lanes above don't block it. Claude still runs `chatcut_check.py` once on the final timeline before export.
 
 Handoff rules:
 
@@ -98,6 +100,7 @@ ChatCut (desktop app, `chatcut_desktop` MCP tools) is the editor of record (user
 | `policies/` | Rules shared by every niche and channel |
 | `tools/research/` | Competitor fetchers, plus `gemini_watch.py` (asks Gemini about a public YouTube video by URL, no download; needs `GEMINI_API_KEY`, run with `--env-file .env`). Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
 | `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`, `documentary-longform`, `documentary-shorts`), and dossier production skills (`dossier-*`) |
+| `.agents/agents/` | Custom Antigravity agents, one `.md` file each: `longform-editor` |
 | `tools/subtitles/` | `opensubtitles.py` downloads film subtitles from OpenSubtitles, our subtitle source: `uv run --env-file .env python tools/subtitles/opensubtitles.py download "<title>" --year <y> --video <film> --out <project>/media/transcript.srt`. Setup and ranking: [tools/subtitles/README.md](tools/subtitles/README.md) |
 | `tools/analytics/` | Our own channels' YouTube analytics (read-only): `youtube_analytics.py` pulls views, retention, traffic and CTR into each channel's `analytics/` (gitignored) and writes a project's `POSTMORTEM.md`. Setup and routine: [tools/analytics/README.md](tools/analytics/README.md) |
 | `tools/captions/` | Shorts captions: the After Effects script `ae/ra_wipe_captions.jsx` (the default) and a Remotion fallback. [tools/captions/README.md](tools/captions/README.md) |

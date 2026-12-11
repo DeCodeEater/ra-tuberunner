@@ -7,12 +7,12 @@
 
 ## Decisions
 
-**Scope (user decisions, 2026-12-02 and 2026-12-03):** for **Shorts**, the `movie-recaps-shorts` playbook (Yandou's practice) is the complete spec, and it wins over the long-form house rules (full narration with no `orig` audio, long-form.md). **One exception: the cutting rules in [copyright-core](../../../../../policies/copyright-core.md) (2-second clips, 3-second forward skips) apply to Shorts too,** and `chatcut_check.py` must pass on the ChatCut timeline.
+**Scope (user decisions, 2026-12-02 and 2026-12-03):** for **Shorts**, the `movie-recaps-shorts` playbook (Yandou's practice) is the complete spec, and it wins over the long-form house rules (full narration with no `orig` audio, long-form.md). **One exception: the cutting rules in [copyright-core](../../../../../policies/copyright-core.md) (2-second clips) apply to Shorts too,** and `chatcut_check.py` must pass on the ChatCut timeline.
 
 For Shorts, that means:
 
 - **Script voice (user decision, 2026-12-03):** write in Yandou's voice exactly as the playbook's scripts reference describes it. Ra has no Shorts voice of its own for now. Gate 1 commentary is carried by Yandou-style narrator verdicts ("Clearly…", "This proved…"), never by meta talk about the film.
-- **Shot length:** match Yandou's distribution (median about 1.6 s), inside the copyright-core limits. Where Yandou would hold for 2 s or longer (about 32% of their shots, plus climax and outro holds of up to ~17 s), split the hold with a cutaway or a wide forward skip. Never play the later half of a shot and then the earlier half.
+- **Shot length:** match Yandou's distribution (median about 1.6 s), inside the copyright-core limits. Where Yandou would hold for 2 s or longer (about 32% of their shots, plus climax and outro holds of up to ~17 s), split the hold with a cutaway. Never play the later half of a shot and then the earlier half.
 - **Original film audio:** allowed, Yandou-style. Use short 1–2 s film lines or effects in roughly 4/10 videos, usually as a cold-open hook or a closing line, with narration everywhere else. Each film-audio clip must be under 2.0 s.
 - **Freeze frames:** not used. Yandou doesn't use them.
 - **Visuals and timing:** 1:1 square 1080x1080 export; the small italic all-caps wipe caption at ~62% of frame height; pauses tightened to ~0.15 s; no punch-zooms; motion-blur transitions on about 1 in 6 cuts; a faster first 15 s.

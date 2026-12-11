@@ -8,7 +8,7 @@ _SCRIPTS_DIR = Path(__file__).resolve().parent.parent / ".agents" / "skills" / "
 if str(_SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(_SCRIPTS_DIR))
 
-from check import _check_copyright_cuts, _check_duplicate_clips, _check_rewinds, _check_short_forward_skips  # noqa: E402
+from check import _check_copyright_cuts, _check_duplicate_clips, _check_rewinds  # noqa: E402
 
 
 def _span(cid: str, src_in: float, src_out: float, source: str = "s1", speed: float = 1.0, ts: float = 0.0) -> dict:
@@ -75,47 +75,24 @@ class CopyrightCutCheckTests(unittest.TestCase):
         self.assertEqual(contiguous_runs[0]["ids"], ["o01p0a", "o01p0b"])
         self.assertEqual(stats["contiguous_runs_ge_limit"], 1)
 
-    def test_short_forward_skip_flagged(self) -> None:
-        # The claimed 05:07 pair: two 1.87 s pieces of one shot, 1.05 s skipped.
-        spans = [
-            _span("p198", 1886.55, 1888.42),
-            _span("p199", 1889.47, 1891.34),
-        ]
-        hits = _check_short_forward_skips(spans)
-        self.assertEqual(len(hits), 1)
-        self.assertEqual((hits[0]["a_id"], hits[0]["b_id"]), ("p198", "p199"))
-        self.assertAlmostEqual(hits[0]["skip_s"], 1.05)
-
-    def test_one_frame_overlap_counts_as_forward_step(self) -> None:
-        # John Carter c143 -> c144: c144 starts one frame before c143 ends.
-        spans = [_span("c143", 2431.80, 2433.733), _span("c144", 2433.70, 2433.90)]
-        hits = _check_short_forward_skips(spans)
-        self.assertEqual(len(hits), 1)
-        self.assertAlmostEqual(hits[0]["skip_s"], -0.033)
+    def test_forward_skip_has_no_minimum(self) -> None:
+        # The 3-second forward skip was removed (user decision, 2026-12-11): 1.05 s apart passes.
+        spans = [_span("a", 1886.55, 1888.42), _span("b", 1889.47, 1891.34)]
+        long_clips, runs, _ = _check_copyright_cuts(spans)
+        self.assertEqual((long_clips, runs), ([], []))
 
     def test_split_clip_is_one_clip(self) -> None:
-        # A clip split in two with no gap is not a forward step, but rule 1 measures it whole.
-        spans = [_span("c144", 2433.70, 2433.90), _span("c145", 2433.90, 2435.60)]
-        self.assertEqual(_check_short_forward_skips(spans), [])
-        long_spans = [_span("a", 100.0, 101.2), _span("b", 101.2, 102.4)]
-        _, runs, _ = _check_copyright_cuts(long_spans)
+        _, runs, _ = _check_copyright_cuts([_span("a", 100.0, 101.2), _span("b", 101.2, 102.4)])
         self.assertEqual(len(runs), 1)
 
-    def test_forward_skip_of_3s_or_more_passes(self) -> None:
-        spans = [
-            _span("a", 10.0, 12.0),
-            _span("b", 15.0, 17.0),
-            _span("c", 40.0, 42.0),
-        ]
-        self.assertEqual(_check_short_forward_skips(spans), [])
+    def test_pieces_overlapping_by_a_frame_are_one_clip(self) -> None:
+        # John Carter c143 -> c144: c144 starts one frame before c143 ends.
+        _, runs, _ = _check_copyright_cuts([_span("c143", 2431.80, 2433.733), _span("c144", 2433.70, 2433.90)])
+        self.assertEqual(len(runs), 1)
 
-    def test_backward_jumps_and_other_sources_ignored(self) -> None:
-        spans = [
-            _span("a", 20.0, 22.0),
-            _span("b", 10.0, 12.0),
-            _span("c", 12.5, 14.0, source="s2"),
-        ]
-        self.assertEqual(_check_short_forward_skips(spans), [])
+    def test_backward_jumps_and_other_sources_are_not_runs(self) -> None:
+        spans = [_span("a", 20.0, 21.9), _span("b", 18.0, 19.9), _span("c", 20.0, 21.5, source="s2")]
+        self.assertEqual(_check_copyright_cuts(spans)[1], [])
 
     def test_duplicate_clips_passes_when_disjoint(self) -> None:
         spans = [

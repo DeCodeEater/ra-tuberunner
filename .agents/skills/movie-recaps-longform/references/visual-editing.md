@@ -6,9 +6,9 @@
 
 > Part of the `movie-recaps-longform` playbook.
 >
-> **This file copies Movie Recaps' current (2025–26) style exactly** (user decision, 2026-12-09). It no longer builds our copyright limits into its targets, because those limits were assumptions we haven't tested. **The copyright rules still apply to every project:** [policies/copyright-core.md](../../../../policies/copyright-core.md) (2-second clips, 3-second skips) and the niche rulebook. The Intouchables is the one project that follows this file 100%, with no copyright limits on top (user decision, 2026-12-09). Precedence stays: copyright rules > the channel's brand file (Ra: `brand/long-form.md`) > this file.
+> **This file copies Movie Recaps' current (2025–26) style exactly** (user decision, 2026-12-09). It no longer builds our copyright limits into its targets, because those limits were assumptions we haven't tested. **The copyright rules still apply to every project:** [policies/copyright-core.md](../../../../policies/copyright-core.md) (2-second clips) and the niche rulebook. Precedence stays: copyright rules > the channel's own files (Ra: `EDITING_RULES.md` and `brand/long-form.md`) > this file.
 >
-> **The test:** The Intouchables (Ra Movie Recaps) is the first cut built to this file, as a Private upload through YouTube Checks. If it's claimed, restore the copyright-first version: [archive/visual-editing-2026-12-09-copyright-first.md](archive/visual-editing-2026-12-09-copyright-first.md). Section numbers follow the original style guide.
+> The earlier copyright-first version is archived: [archive/visual-editing-2026-12-09-copyright-first.md](archive/visual-editing-2026-12-09-copyright-first.md). Section numbers follow the original style guide.
 
 ---
 
@@ -62,7 +62,7 @@ The style changed between eras. Their 2021 videos were 98.9% hard cuts with no d
 
 ### 2.5 Shot order and camera angles
 
-Mapped from their 2021 *Intouchables* recap against the film; the camera-angle rates also hold in the 2025–26 sample.
+Mapped from one of their 2021 recaps (`ZD8J5FBbYIE`) against its film; the camera-angle rates also hold in the 2025–26 sample.
 
 - **Change camera angle on almost every cut.** 94% of their cuts go to a new angle or a new scene [observed, 108 hand-checked cuts]. In dialogue, alternate speaker A → speaker B → two-shot. **Never stack 3 or more shots from the same angle** (for example, close-ups of the same person in a row).
 - **Keep story order where the viewer would notice it.** Travel, arrivals, entering a room, multi-step physical actions, and cause → effect always move **forward** in film time [observed].
@@ -96,8 +96,10 @@ Ra builds name tags in Remotion (`brand/motion/`) as transparent overlays placed
 
 ## 6. Editing QC Checklist (add to the Gate 2 / Gate 4 logs)
 
+This is Movie Recaps' style. Where a channel's own rules differ, use the channel's (Ra: `EDITING_RULES.md` for clip length, shot order, scene reuse, slow motion and transitions).
+
 - [ ] Median shot ~1.5 s; ~75–80% < 2 s; ~94% < 3 s; a few 3–6 s holds, not a uniform 1–2 s grid
-- [ ] Copyright gate run: `chatcut_check.py` passes on the ChatCut timeline, **or**, on The Intouchables (100% Movie Recaps style), its `--report-only` numbers are logged in `EDIT_PLAN.md`
+- [ ] Copyright gate run: `chatcut_check.py` passes on the ChatCut timeline
 - [ ] Final ChatCut export cleared YouTube Checks as a Private upload
 - [ ] Hook (0–30 s) cut faster than the body
 - [ ] ~75–80% hard cuts, ~20–25% 4–5 frame dissolves (mid-scene, mid-sentence); nothing ≥ 0.5 s; fades only at open, act breaks, end card

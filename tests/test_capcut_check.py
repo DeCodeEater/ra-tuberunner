@@ -6,7 +6,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / ".agents" / "skills" / "video-editor" / "scripts"))
 
 from capcut_check import _map_to_film, _swap_list  # noqa: E402
-from check import _check_short_forward_skips  # noqa: E402
+from check import _check_copyright_cuts  # noqa: E402
 
 FILM = "C:/film.mkv"
 TOPAZ = "C:/Short_Topaz.mp4"
@@ -39,7 +39,7 @@ def test_topaz_clip_spanning_old_cut_splits_into_film_spans():
 
 
 def test_mapped_topaz_clip_is_checked_against_film_neighbour():
-    # Upscaled c1 (film 100-102) followed by a new film clip at 102.5: a 0.5 s forward skip must be caught.
+    # Upscaled c1 (film 100-102) followed by a new film clip at 102.5: 0.5 s apart, so they count as one 3 s clip.
     spans = _map_to_film(_clip("t1", 0.0, 0.0, 2.0, source=TOPAZ), BASE) + [_clip("n1", 2.0, 102.5, 1.0)]
-    hits = _check_short_forward_skips(spans)
-    assert len(hits) == 1 and abs(hits[0]["skip_s"] - 0.5) < 1e-9
+    _, runs, _ = _check_copyright_cuts(spans)
+    assert len(runs) == 1 and abs(runs[0]["run_src_s"] - 3.0) < 1e-9

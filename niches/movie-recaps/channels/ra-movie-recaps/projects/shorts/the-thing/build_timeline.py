@@ -11,7 +11,7 @@ measured on Gods of Egypt; John Carter ran 236). A word cue sits at its share of
 exists, its measured lengths replace the estimates. This script doesn't write timeline.json yet: that comes at step 6
 of CHANNEL.md "New Short", with the music, the mix and the film-line gains.
 
-The report uses check.py's own copyright functions (clip length, 3.0 s forward skips, reused footage, rewinds) and
+The report uses check.py's own copyright functions (clip length, reused footage, rewinds) and
 adds: each shot's slack before it would break a rule, crops off the frame, dark windows and source shot cuts crossed.
 """
 from __future__ import annotations
@@ -27,7 +27,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[6]
 sys.path.insert(0, str(REPO / ".agents/skills/video-editor/scripts"))
 from check import (  # noqa: E402
-    MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips, _check_rewinds, _check_short_forward_skips,
+    MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips, _check_rewinds,
 )
 
 SRC = r"D:\Movies\Movies\The.Thing.2011.720p.Bluray.mkv.mkv"  # 1280x536, 23.976 fps; English audio is 0:a:1
@@ -35,7 +35,6 @@ FPS = 30
 SRC_W, CROP = 1280, 536  # square crop of the 536-px-high frame, scaled to 1080
 GAP_NARR, GAP_CLIP, TAIL = 0.12, 0.20, 0.30
 CAP = 1.95  # stay under the 2.0 s rule with a frame of margin
-SKIP = 3.05  # forward skips need >= 3.0 s; plan with margin
 # User decision 2026-12-08 (BRIEF.md §3): for this project an unsplit shot may run up to ~4 s where it plays better.
 # Only rows marked hold=True use it. check.py still reports them at Gate 4; the gate log records the acceptance.
 HOLD_CAP = 3.95
@@ -317,7 +316,7 @@ def build(wpm: float) -> tuple[list[dict], float, bool]:
 
 def report(clips: list[dict], total: float, measured: bool, cuts: list[float], wpm: float, md: bool) -> int:
     fails, warns = [], []
-    # Slack: how much longer each shot could run before it breaks a rule (cap, its source shot, the next skip).
+    # Slack: how much longer each shot could run before it breaks a rule (cap, its source shot, the next shot).
     for i, c in enumerate(clips):
         cap = HOLD_CAP if c["hold"] else CAP
         lim = c["in"] + cap
@@ -329,7 +328,7 @@ def report(clips: list[dict], total: float, measured: bool, cuts: list[float], w
             nx = clips[i + 1]
             contiguous = abs(nx["in"] - c["out"]) < 1 / 60  # a film line running on across the film's own cut
             if nx["in"] > c["in"] and not contiguous:
-                lim = min(lim, nx["in"] - SKIP)
+                lim = min(lim, nx["in"])
         c["slack"] = round(lim - c["out"], 2)
         if c["slack"] < 0:
             fails.append(f"{c['id']} {c['note']}: over its limit by {-c['slack']:.2f}s")
@@ -352,14 +351,13 @@ def report(clips: list[dict], total: float, measured: bool, cuts: list[float], w
             fails.append(f"{o} picture doesn't run {spec['in']}-{spec['out']}")
 
     long_clips, runs, _ = _check_copyright_cuts(clips)
-    skips = _check_short_forward_skips(clips)
     dups = _check_duplicate_clips(clips)
     rewinds = _check_rewinds(clips, cuts)
     holds = {c["id"] for c in clips if c["hold"]}
     for lc in long_clips:
         (warns if lc["id"] in holds else fails).append(
             f"{lc['id']} runs {lc['timeline_duration_s']}s (>= {MAX_CLIP_S}s)" + (" [approved hold]" if lc["id"] in holds else ""))
-    fails += [f"contiguous run {r}" for r in runs] + [f"forward skip < 3.0s: {s}" for s in skips]
+    fails += [f"contiguous run {r}" for r in runs]
     fails += [f"reused footage: {d}" for d in dups]
     warns += [f"rewind into the same shot: {r}" for r in rewinds]
 

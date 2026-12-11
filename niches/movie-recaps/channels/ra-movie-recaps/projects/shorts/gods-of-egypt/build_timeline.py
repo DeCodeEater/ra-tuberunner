@@ -19,7 +19,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[6]
 sys.path.insert(0, str(REPO / ".agents/skills/video-editor/scripts"))
 from check import (  # noqa: E402
-    MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips, _check_rewinds, _check_short_forward_skips,
+    MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips, _check_rewinds,
 )
 
 SRC = r"D:\Movies\Movies\Gods.of.Egypt.2016.1080p.10bit.BluRay.8CH.x265.HEVC-PSA.mkv"
@@ -330,16 +330,15 @@ def main() -> None:
         spans.append({**v, "duration": d, "timeline_start": t})
         t += d
     long_clips, runs, stats = _check_copyright_cuts(spans)
-    skips = _check_short_forward_skips(spans)
     dups = _check_duplicate_clips(spans)
     rewinds = _check_rewinds(spans, cuts)
     tr_hits, tr_adj = trailer_report(video)
     durs = sorted(s["duration"] for s in spans)
     print(f"runtime {total:.2f}s | {len(video)} clips | median {durs[len(durs) // 2]:.2f}s | min {durs[0]:.2f}s | "
           f"max {durs[-1]:.2f}s | smears {len(smears)}")
-    print(f"copyright: clips>={MAX_CLIP_S}s {len(long_clips)} | runs {len(runs)} | forward skips<3s {len(skips)} | "
+    print(f"copyright: clips>={MAX_CLIP_S}s {len(long_clips)} | runs {len(runs)} | "
           f"dups {len(dups)} | rewinds {len(rewinds)} | trailer clips {len(tr_hits)} | adjacent trailer pairs {len(tr_adj)}")
-    for k, lst in (("LONG", long_clips), ("RUN", runs), ("SKIP", skips), ("DUP", dups), ("REWIND", rewinds),
+    for k, lst in (("LONG", long_clips), ("RUN", runs), ("DUP", dups), ("REWIND", rewinds),
                    ("TRAILER", tr_hits), ("TRAILER-ADJ", tr_adj), ("WARN", warns)):
         for x in lst:
             print(f"  {k}", x)

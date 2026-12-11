@@ -75,4 +75,4 @@ Record a median and range for each, and compare top-watched with most-recent:
 - **Censorship:** how gore, nudity and burned-in logos are handled (B&W, blur, mosaic) and how often.
 - **Branding and CTAs:** intros, logos, subscribe prompts, end screens.
 
-**Copyright note for the playbook:** where the competitor holds shots of 2 s or longer, write the copyright-safe target next to their number (rulebook H1/H2).
+**Copyright note for the playbook:** where the competitor holds shots of 2 s or longer, write the copyright-safe target next to their number (rulebook H1).

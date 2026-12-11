@@ -24,7 +24,7 @@ def _item(file_id, release, *, hash_match=False, hi=False, ai=False, trusted=Fal
             "language": "en", "release": release, "fps": fps, "hearing_impaired": hi,
             "ai_translated": ai, "machine_translated": False, "from_trusted": trusted,
             "moviehash_match": hash_match, "download_count": dl, "url": "",
-            "feature_details": {"title": "The Intouchables", "year": 2011, "imdb_id": 1675434},
+            "feature_details": {"title": "Edge of Tomorrow", "year": 2014, "imdb_id": 1631867},
             "files": [{"file_id": file_id + i, "file_name": f"{release}.srt", "cd_number": i + 1} for i in range(files)],
         },
     }
@@ -73,14 +73,14 @@ class HashTests(unittest.TestCase):
 
 class ParamTests(unittest.TestCase):
     def test_params_lowercase_and_sorted(self):
-        params = osub.search_params("The Intouchables", year=2011, moviehash="ABCDEF0123456789")
+        params = osub.search_params("Edge of Tomorrow", year=2014, moviehash="ABCDEF0123456789")
         self.assertEqual(list(params), sorted(params))
-        self.assertEqual(params["query"], "the intouchables")
+        self.assertEqual(params["query"], "edge of tomorrow")
         self.assertEqual(params["moviehash"], "abcdef0123456789")
 
     def test_imdb_replaces_query_and_year(self):
-        params = osub.search_params("x", year=2011, imdb_id="tt1675434")
-        self.assertEqual(params["imdb_id"], "1675434")
+        params = osub.search_params("x", year=2014, imdb_id="tt1631867")
+        self.assertEqual(params["imdb_id"], "1631867")
         self.assertNotIn("query", params)
         self.assertNotIn("year", params)
 
@@ -113,9 +113,9 @@ class OneFilmTests(unittest.TestCase):
         other = _item(99, "The Nightwatch", dl=10**6)
         other["attributes"]["feature_details"] = {"title": "The Nightwatch", "year": 1994, "imdb_id": 111}
         cands = osub.parse_candidates({"data": [other, _item(1, "a"), _item(2, "b")]})
-        kept, dropped = osub.one_film(cands, 2011)
+        kept, dropped = osub.one_film(cands, 2014)
         self.assertEqual(dropped, 1)
-        self.assertEqual({c.imdb_id for c in kept}, {1675434})
+        self.assertEqual({c.imdb_id for c in kept}, {1631867})
 
 
 class DownloadTests(unittest.TestCase):
@@ -128,7 +128,7 @@ class DownloadTests(unittest.TestCase):
         t = FakeTransport([_item(10, "popular", dl=50), _item(20, "exact", hash_match=True)])
         with tempfile.TemporaryDirectory() as d:
             out = Path(d) / "media" / "transcript.srt"
-            rc = self._run(["download", "The Intouchables", "--year", "2011", "--out", str(out)], t)
+            rc = self._run(["download", "Edge of Tomorrow", "--year", "2014", "--out", str(out)], t)
             self.assertEqual(rc, 0)
             text = out.read_text(encoding="utf-8")
             self.assertNotIn("\r", text)

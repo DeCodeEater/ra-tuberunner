@@ -75,14 +75,11 @@ Pre-rendered once and reused: [`assets/end_card.png`](assets/end_card.png), plus
 
 ## 5. Editing Signature
 
-Follow the playbook's visual-editing reference (§2–3) without exceptions except these brand decisions:
+Follow the playbook's visual-editing reference (§2–3) except for these brand decisions. How footage is chosen, reused, ordered and slowed is in [EDITING_RULES.md](../EDITING_RULES.md), which replaces the 2026-12-09 "Movie Recaps' style exactly" decision (user decision, 2026-12-10).
 
-- **Rhythm, transitions, angles and shot order: Movie Recaps' 2025–26 style exactly** (user decision, 2026-12-09), as the playbook's visual-editing §2.1–2.2 and §2.5 set it out:
-  - **Rhythm:** median shot 1.5 s; hook 40–48 cuts/min, body 35–39; lengths vary, with a few 3–6 s holds.
-  - **Transitions:** ~75–80% hard cuts and ~20–25% linear dissolves of 4–5 frames, mid-scene and mid-sentence; fades only at open, act breaks and end card.
-  - **Angles and order:** a new camera angle on almost every cut; travel, action and cause → effect kept in film order.
-  - **Copyright limits still win:** copyright-core caps clip length and skips (so Movie Recaps' 3–6 s holds become cutaways), and the style fits inside them (§6).
-- **Framing:** native aspect ratio and grade; pure black bars; no zooms, mirroring, speed changes or freeze frames.
+- **Rhythm:** median shot 1.5 s; hook 40–48 cuts/min, body 35–39; lengths vary inside the 2-second ceiling.
+- **Transitions:** ~75–80% direct cuts and ~20–25% plain linear dissolves of 4–5 frames, mid-scene and mid-sentence; fades only at open, act breaks and end card.
+- **Framing:** native aspect ratio and grade; pure black bars; no zooms, mirroring or freeze frames. Slow motion only within EDITING_RULES.md §6; no speed-ups.
 - **Censorship:** graphic violence in full-frame B&W; gore kept in color gets a soft feathered blur; never pixelate.
 - **Text:** only the four elements above (name tags, watermark, chapter cards, end card). No film title, subtitles or captions.
 
@@ -90,9 +87,9 @@ Follow the playbook's visual-editing reference (§2–3) without exceptions exce
 
 ## 6. Copyright Rules vs. the Competitor's Look
 
-The competitor runs ~100% raw footage in story order. We do the same, inside the cutting limits in [policies/copyright-core.md](../../../../../policies/copyright-core.md): clips under 2 s, wide forward skips. The Intouchables follows Movie Recaps' style 100% with no cutting limits, as a Private test (user decision, 2026-12-09).
+The competitor runs ~100% raw footage. We do the same, inside the cutting limits in [policies/copyright-core.md](../../../../../policies/copyright-core.md).
 
-- **Shot order:** story order. Step backward only where Movie Recaps does: shot/reverse-shot dialogue in one room, reaction inserts, and grouping parallel storylines. **Never reorder travel, arrivals, multi-step action or cause → effect.** Where the skip rule would force that, cut in a matching shot from elsewhere instead. (The shuffled-order rule G2.3 and the footage-density rule G2.4 were dropped on 2026-12-09.)
+- **Shot order:** follows the narration, not the film (EDITING_RULES.md §5). (The shuffled-order rule G2.3 and the footage-density rule G2.4 were dropped on 2026-12-09.)
 - **Freeze frames are not used** (the user rejected them).
 - **H7 / Gate 1 commentary:** required. The minimalist look must never become a pure retelling.
 
@@ -151,5 +148,6 @@ No logo, watermark, `RECAP` badge or border on thumbnails: the brand shows throu
 - [ ] Our end card (10.0 s), not a copied asset; middle area empty
 - [ ] No subtitles, zooms, freeze frames, original movie audio, or SFX over film footage (chapter-card stings only)
 - [ ] −14 LUFS / −1.5 dBTP; bed 20–24 dB under the voice; music license logged
-- [ ] `chatcut_check.py` passes on the final ChatCut timeline (on The Intouchables, its numbers are logged instead)
-- [ ] Transitions, angles and shot order match the playbook (§5); no 3 same-angle shots in a row
+- [ ] `chatcut_check.py` passes on the final ChatCut timeline
+- [ ] Footage, scene reuse, angles, slow motion and transitions follow EDITING_RULES.md; ~20–25% plain dissolves and nothing fancier
+- [ ] Every clip of 2 s or longer is in `approved_clips.json`

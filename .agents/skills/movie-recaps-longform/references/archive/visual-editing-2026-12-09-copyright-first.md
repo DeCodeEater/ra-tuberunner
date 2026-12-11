@@ -1,4 +1,4 @@
-> **ARCHIVED 2026-12-09. Do not use for new edits.** This is the copyright-first version of `visual-editing.md` (2-second clips, 3-second skips, ~97% hard cuts), kept as a backup while The Intouchables tests Movie Recaps' 2025–26 style (user decision, 2026-12-09). If that test gets a Content ID claim, restore this file. The live version is [../visual-editing.md](../visual-editing.md).
+> **ARCHIVED 2026-12-09. Do not use for new edits.** This is the copyright-first version of `visual-editing.md` (2-second clips, 3-second skips, ~97% hard cuts), kept for reference. The live version is [../visual-editing.md](../visual-editing.md).
 
 # Long-Form Visual Editing: Movie Recaps Niche
 

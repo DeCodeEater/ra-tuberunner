@@ -4,9 +4,9 @@ Format-specific style (rhythm, transitions, captions, mix) lives in the niche pl
 
 ## Picture
 
-- **Every clip shows its line.** The named character, place or action is on screen while the line is said. If no such shot is left, use the closest shot from the same scene; never a shot from another scene, and never a shot picked by film position alone. If a line has no usable shot, rewrite the line.
+- **Every clip shows its line.** The named character, place or action is on screen while the line is said, never a shot picked by film position alone. Where a stand-in may come from, and what to do when nothing fits, is set by the channel (Ra: `CHANNEL.md`, "How we edit", 2).
 - **No same-shot rewinds:** never break up a long clip by playing its later half first and then jumping back to the earlier half. The copyright rules allow it, but the viewer sees the same shot twice (John Carter Short, user report 2026-12-05). Instead, trim the clip below 2 s and let neighbours absorb the spare time, use two forward pieces far enough apart in the source, or cut to a different shot. The checkers warn with `REWIND?` (`same_shot_rewinds` in `check.py`). Pass `--cuts` with the film's shot-cut list to drop pairs in different shots; detected cut lists miss some cuts, so confirm each warning by eye.
-- **Story beats stay in order.** Don't reorder travel, arrivals, multi-step action or cause → effect to satisfy the skip rule (the user put the John Carter punch beats back in order by hand, 2026-12-05). Cut in a matching shot from elsewhere in the film, or drop a beat. If a cut must be out of order on purpose, say why in `EDIT_PLAN.md` so nobody "fixes" it.
+- **The steps of one action stay in order.** Don't reorder travel, arrivals, multi-step action or cause → effect to satisfy a cutting rule (the user put the John Carter punch beats back in order by hand, 2026-12-05). Cut in a matching shot from elsewhere in the film, or drop a beat.
 - **After moving any clip within its shot, check the beat is still in frame.** A shift of a fraction of a second can lose the launch, the leap or the punch the line names.
 
 ## Narration

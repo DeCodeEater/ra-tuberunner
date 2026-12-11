@@ -11,6 +11,7 @@
 | Path | What it holds |
 |---|---|
 | [../../COPYRIGHT_SAFETY.md](../../COPYRIGHT_SAFETY.md) | Niche level: the movie/TV copyright rulebook and its Gate 0–5 checklists |
+| [EDITING_RULES.md](EDITING_RULES.md) | Long-form: choosing and cutting footage, and what needs the user's approval |
 | [brand/long-form.md](brand/long-form.md) | Long-form brand: colors, fonts, watermark, chapter cards, end card, editing signature, sound |
 | [brand/short-form.md](brand/short-form.md) | Ra's Shorts decisions on top of the `movie-recaps-shorts` playbook (film-audio lines, loudness, captions) |
 | [brand/assets/](brand/assets/), [brand/motion/](brand/motion/) | `watermark.png`, `end_card.png`; the Remotion chapter cards and name tags |
@@ -30,13 +31,14 @@ Keep to this set, so every project reads the same way. Add a section to one of t
 | `EDIT_PLAN.md` | Claude | Where the cut lives (ChatCut project and timeline ids), voiceover and music notes, Gates 2–4 with the `chatcut_check.py` result, review findings and what was done about them |
 | `PROMO.md` | Claude | Title candidates and score, description, thumbnail pick, G1.8 |
 | `HANDOFF.md` | whoever asks | The open task for the other agent. Replace it when the task is done; git keeps the old ones |
+| `approved_clips.json` | Claude | Long-form: the clips of 2 s or longer the user approved (EDITING_RULES.md §2) |
 | `youtube.json`, `POSTMORTEM.md` | Claude | The upload's id, and the post-mortem from [tools/analytics/](../../../../tools/analytics/README.md) |
 
 Projects started before 2026-12-09 keep their own files.
 
 ## Rules and precedence
 
-**Precedence:** [policies/copyright-core.md](../../../../policies/copyright-core.md) and [COPYRIGHT_SAFETY.md](../../COPYRIGHT_SAFETY.md) > brand files > playbooks. The cutting numbers (the 2-second clip ceiling and the 3-second forward skip) live in copyright-core only; they apply to long-form and Shorts alike. The one exception is *The Intouchables*, the Movie Recaps-style test (copyright-core, "The one test project").
+**Precedence:** [policies/copyright-core.md](../../../../policies/copyright-core.md) and [COPYRIGHT_SAFETY.md](../../COPYRIGHT_SAFETY.md) > brand files and [EDITING_RULES.md](EDITING_RULES.md) (long-form) > playbooks. The cutting numbers (the 2-second clip ceiling) live in copyright-core only; they apply to long-form and Shorts alike. Copyright-core also holds the one exception: clips the user approved (long-form only).
 
 **Skills:** the niche playbooks `movie-recaps-longform` and `movie-recaps-shorts` (scripts, titles, thumbnails, description and tags, visual editing, audio) hold the craft. The brand files hold Ra's own choices. Shared skills: `video-editor` (tools for the edit and its checks), `video-analyzer` and `channel-research` (refreshing the playbooks).
 
@@ -49,11 +51,11 @@ Projects started before 2026-12-09 keep their own files.
 
 ### Shorts
 
-The `movie-recaps-shorts` playbook (measured from Yandou) is the complete editing, audio, caption and thumbnail spec, with Ra's decisions in [brand/short-form.md](brand/short-form.md). Where it conflicts with brand/long-form.md or the items in the rulebook's Section 0, the Shorts playbook wins. The cutting rules in copyright-core still apply: where Yandou holds a shot for 2 s or longer, split it with a cutaway or a wide forward skip.
+The `movie-recaps-shorts` playbook (measured from Yandou) is the complete editing, audio, caption and thumbnail spec, with Ra's decisions in [brand/short-form.md](brand/short-form.md). Where it conflicts with brand/long-form.md or the items in the rulebook's Section 0, the Shorts playbook wins. The cutting rules in copyright-core still apply: where Yandou holds a shot for 2 s or longer, split it with a cutaway.
 
 ### Long-form
 
-Read [brand/long-form.md](brand/long-form.md) and use the `movie-recaps-longform` playbook for the craft. The Next Prime Recap thumbnail guide is retired; don't recreate it.
+Read [EDITING_RULES.md](EDITING_RULES.md) and [brand/long-form.md](brand/long-form.md), and use the `movie-recaps-longform` playbook for the craft. The Next Prime Recap thumbnail guide is retired; don't recreate it.
 
 ### Script voice (user decision, 2026-12-03)
 
@@ -64,9 +66,11 @@ Ra has no script voice of its own for now. Shorts follow Yandou's voice, long-fo
 These apply to both formats.
 
 1. **ChatCut is the editor of record.** The cut lives in a ChatCut desktop project, and what ships is exported from it. CapCut is no longer part of the chain (`capcut_check.py` stays for old drafts). How agents place clips: [chatcut notes in AGENTS.md](../../../../AGENTS.md#editing-in-chatcut).
-2. **Shots are picked by what they show.** Every clip shows what its line says while it's said: the named character, the place or the action. If no such shot is left, use the closest shot from the same scene; never a shot from another scene, and never a shot picked by film position alone. Gemini watches and writes per-line picks (`media/shot_picks.tsv`; format in `projects/long/the-intouchables/GEMINI_SHOT_MATCH.md`), and the cut builder takes candidates only from them. A line with no usable shot gets rewritten.
+2. **Shots are picked by what they show.** Every clip shows what its line says while it's said: the named character, the place or the action, never a shot picked by film position alone. Gemini watches and writes ranked picks for each line (`media/shot_picks.tsv`), and the cut builder takes candidates only from them.
+   - **Long-form:** [EDITING_RULES.md](EDITING_RULES.md) sets how footage is found, reused, ordered and joined, and what needs the user's approval (user decision, 2026-12-10).
+   - **Shorts:** if no such shot is left, use the closest shot from the same scene, never one from another scene. A line with no usable shot gets rewritten.
 3. **The user approves the hook shot by shot first.** Claude places only the hook (long-form: the first 60 s; Shorts: the first 15 s) in ChatCut. The user watches it and swaps any shot there. Claude reads the changes back and builds the rest around them. Retention is decided in the hook (Edge of Tomorrow lost 40% by 0:30; John Carter lost 26 points at 0:03–0:09).
-4. **Agents make the rough cut; the user makes the picture pass.** Claude places the full rough cut. The user does the main picture pass in ChatCut, which is the real edit, not a final polish. Claude then runs `chatcut_check.py` and reports each rule break with its clip, time and two fix options; the user picks. Keep story beats in order: fix a rule break with a shot from elsewhere, never by reordering.
+4. **Agents make the rough cut; the user makes the picture pass.** Claude places the full rough cut. The user does the main picture pass in ChatCut, which is the real edit, not a final polish. Claude then runs `chatcut_check.py` and reports each rule break with its clip, time and two fix options; the user picks. Fix a rule break with a shot from elsewhere, never by reordering the steps of one action.
 5. **Gemini watches once.** One watch of a proxy of the user's cut before the Private upload, with findings as one list for the user. No review rounds unless the user asks for one.
 
 ## New long-form recap: order of work
@@ -75,14 +79,14 @@ User decisions, 2026-12-03 and 2026-12-09. Owners follow the AGENTS.md lanes.
 
 1. **Pick the film and run Gate 0** [Claude]. Release window, studio risk tier, trailer inventory (G0.1–G0.3). `tools/research/discover_movies.py` finds candidates (`discover`), checks named titles (`lookup`) or a local folder (`scan`); confirm its tier by hand. Measure keyframe brightness and say how dark the film is: the user drops mostly-dark films and segments (Pitch Black, 2026-12-08). Write `BRIEF.md`.
 2. **Plan the working title and thumbnail concept together** [Claude, user approves]. The title is a one-sentence premise with no film name, for example *"Soldier Is Forced to Relive the Same Deadly Battle Every Time He Dies"*. The hook (first 30–60 s) pays it off straight away; the thumbnail shows something the title doesn't say (brand/long-form.md §8). Record both in `BRIEF.md`.
-3. **Watch the film** [Gemini]. `WATCH.md`: beat log and trailer shots.
+3. **Watch the film** [Gemini]. `WATCH.md`: beat log and trailer shots. `media/film_log.tsv`: every scene and usable shot, so footage can be searched across the whole film (EDITING_RULES.md §8).
 4. **Write the script** [Claude, user approves]. Movie Recaps' voice, against the working title, from `WATCH.md` and the subtitles. Gate 1 in `SCRIPT.md`.
 5. **Finalize the title** [Claude]. Rewrite it if the script found a sharper hook, and score it ([titles.md](../../../../.agents/skills/movie-recaps-longform/references/titles.md) §8: 11–17 words, 65–90 characters, Title Case, no colons or question marks). Log it in `PROMO.md` with G1.8.
 6. **Voice and music.** Voiceover: Fish TTS with the channel narrator voice, measured per line. BGM [user]: Google Flow Music, own or licensed (G3.3). Notes go in `EDIT_PLAN.md`.
-7. **Shot picks** [Gemini]. Per-line picks to `media/shot_picks.tsv` ("How we edit", 2).
+7. **Shot picks** [Gemini]. Ranked picks for every line of the video to `media/shot_picks.tsv` (EDITING_RULES.md §8). Claude sends the user one list of anything that needs approval (§9).
 8. **Hook in ChatCut** [Claude places, user approves] ("How we edit", 3).
 9. **Rough cut in ChatCut** [Claude]. The rest of the cut, with chapter cards, name tags, watermark, end card, narration and bed per brand/long-form.md. The builder's checks and Gates 2–3 go in `EDIT_PLAN.md`.
-10. **Picture pass** [user, in ChatCut], then **`chatcut_check.py`** [Claude] ("How we edit", 4). Gate 4 in `EDIT_PLAN.md`.
+10. **Picture pass** [user, in ChatCut], then **`chatcut_check.py`** with `--scenes` and, if there are any, `--approved` [Claude] ("How we edit", 4). Gate 4 in `EDIT_PLAN.md`.
 11. **One watch** [Gemini] ("How we edit", 5). The user makes any fixes in ChatCut; Claude re-runs `chatcut_check.py`.
 12. **Package** [Claude: description; Gemini: thumbnail variants; user picks]. `PROMO.md`.
 13. **Private-upload test (Gate 5)** [user]. Export from ChatCut, upload as Private, wait for Checks, log it. Then publish and save the id in `youtube.json`.

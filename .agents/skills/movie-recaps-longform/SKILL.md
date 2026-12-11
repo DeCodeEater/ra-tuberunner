@@ -11,7 +11,7 @@ What works in long-form movie/TV recaps, measured from competitors. This is **ni
 
 This playbook describes **what the competitor does** and the copyright-safe way to do it. What we ship is decided in this order:
 
-1. **Copyright:** [policies/copyright-core.md](../../../policies/copyright-core.md), [niches/movie-recaps/COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md) always win. The competitor runs ~100% raw footage in near-chronological order with zero commentary. We match that inside copyright-core's cutting limits (2-second clips, 3-second forward skips), and our rulebook still requires H7/G1 commentary. Run the gates as usual.
+1. **Copyright:** [policies/copyright-core.md](../../../policies/copyright-core.md), [niches/movie-recaps/COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md) always win. The competitor runs ~100% raw footage in near-chronological order with zero commentary. We match that inside copyright-core's cutting limits (2-second clips), and our rulebook still requires H7/G1 commentary. Run the gates as usual.
 2. **The channel's brand file** (Ra Movie Recaps: [brand/long-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)): name, watermark, end card, fonts, accent, loudness, narrator voice. When a reference file says "brand/long-form.md §N", it means the active channel's long-form brand file. Never copy a competitor's watermark text, end card asset, or music bed.
 3. **This playbook:** everything else. In the reference tables, "our target / our rule" means the copyright-safe default for any channel in this niche.
 

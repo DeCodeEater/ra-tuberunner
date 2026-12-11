@@ -6,8 +6,8 @@ whenever you can: the tool hashes it and OpenSubtitles marks subtitles made for 
 the film's and line it up before using its timestamps.
 
 Usage (from the repo root; the script reads plain environment variables, so pass --env-file):
-    uv run --env-file .env python tools/subtitles/opensubtitles.py search "The Intouchables" --year 2011 --video D:/Movies/film.mkv
-    uv run --env-file .env python tools/subtitles/opensubtitles.py download "The Intouchables" --year 2011 \
+    uv run --env-file .env python tools/subtitles/opensubtitles.py search "Edge of Tomorrow" --year 2014 --video D:/Movies/film.mkv
+    uv run --env-file .env python tools/subtitles/opensubtitles.py download "Edge of Tomorrow" --year 2014 \
         --video D:/Movies/film.mkv --out niches/.../projects/long/<name>/media/transcript.srt
 
 `download` takes the top-ranked result unless `--pick N` (a rank from `search`) or `--file-id` is given.

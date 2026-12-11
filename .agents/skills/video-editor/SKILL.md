@@ -16,7 +16,7 @@ All scripts live in `scripts/` and need only Python 3.10+ and `ffmpeg` / `ffprob
 
 | Tool | Use it for |
 |---|---|
-| `chatcut_check.py` | **The copyright gate.** Reads a ChatCut project's timeline from disk (`%APPDATA%\ChatCut\projects\<id>\`) and applies copyright-core rules 1, 2 and H4 to the film clips: `LONG`, `RUN`, `SKIP`, `DUP` fail it; `REWIND?` and `SPEED` are warnings. `chatcut_check.py <projectId> [--timeline <id>] [--film <path text>] [--cuts cuts.json] [--report-only] [--json]` |
+| `chatcut_check.py` | **The copyright gate.** Reads a ChatCut project's timeline from disk (`%APPDATA%\ChatCut\projects\<id>\`) and applies copyright-core rule 1 and H4 to the film clips: `LONG`, `RUN`, `DUP` fail it; `REWIND?`, `SPEED`, `SLOW?` (slow-motion limit) and `SCENE?` (3-clip scene gap, with `--scenes`) are warnings, and it prints the transition mix. `--approved` passes the long clips the user approved. `chatcut_check.py <projectId> [--timeline <id>] [--film <path text>] [--cuts cuts.json] [--approved approved_clips.json] [--scenes film_log.tsv] [--report-only] [--json]` |
 | `check.py` | The same rules on a `timeline.json`, plus physical QC of a render (decode, geometry, A/V sync, loudness, black frames, freezes, silence). `check.py out/final.mp4 --timeline timeline.json --out check.json`. Its rule functions are shared by the other two checkers |
 | `capcut_check.py` | The same rules on an old CapCut `draft_content.json` (CapCut is no longer the editor; kept for old projects) |
 | `tts.py` | Synthesize narration and measure each line's real length (Fish defaults to `s2.1-pro-free`; never speed-stretch audio): `tts.py --timeline timeline.json --out-dir media/vo --engine fish --update-timeline --out media/measure.json`. Don't pass `--sync-subtitles` for long-form |
@@ -31,7 +31,7 @@ References: [timeline-schema.md](references/timeline-schema.md) (the `timeline.j
 The cutting numbers live in [policies/copyright-core.md](../../../policies/copyright-core.md) (`MAX_CLIP_S` in `check.py` mirrors rule 1). Two editorial rules the checkers warn about:
 
 - **No same-shot rewinds:** never split a long clip by playing its later half and then its earlier half. See [editorial-craft.md](references/editorial-craft.md).
-- **Story beats stay in order:** fix a rule break with a matching shot from elsewhere, never by reordering travel, action or cause → effect.
+- **The steps of one action stay in order.** See [editorial-craft.md](references/editorial-craft.md).
 
 ## Network use
 

@@ -108,7 +108,11 @@ def _check_copyright_cuts(
     max_clip_s: float = MAX_CLIP_S,
     min_gap_s: float = 1.0,
 ) -> tuple[list[dict[str, Any]], list[dict[str, Any]], dict[str, Any]]:
-    """Verify no uninterrupted clip reaches max_clip_s and consecutive forward same-source segments skip >= min_gap_s."""
+    """Verify no uninterrupted clip reaches max_clip_s and that clips cut from nearly the same footage don't add up to it.
+
+    Consecutive clips that move forward in one source with less than min_gap_s between them, or that overlap by a
+    few frames, count as one clip.
+    """
     long_clips: list[dict[str, Any]] = []
     contiguous_runs: list[dict[str, Any]] = []
     max_src = 0.0
@@ -118,7 +122,7 @@ def _check_copyright_cuts(
     run_source: str | None = None
     run_src_s = 0.0
     run_tl_s = 0.0
-    prev_out = 0.0
+    prev_in = prev_out = 0.0
 
     def _flush_run() -> None:
         if len(run_ids) >= 2 and (run_src_s >= max_clip_s or run_tl_s >= max_clip_s):
@@ -146,7 +150,7 @@ def _check_copyright_cuts(
             })
 
         gap = src_in - prev_out
-        if run_source == src and -_CONTINUATION_S < gap < min_gap_s:
+        if run_source == src and src_in > prev_in and gap < min_gap_s:
             run_ids.append(cid)
             run_src_s += src_dur
             run_tl_s += tl_dur
@@ -156,7 +160,7 @@ def _check_copyright_cuts(
             run_source = src
             run_src_s = src_dur
             run_tl_s = tl_dur
-        prev_out = src_out
+        prev_in, prev_out = src_in, src_out
 
     _flush_run()
     stats = {
@@ -167,34 +171,6 @@ def _check_copyright_cuts(
         "contiguous_runs_ge_limit": len(contiguous_runs),
     }
     return long_clips, contiguous_runs, stats
-
-
-def _check_short_forward_skips(
-    spans: Sequence[dict[str, Any]],
-    min_skip_s: float = 3.0,
-) -> list[dict[str, Any]]:
-    """Flag consecutive same-source clips that step forward in source by less than min_skip_s.
-
-    Content ID bridges small forward skips and matches the pair as one continuous segment
-    (Edge of Tomorrow claim study, 2026-12-04: 1.05 s skips were matched even across film cuts).
-    """
-    hits: list[dict[str, Any]] = []
-    for a, b in zip(spans, spans[1:]):
-        if str(a.get("source", "")) != str(b.get("source", "")):
-            continue
-        gap = float(b["in"]) - float(a["out"])
-        # b starts later in source than a: a forward step. A small negative gap (b repeats a's last
-        # frames) is still continuous footage to Content ID, so it counts too.
-        if abs(gap) < _CONTINUATION_S:
-            continue  # same clip split in two (e.g. a CapCut split): rule 1 measures it as one clip
-        if float(b["in"]) > float(a["in"]) and gap < min_skip_s:
-            hits.append({
-                "a_id": str(a.get("id", "")),
-                "b_id": str(b.get("id", "")),
-                "skip_s": round(gap, 3),
-                "pair_timeline_s": round(float(a["duration"]) + float(b["duration"]), 3),
-            })
-    return hits
 
 
 def _check_duplicate_clips(
@@ -439,21 +415,16 @@ def check_media(media_path: str | Path, *, timeline: dict[str, Any] | None = Non
         checks["copyright_cut_safety"] = _entry("skip", "No timeline video spans to audit")
     else:
         long_clips, contiguous_runs, cut_stats = _check_copyright_cuts(spans)
-        short_skips = _check_short_forward_skips(spans)
-        cut_stats["short_forward_skips_lt_3s"] = len(short_skips)
         telemetry["copyright_cut_stats"] = cut_stats
         for w in long_clips:
             review_hints.append({"check": "copyright_cut_safety", "code": "clip_ge_2s", **w})
         for r in contiguous_runs:
             review_hints.append({"check": "copyright_cut_safety", "code": "contiguous_run_ge_2s", **r})
-        for k in short_skips:
-            review_hints.append({"check": "copyright_cut_safety", "code": "forward_skip_lt_3s", **k})
-        if long_clips or contiguous_runs or short_skips:
+        if long_clips or contiguous_runs:
             checks["copyright_cut_safety"] = _entry(
                 "fail",
-                f"{len(long_clips)} clip(s) >= {MAX_CLIP_S}s, {len(contiguous_runs)} contiguous same-source run(s) >= {MAX_CLIP_S}s, "
-                f"{len(short_skips)} forward skip(s) < 3.0s",
-                {"long_clips": long_clips[:20], "contiguous_runs": contiguous_runs[:20], "short_forward_skips": short_skips[:20], "stats": cut_stats},
+                f"{len(long_clips)} clip(s) >= {MAX_CLIP_S}s, {len(contiguous_runs)} contiguous same-source run(s) >= {MAX_CLIP_S}s",
+                {"long_clips": long_clips[:20], "contiguous_runs": contiguous_runs[:20], "stats": cut_stats},
             )
         else:
             checks["copyright_cut_safety"] = _entry(

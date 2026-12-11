@@ -2,7 +2,7 @@
 
 check.py audits our own timeline.json. When the final cut is edited in CapCut, run this on the
 draft's draft_content.json to apply the same rules to what will actually ship:
-clips < MAX_CLIP_S (2-second rule), forward same-source skips >= 3.0 s, no reused source intervals.
+clips < MAX_CLIP_S (2-second rule, near-continuous pieces counted as one), no reused source intervals.
 It also warns (without failing) about possible same-shot rewinds: a clip that jumps back into footage a
 clip just before it showed, so the viewer sees the same shot twice. Give the film's shot cuts with
 --cuts (e.g. the project's media/scene_cuts.json) to drop pairs that sit in different shots.
@@ -29,7 +29,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from check import MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips, _check_rewinds, _check_short_forward_skips, _load_cuts  # noqa: E402
+from check import MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips, _check_rewinds, _load_cuts  # noqa: E402
 
 _US = 1_000_000
 
@@ -127,24 +127,23 @@ def main() -> int:
         spans = mapped
     by_id = {s["id"]: s for s in spans}
     long_clips, runs, stats = _check_copyright_cuts(spans)
-    skips = _check_short_forward_skips(spans)
     dups = _check_duplicate_clips(spans)
     rewinds = _check_rewinds(spans, _load_cuts(args.cuts) if args.cuts else None)  # warning only
-    ok = not (long_clips or runs or skips or dups)
+    ok = not (long_clips or runs or dups)
 
     if args.json:
         print(json.dumps({"pass": ok, "clips": len(spans), "stats": stats, "long_clips": long_clips,
-                          "contiguous_runs": runs, "short_forward_skips": skips, "duplicates": dups,
+                          "contiguous_runs": runs, "duplicates": dups,
                           "possible_rewinds": rewinds, "topaz_swaps": swaps}, indent=2))
         return 0 if ok else 1
 
     end = spans[-1]["timeline_start"] + spans[-1]["duration"] if spans else 0.0
-    print(f"{len(spans)} clips, {end:.2f} s. Ceiling < {MAX_CLIP_S} s, forward skip >= 3.0 s.")
+    print(f"{len(spans)} clips, {end:.2f} s. Ceiling < {MAX_CLIP_S} s.")
     for c in long_clips:
         s = by_id[c["id"]]
         print(f"  LONG  {c['id']:>5} at {_tc(s['timeline_start'])}: {max(c['src_duration_s'], c['timeline_duration_s']):.2f} s")
-    for k in skips:
-        print(f"  SKIP  {k['a_id']:>5} -> {k['b_id']:<5} at {_tc(by_id[k['b_id']]['timeline_start'])}: {k['skip_s']:.3f} s skipped")
+    for r in runs:
+        print(f"  RUN   {' '.join(r['ids'])}: {r['run_src_s']:.2f} s of near-continuous source")
     for d in dups:
         print(f"  DUP   {d.get('a_id')} / {d.get('b_id')}")
     for r in rewinds:
@@ -162,7 +161,7 @@ def main() -> int:
             else:
                 print(f"  {w['id']:>5} at {_tc(w['timeline_start'])}: new footage, keep from the film")
     print(f"{'PASS' if ok else 'FAIL'}: {len(long_clips)} long clip(s), {len(runs)} contiguous run(s), "
-          f"{len(skips)} short forward skip(s), {len(dups)} reused interval(s)")
+          f"{len(dups)} reused interval(s)")
     return 0 if ok else 1
 
 
