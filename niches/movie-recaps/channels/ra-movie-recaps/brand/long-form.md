@@ -3,7 +3,7 @@
 **Who reads this:** every agent or editor making a long-form 16:9 recap or its thumbnail in this workspace.
 **What it is:** our channel's own look, sound and identity. The *craft* (scripts, titles, thumbnails, description and tags, editing, audio) comes from the niche's `movie-recaps-longform` playbook ([SKILL.md](../../../../../.agents/skills/movie-recaps-longform/SKILL.md)), which was measured from Movie Recaps (`@movierecapsofficial`). This file sets the brand tokens that skill points to, and records where we deliberately differ from the competitor.
 
-**Precedence:** [COPYRIGHT_SAFETY.md](../../../COPYRIGHT_SAFETY.md) / [AGENTS.md](../../../../../AGENTS.md) > this file > the playbook. Vertical Shorts are out of scope: see [short-form.md](short-form.md).
+**Precedence:** [COPYRIGHT_SAFETY.md](../../../COPYRIGHT_SAFETY.md) / [AGENTS.md](../../../../../AGENTS.md) > this file > the playbook. Shorts are out of scope: see [short-form.md](short-form.md).
 
 > **Channel:** Ra Movie Recaps. Reusable brand assets live in [assets/](assets/) (`watermark.png`, `end_card.png`).
 
@@ -15,7 +15,7 @@
 
 What makes us *us* rather than a Movie Recaps clone:
 
-1. **Script voice: Movie Recaps' style for now (user decision, 2026-12-03).** Write long-form scripts in the `movie-recaps-longform` playbook's native voice (scripts reference). Ra's own voice, including "The Spotter" persona and its dry-humor beats, is **retired** until the user designs a new one. Gate 1 still applies: every video carries a thesis and about one commentary beat per 60 s (rulebook G1.1/G1.2), written as calm narrator analysis in the same voice, not jokes.
+1. **Script voice: Movie Recaps' style for now (user decision, 2026-12-03).** Write long-form scripts in the `movie-recaps-longform` playbook's native voice (scripts reference). Ra has no voice of its own until the user designs one. Gate 1 still applies: every video carries a thesis and about one commentary beat per 60 s (rulebook G1.1/G1.2), written as calm narrator analysis in the same voice, not jokes.
 2. **Our own identity elements:** name, watermark, end card, chapter cards, accent color and music bed. Never reuse the competitor's watermark text, end-card asset, outro audio, or music loop.
 
 ---
@@ -37,19 +37,18 @@ Footage keeps its native grade: no channel LUT, grain or vignette. Thumbnail pal
 
 | Role | Font (fallback) | Weight / style | Size @1080p | Color |
 |---|---|---|---|---|
-| ~~Intro title card~~ | Removed (user decision, 2026-12-09: no film name anywhere in the video) | | | |
 | Character name tag | **Inter** (Arial) | SemiBold, Title Case | 52 px | `paper` + 2–3 px `ink` outline + soft `shadow` drop shadow, no box |
 | Watermark | **Georgia** (Times New Roman) | Regular | 30 px | `paper` at 18% opacity |
 | Chapter card | **Cormorant Garamond** + **Cormorant SC** + **Inter** | Overline / act label: Inter Medium (30 px / 26 px); numeral: Cormorant SC SemiBold (96 px); title: Cormorant Garamond SemiBold (188 px; 156 px for titles > 13 chars) | `ember` / `paper` |
 | End card | **Georgia** | Wordmark Regular caps; CTA Bold caps | 90 px | `paper` |
 
-**How we build text (user decision, 2026-12-09):** chapter cards and name tags are animated in **Remotion** (`brand/motion/`), with fonts bundled from `@fontsource` packages so nothing has to be installed. Chapter cards render as opaque clips; name tags render as transparent overlays (ProRes 4444 with alpha). The user replaced the Pillow PNGs (Georgia / Arial) because they looked bad, and **locked in Font Set A (`Cormorant Garamond / Cormorant SC + Inter`)** from the Remotion previews on 2026-12-09. Edge of Tomorrow used Arial (Inter wasn't installed).
+**How we build text (user decision, 2026-12-09):** chapter cards and name tags are animated in **Remotion** (`brand/motion/`), with fonts bundled from `@fontsource` packages so nothing has to be installed. Chapter cards render as opaque clips; name tags render as transparent overlays (ProRes 4444 with alpha). The fonts are locked: **Cormorant Garamond / Cormorant SC + Inter**.
 
 ---
 
 ## 4. Identity Elements
 
-### 4.1 Intro title card: removed
+### 4.1 Opening: no title card
 User decision, 2026-12-09: **the film's name appears nowhere in the video** (no title card, no on-screen title text). The video opens with a ~0.75 s fade from black straight into the hook. **No logo bumper or channel intro.**
 
 ### 4.2 Character name tags
@@ -75,7 +74,7 @@ Pre-rendered once and reused: [`assets/end_card.png`](assets/end_card.png), plus
 
 ## 5. Editing Signature
 
-Follow the playbook's visual-editing reference (§2–3) except for these brand decisions. How footage is chosen, reused, ordered and slowed is in [EDITING_RULES.md](../EDITING_RULES.md), which replaces the 2026-12-09 "Movie Recaps' style exactly" decision (user decision, 2026-12-10).
+Follow the playbook's visual-editing reference (§2–3) except for these brand decisions. How footage is chosen, reused, ordered and slowed is in [EDITING_RULES.md](../EDITING_RULES.md) (user decision, 2026-12-10).
 
 - **Rhythm:** median shot 1.5 s; hook 40–48 cuts/min, body 35–39; lengths vary inside the 2-second ceiling.
 - **Transitions:** ~75–80% direct cuts and ~20–25% plain linear dissolves of 4–5 frames, mid-scene and mid-sentence; fades only at open, act breaks and end card.
@@ -89,7 +88,7 @@ Follow the playbook's visual-editing reference (§2–3) except for these brand 
 
 The competitor runs ~100% raw footage. We do the same, inside the cutting limits in [policies/copyright-core.md](../../../../../policies/copyright-core.md).
 
-- **Shot order:** follows the narration, not the film (EDITING_RULES.md §5). (The shuffled-order rule G2.3 and the footage-density rule G2.4 were dropped on 2026-12-09.)
+- **Shot order:** follows the narration, not the film (EDITING_RULES.md §5).
 - **Freeze frames are not used** (the user rejected them).
 - **H7 / Gate 1 commentary:** required. The minimalist look must never become a pure retelling.
 
@@ -106,7 +105,7 @@ The competitor runs ~100% raw footage. We do the same, inside the cutting limits
 | SFX | **Chapter-card transition stings only** (locally synthesized, vocal-band 1–3 kHz scooped, tucked ~14–18 dB under narration; user decision, 2026-12-09). **None** over film footage |
 | Master | **−14 LUFS integrated, −1.5 dBTP, LRA ≤ 3 LU** |
 
-**Why −14 LUFS and not the competitor's −18:** YouTube turns loud videos down to about −14 LUFS but does not turn quiet ones up, so a −18 master plays ~4 dB quieter than the videos around it. −14 is also what `render.py` and rulebook G3.4 target. We keep the competitor's flat, compressed feel (low LRA) and the large voice-to-bed gap. With the voice at about −14 LUFS, the bed sits around −34 to −38 LUFS. That's quieter than G3.4's "about −22 to −28" guide, which is fine because G3.4's goal is voice dominance.
+**Why −14 LUFS and not the competitor's −18:** YouTube turns loud videos down to about −14 LUFS but does not turn quiet ones up, so a −18 master plays ~4 dB quieter than the videos around it. −14 is also what `render.py` targets. We keep the competitor's flat, compressed feel (low LRA) and the large voice-to-bed gap. With the voice at about −14 LUFS, the bed sits around −34 to −38 LUFS.
 
 ### `timeline.json` defaults for long-form
 

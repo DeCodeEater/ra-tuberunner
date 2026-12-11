@@ -216,7 +216,7 @@ def _check_rewinds(
 
     The copyright rules allow backward jumps, but splitting a long clip as "later half, then earlier half"
     plays the same shot twice on screen (John Carter Short, user report 2026-12-05). Fix by trimming the
-    clip, using two forward pieces >= 3.0 s apart, or cutting to a different shot.
+    clip, using two forward pieces >= 1.0 s apart, or cutting to a different shot.
 
     cuts: the film's shot-cut times (source seconds). Without them, a pair within `window` clips is reported
     when the later clip jumps back <= REWIND_MAX_BACK_S and ends within REWIND_NEAR_S of where the earlier

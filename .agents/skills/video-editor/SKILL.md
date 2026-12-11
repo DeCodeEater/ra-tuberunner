@@ -6,7 +6,7 @@ description: The workspace's editing tools - copyright checks on the ChatCut tim
 
 # Video Editor: tools for the cut and its checks
 
-> Adapted from the `video-recap` skill by PiteChen (Zen Story AI), MIT-licensed: see [LICENSE](LICENSE). Renamed in this workspace on 2026-12-03. On 2026-12-09 the upstream tools we never used were removed (`plan.py`, `dashboard.py`, `library.py`, `export_jianying.py`, `packaging.py`, `transcribe.py`, and their references and assets); they are in git history before that date.
+> Adapted from the `video-recap` skill by PiteChen (Zen Story AI), MIT-licensed: see [LICENSE](LICENSE). Renamed in this workspace on 2026-12-03.
 
 **This skill is a toolbox, not a workflow.** The order of work, who owns each step and how the cut gets made come from the channel's `CHANNEL.md` (Ra: "How we edit" and the two orders of work). In short: Gemini watches the footage and picks shots, Claude places the cut in ChatCut and runs the checks, and the user approves the hook and makes the picture pass. Claude doesn't pick shots from contact sheets (AGENTS.md handoff rule 5), and film subtitles come from OpenSubtitles (`tools/subtitles/`), not from transcription.
 

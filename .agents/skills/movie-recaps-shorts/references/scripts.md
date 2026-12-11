@@ -217,7 +217,7 @@ Rules:
 
 ## 11. Title formulas
 
-> Quick formulas from the script corpus. To write and score titles, follow the workflow, rubric and output format in [titles.md](titles.md) §10. Corrected 2026-12-03 per [titles.md](titles.md) §9.
+> Quick formulas from the script corpus. To write and score titles, follow the workflow, rubric and output format in [titles.md](titles.md) §10.
 
 A Shorts title is a **movie-poster tagline**, not a plot summary:
 

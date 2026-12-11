@@ -1,11 +1,9 @@
-# Title System Research & Skill Blueprint: Yandou Stories (烟斗侃故事)
+# Shorts Titles: Yandou Stories (烟斗侃故事)
 
 > Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 2-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
 
-> **How to read this file:** Gemini wrote it (2026-12-03) as a blueprint for a separate Yandou Shorts title skill. This file now *is* that content, as the titles reference of the `movie-recaps-shorts` playbook. Wherever it proposes `ra-shorts-title-style`, read "this playbook's titles reference".
-
 **Channel:** https://www.youtube.com/@Yandou-stories
-**Audience:** Claude Code agents creating a dedicated Yandou Shorts title skill (e.g. `.agents/skills/ra-shorts-title-style/SKILL.md`) and updating `.agents/skills/movie-recaps-shorts/references/scripts.md` §11.
+**Audience:** agents writing or scoring Shorts titles. The workflow and rubric are in §10.
 **Scope:** Full title reverse-engineering (structure, length, archetypes, casing, punctuation, hashtags, POV, tense, IP naming, chronological evolution, performance lifts, and title-description-hook-thumbnail division of labor). Visual editing and thumbnail forensics are covered separately in [visual-editing.md](visual-editing.md); script narration craft is in [scripts.md](scripts.md).
 
 ---
@@ -340,24 +338,11 @@ All comparisons below are restricted to mature Era 3–4 uploads (`n=76`, upload
 
 ---
 
-## 9. Reconciling Existing Skill (`movie-recaps-shorts/references/scripts.md` §11)
+## 10. Title Workflow and Rubric
 
-When Claude creates the new dedicated Yandou title skill, **four discrepancies** in `.agents/skills/movie-recaps-shorts/references/scripts.md` §11 (lines 182–197) should be updated (and §11 can delegate to the new title skill):
+For Shorts only. For 16:9 long-form titles, use the `movie-recaps-longform` titles reference.
 
-1. **Outdated hashtag rule:** §11 currently states *"The competitor appends `#movie #film #movieclips #shorts #4k`"* and hardcodes a `HASHTAGS` block in §13. **Update:** Since `2026-10-21` (`r015–r001`), Yandou dropped hashtags from titles and descriptions completely; default to **zero hashtags** (keep legacy hashtags only as an explicit opt-in if the user requests them).
-2. **Inverted beat-count claim:** §11 says *"usually two beats."* **Correction:** In Modern Mature (`r005–r080`), **69.7% are 1-beat** and **27.6% are 2-beat** (Viral 18: **66.7% 1-beat**, **27.8% 2-beat**, **5.6% 3-beat**).
-3. **Missing length, period, and IP rules:** §11 omits the **5–8 word / 26–45 char sweet spot** (hard cap 55c), the **Era 4 period rule** (no trailing period on 1-beat Title Case; keep period on 2-beat/Sentence-case), and the **zero-IP-name default**.
-4. **Missing companion description spec:** §11 omits the exact `Film Title (Year)\n2–4 sentence synopsis` description format that makes film-free titles work for search and viewer satisfaction.
-
----
-
-## 10. Blueprint for Claude: Specification for the New Yandou Title Skill
-
-### Recommended Skill Identity & Boundaries
-- **Suggested path & name:** `.agents/skills/ra-shorts-title-style/SKILL.md` (`name: ra-shorts-title-style`), paralleling `.agents/skills/movie-recaps-longform/references/titles.md`.
-- **Trigger description:** Use when writing, rewriting, brainstorming, or scoring **YouTube Shorts** movie-recap titles (and companion descriptions) in the style of Yandou Stories (`@Yandou-stories`). Never invoke for 16:9 long-form Movie Recaps titles (use `movie-recaps-longform` titles reference instead).
-
-### Recommended Skill Workflow (5 Steps)
+### Workflow (5 Steps)
 1. **Extract 5 Segment Ingredients** (from the script, `BRIEF.md`, or scene summary):
    - *Underdog / Protagonist archetype* (role, never character name unless iconic combat matchup)
    - *Overwhelming threat / scale* (army, god, planet, monster, cursed object)
@@ -389,7 +374,7 @@ When Claude creates the new dedicated Yandou title skill, **four discrepancies**
    9. **Zero ending spoiler** (frames the conflict, rule, or setup without giving away the resolution).
    10. **Deadpan cinematic tone** (mythic/action/thriller gravity; zero melodrama, slapstick, emojis, or clickbait hype).
 
-### Recommended Skill Output Format
+### Output Format
 ```text
 RECOMMENDED TOP PICK
 - Title: <winning title> (<Nw> / <Nc>, <Archetype>, Score: <X>/10)

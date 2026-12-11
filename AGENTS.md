@@ -20,8 +20,8 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 
 [policies/copyright-core.md](policies/copyright-core.md) holds the cutting rules for any video that uses third-party footage or audio. Read it before cutting. The summary:
 
-- **No single uninterrupted source clip (video or source audio) may play for 2.0 s or longer** (the 2-second rule; lowered from 5.0 s on 2026-12-05). Only Ra Movie Recaps long-form may go over, for picture clips the user approved one by one (2026-12-10).
-- There is no minimum skip between clips from the same source (the 3-second forward skip was removed on 2026-12-11), but clips less than 1.0 s apart in the source count as one clip under the 2-second rule.
+- **No single uninterrupted source clip (video or source audio) may play for 2.0 s or longer** (the 2-second rule). Only Ra Movie Recaps long-form may go over, for picture clips the user approved one by one (2026-12-10).
+- There is no minimum skip between clips from the same source, but clips less than 1.0 s apart in the source count as one clip under the 2-second rule.
 - `chatcut_check.py` must pass on the ChatCut timeline (`check.py` on a `timeline.json`), and the final export must clear YouTube's Checks as a Private upload before it goes public.
 
 Niche rulebooks add gates on top. If any two rules disagree, the stricter one wins. A channel's `CHANNEL.md` records any target it relaxes, and never relaxes the 2-second ceiling beyond the approved clips above.

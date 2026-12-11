@@ -1,6 +1,6 @@
 # Cutting Craft That Holds in Every Format
 
-Format-specific style (rhythm, transitions, captions, mix) lives in the niche playbooks and the channel's brand files. The cutting numbers live in [policies/copyright-core.md](../../../../policies/copyright-core.md). This file holds only what applies everywhere. (Trimmed 2026-12-09: the upstream drama-recap defaults, such as original-dialogue blocks, an 18 dB bed and burned-in subtitles, conflicted with both of our formats.)
+Format-specific style (rhythm, transitions, captions, mix) lives in the niche playbooks and the channel's brand files. The cutting numbers live in [policies/copyright-core.md](../../../../policies/copyright-core.md). This file holds only what applies everywhere.
 
 ## Picture
 

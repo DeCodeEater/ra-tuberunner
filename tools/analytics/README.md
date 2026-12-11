@@ -1,7 +1,7 @@
 # Channel analytics (`youtube_analytics.py`)
 
 **Who reads this:** whoever pulls our channels' YouTube numbers or writes a post-mortem (the user, Claude, Gemini).
-**What it does:** logs in to our own channels (read-only), saves views, watch time, retention curves, traffic sources and thumbnail CTR, and writes a per-video `POSTMORTEM.md` that maps each retention drop to the line on screen in the final CapCut cut.
+**What it does:** logs in to our own channels (read-only), saves views, watch time, retention curves, traffic sources and thumbnail CTR, and writes a per-video `POSTMORTEM.md` that maps each retention drop to the line on screen.
 
 It costs nothing. The Google Cloud project is **Ra Tuberunner** and stays in **Testing** mode: the login expires every 7 days, and the next command just opens the browser to log in again.
 

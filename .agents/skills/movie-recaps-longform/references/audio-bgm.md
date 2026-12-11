@@ -10,14 +10,14 @@
 
 | Item | Competitor | Our rule |
 |---|---|---|
-| Original movie audio | ~0%: muted, with one 0.55 s actor line found in 9 videos checked (`peGehvK_AaM` 168 s) [observed + measured, 2026-12-10] | **0%**: no `orig` clips; all film audio muted (rulebook H5, memory) |
+| Original movie audio | ~0%: muted, with one 0.55 s actor line found in 9 videos checked (`peGehvK_AaM` 168 s) [observed + measured, 2026-12-10] | **0%**: no `orig` clips; all film audio muted (rulebook H5) |
 | Narration | Center mono, 62–65% speech duty cycle | Same. Pauses ~0.5 s median, **never a silence ≥ 1.0 s** |
 | Music | One dark-ambient, non-percussive synth drone, looped for the whole video | One **owned/licensed** dark-ambient bed per video (log license, G3.3). No drums, no melody hooks, no track swaps between acts |
 | Bed level | Static ~24 dB under the voice, ~0.5 dB ducking | Static **20–24 dB under the voice**, little or no ducking. Scoop the bed's 800–3000 Hz band so it never masks speech |
 | SFX | None | **None**: no whooshes, risers, hits, or clicks |
 | Loudness | −18 LUFS, LRA 1.7 LU, −6 dBTP | **brand/long-form.md §7** (we master to −14 LUFS; see why there) |
 
-Narration pacing (chain ~0.25 s when a thought continues, ~0.85 s pause after big moments) follows the user's existing recap rules.
+Narration pacing (chain ~0.25 s when a thought continues, ~0.85 s pause after big moments) is set in the brand file (Ra: `brand/long-form.md` §7).
 
 ---
 

@@ -6,7 +6,7 @@
 
 > Part of the `movie-recaps-longform` playbook.
 >
-> **This file copies Movie Recaps' current (2025–26) style exactly** (user decision, 2026-12-09). It no longer builds our copyright limits into its targets, because those limits were assumptions we haven't tested. **The copyright rules still apply to every project:** [policies/copyright-core.md](../../../../policies/copyright-core.md) (2-second clips) and the niche rulebook. Precedence stays: copyright rules > the channel's own files (Ra: `EDITING_RULES.md` and `brand/long-form.md`) > this file.
+> **This file describes Movie Recaps' current (2025–26) style,** so its targets don't include our copyright limits. **The copyright rules still apply to every project:** [policies/copyright-core.md](../../../../policies/copyright-core.md) (2-second clips) and the niche rulebook. Precedence stays: copyright rules > the channel's own files (Ra: `EDITING_RULES.md` and `brand/long-form.md`) > this file.
 >
 > The earlier copyright-first version is archived: [archive/visual-editing-2026-12-09-copyright-first.md](archive/visual-editing-2026-12-09-copyright-first.md). Section numbers follow the original style guide.
 
@@ -51,7 +51,7 @@ The style changed between eras. Their 2021 videos were 98.9% hard cuts with no d
 - **No A-roll, no facecam, no stock B-roll, no memes, no UI pop-ups.** The canvas is film footage plus the brand text elements.
 - **Keep the native aspect ratio.** Scope films keep their own pure `#000000` bars, whatever the film's ratio (`2.39:1` on 7 of 10 measured, about 138 px top and bottom at 1080p; `2.35:1` gives 132 px) [measured, rechecked 2026-12-09]. Never crop scope to fill 16:9 and never use blurred sidebars.
 - **No global LUT, no added grain or vignette.** Leave each film's grade alone.
-- **No artificial zoom keyframes, no mirroring, native `1.00×` speed.** (Rulebook G2.5 allows moving zooms for polish; the brand look doesn't use them. Mirroring is allowed only for eyeline continuity.)
+- **No artificial zoom keyframes, no mirroring, native `1.00×` speed.**
 - **No freeze frames** (the user rejected them).
 
 ### 2.4 Censorship FX (monetization safety)

@@ -93,7 +93,7 @@ ffmpeg -hide_banner -encoders | grep -E "libx264|libvpx-vp9"
 - `numpy`: audio analysis in `analyze_audio_bgm.py`
 - `pytest` (dev): the test suite
 
-Always run scripts through `uv run ...` so they use `.venv`. Note that `uv sync` removes any package in `.venv` that isn't in `pyproject.toml`, so install extras (like Whisper below) **after** syncing, and again after any later `uv sync`.
+Always run scripts through `uv run ...` so they use `.venv`.
 
 ### 3. Optional (by feature)
 
@@ -124,11 +124,11 @@ Developed and tested on Windows 11. macOS and Linux should work for the core scr
 git clone https://github.com/DeCodeEater/ra-tuberunner.git
 cd ra-tuberunner
 uv sync                      # creates .venv with Python 3.13 and all Python deps
-cp .env.example .env         # optional: only for cloud TTS/ASR
+cp .env.example .env         # optional: API keys (see below)
 uv run pytest                # sanity check
 ```
 
-To regenerate the competitor transcripts the `movie-recaps-shorts` scripts reference skill learns from (they are not included in the repo), run:
+To regenerate the competitor transcripts behind the `movie-recaps-shorts` scripts reference (they are not included in the repo), run:
 
 ```bash
 uv run python tools/research/fetch_competitor_scripts.py   # -> niches/movie-recaps/research/scripts/
@@ -209,7 +209,7 @@ uv run python $S/chatcut_check.py <ChatCut projectId>      # copyright rules on 
 
 ## Copyright-safe cutting rules
 
-Every cut must keep each uninterrupted source clip **under 2 seconds** (Ra long-form: unless the user approved that clip) and aim for about 1.5-second cuts overall. `chatcut_check.py` (ChatCut timelines) and `check.py` (`timeline.json`) enforce this, and every final export goes through YouTube's Checks as a Private upload before it is published. See [policies/copyright-core.md](policies/copyright-core.md); each channel's `COPYRIGHT_SAFETY.md` adds its own gates.
+Every cut must keep each uninterrupted source clip **under 2 seconds** (Ra long-form: unless the user approved that clip) and aim for about 1.5-second cuts overall. `chatcut_check.py` (ChatCut timelines) and `check.py` (`timeline.json`) enforce this, and every final export goes through YouTube's Checks as a Private upload before it is published. See [policies/copyright-core.md](policies/copyright-core.md); each niche's `COPYRIGHT_SAFETY.md` adds its own gates.
 
 These rules reduce automated Content ID matches. They are not legal advice and don't make any use of copyrighted footage automatically fair use.
 

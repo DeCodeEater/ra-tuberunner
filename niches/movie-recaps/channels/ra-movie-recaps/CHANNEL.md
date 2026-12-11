@@ -55,17 +55,17 @@ The `movie-recaps-shorts` playbook (measured from Yandou) is the complete editin
 
 ### Long-form
 
-Read [EDITING_RULES.md](EDITING_RULES.md) and [brand/long-form.md](brand/long-form.md), and use the `movie-recaps-longform` playbook for the craft. The Next Prime Recap thumbnail guide is retired; don't recreate it.
+Read [EDITING_RULES.md](EDITING_RULES.md) and [brand/long-form.md](brand/long-form.md), and use the `movie-recaps-longform` playbook for the craft.
 
 ### Script voice (user decision, 2026-12-03)
 
-Ra has no script voice of its own for now. Shorts follow Yandou's voice, long-form follows Movie Recaps' voice (each playbook's scripts reference). The Spotter persona is retired. Gate 1 commentary is still required, written in the competitor's own voice.
+Ra has no script voice of its own for now. Shorts follow Yandou's voice, long-form follows Movie Recaps' voice (each playbook's scripts reference). Gate 1 commentary is still required, written in the competitor's own voice.
 
 ## How we edit (user decision, 2026-12-09)
 
 These apply to both formats.
 
-1. **ChatCut is the editor of record.** The cut lives in a ChatCut desktop project, and what ships is exported from it. CapCut is no longer part of the chain (`capcut_check.py` stays for old drafts). How agents place clips: [chatcut notes in AGENTS.md](../../../../AGENTS.md#editing-in-chatcut).
+1. **ChatCut is the editor of record.** The cut lives in a ChatCut desktop project, and what ships is exported from it. How agents place clips: [chatcut notes in AGENTS.md](../../../../AGENTS.md#editing-in-chatcut).
 2. **Shots are picked by what they show.** Every clip shows what its line says while it's said: the named character, the place or the action, never a shot picked by film position alone. Gemini watches and writes ranked picks for each line (`media/shot_picks.tsv`), and the cut builder takes candidates only from them.
    - **Long-form:** [EDITING_RULES.md](EDITING_RULES.md) sets how footage is found, reused, ordered and joined, and what needs the user's approval (user decision, 2026-12-10).
    - **Shorts:** if no such shot is left, use the closest shot from the same scene, never one from another scene. A line with no usable shot gets rewritten.

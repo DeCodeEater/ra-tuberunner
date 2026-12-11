@@ -1,8 +1,8 @@
 # Wipe captions
 
-Yandou-style captions for Ra Shorts at 1080×1080. **The default is After Effects 2023** (user decision, 2026-12-08). `ae/ra_wipe_captions.jsx` turns a `captions.json` into live, editable text layers over the CapCut export, and the final `.mp4` comes out of AE's Render Queue. The older Remotion renderer, which burns a transparent overlay `.mov` for CapCut, is kept as a fallback (see the end of this file).
+Yandou-style captions for Ra Shorts at 1080×1080. **The default is After Effects 2023** (user decision, 2026-12-08). `ae/ra_wipe_captions.jsx` turns a `captions.json` into live, editable text layers over the ChatCut export, and the final `.mp4` comes out of AE's Render Queue. The older Remotion renderer, which burns a transparent overlay `.mov`, is kept as a fallback (see the end of this file).
 
-Ra's caption look is recorded in [brand/short-form.md](../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md); the order of work is in that channel's `CHANNEL.md` ("New Short", steps 6, 9, 10). Calibration studies:
+Ra's caption look is recorded in [brand/short-form.md](../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md); the order of work is in that channel's `CHANNEL.md` ("New Short", steps 8, 9, 11). Calibration studies:
 
 - `niches/movie-recaps/research/2026-12-05-yandou-caption-calibration/`: the geometry, measured from Yandou's 1080p frames.
 - `niches/movie-recaps/research/2026-12-08-ae-caption-calibration/`: AE against Remotion, and the approved grey glow.

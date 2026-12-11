@@ -168,7 +168,7 @@ Use numbers in four proven ways:
 
 ## 7. Title-to-Thumbnail Pairing
 
-Movie Recaps titles are pure narrative premises with zero film names; paired with a **text-free visual-hook thumbnail** (see `.agents/skills/movie-recaps-longform/SKILL.md` §5 and [brand/long-form.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)), the title and thumbnail form a two-part curiosity gap:
+Movie Recaps titles are pure narrative premises with zero film names; paired with a **text-free visual-hook thumbnail** (see [thumbnails.md](thumbnails.md) and [brand/long-form.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)), the title and thumbnail form a two-part curiosity gap:
 
 - **Division of labor:**
   - **Thumbnail:** Shows the *visual anomaly, emotional shock, or impossible confrontation* with **zero text**.
