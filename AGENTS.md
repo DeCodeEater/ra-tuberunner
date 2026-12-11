@@ -63,6 +63,8 @@ The user splits work between Claude (Claude Code) and Gemini (Antigravity). Both
 
 **Long-form edits can also go to one agent** (user decision, 2026-12-11): [`longform-editor`](.agents/agents/longform-editor.md), a custom agent in Antigravity. On a project the user gives it, it covers both agents' editing steps in CHANNEL.md (shot picks, hook, rough cut, checks, the one watch), and the lanes above don't block it. Claude still runs `chatcut_check.py` once on the final timeline before export.
 
+**Two more agents cover the steps before the edit** (user decision, 2026-12-11): [`film-watcher`](.agents/agents/film-watcher.md) (Gemini, in Antigravity) watches the film and writes `WATCH.md` and the film log, and [`script-checker`](.claude/agents/script-checker.md) (Claude Code, read-only) checks a finished script once before the user sees it.
+
 Handoff rules:
 
 1. **One owner per file at a time.** Don't edit a file the other agent is working on. If the work overlaps, use separate git branches.
@@ -100,7 +102,8 @@ ChatCut (desktop app, `chatcut_desktop` MCP tools) is the editor of record (user
 | `policies/` | Rules shared by every niche and channel |
 | `tools/research/` | Competitor fetchers, plus `gemini_watch.py` (asks Gemini about a public YouTube video by URL, no download; needs `GEMINI_API_KEY`, run with `--env-file .env`). Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
 | `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`, `documentary-longform`, `documentary-shorts`), and dossier production skills (`dossier-*`) |
-| `.agents/agents/` | Custom Antigravity agents, one `.md` file each: `longform-editor` |
+| `.agents/agents/` | Custom Antigravity agents, one `.md` file each: `longform-editor`, `film-watcher` |
+| `.claude/agents/` | Custom Claude Code agents: `script-checker` |
 | `tools/subtitles/` | `opensubtitles.py` downloads film subtitles from OpenSubtitles, our subtitle source: `uv run --env-file .env python tools/subtitles/opensubtitles.py download "<title>" --year <y> --video <film> --out <project>/media/transcript.srt`. Setup and ranking: [tools/subtitles/README.md](tools/subtitles/README.md) |
 | `tools/analytics/` | Our own channels' YouTube analytics (read-only): `youtube_analytics.py` pulls views, retention, traffic and CTR into each channel's `analytics/` (gitignored) and writes a project's `POSTMORTEM.md`. Setup and routine: [tools/analytics/README.md](tools/analytics/README.md) |
 | `tools/captions/` | Shorts captions: the After Effects script `ae/ra_wipe_captions.jsx` (the default) and a Remotion fallback. [tools/captions/README.md](tools/captions/README.md) |

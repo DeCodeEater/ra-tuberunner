@@ -79,8 +79,8 @@ User decisions, 2026-12-03 and 2026-12-09. Owners follow the AGENTS.md lanes.
 
 1. **Pick the film and run Gate 0** [Claude]. Release window, studio risk tier, trailer inventory (G0.1–G0.3). `tools/research/discover_movies.py` finds candidates (`discover`), checks named titles (`lookup`) or a local folder (`scan`); confirm its tier by hand. Measure keyframe brightness and say how dark the film is: the user drops mostly-dark films and segments (Pitch Black, 2026-12-08). Write `BRIEF.md`.
 2. **Plan the working title and thumbnail concept together** [Claude, user approves]. The title is a one-sentence premise with no film name, for example *"Soldier Is Forced to Relive the Same Deadly Battle Every Time He Dies"*. The hook (first 30–60 s) pays it off straight away; the thumbnail shows something the title doesn't say (brand/long-form.md §8). Record both in `BRIEF.md`.
-3. **Watch the film** [Gemini]. `WATCH.md`: beat log and trailer shots. `media/film_log.tsv`: every scene and usable shot, so footage can be searched across the whole film (EDITING_RULES.md §8).
-4. **Write the script** [Claude, user approves]. Movie Recaps' voice, against the working title, from `WATCH.md` and the subtitles. Gate 1 in `SCRIPT.md`.
+3. **Watch the film** [Gemini, with the `film-watcher` agent]. `WATCH.md`: beat log and trailer shots. `media/film_log.tsv`: every scene and usable shot, so footage can be searched across the whole film (EDITING_RULES.md §8).
+4. **Write the script** [Claude, user approves]. Movie Recaps' voice, against the working title, from `WATCH.md` and the subtitles. Gate 1 in `SCRIPT.md`. Run the `script-checker` agent once on the finished draft and fix what it finds before the user reads it.
 5. **Finalize the title** [Claude]. Rewrite it if the script found a sharper hook, and score it ([titles.md](../../../../.agents/skills/movie-recaps-longform/references/titles.md) §8: 11–17 words, 65–90 characters, Title Case, no colons or question marks). Log it in `PROMO.md` with G1.8.
 6. **Voice and music.** Voiceover: Fish TTS with the channel narrator voice, measured per line. BGM [user]: Google Flow Music, own or licensed (G3.3). Notes go in `EDIT_PLAN.md`.
 7. **Shot picks** [Gemini]. Ranked picks for every line of the video to `media/shot_picks.tsv` (EDITING_RULES.md §8). Claude sends the user one list of anything that needs approval (§9).
@@ -98,8 +98,8 @@ User decisions, 2026-12-06 and 2026-12-09. Owners follow the AGENTS.md lanes.
 
 1. **Pick the film and run Gate 0** [Claude]. `discover_movies.py lookup`, tier confirmed by hand. Write `BRIEF.md`: source file and specs, subtitle file (check it lines up), Gate 0.
 2. **Pick the segment** [Claude proposes 2–4 with one-line hooks (scripts reference §12, step 1), user picks]. Record it in `BRIEF.md`.
-3. **Watch the segment** [Gemini]. `WATCH.md`: beat log and trailer shots.
-4. **Write the script** [Claude, user approves]. Yandou's voice ([scripts.md](../../../../.agents/skills/movie-recaps-shorts/references/scripts.md)), from `WATCH.md` and the segment's subtitles. Gate 1, the playbook self-check and working titles in `SCRIPT.md`. **Nothing else is made until the user approves the script.**
+3. **Watch the segment** [Gemini, with the `film-watcher` agent]. `WATCH.md`: beat log and trailer shots.
+4. **Write the script** [Claude, user approves]. Yandou's voice ([scripts.md](../../../../.agents/skills/movie-recaps-shorts/references/scripts.md)), from `WATCH.md` and the segment's subtitles. Gate 1, the playbook self-check and working titles in `SCRIPT.md`. Run the `script-checker` agent once on the finished draft and fix what it finds before the user reads it. **Nothing else is made until the user approves the script.**
 5. **Voice and music.** Voiceover [Gemini]: the channel's Fish voice and settings, logged in `EDIT_PLAN.md`. BGM [user]: Google Flow Music, own or licensed (G3.3).
 6. **Shot picks** [Gemini] ("How we edit", 2).
 7. **Hook in ChatCut** [Claude places the first 15 s, user approves] ("How we edit", 3).

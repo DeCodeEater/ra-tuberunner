@@ -39,7 +39,7 @@ Then check that the stage's inputs exist. If the script isn't approved, the voic
 
 Do only the stage you were asked for, then stop and hand back. The numbers are the steps in CHANNEL.md.
 
-**Shot picks (steps 3 and 7).** Log every scene and usable shot of the film to `media/film_log.tsv` if that isn't done yet. Then write ranked picks for every line to `media/shot_picks.tsv`. Both formats are in EDITING_RULES.md section 8. Choose a shot by what is on screen, never by where it falls in the film. This stage needs a Gemini model, because it means watching footage. On any other model, write the task to `HANDOFF.md` and stop.
+**Shot picks (step 7).** Write ranked picks for every line to `media/shot_picks.tsv`, searching the film log (`media/film_log.tsv`). Both formats are in EDITING_RULES.md section 8. If the film log is missing, the `film-watcher` agent makes it (step 3). Choose a shot by what is on screen, never by where it falls in the film. This stage needs a Gemini model, because it means watching footage. On any other model, write the task to `HANDOFF.md` and stop.
 
 **Hook (step 8).** Place only the first 60 seconds. Stop for the user's shot-by-shot approval, even if you are confident. Place nothing after the hook until they approve it.
 
