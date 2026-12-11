@@ -1,6 +1,6 @@
 # Ra Tuberunner
 
-A multi-channel toolkit for researching competitors, then writing, editing and packaging YouTube videos (long-form and Shorts). Work is organized as **niche > channel > format**. A niche holds what its channels share (the copyright rulebook, competitor research). Each channel holds its own brand and projects, split into long-form and Shorts. The research tools and the editing engine are shared.
+A toolkit for researching competitors, then writing, editing and packaging movie-recap YouTube videos (long-form and Shorts). Documentaries live in a separate repo, `ra-tuberunner-documentaries`. Work is organized as **niche > channel > format**. A niche holds what its channels share (the copyright rulebook, competitor research). Each channel holds its own brand and projects, split into long-form and Shorts. The research tools and the editing engine are shared.
 
 ## Layout
 
@@ -15,9 +15,6 @@ tools/captions/                  # Shorts captions (After Effects script, Remoti
   channel-research/              # METHOD: how to research a channel, one guide per area
   movie-recaps-longform/         # PLAYBOOK: what works in long-form movie recaps, one file per area
   movie-recaps-shorts/           # PLAYBOOK: what works in movie-recap Shorts
-  documentary-longform/          # PLAYBOOK: long-form documentary baseline and competitor research
-  documentary-shorts/            # PLAYBOOK: documentary Shorts scaffold
-  dossier-*/                     # PRODUCTION: Remotion archival-dossier script, style, sync, toolkit, pipeline
   video-editor/  video-analyzer/ # edit checks (chatcut_check, check), TTS, renderer; reference-video analysis
 niches/
   movie-recaps/
@@ -30,16 +27,6 @@ niches/
         brand/                   # BRAND: long-form.md, short-form.md (Ra's own choices), assets/
         projects/long/<film>/    # one folder per long-form recap
         projects/shorts/<film>/  # one folder per Short
-  documentary/
-    NICHE.md                     # documentary niche overview and shared tools
-    COPYRIGHT_SAFETY.md          # archival sourcing, AI-visual, and YPP Gate 0-5 checklists
-    WORKFLOW.md                  # 8-stage dossier production workflow and Style Bible
-    _ledger.md                   # anti-template ledger (topics, grammars, seeds, camera paths)
-    engine/                      # Remotion 2D archival-dossier engine
-    tools/                       # setup, voice trim/align, print prep, basemaps, textures, SFX, mix, render
-    examples/_example-ww2/       # calibration reference
-    research/                    # competitor downloads (gitignored)
-    channels/                    # documentary channels (create from ra-movie-recaps template)
 tests/
 ```
 
@@ -59,13 +46,8 @@ Knowledge sits in three layers: **method** (how to research: `channel-research`)
 - **`.agents/skills/channel-research/`** (method): how to research a channel across titles, thumbnails, description and tags, scripts, visual editing, and audio/BGM, and how to write the findings into a niche playbook.
 - **`.agents/skills/movie-recaps-longform/`** (playbook): long-form movie/TV recaps, measured from Movie Recaps (`@movierecapsofficial`). One reference file per area, plus the full forensic visual audit in `references/evidence/`.
 - **`.agents/skills/movie-recaps-shorts/`** (playbook): movie-recap Shorts, measured from 烟斗侃故事 (Yandou Stories). One reference file per area.
-- **`.agents/skills/documentary-longform/` & `documentary-shorts/`** (playbooks) + **`dossier-*`** (`dossier-script`, `dossier-style`, `dossier-voice-sync`, `dossier-creative-toolkit`, `dossier-pipeline`): archival-dossier documentary workflow, Remotion components, voice sync, and build pipeline.
 - **`.agents/skills/video-editor/`**: the edit's tools. `chatcut_check.py` runs the copyright cutting rules on a ChatCut timeline (the editor of record), `check.py` does the same plus render QC on a `timeline.json`, `tts.py` synthesizes and measures narration, and `render.py` is an optional ffmpeg renderer.
 - **`.agents/skills/video-analyzer/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
-
-**Documentary niche** ([NICHE.md](niches/documentary/NICHE.md)):
-
-- **[`WORKFLOW.md`](niches/documentary/WORKFLOW.md)** & **[`COPYRIGHT_SAFETY.md`](niches/documentary/COPYRIGHT_SAFETY.md)**: 8-stage archival-dossier workflow, Style Bible, and documentary Gate 0–5 safety rules, backed by the Remotion engine in `niches/documentary/engine/` and tools in `niches/documentary/tools/`.
 
 **Ra Movie Recaps** ([CHANNEL.md](niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md)):
 

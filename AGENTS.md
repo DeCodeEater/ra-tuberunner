@@ -1,6 +1,8 @@
 # Project Rules
 
-This workspace is a multi-channel YouTube research, scripting and editing toolkit, organized as **niche > channel > format**. A niche (`niches/<niche>/`) holds what its channels share: the copyright rulebook and competitor research. Each channel inside it (`channels/<channel>/`) has its own rules, brand and projects, split into long-form and Shorts. The tools and generic skills are shared across everything.
+This workspace is a **movie-recap** YouTube research, scripting and editing toolkit, organized as **niche > channel > format**. A niche (`niches/<niche>/`) holds what its channels share: the copyright rulebook and competitor research. Each channel inside it (`channels/<channel>/`) has its own rules, brand and projects, split into long-form and Shorts. The tools and generic skills are shared across everything.
+
+Documentaries moved to their own repo, `ra-tuberunner-documentaries`, on 2026-12-11. Send documentary work there.
 
 ## MANDATORY: Identify the channel first
 
@@ -13,7 +15,6 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 | Niche | Channel | Entry point | Formats |
 |---|---|---|---|
 | [movie-recaps](niches/movie-recaps/NICHE.md) | Ra Movie Recaps | [CHANNEL.md](niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md) | Long-form recaps, Yandou-style Shorts |
-| [documentary](niches/documentary/NICHE.md) | *(none yet)* | [NICHE.md](niches/documentary/NICHE.md) | Long-form archival-dossier documentaries, Shorts |
 
 ## Copyright core (every channel)
 
@@ -111,7 +112,7 @@ ChatCut (desktop app, `chatcut_desktop` MCP tools) is the editor of record (user
 | `niches/<niche>/channels/<channel>/` | `CHANNEL.md`, `brand/` (`long-form.md`, `short-form.md`, `assets/`), `projects/long/<name>/`, `projects/shorts/<name>/` |
 | `policies/` | Rules shared by every niche and channel |
 | `tools/research/` | Competitor fetchers, plus `gemini_watch.py` (asks Gemini about a public YouTube video by URL, no download; needs `GEMINI_API_KEY`, run with `--env-file .env`). Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
-| `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`, `documentary-longform`, `documentary-shorts`), and dossier production skills (`dossier-*`) |
+| `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`) |
 | `.agents/agents/` | Custom Antigravity agents, one `.md` file each: `longform-editor`, `shorts-editor`, `film-watcher` |
 | `.claude/agents/` | Custom Claude Code agents: `script-checker` |
 | `tools/subtitles/` | `opensubtitles.py` downloads film subtitles from OpenSubtitles, our subtitle source: `uv run --env-file .env python tools/subtitles/opensubtitles.py download "<title>" --year <y> --video <film> --out <project>/media/transcript.srt`. Setup and ranking: [tools/subtitles/README.md](tools/subtitles/README.md) |
@@ -120,8 +121,12 @@ ChatCut (desktop app, `chatcut_desktop` MCP tools) is the editor of record (user
 | `.agents/skills/video-editor/scripts/` | The edit's checks and helpers: `chatcut_check.py` (copyright rules on the ChatCut timeline), `check.py` and `render.py` (for a `timeline.json`), `capcut_check.py` (old CapCut drafts), `tts.py`, `probe.py`, `frames.py`, `shots.py` (one picture per shot, for the film watch) |
 | `tests/` | `uv run pytest` |
 
+## Files shared with the documentary repo
+
+These exist in both repos and are separate copies: `tools/research/`, `tools/analytics/`, `channel-research`, `video-analyzer`, `video-editor` and `policies/copyright-core.md`. After fixing a bug or changing a rule in one, tell the user so they can decide whether the other repo needs it too.
+
 ## Adding a niche or channel
 
-- **New niche:** create `niches/<niche>/` with `NICHE.md`, a `COPYRIGHT_SAFETY.md` written for that niche's risks, and `channels/`. Copy `niches/movie-recaps/` as the template. Create the playbooks `.agents/skills/<niche>-longform/` and `<niche>-shorts/` (copy the movie-recaps ones' structure) and fill them with the `channel-research` skill.
+- **New niche** (first ask the user whether it belongs here or in its own repo)**:** create `niches/<niche>/` with `NICHE.md`, a `COPYRIGHT_SAFETY.md` written for that niche's risks, and `channels/`. Copy `niches/movie-recaps/` as the template. Create the playbooks `.agents/skills/<niche>-longform/` and `<niche>-shorts/` (copy the movie-recaps ones' structure) and fill them with the `channel-research` skill.
 - **New channel:** create `niches/<niche>/channels/<channel>/` with `CHANNEL.md`, `brand/long-form.md`, `brand/short-form.md`, `brand/assets/`, `projects/long/` and `projects/shorts/`. Copy `niches/movie-recaps/channels/ra-movie-recaps/` as the template. Brand files record only the channel's own choices on top of the niche playbooks.
 - Add a row to the table above, and to the niche's `NICHE.md`.

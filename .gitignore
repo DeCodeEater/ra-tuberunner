@@ -17,14 +17,6 @@ niches/*/channels/*/projects/*/*/capcut/backup_*/
 niches/*/research/
 niches/*/channels/*/analytics/
 
-# Documentary niche generated/build artifacts
-niches/documentary/engine/public/*
-!niches/documentary/engine/public/.gitkeep
-niches/documentary/assets/maps/
-niches/documentary/exports/
-niches/documentary/ENV-REPORT.md
-niches/documentary/tools/SETUP-OK
-
 # Caption renderer: commercial fonts are supplied locally, never committed
 tools/captions/public/fonts/*
 !tools/captions/public/fonts/README.md
