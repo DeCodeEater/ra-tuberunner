@@ -2,31 +2,36 @@
 
 <!-- generated:start (youtube_analytics.py postmortem rewrites this block) -->
 Video: [Earth Made Him Normal. Mars Made Him a God.](https://youtu.be/gJFwTn6jRXc) · short · 2:57.0 · public · published 2026-12-06
-Data pulled 2026-12-08T04:44:13+00:00 (YouTube runs 2-3 days behind). Measured numbers; the readings under each drop are [observed] guesses until someone watches the cut.
+Data pulled 2026-12-12T02:51:13+00:00 (YouTube runs 2-3 days behind). Measured numbers; the readings under each drop are [observed] guesses until someone watches the cut.
 
 ## Totals
 
-- Views 6,765 · watch time 8,519 min · avg view 2:03.0 (70%)
-- Likes 204 · comments 1 · shares 3 · subs +11/-1
-- Impressions 92,709 · CTR 11.5% (2 days, 20261205–20261206; CSV scale read as fraction)
+- Views 298,765 · watch time 362,189 min · avg view 2:04.0 (70%)
+- Likes 5215 · comments 22 · shares 37 · subs +213/-7
+- Impressions 107,153 · CTR 11.8% (5 days, 20261205–20261209; CSV scale read as fraction)
 
 ## Traffic sources
 
 | Source | Views | Watch min |
 |---|---:|---:|
-| SHORTS | 6,487 | 8,247 |
-| YT_SEARCH | 157 | 176 |
-| YT_OTHER_PAGE | 73 | 58 |
-| SUBSCRIBER | 33 | 27 |
-| YT_CHANNEL | 12 | 6 |
-| RELATED_VIDEO | 2 | 2 |
-| EXT_URL | 1 | 0 |
-| NO_LINK_OTHER | 0 | 0 |
+| SHORTS | 257,683 | 324,233 |
+| SUBSCRIBER | 31,979 | 28,044 |
+| YT_SEARCH | 4,488 | 5,121 |
+| YT_OTHER_PAGE | 4,189 | 4,477 |
+| YT_CHANNEL | 214 | 128 |
+| RELATED_VIDEO | 49 | 50 |
+| NOTIFICATION | 44 | 51 |
+| EXT_URL | 36 | 30 |
+| PLAYLIST | 30 | 15 |
+| SOUND_PAGE | 21 | 23 |
+| NO_LINK_OTHER | 11 | 6 |
+| HASHTAGS | 4 | 4 |
+| IMMERSIVE_LIVE | 2 | 2 |
 
 ## Retention
 
-- Still watching at 3 s (hook): **134.6%** (first point 150.6%)
-- At 25% / 50% / 75% of runtime: 80.1% / 65.5% / 59.7%
+- Still watching at 3 s (hook): **133.2%** (first point 151.7%)
+- At 25% / 50% / 75% of runtime: 80.8% / 67.0% / 60.9%
 - Shorts: values above 100% mean replays. The 'viewed vs swiped away' split is only in Studio.
 
 Lines on screen come from `draft_v5_punch_fix_2026-12-05.json` (2:56.3 long).
@@ -35,11 +40,11 @@ Lines on screen come from `draft_v5_punch_fix_2026-12-05.json` (2:56.3 long).
 
 | # | From | To | Viewers lost | On screen |
 |---|---|---|---:|---|
-| 1 | 0:03.5 | 0:08.8 | 26.3 pts | “THIS MAN TOOK HIS VERY FIRST STEP IN A STRANGE DESERT” / “AND IT LAUNCHED HIM INTO THE AIR” / “THEN SLAMMED HIM FACE FIRST INTO THE DIRT” / “IT TURNS OUT” / “THIS PLACE HAD LESS THAN 40% OF EARTH'S GRAVITY” / “HIS BODY WAS BUILT FOR A MUCH HEAVIER WORLD” |
-| 2 | 0:08.8 | 0:14.2 | 8.5 pts | “THIS PLACE HAD LESS THAN 40% OF EARTH'S GRAVITY” / “HIS BODY WAS BUILT FOR A MUCH HEAVIER WORLD” / “SO HERE IT HAD SUDDENLY BECOME INSANELY STRONG” / “EVERY TIME HE TRIED TO WALK” / “HE TUMBLED HEAD OVER HEELS” |
-| 3 | 0:17.7 | 0:23.0 | 3.8 pts | “LIKE A TODDLER ON A TRAMPOLINE” / “BUT THIS MAN WAS A SOLDIER AND SOLDIERS LEARN FAST” / “WITHIN MINUTES” / “HE WAS CLEARING DOZENS OF METERS IN A SINGLE LEAP” / “JUST THEN HE SPOTTED A STRANGE WHITE SHELL ON THE ROCKS” |
-| 4 | 1:03.7 | 1:09.0 | 2.6 pts | “IT TURNED OUT HIS NAME WAS JOHN CARTER” / “AND NOT LONG BEFORE” / “HE'D BEEN HIDING FROM APACHE WARRIORS” / “IN A CAVE IN ARIZONA” / “HE TOUCHED A STRANGE” / “GLOWING MEDALLION AND WOKE UP HERE ON MARS” |
-| 5 | 1:09.0 | 1:14.3 | 4.8 pts | “HE TOUCHED A STRANGE” / “GLOWING MEDALLION AND WOKE UP HERE ON MARS” / “THAT MEDALLION WAS HIS ONLY WAY HOME” / “BUT HE HAD LEFT IT IN THE MOSS” / “COMPLETELY” / “UNAWARE THAT A GREEN HAND HAD JUST PICKED IT UP” |
+| 1 | 0:03.5 | 0:08.8 | 25.3 pts | “THIS MAN TOOK HIS VERY FIRST STEP IN A STRANGE DESERT” / “AND IT LAUNCHED HIM INTO THE AIR” / “THEN SLAMMED HIM FACE FIRST INTO THE DIRT” / “IT TURNS OUT” / “THIS PLACE HAD LESS THAN 40% OF EARTH'S GRAVITY” / “HIS BODY WAS BUILT FOR A MUCH HEAVIER WORLD” |
+| 2 | 0:08.8 | 0:14.2 | 7.8 pts | “THIS PLACE HAD LESS THAN 40% OF EARTH'S GRAVITY” / “HIS BODY WAS BUILT FOR A MUCH HEAVIER WORLD” / “SO HERE IT HAD SUDDENLY BECOME INSANELY STRONG” / “EVERY TIME HE TRIED TO WALK” / “HE TUMBLED HEAD OVER HEELS” |
+| 3 | 0:17.7 | 0:23.0 | 3.0 pts | “LIKE A TODDLER ON A TRAMPOLINE” / “BUT THIS MAN WAS A SOLDIER AND SOLDIERS LEARN FAST” / “WITHIN MINUTES” / “HE WAS CLEARING DOZENS OF METERS IN A SINGLE LEAP” / “JUST THEN HE SPOTTED A STRANGE WHITE SHELL ON THE ROCKS” |
+| 4 | 1:03.7 | 1:09.0 | 2.5 pts | “IT TURNED OUT HIS NAME WAS JOHN CARTER” / “AND NOT LONG BEFORE” / “HE'D BEEN HIDING FROM APACHE WARRIORS” / “IN A CAVE IN ARIZONA” / “HE TOUCHED A STRANGE” / “GLOWING MEDALLION AND WOKE UP HERE ON MARS” |
+| 5 | 1:09.0 | 1:14.3 | 4.6 pts | “HE TOUCHED A STRANGE” / “GLOWING MEDALLION AND WOKE UP HERE ON MARS” / “THAT MEDALLION WAS HIS ONLY WAY HOME” / “BUT HE HAD LEFT IT IN THE MOSS” / “COMPLETELY” / “UNAWARE THAT A GREEN HAND HAD JUST PICKED IT UP” |
 
 ### Watch-list for Gemini
 
@@ -68,3 +73,8 @@ Written by hand (Claude, Gemini, the user). `postmortem` never rewrites this sec
 - Comments: 1 in this window. The 33 public comments came after the breakout.
 - Published 01:41 UTC (02:41 WAT, 20:41 New York). It's the only one of our 8 public Shorts published between 00:00 and 08:00 UTC.
 - The Gods of Egypt Short's first 6 h are compared against this video in that project's POSTMORTEM.md.
+
+### 2026-12-12: the full curve (Claude)
+
+- [measured] With 298,765 views, the curve is almost the same as the first-day one: 80.1% / 65.5% / 59.7% at 25% / 50% / 75% of the runtime on 2026-12-08, and 80.8% / 67.0% / 60.9% now. On this video, the first ~6 hours predicted the final shape within 1.5 points. That's one video, not yet a rule.
+- [measured] All three of the latest Shorts (John Carter, Gods of Egypt, The Thing) are at about 102–103% at 8 s, which supports the 12-08 reading that drop 1 is replays draining. The comparison at matching seconds is in the-thing's POSTMORTEM.md.
