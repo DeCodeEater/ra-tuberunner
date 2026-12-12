@@ -44,7 +44,19 @@ Checked against Google's Antigravity docs on 2026-12-11.
 - **Agent:** a role that needs its own clean context, its own tools, or several copies at once. Its file holds the role, the stages, the limits and the report, and links to skills and rule files for the craft.
 - **Rule** (this file, `CHANNEL.md`, `policies/`): what must always hold.
 
-Start with a skill. Make an agent only for one of the reasons above. If two agents need the same steps, put the steps in a skill. Say in the `description` when to use it and when not to. Antigravity returns at most 800 lines or 45 KiB per file read, so keep skill files under that, or say in the `SKILL.md` that the file takes more than one read. A full film's `WATCH.md` can pass the limit too: read it by line range until the end.
+Start with a skill. Make an agent only for one of the reasons above. If two agents need the same steps, put the steps in a skill. Say in the `description` when to use it and when not to.
+
+**Size limits** (Antigravity docs, [skills](https://antigravity.google/docs/skills) and [rules](https://antigravity.google/docs/rules), checked 2026-12-12). `tests/test_doc_sizes.py` enforces them:
+
+| File | Limit | Past it |
+|---|---|---|
+| Rule file (`AGENTS.md`, any always-on rule) | 24,000 bytes | Truncated. All always-on rules share 20,000 tokens; past that the largest become pointers |
+| `SKILL.md` body | under 500 lines (standard) and 24,000 bytes | Truncated from the bottom when preloaded |
+| Skill or agent `name` / `description` | 64 / 1,024 characters | Standard bound. All skills, agents, workflows and MCP tools share 20,000 tokens; past that skills lose their descriptions |
+| Any file an agent reads (skill references, agent files, `CHANNEL.md`, playbooks) | 800 lines or 45 KiB (46,080 bytes) per read | Needs more reads and risks being missed. Split it, or say in the `SKILL.md` that it takes more than one read |
+| Workflow (`.agents/workflows/`, deprecated) | 12,000 characters | Don't make new ones; use a skill |
+
+Project logs can pass the read limit (a full film's `WATCH.md`): read them by line range until the end.
 
 ### Each rule lives in one place
 

@@ -21,17 +21,18 @@ Fast, invisible editing that never looks "edited": **a cut every ~1.5 s, about 1
 
 ## Reference files (load only the one you need)
 
-**Two files are too long for one read in Antigravity** (45 KiB): `scripts.md` and the evidence audit. Read them by line range. In `scripts.md`, the anti-patterns (§9), the workflow and the rubric (§10) are in the last third, so a single read misses them.
+Every file fits one Antigravity read (800 lines / 45 KiB). The script rules come in two files: read both before drafting.
 
 | Area | File | What's in it |
 |---|---|---|
-| Scripts & narration | [references/scripts.md](references/scripts.md) | Runtime and word budgets, WPM and pause cadence, slugline opening, 0:00–1:30 hook window, our own retention data (premise by ~1:00, §4.2.1), beat map, flashback and TV-season rules, connectors, indirect speech, cast economy, monetization-safe euphemisms, Gate 1 commentary overrides (50 transcripts) |
+| Scripts & narration | [references/scripts.md](references/scripts.md) | Runtime and word budgets, WPM and pause cadence, slugline opening, 0:00–1:30 hook window, our own retention data (premise by ~1:00, §4.2.1), beat map, flashback and TV-season rules, Gate 1 commentary overrides, anti-patterns (§9), workflow and rubric (§10) (50 transcripts) |
+| Scripts, part 2 | [references/scripts-prose.md](references/scripts-prose.md) | §5–§7: sentence length, connectors, indirect speech, cast economy, monetization-safe euphemisms, tone, the 5-layer packaging split |
 | Titles | [references/titles.md](references/titles.md) | 5 archetypes, anatomy, connectors, numbers, formatting, title–thumbnail pairing, draft-and-score workflow (1,215 titles) |
 | Thumbnails | [references/thumbnails.md](references/thumbnails.md) | Text-free cinema still: non-negotiables, composition archetypes, color/exposure targets, production tiers, deliverable format, checklist |
 | Description & tags | [references/description-tags.md](references/description-tags.md) | Description length and structure, template lines, links, tags, hashtags, chapters |
 | Visual editing | [references/visual-editing.md](references/visual-editing.md) | Cut rhythm, transitions, framing/color/speed, censorship FX, the 4 on-screen text elements, editing QC checklist, anti-patterns |
 | Audio & BGM | [references/audio-bgm.md](references/audio-bgm.md) | Narration, music bed level and ducking (measured), SFX, loudness |
-| Evidence | [references/evidence/movierecaps-visual-audit.md](references/evidence/movierecaps-visual-audit.md) | The full forensic visual/thumbnail audit (per-video tables, hex values, method). Open it when you need a number the area files don't give |
+| Evidence | [references/evidence/](references/evidence/) | The forensic visual audit ([part 1](references/evidence/movierecaps-visual-audit.md): editing; [part 2](references/evidence/movierecaps-visual-audit-2.md): thumbnails, signature rules, per-video tables), the script corpus method and data ([movierecaps-scripts-data.md](references/evidence/movierecaps-scripts-data.md)) and the transitions study. Open them when you need a number the area files don't give |
 
 ## Workflow
 

@@ -11,22 +11,7 @@
 
 ## 1. Corpus, Methodology & Caveats
 
-### Data Sources
-- **Selection window:** Scanned the **150 most recent uploads** on `https://www.youtube.com/@movierecapsofficial/videos` (fetched 2026-12-03 via `yt-dlp`) and selected the **top 50 most-watched videos** from that recent pool.
-- **Full timed-transcript corpus (`n = 50`, 0 skipped):** Every video exported with full text, upload date, view/like counts, duration, description, tags, chapters, and millisecond word-level caption timestamps (`json3`).
-  - **Date window:** **2026-03-14** to **2026-11-26** (upload ranks `r006` to `r148` out of 150).
-  - **Scale:** **16,529,719 total views** (209,490 to 1,171,327 views; median **267,839**; velocity 794 to 31,567 views/day, median **2,928/day**), **15.16 hours** of total runtime, **209,299 story words** (excluding outro CTAs), and **12,759 story sentences**.
-  - **Exported plain-text corpus (gitignored):** [movierecapsofficial-recent-top-50.txt](../../../../niches/movie-recaps/research/scripts/movierecapsofficial-recent-top-50.txt).
-- **Visual-to-script cross-sync corpus (`n = 10`):** All 10 videos previously audited frame-by-frame in [visual-editing-audit.md](evidence/movierecaps-visual-audit.md) (`lCD7leAyMYo`, `SnAufo-cIao`, `lzp2qvAGVBc`, `b-Gt83Ve1S0`, `peGehvK_AaM`, `o4LGkWO0JtY`, `kFk3cAn06Jc`, `D3tG1bOAKag`, `ozGXHBgCL34`, `iASeZzV67JI`) fall inside our top 17 recent scripts, allowing direct cross-correlation between spoken WPM/sentence cadence and visual cut density.
-- **Qualitative deep-read:** All **50 openings (first 3 sentences), closings (last 3 sentences), titles, and descriptions** were audited by eye; **6 representative full scripts** (`#01 Uncontained`, `#02 1381`, `#03 Project Hail Mary`, `#05 City of Blood`, `#11 Ted K`, and `#47` highest-velocity sci-fi portal hit at 31,567 views/day) were read across 0–90 s, midpoint, and finale windows.
-- **Raw reproducible analysis files:** `C:\Users\idris\.gemini\antigravity\brain\5e1f39eb-c822-4c60-8fd7-281d7bf63327\scratch\` (`recent_150_catalog.json`, `top50_manifest.json`, `timed_corpus/*.json`, `subs/*.json3`, `movierecaps_script_forensics.json`, `all50_open_close_audit.txt`, `top50_summary_table.json`, `fetch_movierecaps_recent_top50.py`, `analyze_movierecaps_scripts.py`, `deep_forensics_part2.py`, `deep_forensics_part3.py`, `final_deep_checks.py`, `verify_all_numbers.py`).
-
-### Methodological Controls & Confidence Labels
-- **Confidence labels:** `[measured]` = exact counts/statistics computed from the 50 timed transcripts; `[observed]` = verified by reading openings, closings, descriptions, and multi-act excerpts directly; `[inferred]` = strategic or editorial synthesis.
-- **Caption quality & calibration:** **49 of 50** tracks are YouTube `en-orig (auto)` `json3` captions (which include full modern punctuation, proper-noun capitalization, and per-word millisecond offsets); **1 of 50** (`#38 FEtvwVWaGgI`) carries `en (manual)` captions. Comparing `#38` (`17.0w` median / `18.1w` mean per sentence) against the 49 auto-punctuated scripts (`16.0w` median / `16.45w` mean) confirms that auto-punctuation splits slightly tighter by ~1 word/sentence. Word counts, WPM, tense ratios, and phrase rates are exact; inter-sentence pause checks are restricted strictly to the 49 word-timed `json3` files (`#38` lacks per-word offsets).
-- **Controlling for upload age:** Because views accumulate over time, performance-lift checks split the 50 videos by both **raw views** and **views/day** (`views / days_since_upload`, reference date `2026-12-03`).
-
----
+Moved to [evidence/movierecaps-scripts-data.md](evidence/movierecaps-scripts-data.md) (data sources, controls, confidence labels).
 
 ## 2. Executive Summary: The Movie Recaps Script Philosophy
 
@@ -211,117 +196,9 @@ Every script resolves the story cleanly before triggering the end card:
 
 ---
 
-## 5. Micro-Prose Mechanics: Syntax, Connectors, Dialogue & Cast Economy `[measured]`
+## 5–7. Prose Mechanics, Lexicon & Packaging
 
-### 5.1 Sentence Length Distribution (`n = 12,759` Sentences)
-Movie Recaps avoids both choppy 5-word TikTok fragments and sprawling 35-word literary paragraphs. Its sentences sit in an extraordinarily tight **medium-length causal groove**:
-
-| Metric | All 50 Scripts (`12,759` sents) | Manual-Caption Calibration (`#38`, `195` sents) | Q1 | Q2 | Q3 | Q4 |
-|---|---|---|---|---|---|---|
-| **Median words/sentence** | **16.0** | **17.0** | 16.0 | 16.0 | 16.0 | 16.0 |
-| **Mean words/sentence** | **16.45** | **18.10** | 16.72 | 16.44 | 16.32 | 16.31 |
-| **P10 – P90 band** | **10 – 24w** | — | 10–25w | 9–24w | 10–24w | 10–24w |
-
-- **Bucket shares:** `1–5w` = **1.1%** | `6–10w` = **13.4%** | **`11–15w` = 32.7%** | **`16–20w` = 30.2%** | `21–25w` = **15.5%** | `26–30w` = **5.4%** | `31+w` = **1.8%**.
-- **Key observation:** **62.9%** of all sentences fall in `11–20 words`, and **78.4%** fall in `11–25 words`. Notice the micro-rhythm oscillation in real consecutive sentence lengths (`#01`: `18, 15, 10, 13, 14, 13, 15, 14, 19, 11, 21, 24, 17, 15, 23, 11, 13, 21, 18, 7`) — alternating 11–15w punches with 18–24w cause-and-effect bridges keeps a 15-minute monotone voiceover hypnotic instead of robotic.
-
-### 5.2 The 39.6% Sentence-Initial Transition Anchor System
-Nearly **4 out of every 10 sentences (`39.61%`, 5,054 of 12,759)** open with an explicit time, space, or logical-pivot signpost so viewers can follow rapid 6.5:1 film compression without ever asking *"Wait, where/when are we?"*:
-
-| Sentence-Initial Anchor Category | Count (`n=12,759`) | Share of All Sentences | Avg per Script | Signature Phrasings |
-|---|---|---|---|---|
-| **Subordinate Time (`When / While / As / After / Before / Once / Until`)** | 1,789 | **14.02%** | **35.8** | `When he returns...`, `After getting dressed...`, `While the adults...`, `As soon as...` |
-| **Sequential / Pace (`Then / Soon / Eventually / Finally / Immediately`)** | 709 | **5.56%** | **14.2** | `Then he makes...`, `Soon the police arrive...`, `Eventually, he notices...` |
-| **Spatial Jump (`In/At/On the... / Inside / Outside / Back at / Nearby`)** | 698 | **5.47%** | **14.0** | `At the house,...`, `In the garage,...`, `Outside,...`, `Back at the base,...` |
-| **Sudden Interrupt (`Suddenly / At that moment / Just then`)** | 514 | **4.03%** | **10.3** | `Suddenly, a door bursts open...`, `At that moment, a huge monster...` |
-| **Contrast / Reversal (`However / But / Unfortunately / Instead / Despite`)** | 464 | **3.64%** | **9.3** | `However, she refuses...`, `Unfortunately, the vehicle won't start...` |
-| **Time Skip (`Later / Moments later / Sometime later / X days later`)** | 269 | **2.11%** | **5.4** | `Sometime later,...`, `Moments later,...`, `A few days later,...`, `Later at home,...` |
-| **Parallel Cut (`Meanwhile / In the meantime`)** | 267 | **2.09%** | **5.3** | `Meanwhile, King Richard wakes up...`, `In the meantime, Gabriel is found...` |
-| **Causal / Participle (`Since / Because / Realizing / Knowing / Seeing`)** | 121 | **0.95%** | **2.4** | `Since Nicole wrote find us,...`, `Thinking math is universal,...` |
-| **Day Turn (`The next morning / The next day`)** | 115 | **0.90%** | **2.3** | `The next morning in the forest,...`, `The next day,...` |
-| **Night / Single-Day Anchor (`That night / One morning / One day`)** | 108 | **0.85%** | **2.2** | `That night, Scout barks...`, `One morning, a plow truck...` |
-
-### 5.3 The Twin Causal-Reversal Engine (`", but "` + `", so "`)
-Whereas Yandou Shorts runs primarily on `"But"` reversals, Movie Recaps pairs **reversals (`but` / `however`)** with **immediate causal consequences (`so` / `because` / `, which` / participial tails)** inside single 16-word sentences — chaining the entire movie together like dominoes:
-
-| Syntactic Clause Device | Total Hits (`209.3K w`) | Rate / 1,000 Words | Avg / Script | Canonical Blueprint |
-|---|---|---|---|---|
-| **`but`** (`", but "` alone = 1,678) | 1,852 | **8.85** | **37.0** | `[Action/attempt], but [obstacle/denial].` |
-| **`so`** (`", so "` alone = 1,169) | 1,698 | **8.11** | **34.0** | `[Cause/realization], so [immediate reaction].` |
-| **`when`** | 1,177 | **5.62** | **23.5** | `When [trigger], [immediate discovery/reaction].` |
-| **`because`** (`since` = 180) | 621 | **2.97** | **12.4** | `[Action] because [compact character motive].` |
-| **`tries to`** | 477 | **2.28** | **9.5** | `[Character] tries to [goal], but [blocked].` |
-| **`has to / must / is forced to`** | 350 | **1.67** | **7.0** | `[Stakes] so [character] has to / is forced to [act].` |
-| **`", which "` (consequence tail)** | 344 | **1.64** | **6.9** | `[Event], which causes / leaves / means [result].` |
-| **Participial tail (`", revealing/causing/forcing..."`)** | 338 | **1.61** | **6.8** | `[Action], revealing that [twist] / forcing [escalation].` |
-| **`before + -ing` / `after + -ing` / `while + -ing`** | 565 | **2.70** | **11.3** | `After grabbing his knife, he [X] before fleeing.` (compresses 2 scenes into 1 sentence!) |
-| **`manages to` / `decides to`** | 323 | **1.55** | **6.5** | `[Character] manages to escape / decides to stay.` |
-| **`", only to "` (ironic twist)** | 136 | **0.65** | **2.7** | `[Character] returns home, only to find it empty.` |
-| **`in order to` (bloated filler)** | **1** | **0.00** | **0.0** | **Never use `in order to`** — write crisp `"to"`. |
-
-**Signature 3-Beat Compression Sentence:**
-> `[Time/Place Anchor], [Subject] [Action 1] before/while [Action 2], [but/so] [Result/Twist].`
-> Example (`#01`): *"One morning, a plow truck approaches the house, so Jack quickly grabs his toy gun."* (16 words, 2 visual beats, instant cause-and-effect.)
-> Example (`#02`): *"When the adults see Scout staring at Jack, they assume he's an epilepsy dog."* (14 words, compresses a 90-second dialogue scene into 3.6 seconds.)
-
-### 5.4 100% Indirect Reported Speech (`17.1` Verbs / 1,000 Words)
-Because 100% of original movie audio is muted, Movie Recaps converts every conversation into brisk indirect speech (**`71.6` reporting verbs per script**):
-- **Top reporting / epistemic verbs (per 1,000 words | per script):**
-  `tells` (2.64 | 11.1), `says` (1.80 | 7.5), `asks` (1.69 | 7.1), `explains` (1.18 | 4.9), `notices` (0.99 | 4.1), `thinks` (0.96 | 4.0), `decides` (0.72 | 3.0), `reveals` (0.65 | 2.7), `realizes` (0.62 | 2.6), `discovers` (0.55 | 2.3), `refuses` (0.52 | 2.2), `points out` (0.47 | 2.0), `agrees` (0.40 | 1.7), `admits` (0.35 | 1.5), `announces` (0.31 | 1.3), `reminds` (0.29 | 1.2), `promises` (0.29 | 1.2), `wonders` (0.28 | 1.2), `swears` (0.25 | 1.0), `mentions` (0.23 | 1.0), `informs` (0.20 | 0.8), `apologizes` (0.20 | 0.8), `insists` (0.19 | 0.8), `convinces` (0.18 | 0.8), `threatens` (0.18 | 0.7).
-- **Direct quotation marks:** Appear in only **16 of 12,759 sentences (`0.12%`)**, almost exclusively short written notes, text messages, or 1–3 word emotional cries (`"We know where you are."`, `"I need you."`, `"Devil!"`, `"I love you"`).
-- **Dialogue-compression rule:** Never recount back-and-forth banter line by line. Distill an entire 3-minute film conversation into **one `ask/claim -> explain/refuse -> agree/decide` sentence** carrying only plot-moving information.
-
-### 5.5 Cast Economy & First-Appearance Name-Tag Sync `[measured]`
-- **Recurring named cast size (`>= 2` mentions):** Median **`13.0` names** in standard films (range `3–23`); median **`31.0` names** in extended TV seasons (range `10–40`). Minor one-scene characters stay **unnamed by role** (`a guard`, `a cop`, `the tax collector`, `a reporter`, `a soldier`) to avoid cognitive overload and unnecessary on-screen name tags.
-- **Front-loaded character introductions (`n = 380` top-8 recurring characters across 50 scripts):**
-  - `0–10%` of runtime: **47.1%** (`179/380`)
-  - `10–25%` of runtime: **27.1%** (`103/380`) -> **74.2% introduced in Act 1**
-  - `25–50%` of runtime: **19.2%** (`73/380`) -> **93.4% introduced before Midpoint**
-  - `50–75%` of runtime: **5.0%** (`19/380`)
-  - `75–100%` of runtime: **1.6%** (`6/380`)
-- **First recurring character named:** Median **`2.48 s`** (`P25 = 1.52 s`, `P75 = 12.88 s`, `n = 49` auto-timed scripts).
-- **Appositive introduction formula:** Always anchor every newly named character with a **1–3 word role or relationship prefix** immediately before their **first name only** (`former mechanic Hig`, `siblings Brooke and Jack`, `his wife Melanie`, `police chief Bum Sok`, `her manager Donovan`, `medical courier Brian`, `systems analyst Warren`, `a maniac named Simon`). In the edit (`movie-recaps-longform` §3.2 & `brand/long-form.md` §4.2), the on-screen character name tag fades in on the exact millisecond that first name is spoken.
-
----
-
-## 6. Monetization-Safe Lexicon & Tone Discipline `[measured + observed]`
-
-Movie Recaps covers intense horror, zombie, thriller, crime, and dystopian films while keeping full YouTube monetization by separating **clinical action reporting** (allowed) from **strictly sanitized high-risk categories** (euphemized):
-
-| Sensitive Topic | Movie Recaps Exact Rule `[measured across 209,299 words]` | Measured Corpus Evidence |
-|---|---|---|
-| **Suicide / Self-harm** | **Strictly replace** with **`self-delete / self-deleted / self-deleting`** (or **`meet his/her end`** for noble self-sacrifice). Never say `suicide`, `kill himself`, `shoot herself`, or TikTok slang `unalive`. | `self-delete*` = **26 hits across 16/50 videos** (`"Ted self-deleted in 2023."`, `"he grabs a gun and threatens to self-delete"`). `meet his/her end` = **5x**. `suicide` = **0**, `kill/shoot himself` = **0**, `unalive` = **0**. |
-| **Sex & Sexual Behavior** | **Strictly replace** with **`getting naughty`**, **`sleep together`**, **`getting intimate`**, or **`intercourse`** (clinical dystopia only). Avoid graphic sexual terms completely. | `getting naughty` / `get busy with their hands` / `sleep together` = **22–26 hits across 12–15/50 videos** (`"end up getting naughty"`, `"yelling naughty things at the nurses"`). |
-| **Sexual Assault / Abuse** | Never use `rape` or `molest`. Describe clinically as **`abused`**, **`take advantage of`**, or brief non-graphic factual phrasing. | `rape` / `molest` = **0 hits across 50 videos**. `abused` / `take advantage of` = **1–7x** (`"Letender is trying to take advantage of Anna"`). |
-| **Illegal Drugs** | Prefer **`illegal substances`** for street drug trafficking/labs; clinical `alcohol`, `drunk`, `vodka`, and `overdose` (1x) are acceptable when plot-essential. | `illegal substances` = **3 hits** (`"selling illegal substances"`, `"illegal substance lab"`); `alcohol/drunk` = **54 hits across 26/50 videos**; `cocaine/heroin/meth` = **0**. |
-| **Lethal Action & Violence** | **Do NOT use childish algospeak (`unalive`, `pew-pew`).** Use clean, clinical, non-sadistic action verbs (`kills`, `shoots`, `stabs`, `bleeds`, `decapitated`, `corpse`), paired with B&W visual censorship in the edit. | `shoot/gun` = **727** (14.5/script), `blood/bleed` = **231**, `kill*` = **495** (9.9/script), `dead/die*` = **437**, `stab/knife` = **202**, `shoots [X] in the head` = **12**, `brutally` = **1** (`violently` = **3** — avoids sensationalist gore adverbs!). |
-| **Profanity & Slurs** | **Zero profanity.** Never use F-bombs, S-words, B-words, or slurs (even in reported speech). | **0** F/S/B/A-words across 209,299 words. The only 5 hits in the profanity scan were literal uses of `"hell"` (`"burn in hell"`, `"stuck in hell"`). |
-| **Nudity** | Clinical `naked` / `undress` is permitted briefly when plot-relevant (`5x` across 5 videos). | `"emerges naked from a snowdrift"`, `"forced to undress"`. |
-
-### Tone & Emotional Register `[measured]`
-- **Calm, deadpan, matter-of-fact narrator:** Emotion is reported cleanly via **simple character-state adjectives** rather than narrator hype: `shocked` (66x, 1.3/script), `furious` (60x, 1.2/script), `desperately` (33x), `suspicious` (32x), `freaks out` (27x), `horrified` (26x), `confused` (21x), `terrified` (20x), `panics` (17x), `devastated` (10x), `relieved` (9x).
-- **Minimal evaluative glue:** Only two mild framing adverbs appear routinely — **`unfortunately`** (70x, 1.4/script) and **`thankfully`** (39x, 0.8/script; `luckily` 12x). Zero melodramatic clickbait adjectives (`insane`, `crazy`, `mind-blowing`, `epic`, `brutally` = 1x).
-
----
-
-## 7. Packaging Ecosystem: 5-Layer Division of Labor `[measured]`
-
-Movie Recaps assigns a strict, non-overlapping job to each packaging layer (notice how dramatically this differs from Yandou Shorts' `Film Title (Year)` description rule):
-
-| Layer | Exact Job | Measured Movie Recaps Spec (`n = 50`) |
-|---|---|---|
-| **1. Thumbnail** | Visual scroll-stop anomaly in `< 0.5 s` | Text-free photorealistic cinema still, cool base + 1 accent (`movie-recaps-longform` §5) |
-| **2. Title** | 1-sentence premise/stakes logline | **14w / 78c** Title Case, zero film name, zero `(YYYY)`, zero `: ? !` (`movie-recaps-longform` titles reference) |
-| **3. Description** | Compact spoiler-free premise hook (SEO/preview) | **100% (`50/50`) exact 1-sentence synopsis** (`23–35w`, median **28w** / **157c**), **0%** film name/year, **0%** hashtags, **0%** backend tags, **0%** chapters, followed by channel promo link |
-| **4. Intro Title Card** | Official movie identification | `Movie Title (YYYY)` centered in bottom letterbox bar, `0.5–4.0 s`. **Ra: none** (no film name in the video) |
-| **5. Spoken Narration** | Immediate Story Scene 1 + full arc | Starts at `0.34 s` with slugline opener; never names movie verbally; title content-word overlap is only **17% median in first 60 s** (`60%` across full script — title summarizes macro hook, script builds chronologically into it) |
-
-**Sample verified descriptions (`100%` single-sentence, `23–35` words):**
-- `#01`: *"After a zombie virus takes over the country, a pair of siblings try to survive alone in their house while the brother keeps a terrible secret."* (26 words)
-- `#04`: *"In a post-apocalyptic world, a pilot and his dog leave their airfield in search of other survivors, only to discover a town full of cannibals."* (25 words)
-- `#08`: *"After a whole neighborhood is sent back in time to the prehistoric era, a family must find a way to go home while surviving killer dinosaurs."* (26 words)
-
----
+Moved to [scripts-prose.md](scripts-prose.md): §5 sentence length, transition anchors, the ", but" / ", so" engine, indirect speech, cast economy; §6 monetization-safe lexicon and tone; §7 the 5-layer packaging system. Read it before drafting; the rubric (§10.4) checks it.
 
 ## 8. Critical Gap Analysis: Competitor Pure Retelling vs. Ra Movie Recaps Rules
 
@@ -450,68 +327,4 @@ COMPANION DESCRIPTION (1-Sentence Movie Recaps Standard)
 
 ## Appendix A: Verified Reference Datasets `[measured]`
 
-### A.1 Top 20 Most-Watched Recent Uploads (Out of 50 Analyzed from Last 150)
-
-| # | Views | Vel. | Rank | Date | Dur. | Words | WPM | Mean Sent | Names | Format | Title |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 01 | 1,171,327 | 16,498/d | `r044` | 2026-09-23 | 12m 52s | 2,959 | 232.9 | 15.7 | 12 | Film | Soldier Finds Kids Living Alone During a Zombie Apocalypse Unaware They Are Far More Dangerous |
-| 02 | 953,221 | 15,374/d | `r038` | 2026-10-02 | 15m 31s | 3,586 | 233.6 | 15.9 | 20 | Film | In 1381, 1,000,000 Peasants Are Hunting the King After He Raises Taxes by 0.1% |
-| 03 | 769,666 | 3,261/d | `r129` | 2026-04-11 | 18m 56s | 4,341 | 231.2 | 16.7 | 13 | Film | NASA Sent Him to Die in Space But He Finds Aliens and Decides to Live with Them |
-| 04 | 588,387 | 16,811/d | `r021` | 2026-10-29 | 13m 53s | 3,260 | 237.5 | 16.9 | 13 | Film | Pilot Tries to Find Survivors After Flu Kills Most of Humanity But Discovers a Town of Cannibals |
-| 05 | 576,657 | 10,297/d | `r034` | 2026-10-08 | 29m 03s | 6,690 | 231.5 | 16.0 | 21 | Series/Ext | In Future, The Rich Live Safely Under a Dome While Vampires Hunt the Poor for Sport |
-| 06 | 460,204 | 3,048/d | `r084` | 2026-07-05 | 15m 01s | 3,450 | 232.4 | 15.9 | 12 | Film | Mysterious Blackout Causes Earth to Lose All Electricity, Forcing Humanity Back to the Stone Age |
-| 07 | 459,880 | 2,527/d | `r101` | 2026-06-04 | 31m 34s | 7,394 | 235.4 | 15.9 | 24 | Series/Ext | Man Secretly Feeds Ancient Creatures With Old People in Exchange for Immortality |
-| 08 | 417,366 | 5,420/d | `r047` | 2026-09-17 | 14m 27s | 3,329 | 233.1 | 15.7 | 16 | Film | Entire Neighborhood is Sent 200 Million Years in the Past and Ends Up Hunted by Dinosaurs |
-| 09 | 385,948 | 1,532/d | `r139` | 2026-03-26 | 15m 16s | 3,563 | 235.8 | 15.8 | 7 | Film | She Secretly Kills the Rescuers So She Can Keep Her Boss as Her Pet on a Desert Island |
-| 10 | 362,176 | 2,808/d | `r071` | 2026-07-27 | 30m 54s | 7,122 | 231.6 | 17.4 | 32 | Series/Ext | Anyone Who Walks Through This Town At Night Dies, Yet No One Can Leave |
-| 11 | 346,562 | 5,874/d | `r036` | 2026-10-05 | 13m 43s | 3,011 | 222.1 | 16.6 | 16 | Film | Genius Student Spends 17 Years Sending Bombs Through Mail After CIA Experiments on Him |
-| 12 | 338,755 | 5,212/d | `r040` | 2026-09-29 | 11m 11s | 2,614 | 237.1 | 14.8 | 7 | Film | 10 Years After The World Ends, The Last Humans Start Hunting And Eating Each Other |
-| 13 | 332,595 | 2,393/d | `r076` | 2026-07-17 | 13m 59s | 3,247 | 234.9 | 16.7 | 8 | Film | Man Finds a Portal in His Basement to an Endless Maze Filled With Monsters |
-| 14 | 330,203 | 7,026/d | `r028` | 2026-10-17 | 28m 13s | 6,663 | 237.5 | 16.8 | 31 | Series/Ext | Prehistoric Sea Creature Awakens After 10,000 Years and Starts Hunting Everyone in Town |
-| 15 | 327,756 | 12,139/d | `r016` | 2026-11-06 | 15m 38s | 3,542 | 228.8 | 17.2 | 18 | Film | Millions of People Forced to Escape to Remote Islands After the Mainland is Overrun by Zombies |
-| 16 | 308,526 | 2,410/d | `r070` | 2026-07-28 | 19m 39s | 4,482 | 230.1 | 17.6 | 17 | Film | The More These Zombies Kill, The Smarter They Become and All Share One Mind |
-| 17 | 303,142 | 4,153/d | `r045` | 2026-09-21 | 14m 42s | 3,412 | 234.7 | 16.4 | 10 | Film | Cult Thinks the World is Ending So They Start Throwing Billionaires Into a Volcano as Sacrifices |
-| 18 | 282,185 | 1,186/d | `r131` | 2026-04-09 | 28m 08s | 6,521 | 233.1 | 18.9 | 40 | Series/Ext | In This World, Humans Live Divided by a Giant Wall of Darkness Filled With Monsters |
-| 19 | 282,079 | 2,766/d | `r059` | 2026-08-23 | 15m 02s | 3,536 | 237.8 | 17.7 | 14 | Film | They Destroy an Ancient Grave and Unknowingly Release a 1,000 Year-Old Vampire Trapped Underground |
-| 20 | 278,810 | 2,081/d | `r074` | 2026-07-22 | 15m 01s | 3,501 | 235.8 | 16.7 | 20 | Film | In 1344 AD, Mysterious Girl Single-Handedly Wiped Out 99% of Humanity |
-
-*(Remaining ranks `#21`–`#50` span 277,688 down to 209,490 views, including `#47 xUUUTqK42pM` at 31,567 views/day, `#40 PIxIb4bjHD4` at 20,862 views/day, `#49 DI44arkecVY` at 16,634 views/day [39m 03s, 8,795w], and `#38 FEtvwVWaGgI` [manual caption calibration video]. Full 50-video transcripts are stored in [movierecapsofficial-recent-top-50.txt](../../../../niches/movie-recaps/research/scripts/movierecapsofficial-recent-top-50.txt).)*
-
-### A.2 All 11 Extended / TV-Series Scripts (`>= 20m`, `0/11` Mention Episode Numbers)
-
-| Rank | ID | Views | Dur. | Words | WPM | Names | Title |
-|---|---|---|---|---|---|---|---|
-| #05 | `b-Gt83Ve1S0` | 576,657 | 29m 03s | 6,690 | 231.5 | 21 | In Future, The Rich Live Safely Under a Dome While Vampires Hunt the Poor for Sport |
-| #07 | `jkW3vIf7qKM` | 459,880 | 31m 34s | 7,394 | 235.4 | 24 | Man Secretly Feeds Ancient Creatures With Old People in Exchange for Immortality |
-| #10 | `92XEtsJ7Dss` | 362,176 | 30m 54s | 7,122 | 231.6 | 32 | Anyone Who Walks Through This Town At Night Dies, Yet No One Can Leave |
-| #14 | `D3tG1bOAKag` | 330,203 | 28m 13s | 6,663 | 237.5 | 31 | Prehistoric Sea Creature Awakens After 10,000 Years and Starts Hunting Everyone in Town |
-| #18 | `5hGGvGez0cg` | 282,185 | 28m 08s | 6,521 | 233.1 | 40 | In This World, Humans Live Divided by a Giant Wall of Darkness Filled With Monsters |
-| #22 | `f2YTaQmVHz8` | 275,700 | 32m 30s | 7,445 | 230.2 | 19 | The Rain Suddenly Turns Toxic and Kills 99% of Humanity Overnight |
-| #26 | `UrKY3rps_Q4` | 267,768 | 22m 26s | 5,251 | 235.8 | 10 | Man Keeps Reliving the Same Day to Stop a God-Level AI From Wiping Out Humanity |
-| #35 | `VJNUKdvhJow` | 238,185 | 38m 06s | 8,785 | 231.5 | 31 | Plane Crash Causes a Small Town to be Overrun by Violent Death Row Inmates |
-| #43 | `ottfEp7NnO0` | 225,431 | 28m 43s | 6,587 | 230.7 | 33 | World Where a Deadly Virus Makes People Randomly Explode |
-| #44 | `1EBLACQCbCQ` | 224,646 | 21m 19s | 4,738 | 224.0 | 28 | King Sails His Army to a Strange Island Only to End Up Hunted By Giant Soldiers |
-| #49 | `DI44arkecVY` | 216,247 | 39m 03s | 8,795 | 226.1 | 34 | Astronaut Returns From Space Only to Discover She Landed on a Parallel Earth |
-
-### A.3 Visual-to-Script Cross-Correlation (`n = 10` Overlapping Audited Videos)
-
-| Rank | ID | Story WPM | `0–30 s` WPM | Mean Sent (w) | Spoken Sent Dur. | Coarse Scene CPM (`reference_metrics`) | Words / Coarse Cut | Coarse Cuts / Sent |
-|---|---|---|---|---|---|---|---|---|
-| #01 | `lCD7leAyMYo` | 232.9 | 208.0 | 15.7 | 4.03 s | 21.84 | 10.66 | 1.47 |
-| #02 | `SnAufo-cIao` | 233.6 | 220.0 | 15.9 | 4.09 s | 22.94 | 10.18 | 1.57 |
-| #04 | `lzp2qvAGVBc` | 237.5 | 232.0 | 16.9 | 4.27 s | 34.78 | 6.83 | 2.47 |
-| #05 | `b-Gt83Ve1S0` | 231.5 | 220.0 | 16.0 | 4.15 s | 31.11 | 7.44 | 2.15 |
-| #08 | `peGehvK_AaM` | 233.1 | 236.0 | 15.7 | 4.04 s | 19.80 | 11.77 | 1.33 |
-| #11 | `o4LGkWO0JtY` | 222.1 | 230.0 | 16.6 | 4.48 s | 26.38 | 8.42 | 1.97 |
-| #12 | `kFk3cAn06Jc` | 237.1 | 230.0 | 14.9 | 3.76 s | 30.13 | 7.87 | 1.89 |
-| #14 | `D3tG1bOAKag` | 237.5 | 224.0 | 16.8 | 4.23 s | 29.52 | 8.05 | 2.08 |
-| #15 | `ozGXHBgCL34` | 228.8 | 222.0 | 17.2 | 4.52 s | 31.91 | 7.17 | 2.40 |
-| #17 | `iASeZzV67JI` | 234.7 | 222.0 | 16.4 | 4.20 s | 24.76 | 9.48 | 1.73 |
-| **Median** | **n = 10** | **233.3** | **223.0** | **16.2** | **4.18 s** | **27.95** *(native-FPS: 36.84)* | **8.23** *(native: 6.33)* | **1.93** *(native: ~2.7)* |
-
-### A.4 Master Phrase Bank (Verified High-Frequency Movie Recaps Building Blocks)
-- **Temporal & scene pivots:** `Suddenly` (6.8/script), `Finally` (5.7), `At that moment` (5.5), `Soon` (5.4), `Meanwhile` (3.9), `Afterward` (3.7), `Eventually` (1.9), `Moments later` (1.9), `That night` (1.4), `The next day` (1.2), `The next morning` (1.1), `Sometime later` (1.1), `In the present` (1.1), `In the evening` (0.8), `In the morning` (0.8), `In the meantime` (0.6), `A flashback shows` / `Another flashback` (0.6).
-- **Spatial pivots:** `Inside` (3.7/script), `Outside` (3.5), `Nearby` (1.2), `At home` (0.8), `Back at [Place]`, `In the [room/forest/basement]`.
-- **Goal & causal engines:** `tries to` (9.5/script), `manages to` (2.9), `decides to` (2.5), `refuses to` (1.7), `it turns out` (1.0), `no choice but to` (0.7), `promises to` (0.7), `", but "` (33.6), `", so "` (23.4), `", which "` (6.9), `", revealing/causing/forcing..."` (6.8), `", only to "` (2.7).
-- **Indirect dialogue verbs:** `tells` (11.1/script), `says` (7.5), `asks` (7.1), `explains` (4.9), `reveals` (2.7), `refuses` (2.2), `points out` (2.0), `agrees` (1.7), `admits` (1.5), `announces` (1.3), `reminds` (1.2), `promises` (1.2), `wonders` (1.2), `swears` (1.0), `mentions` (1.0), `informs` (0.8), `apologizes` (0.8), `insists` (0.8), `convinces` (0.8), `threatens` (0.7).
-- **Monetization-safe euphemisms:** `self-delete / self-deleted / self-deleting` (suicide), `meet his/her end` (self-sacrifice), `getting naughty / sleep together` (sex), `abused / take advantage of` (non-consensual assault), `illegal substances` (street drugs).
+Moved to [evidence/movierecaps-scripts-data.md](evidence/movierecaps-scripts-data.md) (A.1 top 20 uploads, A.2 extended/TV scripts, A.3 visual-to-script correlation, A.4 master phrase bank).

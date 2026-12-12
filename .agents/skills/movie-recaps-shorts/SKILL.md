@@ -41,7 +41,7 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 ## Reference files (load only the one you need)
 
-**`titles.md` is too long for one read in Antigravity** (45 KiB). Only its data appendix falls past the limit; read that by line range if you need it.
+Every file fits one Antigravity read (800 lines / 45 KiB). The title data appendix lives in [references/evidence/yandou-titles-data.md](references/evidence/yandou-titles-data.md).
 
 | Area | File | What's in it |
 |---|---|---|

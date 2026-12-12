@@ -1,6 +1,6 @@
 # Long-Form Thumbnails: Movie Recaps Niche
 
-**Measured from:** the 10 thumbnails of the same Movie Recaps corpus. Full evidence: [evidence/movierecaps-visual-audit.md](evidence/movierecaps-visual-audit.md) §2 and Appendix C.
+**Measured from:** the 10 thumbnails of the same Movie Recaps corpus. Full evidence: [evidence/movierecaps-visual-audit-2.md](evidence/movierecaps-visual-audit-2.md) §2 and Appendix C.
 
 > Part of the `movie-recaps-longform` playbook. Precedence: copyright rules > the channel's brand file (Ra: `brand/long-form.md`) > this file. "Our target / our rule" = the copyright-safe default for any channel in this niche. Section numbers follow the original style guide.
 

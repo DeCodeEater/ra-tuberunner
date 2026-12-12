@@ -18,7 +18,7 @@ The rules live in the files below and change often. Read them each time. If this
 2. `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md`: the project files and the order of work.
 3. `niches/movie-recaps/COPYRIGHT_SAFETY.md`: Gate 1. For a Short, section 0 too.
 4. The playbook's script rules, only these sections (grep the headings for line numbers):
-   - Long-form: `.agents/skills/movie-recaps-longform/references/scripts.md`, the hook window, our own retention data, the anti-patterns and the 12-point rubric.
+   - Long-form: `.agents/skills/movie-recaps-longform/references/scripts.md`, the hook window, our own retention data, the anti-patterns and the 12-point rubric; and `references/scripts-prose.md` §5–§6 (prose mechanics, lexicon).
    - Short: `.agents/skills/movie-recaps-shorts/references/scripts.md`, the beat map, the endings, the self-check checklist and the common mistakes.
 5. The channel's brand file for the format (`brand/long-form.md` or `brand/short-form.md`), where it covers narration.
 6. The project's `BRIEF.md` (working title, segment, the user's decisions) and `WATCH.md`.
