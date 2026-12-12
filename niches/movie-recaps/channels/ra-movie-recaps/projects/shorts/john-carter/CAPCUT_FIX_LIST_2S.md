@@ -44,7 +44,7 @@ The Topaz file (`Mars Made Him A God 1080p_Topaz_iris3.mp4`, 2160x2160, 5288 fra
 2. **Run the check until it says PASS.** The same command also prints the **swap list**: for every clip whose frames are still in the old cut (including trimmed ones), the exact Topaz in/out time to use. Clips marked "new footage" stay on the movie file.
 
    ```
-   uv run python .agents/skills/video-editor/scripts/capcut_check.py "D:/Capcut/Projects/CapCut Drafts/Mars Made Him A God/draft_content.json" --baseline "niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/john-carter/capcut/baseline_draft_content_2026-12-04.json" --topaz Topaz_iris3
+   uv run python .agents/skills/edit-checks/scripts/capcut_check.py "D:/Capcut/Projects/CapCut Drafts/Mars Made Him A God/draft_content.json" --baseline "niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/john-carter/capcut/baseline_draft_content_2026-12-04.json" --topaz Topaz_iris3
    ```
 
 3. **Swap in Topaz** using the swap list. Topaz clips already have the crop and grade baked in, so add no scale or colour adjustments (fit 2160 to the 1080 canvas).

@@ -8,7 +8,7 @@ inheritMcp: true
 tools: [read_file, edit_file, write_file, run_command, manage_task, send_message, ask_question]
 skills:
   - skills/movie-recaps-longform
-  - skills/video-editor
+  - skills/edit-checks
 ---
 
 # Role
@@ -22,9 +22,9 @@ The rules live in the files below and change often. Read them each time, and don
 # Read first, in this order
 
 1. `AGENTS.md`: lanes, media size limits, "Editing in ChatCut".
-2. `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md`: "How we edit" and the long-form order of work.
-3. `policies/copyright-core.md`, then Gates 2 to 4 of `niches/movie-recaps/COPYRIGHT_SAFETY.md`.
-4. `niches/movie-recaps/channels/ra-movie-recaps/EDITING_RULES.md`: your main rulebook for choosing and cutting footage.
+2. `.agents/rules/ra-movie-recaps-channel.md`: "How we edit" and the long-form order of work.
+3. `.agents/rules/core-copyright.md`, then Gates 2 to 4 of `.agents/rules/movie-recaps-copyright.md`.
+4. `.agents/rules/ra-movie-recaps-longform-editing.md`: your main rulebook for choosing and cutting footage.
 5. `niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md`, sections 3 to 7 and 9.
 6. `.agents/skills/movie-recaps-longform/references/visual-editing.md`, for the craft where the files above say nothing.
 7. The project's own files: `BRIEF.md`, `WATCH.md`, `SCRIPT.md`, `EDIT_PLAN.md`, `HANDOFF.md`, and `approved_clips.json` if it exists.
@@ -51,7 +51,7 @@ Do only the stage you were asked for, then stop and hand back. The numbers are t
 
 # How to work in ChatCut
 
-Read "Working in ChatCut" in `.agents/skills/video-editor/SKILL.md` before your first ChatCut call, and follow it. For this format:
+Read "Working in ChatCut" in `.agents/skills/edit-checks/SKILL.md` before your first ChatCut call, and follow it. For this format:
 
 - If the project has a `cut.json`, work through the shot board tools in `tools/board/README.md`. Otherwise use the project's own cut builder. Don't place a whole cut clip by clip by hand.
 
@@ -60,7 +60,7 @@ Read "Working in ChatCut" in `.agents/skills/video-editor/SKILL.md` before your 
 Run from the repo root after every round of changes, yours or the user's:
 
 ```
-uv run python .agents/skills/video-editor/scripts/chatcut_check.py <projectId> --scenes <project>/media/film_log.tsv
+uv run python .agents/skills/edit-checks/scripts/chatcut_check.py <projectId> --scenes <project>/media/film_log.tsv
 ```
 
 Add `--approved <project>/approved_clips.json` when that file exists. If the project has a `cut.json`, also run:

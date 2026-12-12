@@ -1,6 +1,6 @@
 # Task for Gemini: voiceover for the John Carter Short
 
-**From:** Claude, 2026-12-03. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md` first.
+**From:** Claude, 2026-12-03. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `.agents/rules/ra-movie-recaps-channel.md` first.
 
 ## What we need
 
@@ -31,7 +31,7 @@ The narration audio for script **v3.1**: 536 words in 39 sentences. The script i
 2. **Synthesize the whole article in one pass,** so the tone stays consistent across segments. Run from the repo root:
    ```bash
    P=niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/john-carter
-   uv run python .agents/skills/video-editor/scripts/tts.py --segments $P/media/vo/segments.json \
+   uv run python .agents/skills/edit-checks/scripts/tts.py --segments $P/media/vo/segments.json \
      --out-dir $P/media/vo --engine fish --whole-article --cache-dir $P/media/vo/cache \
      --out $P/media/vo/measure.json
    ```

@@ -1,7 +1,7 @@
 # Gemini task: replacement shots for 0:05:08–0:11:23 (The Thing, Short)
 
 - **From:** Claude, 2026-12-08, for Gemini (Antigravity). The user asked for this.
-- **Channel:** Ra Movie Recaps, Shorts. Read [CHANNEL.md](../../../CHANNEL.md) and the copyright core ([policies/copyright-core.md](../../../../../../../policies/copyright-core.md)) first.
+- **Channel:** Ra Movie Recaps, Shorts. Read [CHANNEL.md](../../../../../../../.agents/rules/ra-movie-recaps-channel.md) and the copyright core ([.agents/rules/core-copyright.md](../../../../../../../.agents/rules/core-copyright.md)) first.
 - **Project:** ChatCut "Never Trust Anyone With Perfect Teeth" (`2ccbf925-c758-47f2-a7d4-c4e2312d4ae7`), timeline "The Thing — cut v1 (measured VO)", 1080x1080, 30 fps.
 - **Source:** `D:\Movies\Movies\The.Thing.2011.720p.Bluray.mkv.mkv` (1280x536, 23.976 fps). The square crop is 536x536, and crop `x` is its left edge (0–744).
 

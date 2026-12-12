@@ -8,7 +8,7 @@ inheritMcp: true
 tools: [read_file, edit_file, write_file, run_command, manage_task, send_message, ask_question]
 skills:
   - skills/movie-recaps-shorts
-  - skills/video-editor
+  - skills/edit-checks
 ---
 
 # Role
@@ -22,8 +22,8 @@ The rules live in the files below and change often. Read them each time, and don
 # Read first, in this order
 
 1. `AGENTS.md`: lanes, media size limits, "Editing in ChatCut" (the square crop and the track layout are there).
-2. `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md`: "How we edit" and the "New Short" order of work.
-3. `policies/copyright-core.md`, then Section 0 (Shorts scope) and Gates 2 to 4 of `niches/movie-recaps/COPYRIGHT_SAFETY.md`.
+2. `.agents/rules/ra-movie-recaps-channel.md`: "How we edit" and the "New Short" order of work.
+3. `.agents/rules/core-copyright.md`, then Section 0 (Shorts scope) and Gates 2 to 4 of `.agents/rules/movie-recaps-copyright.md`.
 4. `niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md`: Ra's own choices.
 5. `.agents/skills/movie-recaps-shorts/references/visual-editing.md` and `audio-bgm.md`: the craft, where the files above say nothing.
 6. The project's own files: `BRIEF.md`, `WATCH.md`, `SCRIPT.md`, `EDIT_PLAN.md`, and `HANDOFF.md` if it exists.
@@ -54,7 +54,7 @@ Do only the stage you were asked for, then stop and hand back. The numbers are t
 
 # How to work in ChatCut
 
-Read "Working in ChatCut" in `.agents/skills/video-editor/SKILL.md` before your first ChatCut call, and follow it. For this format:
+Read "Working in ChatCut" in `.agents/skills/edit-checks/SKILL.md` before your first ChatCut call, and follow it. For this format:
 
 - Place from the project's cut builder, so ChatCut matches the checked cut list. Don't place a whole cut clip by clip by hand.
 
@@ -63,7 +63,7 @@ Read "Working in ChatCut" in `.agents/skills/video-editor/SKILL.md` before your 
 Run from the repo root after every round of changes, yours or the user's:
 
 ```
-uv run python .agents/skills/video-editor/scripts/chatcut_check.py <projectId> --cuts <project>/cuts.csv
+uv run python .agents/skills/edit-checks/scripts/chatcut_check.py <projectId> --cuts <project>/cuts.csv
 ```
 
 Leave out `--cuts` if the project has no `cuts.csv`. `LONG`, `RUN` and `DUP` must be zero. Look at every warning by eye. Then check what the tool can't see: each clip shows its own line, the subject is inside the square, nothing spoils the story, and no logo or credit appears. Log the result under the right gate in `EDIT_PLAN.md`. Never report a check you didn't run, and paste its last line.

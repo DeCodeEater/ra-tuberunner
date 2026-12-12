@@ -46,4 +46,4 @@ All tools run from the repo root as `uv run python tools/research/<tool>.py ... 
 - **Analysis only.** Competitor footage, audio, titles and thumbnails are for measurement. Never reuse them in our videos. Quote a competitor's titles or lines only as short, labelled pattern examples.
 - **Spoiler-light craft.** Playbooks hold transferable patterns (rhythm, structure, levels, layouts), not plot summaries or character lists.
 - **Be gentle with YouTube.** 360p downloads, modest samples, and the built-in caches (`.cache/`). Re-fetch only with the `--refresh-*` flags.
-- **Copyright gates still apply** to anything we make from the findings. A playbook never overrides `policies/copyright-core.md` or the niche's `COPYRIGHT_SAFETY.md`.
+- **Copyright gates still apply** to anything we make from the findings. A playbook never overrides `.agents/rules/core-copyright.md` or the niche's `COPYRIGHT_SAFETY.md`.

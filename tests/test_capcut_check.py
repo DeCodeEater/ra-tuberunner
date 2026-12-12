@@ -3,7 +3,7 @@
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / ".agents" / "skills" / "video-editor" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / ".agents" / "skills" / "edit-checks" / "scripts"))
 
 from capcut_check import _map_to_film, _swap_list  # noqa: E402
 from check import _check_copyright_cuts  # noqa: E402

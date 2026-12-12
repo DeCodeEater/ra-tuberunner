@@ -135,7 +135,7 @@ Reading the opening 90 seconds of `#01`, `#02`, `#03`, `#05`, `#11`, and `#47` s
 
 ### 4.2.1 Our own retention data: a late premise loses the audience `[measured, Ra analytics]`
 
-This section comes from our own channel's YouTube Analytics, not from the competitor corpus. Source: [edge-of-tomorrow/POSTMORTEM.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/POSTMORTEM.md) (pulled 2026-12-09, 2,201 views, 14:27 runtime). It is **one video (n = 1)**: re-check it against each new long-form post-mortem.
+This section comes from our own channel's YouTube Analytics, not from the competitor corpus. Source: our Edge of Tomorrow long-form post-mortem, since removed (pulled 2026-12-09, 2,201 views, 14:27 runtime). It is **one video (n = 1)**: re-check it against each new long-form post-mortem.
 
 | Window | Viewers still watching | What the narration was doing |
 |---|---|---|
@@ -211,8 +211,8 @@ Auditing every potential meta-narrative marker across all **209,299 words / 12,7
 - **Film/craft commentary (`plot hole`, `foreshadows`, `the movie`, `the director`):** **`0 / 50` scripts** (the 7 `"scene"` hits are 6 literal `"crime/crash scene"` nouns and 1 continuity note `"The scene from the beginning is happening now, too."`).
 
 ### 8.2 Mandatory Ra Movie Recaps Overrides (Precedence Hierarchy)
-Per [CHANNEL.md](../../../../niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md), **precedence is strictly:**
-`policies/copyright-core.md` + `niches/movie-recaps/COPYRIGHT_SAFETY.md` **>** `brand/long-form.md` **>** this playbook.
+Per [CHANNEL.md](../../../rules/ra-movie-recaps-channel.md), **precedence is strictly:**
+`.agents/rules/core-copyright.md` + `.agents/rules/movie-recaps-copyright.md` **>** `brand/long-form.md` **>** this playbook.
 
 Therefore, cloning Movie Recaps' 0%-commentary scripts directly would **FAIL** `COPYRIGHT_SAFETY.md` Hard Rule H7 and Gate 1 (`G1.1`, `G1.2`, `G1.3`, `G1.5` — exposing Ra Movie Recaps to YouTube Partner Program "Reused / Inauthentic content" demonetization and fair-use factor 1/4 weakness). A script must **adopt Movie Recaps' narrative prose engine while layering these 5 overrides**:
 

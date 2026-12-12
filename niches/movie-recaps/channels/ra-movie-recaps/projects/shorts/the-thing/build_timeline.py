@@ -25,7 +25,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[6]
-sys.path.insert(0, str(REPO / ".agents/skills/video-editor/scripts"))
+sys.path.insert(0, str(REPO / ".agents/skills/edit-checks/scripts"))
 from check import (  # noqa: E402
     MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips, _check_rewinds,
 )

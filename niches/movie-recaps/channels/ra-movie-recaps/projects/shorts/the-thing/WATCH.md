@@ -7,7 +7,7 @@
 - **Method:**
   - Five lightweight review proxies (`854x358`, `15 fps`, H.264 `crf 30`, AAC `64k`, `5.8–9.0 MB` each) built with frame-accurate input seeking, burned-in `.mkv` timestamps, and `x=372`/`x=908` centered `536x536` crop guides; watched in five isolated subagent sessions (`1980–2310`, `2310–2610`, `2610–2840`, `2840–3100`, `3600–3870 s`).
   - Targeted 24-frame hero contact sheet + 8-frame micro-strip (`2553.7–2554.3 s` and `3098.5–3099.9 s`) visually verified directly from the raw `.mkv` for exact first creature frame, `x`-pixel positioning, and watermark/subtitle verification.
-  - **Shot cuts ([cuts.csv](cuts.csv)):** 418 hard cuts (`332` in `1980–3100 s`, `86` in `3600–3870 s`) extracted with `ffmpeg scdet=threshold=2.0` + `.agents/skills/video-analyzer/scripts/analyze_reference.py` (`detect_cuts`, `hard=10.0`, `soft=4.0`, `isolation_ratio=2.0`) `[measured]`.
+  - **Shot cuts ([cuts.csv](cuts.csv)):** 418 hard cuts (`332` in `1980–3100 s`, `86` in `3600–3870 s`) extracted with `ffmpeg scdet=threshold=2.0` + `.agents/skills/reference-video-analysis/scripts/analyze_reference.py` (`detect_cuts`, `hard=10.0`, `soft=4.0`, `isolation_ratio=2.0`) `[measured]`.
   - **Brightness:** per-second centered `536x536` (`x=372..908`) mean luma (`YAVG`) measured via `ffmpeg signalstats` (`1121` samples main, `271` samples exit) `[measured]`, paired with visual `OK / dim / too dark` readability ratings `[observed]`.
 - **User decisions logged on 2026-12-08 (for Claude):**
   1. **G0.3 trailer inventory skipped:** User explicitly waived the trailer rule and accepted the risk ("skip the trailer rule there is no need, we go directly to point in this project i know the risks and accept it"). Recorded in [MEDIA_NOTES.md](MEDIA_NOTES.md).

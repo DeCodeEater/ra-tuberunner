@@ -1,6 +1,6 @@
 # Shorts tests
 
-One row per Short: the one thing it did differently, what would count as a win, and what happened. The steps live in [CHANNEL.md](CHANNEL.md) ("New Short", steps 4 and 14): name the test in the project's `BRIEF.md`, judge it at the top of its `POSTMORTEM.md`, then fill in its row here. A playbook rule changes only after a test wins, and only when the user approves it.
+One row per Short: the one thing it did differently, what would count as a win, and what happened. The steps live in [CHANNEL.md](../../../../.agents/rules/ra-movie-recaps-channel.md) ("New Short", steps 4 and 14): name the test in the project's `BRIEF.md`, judge it at the top of its `POSTMORTEM.md`, then fill in its row here. A playbook rule changes only after a test wins, and only when the user approves it.
 
 | # | Short | Test | Win if | Result | What changed after |
 |---|---|---|---|---|---|

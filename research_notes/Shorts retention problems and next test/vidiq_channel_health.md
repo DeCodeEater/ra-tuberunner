@@ -33,7 +33,7 @@ The whole channel is one viral Short. John Carter took 278.8K Shorts views on a 
 - Long-form traffic, 30 days (engaged views): suggested 464 (56.9%), browse/subscriber 315 (38.7%), search 2 (0.2%) — AUDIT
 - Shorts traffic, 30 days (engaged views): Shorts feed 156.1K (88.8%), browse/subscriber 13.9K (7.9%), YouTube search 2.6K (1.5%), other YT pages 2.5K (1.4%), channel pages 668 (0.4%) — AUDIT
 - Upload history (all Shorts; every pre-December upload is now unlisted): Oct 17, Oct 18, Oct 20, Oct 27, Nov 9, Nov 25, then Dec 6, Dec 7, Dec 9. Public now: only the three December Shorts — UV
-- The long-form video does not appear in vidIQ's list of the channel's public, unlisted and private videos — UV. The repo's own post-mortem shows it was published 2026-12-02 as wbXdPUY1XTA, 14:27, with 2,201 views, CTR 2.8% on 22,940 impressions, and 26.6% still watching at 25% — [local POSTMORTEM.md](niches/movie-recaps/channels/ra-movie-recaps/projects/long/edge-of-tomorrow/POSTMORTEM.md)
+- The long-form video does not appear in vidIQ's list of the channel's public, unlisted and private videos — UV. The repo's own post-mortem shows it was published 2026-12-02 as wbXdPUY1XTA, 14:27, with 2,201 views, CTR 2.8% on 22,940 impressions, and 26.6% still watching at 25% — local POSTMORTEM.md, since removed
 - Monetization progress: subscribers 268 of 1K needed; public watch hours, last 365 days: 0 of 4K; Shorts views, last 90 days: 308.9K of 10M. From 2027-02-01 new applicants need 8K hours or 20M Shorts views — AUDIT
 - The audit's similar channels by content (30-day public views): PlotNexa 14.1K subs, 9.3M (+354%); Flick Chronix 3.7K subs, 393.4K (−63.8%); Salley 418 subs, 7.3K; Thrillix 394 subs, 17.6K; Recap Vault 1.2K subs, no data — AUDIT
 

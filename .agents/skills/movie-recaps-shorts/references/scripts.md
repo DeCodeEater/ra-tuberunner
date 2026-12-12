@@ -6,7 +6,7 @@ A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃
 
 Use it to reproduce the *structure, pacing, and voice* of the channel. Never copy the competitor's sentences. Every script must be original wording about the chosen film or story.
 
-> **Copyright Gate 1 applies.** Every script written with this skill must also pass Gate 1 of `niches/movie-recaps/COPYRIGHT_SAFETY.md`. Add at least one commentary or analysis beat (an opinion, a "why it works" point, or a plot-hole observation) to the narration so the script is not a pure plot retelling. Keep each of the 1–4 original-audio lines short, about 1–2 s (Yandou-style; Ra decision 2026-12-03, rulebook Section 0), and always under 2.0 s.
+> **Copyright Gate 1 applies.** Every script written with this skill must also pass Gate 1 of `.agents/rules/movie-recaps-copyright.md`. Add at least one commentary or analysis beat (an opinion, a "why it works" point, or a plot-hole observation) to the narration so the script is not a pure plot retelling. Keep each of the 1–4 original-audio lines short, about 1–2 s (Yandou-style; Ra decision 2026-12-03, rulebook Section 0), and always under 2.0 s.
 
 > Caveat: the source text is YouTube auto-captions, so punctuation and some words are machine-generated. Sentence-length numbers below are approximate; word counts and durations are reliable.
 

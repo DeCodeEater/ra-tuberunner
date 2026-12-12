@@ -1,6 +1,6 @@
 # Task for Gemini: two A/B thumbnail frames for the John Carter Short
 
-**From:** Claude, 2026-12-03. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md` first.
+**From:** Claude, 2026-12-03. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `.agents/rules/ra-movie-recaps-channel.md` first.
 
 ## What we need
 

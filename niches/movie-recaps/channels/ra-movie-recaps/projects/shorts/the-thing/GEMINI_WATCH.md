@@ -1,6 +1,6 @@
 # Task for Gemini: watch segment B′ of The Thing (2011) and list its trailer shots
 
-**From:** Claude, 2026-12-08. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md` first.
+**From:** Claude, 2026-12-08. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `.agents/rules/ra-movie-recaps-channel.md` first.
 
 **The user picked segment B′ on 2026-12-08** ([BRIEF.md](BRIEF.md) §4). The Short targets at least 80% stayed to watch, at least 70% average viewed, and a retention curve that never drops below 70%, so pacing and readable creature shots matter more than usual.
 

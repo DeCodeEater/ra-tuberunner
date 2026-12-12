@@ -1,8 +1,21 @@
 # Project Rules
 
-This workspace is a **movie-recap** YouTube research, scripting and editing toolkit, organized as **niche > channel > format**. A niche (`niches/<niche>/`) holds what its channels share: the copyright rulebook and competitor research. Each channel inside it (`channels/<channel>/`) has its own rules, brand and projects, split into long-form and Shorts. The tools and generic skills are shared across everything.
+This workspace is a **movie-recap** YouTube research, scripting and editing toolkit, organized as **niche > channel > format**. A niche (`niches/<niche>/`) holds what its channels share: the copyright rulebook and competitor research. Each channel inside it (`channels/<channel>/`) has its own brand and projects, split into long-form and Shorts. The tools and generic skills are shared across everything.
 
 Documentaries moved to their own repo, `ra-tuberunner-documentaries`, on 2026-12-11. Send documentary work there.
+
+## Where the rule files are
+
+Rule files sit in [`.agents/rules/`](.agents/rules/) (user decision, 2026-12-12). Antigravity loads them by their `trigger` frontmatter. **Claude Code does not auto-load that folder**, so open the file by its path. Elsewhere in this repo, these short names mean:
+
+| Short name | File | Loads |
+|---|---|---|
+| copyright core | `.agents/rules/core-copyright.md` | always |
+| `COPYRIGHT_SAFETY.md` | `.agents/rules/<niche>-copyright.md` | when the task matches |
+| `CHANNEL.md` | `.agents/rules/<channel>-channel.md` | when the task matches |
+| `EDITING_RULES.md` | `.agents/rules/<channel>-longform-editing.md` | when the task matches |
+
+Keep the folder flat (subfolders are ignored) and give every file a valid `trigger`, or Antigravity drops it silently.
 
 ## MANDATORY: Identify the channel first
 
@@ -14,11 +27,11 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 
 | Niche | Channel | Entry point | Formats |
 |---|---|---|---|
-| [movie-recaps](niches/movie-recaps/NICHE.md) | Ra Movie Recaps | [CHANNEL.md](niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md) | Long-form recaps, Yandou-style Shorts |
+| [movie-recaps](niches/movie-recaps/NICHE.md) | Ra Movie Recaps | [CHANNEL.md](.agents/rules/ra-movie-recaps-channel.md) | Long-form recaps, Yandou-style Shorts |
 
 ## Copyright core (every channel)
 
-[policies/copyright-core.md](policies/copyright-core.md) holds the cutting rules for any video that uses third-party footage or audio. Read it before cutting. The summary:
+[.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) holds the cutting rules for any video that uses third-party footage or audio. Read it before cutting. The summary:
 
 - **No single uninterrupted source clip (video or source audio) may play for 2.0 s or longer** (the 2-second rule). Only Ra Movie Recaps long-form may go over, for picture clips the user approved one by one (2026-12-10).
 - There is no minimum skip between clips from the same source, but clips less than 1.0 s apart in the source count as one clip under the 2-second rule.
@@ -42,7 +55,7 @@ Checked against Google's Antigravity docs on 2026-12-11.
 
 - **Skill:** knowledge or steps that any agent may need (a playbook, a tool guide). It loads into the chat that needs it.
 - **Agent:** a role that needs its own clean context, its own tools, or several copies at once. Its file holds the role, the stages, the limits and the report, and links to skills and rule files for the craft.
-- **Rule** (this file, `CHANNEL.md`, `policies/`): what must always hold.
+- **Rule** (this file, `.agents/rules/`): what must always hold.
 
 Start with a skill. Make an agent only for one of the reasons above. If two agents need the same steps, put the steps in a skill. Say in the `description` when to use it and when not to.
 
@@ -50,7 +63,7 @@ Start with a skill. Make an agent only for one of the reasons above. If two agen
 
 | File | Limit | Past it |
 |---|---|---|
-| Rule file (`AGENTS.md`, any always-on rule) | 24,000 bytes | Truncated. All always-on rules share 20,000 tokens; past that the largest become pointers |
+| Rule file (`AGENTS.md`, `.agents/rules/*.md`) | 24,000 bytes | Truncated. All always-on rules share 20,000 tokens; past that the largest become pointers |
 | `SKILL.md` body | under 500 lines (standard) and 24,000 bytes | Truncated from the bottom when preloaded |
 | Skill or agent `name` / `description` | 64 / 1,024 characters | Standard bound. All skills, agents, workflows and MCP tools share 20,000 tokens; past that skills lose their descriptions |
 | Any file an agent reads (skill references, agent files, `CHANNEL.md`, playbooks) | 800 lines or 45 KiB (46,080 bytes) per read | Needs more reads and risks being missed. Split it, or say in the `SKILL.md` that it takes more than one read |
@@ -64,10 +77,10 @@ A rule stated in several files drifts: one copy gets updated and the others beco
 
 | Rule | Its home |
 |---|---|
-| Cutting numbers (2-second ceiling) | [policies/copyright-core.md](policies/copyright-core.md) |
-| Niche copyright gates (Gate 0–5, Shorts scope) | `niches/<niche>/COPYRIGHT_SAFETY.md` |
+| Cutting numbers (2-second ceiling) | [.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) |
+| Niche copyright gates (Gate 0–5, Shorts scope) | `.agents/rules/<niche>-copyright.md` |
 | Order of work, project files, how we edit | the channel's `CHANNEL.md` |
-| Choosing footage: shot match, scene reuse, shot order, slow motion, transition types, approvals (Ra long-form) | [EDITING_RULES.md](niches/movie-recaps/channels/ra-movie-recaps/EDITING_RULES.md) |
+| Choosing footage: shot match, scene reuse, shot order, slow motion, transition types, approvals (Ra long-form) | [EDITING_RULES.md](.agents/rules/ra-movie-recaps-longform-editing.md) |
 | Look, sound, text elements | the channel's `brand/long-form.md` / `short-form.md` |
 | What competitors do | the niche playbooks |
 
@@ -120,25 +133,25 @@ ChatCut (desktop app, `chatcut_desktop` MCP tools) is the editor of record (user
 
 | Path | What it holds |
 |---|---|
-| `niches/<niche>/` | `NICHE.md`, `COPYRIGHT_SAFETY.md` (that niche's risks), `research/` (competitor downloads, gitignored) |
-| `niches/<niche>/channels/<channel>/` | `CHANNEL.md`, `brand/` (`long-form.md`, `short-form.md`, `assets/`), `projects/long/<name>/`, `projects/shorts/<name>/` |
-| `policies/` | Rules shared by every niche and channel |
+| `.agents/rules/` | Copyright core, niche rulebooks, channel rules (table above) |
+| `niches/<niche>/` | `NICHE.md`, `research/` (competitor downloads, gitignored) |
+| `niches/<niche>/channels/<channel>/` | `brand/` (`long-form.md`, `short-form.md`, `assets/`), `projects/long/<name>/`, `projects/shorts/<name>/` |
 | `tools/research/` | Competitor fetchers, plus `gemini_watch.py` (asks Gemini about a public YouTube video by URL, no download; needs `GEMINI_API_KEY`, run with `--env-file .env`). Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
-| `.agents/skills/` | Generic skills (`video-editor`, `video-analyzer`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`) |
+| `.agents/skills/` | Generic skills (`edit-checks`, `reference-video-analysis`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`) |
 | `.agents/agents/` | Custom Antigravity agents, one `.md` file each: `longform-editor`, `shorts-editor`, `film-watcher` |
 | `.claude/agents/` | Custom Claude Code agents: `script-checker` |
 | `tools/subtitles/` | `opensubtitles.py` downloads film subtitles from OpenSubtitles, our subtitle source: `uv run --env-file .env python tools/subtitles/opensubtitles.py download "<title>" --year <y> --video <film> --out <project>/media/transcript.srt`. Setup and ranking: [tools/subtitles/README.md](tools/subtitles/README.md) |
 | `tools/analytics/` | Our own channels' YouTube analytics (read-only): `youtube_analytics.py` pulls views, retention, traffic and CTR into each channel's `analytics/` (gitignored) and writes a project's `POSTMORTEM.md`. Setup and routine: [tools/analytics/README.md](tools/analytics/README.md) |
 | `tools/captions/` | Shorts captions: the After Effects script `ae/ra_wipe_captions.jsx` (the default) and a Remotion fallback. [tools/captions/README.md](tools/captions/README.md) |
-| `.agents/skills/video-editor/scripts/` | The edit's checks and helpers: `chatcut_check.py` (copyright rules on the ChatCut timeline), `check.py` and `render.py` (for a `timeline.json`), `capcut_check.py` (old CapCut drafts), `tts.py`, `probe.py`, `frames.py`, `shots.py` (one picture per shot, for the film watch) |
+| `.agents/skills/edit-checks/scripts/` | The edit's checks and helpers: `chatcut_check.py` (copyright rules on the ChatCut timeline), `check.py` and `render.py` (for a `timeline.json`), `capcut_check.py` (old CapCut drafts), `tts.py`, `probe.py`, `frames.py`, `shots.py` (one picture per shot, for the film watch) |
 | `tests/` | `uv run pytest` |
 
 ## Files shared with the documentary repo
 
-These exist in both repos and are separate copies: `tools/research/`, `tools/analytics/`, `channel-research`, `video-analyzer`, `video-editor` and `policies/copyright-core.md`. After fixing a bug or changing a rule in one, tell the user so they can decide whether the other repo needs it too.
+These exist in both repos and are separate copies: `tools/research/`, `tools/analytics/`, `channel-research`, `reference-video-analysis`, `edit-checks` and `.agents/rules/core-copyright.md`. After fixing a bug or changing a rule in one, tell the user so they can decide whether the other repo needs it too.
 
 ## Adding a niche or channel
 
-- **New niche** (first ask the user whether it belongs here or in its own repo)**:** create `niches/<niche>/` with `NICHE.md`, a `COPYRIGHT_SAFETY.md` written for that niche's risks, and `channels/`. Copy `niches/movie-recaps/` as the template. Create the playbooks `.agents/skills/<niche>-longform/` and `<niche>-shorts/` (copy the movie-recaps ones' structure) and fill them with the `channel-research` skill.
-- **New channel:** create `niches/<niche>/channels/<channel>/` with `CHANNEL.md`, `brand/long-form.md`, `brand/short-form.md`, `brand/assets/`, `projects/long/` and `projects/shorts/`. Copy `niches/movie-recaps/channels/ra-movie-recaps/` as the template. Brand files record only the channel's own choices on top of the niche playbooks.
+- **New niche** (first ask the user whether it belongs here or in its own repo)**:** create `niches/<niche>/` with `NICHE.md` and `channels/`, plus `.agents/rules/<niche>-copyright.md` written for that niche's risks. Copy the movie-recaps ones as the template. Create the playbooks `.agents/skills/<niche>-longform/` and `<niche>-shorts/` (copy the movie-recaps ones' structure) and fill them with the `channel-research` skill.
+- **New channel:** add `.agents/rules/<channel>-channel.md` and create `niches/<niche>/channels/<channel>/` with `brand/long-form.md`, `brand/short-form.md`, `brand/assets/`, `projects/long/` and `projects/shorts/`. Copy the Ra Movie Recaps ones as the template. Brand files record only the channel's own choices on top of the niche playbooks.
 - Add a row to the table above, and to the niche's `NICHE.md`.

@@ -13,7 +13,7 @@ to name the film by a piece of its path instead. Film sound on the timeline (an 
 film asset) is checked the same way and listed, since long-form recaps carry none.
 
 Usage (from the repo root):
-  uv run python .agents/skills/video-editor/scripts/chatcut_check.py <projectId | project folder | timeline.json>
+  uv run python .agents/skills/edit-checks/scripts/chatcut_check.py <projectId | project folder | timeline.json>
       [--timeline <id>] [--film <path text>] [--fps 30] [--cuts cuts.json]
       [--approved approved_clips.json] [--scenes film_log.tsv] [--report-only] [--json]
 

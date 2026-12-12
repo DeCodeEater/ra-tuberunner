@@ -3,7 +3,7 @@
 **Who reads this:** every agent or editor making a long-form 16:9 recap or its thumbnail in this workspace.
 **What it is:** our channel's own look, sound and identity. The *craft* (scripts, titles, thumbnails, description and tags, editing, audio) comes from the niche's `movie-recaps-longform` playbook ([SKILL.md](../../../../../.agents/skills/movie-recaps-longform/SKILL.md)), which was measured from Movie Recaps (`@movierecapsofficial`). This file sets the brand tokens that skill points to, and records where we deliberately differ from the competitor.
 
-**Precedence:** [COPYRIGHT_SAFETY.md](../../../COPYRIGHT_SAFETY.md) / [AGENTS.md](../../../../../AGENTS.md) > this file > the playbook. Shorts are out of scope: see [short-form.md](short-form.md).
+**Precedence:** [COPYRIGHT_SAFETY.md](../../../../../.agents/rules/movie-recaps-copyright.md) / [AGENTS.md](../../../../../AGENTS.md) > this file > the playbook. Shorts are out of scope: see [short-form.md](short-form.md).
 
 > **Channel:** Ra Movie Recaps. Reusable brand assets live in [assets/](assets/) (`watermark.png`, `end_card.png`).
 
@@ -74,7 +74,7 @@ Pre-rendered once and reused: [`assets/end_card.png`](assets/end_card.png), plus
 
 ## 5. Editing Signature
 
-Follow the playbook's visual-editing reference (§2–3) except for these brand decisions. How footage is chosen, reused, ordered and slowed is in [EDITING_RULES.md](../EDITING_RULES.md) (user decision, 2026-12-10).
+Follow the playbook's visual-editing reference (§2–3) except for these brand decisions. How footage is chosen, reused, ordered and slowed is in [EDITING_RULES.md](../../../../../.agents/rules/ra-movie-recaps-longform-editing.md) (user decision, 2026-12-10).
 
 - **Rhythm:** median shot 1.5 s; hook 40–48 cuts/min, body 35–39; lengths vary inside the 2-second ceiling.
 - **Transitions:** ~75–80% direct cuts and ~20–25% plain linear dissolves of 4–5 frames, mid-scene and mid-sentence; fades only at open, act breaks and end card.
@@ -86,7 +86,7 @@ Follow the playbook's visual-editing reference (§2–3) except for these brand 
 
 ## 6. Copyright Rules vs. the Competitor's Look
 
-The competitor runs ~100% raw footage. We do the same, inside the cutting limits in [policies/copyright-core.md](../../../../../policies/copyright-core.md).
+The competitor runs ~100% raw footage. We do the same, inside the cutting limits in [.agents/rules/core-copyright.md](../../../../../.agents/rules/core-copyright.md).
 
 - **Shot order:** follows the narration, not the film (EDITING_RULES.md §5).
 - **Freeze frames are not used** (the user rejected them).

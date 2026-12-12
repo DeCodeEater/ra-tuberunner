@@ -1,10 +1,15 @@
+---
+trigger: model_decision
+description: "Ra Movie Recaps long-form footage rules (EDITING_RULES.md): shot choice, scene reuse, shot order, slow motion, transitions, approvals. Read before picking shots or changing a long-form cut."
+---
+
 # Editing Rules: Choosing and Cutting Footage (Long-Form)
 
 **Who reads this:** every agent or editor who picks shots for, builds or changes a Ra Movie Recaps **long-form** cut.
 **What it is:** the user's rules for matching film footage to the narration (user decision, 2026-12-10). It is the one home for shot choice, scene reuse, shot order, slow motion, transition types and approvals.
-**Scope:** long-form only, for now. Shorts follow [brand/short-form.md](brand/short-form.md) and the Shorts playbook.
+**Scope:** long-form only, for now. Shorts follow [brand/short-form.md](../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md) and the Shorts playbook.
 
-**Copyright comes first.** [copyright-core](../../../../policies/copyright-core.md) and the [rulebook](../../COPYRIGHT_SAFETY.md) sit above this file. They still require no logos or credits, as few trailer shots as possible, no repeated frames, and the Private upload test. Nothing here relaxes them, except approved long clips (§2).
+**Copyright comes first.** [core-copyright](core-copyright.md) and the [rulebook](movie-recaps-copyright.md) sit above this file. They still require no logos or credits, as few trailer shots as possible, no repeated frames, and the Private upload test. Nothing here relaxes them, except approved long clips (§2).
 
 ## 1. What decides a shot
 
@@ -70,7 +75,7 @@ A beautiful clip of the wrong event is the wrong clip. A repeated scene that sho
 
 ## 7. Transitions
 
-- **About 20–25% plain dissolves; direct cuts for the rest** (user decision, 2026-12-10). Dissolve length is in [brand/long-form.md](brand/long-form.md) §5.
+- **About 20–25% plain dissolves; direct cuts for the rest** (user decision, 2026-12-10). Dissolve length is in [brand/long-form.md](../../niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md) §5.
 - **Nothing fancy:** no blurs, light leaks, luma blends, wipes, zooms or flashes.
 - If a dissolve doesn't suit a join, use a direct cut. Flag it only if neither works.
 - The fade from black at the start, the fades at act breaks and the fade into the end card stay (brand file §5).

@@ -1,3 +1,8 @@
+---
+trigger: model_decision
+description: "Movie-recaps niche copyright rulebook (Gates 0-5). Read in full before any recap project, script, edit, title or upload."
+---
+
 # Copyright Safety Rulebook (Movie / TV Recaps)
 
 **Who reads this:** every AI agent (and human) working on a recap in this workspace.
@@ -16,7 +21,7 @@
 
 ## 0. Shorts scope (user decision, 2026-12-02)
 
-For **Shorts** on Ra Movie Recaps, the Yandou-style [`movie-recaps-shorts` playbook](../../.agents/skills/movie-recaps-shorts/SKILL.md), as adopted in Ra's [brand/short-form.md](channels/ra-movie-recaps/brand/short-form.md), is the complete editing, audio, caption, and thumbnail spec. The user accepted the added Content ID risk on 2026-12-02. **The 2-second rule is not exempt** (user decision, 2026-12-03). H1, G2.8, and G4.1 (`copyright_cut_safety`) apply to Shorts exactly as to long-form. Where Yandou holds a shot for 2 s or longer, split it with a cutaway. In Shorts gate logs, mark the items below `N/A (Shorts: Yandou guide)` and follow the guide instead:
+For **Shorts** on Ra Movie Recaps, the Yandou-style [`movie-recaps-shorts` playbook](../skills/movie-recaps-shorts/SKILL.md), as adopted in Ra's [brand/short-form.md](../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md), is the complete editing, audio, caption, and thumbnail spec. The user accepted the added Content ID risk on 2026-12-02. **The 2-second rule is not exempt** (user decision, 2026-12-03). H1, G2.8, and G4.1 (`copyright_cut_safety`) apply to Shorts exactly as to long-form. Where Yandou holds a shot for 2 s or longer, split it with a cutaway. In Shorts gate logs, mark the items below `N/A (Shorts: Yandou guide)` and follow the guide instead:
 
 | Item | Replaced for Shorts by |
 |---|---|
@@ -32,11 +37,11 @@ For **Shorts** on Ra Movie Recaps, the Yandou-style [`movie-recaps-shorts` playb
 
 ## 1. Hard rules (always on for long-form; see Section 0 for Shorts)
 
-These copy and extend the cutting rules in [policies/copyright-core.md](../../policies/copyright-core.md). If the two ever disagree, the stricter rule wins, except where Section 0 replaces an item for Shorts.
+These copy and extend the cutting rules in [.agents/rules/core-copyright.md](core-copyright.md). If the two ever disagree, the stricter rule wins, except where Section 0 replaces an item for Shorts.
 
 | # | Rule | Threshold | Enforced |
 |---|---|---|---|
-| H1 | No single unbroken source clip (video **or** original audio) reaches 2.0 s | `< 2.0 s`; median about `1.5 s`; shorter clips are fine where the action reads. Ra long-form: longer only for user-approved picture clips (copyright-core rule 1) | **[auto]** `copyright_cut_safety` |
+| H1 | No single unbroken source clip (video **or** original audio) reaches 2.0 s | `< 2.0 s`; median about `1.5 s`; shorter clips are fine where the action reads. Ra long-form: longer only for user-approved picture clips (core-copyright rule 1) | **[auto]** `copyright_cut_safety` |
 | H3 | Original-dialogue (`orig`) clips stay short and clean | `1.0–1.9 s`, each `< 2.0 s`, cut on sentence or silence boundaries, never mid-word | **[auto]** duration; **[manual]** word boundaries (check `edge_speech_truncation` hints) |
 | H4 | Never reuse the same source footage | No overlapping source `[in, out]` intervals anywhere in the timeline. Another moment of the same scene is allowed | **[auto]** `duplicate_source_clips` |
 | H5 | Original movie audio is **fully muted** under narration (no ducking) | Narration B-roll clips: `audio = mute`. Never "duck to 10%" | **[manual]**; check `narration_bed_audio_leak` hints |

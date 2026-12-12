@@ -1,6 +1,6 @@
 # Task for Gemini: describe Yandou's background music so we can generate a matching bed
 
-**From:** Claude, 2026-12-03. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md` first.
+**From:** Claude, 2026-12-03. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `.agents/rules/ra-movie-recaps-channel.md` first.
 **Lane:** watching and listening (Gemini). Claude can't hear audio, so this report is the only source for what the music sounds like.
 
 ## Why

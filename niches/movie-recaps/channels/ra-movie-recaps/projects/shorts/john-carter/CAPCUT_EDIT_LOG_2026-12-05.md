@@ -107,7 +107,7 @@ Files added to `capcut/`:
 Check any later CapCut edit with:
 
 ```
-uv run python .agents/skills/video-editor/scripts/capcut_check.py "D:/Capcut/Projects/CapCut Drafts/Mars Made Him A God/draft_content.json" --baseline "niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/john-carter/capcut/baseline_draft_content_2026-12-04.json" --topaz Topaz_iris3
+uv run python .agents/skills/edit-checks/scripts/capcut_check.py "D:/Capcut/Projects/CapCut Drafts/Mars Made Him A God/draft_content.json" --baseline "niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/john-carter/capcut/baseline_draft_content_2026-12-04.json" --topaz Topaz_iris3
 ```
 
 ## Before publishing

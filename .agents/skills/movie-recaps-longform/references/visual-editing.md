@@ -6,7 +6,7 @@
 
 > Part of the `movie-recaps-longform` playbook.
 >
-> **This file describes Movie Recaps' current (2025–26) style,** so its targets don't include our copyright limits. **The copyright rules still apply to every project:** [policies/copyright-core.md](../../../../policies/copyright-core.md) (2-second clips) and the niche rulebook. Precedence stays: copyright rules > the channel's own files (Ra: `EDITING_RULES.md` and `brand/long-form.md`) > this file.
+> **This file describes Movie Recaps' current (2025–26) style,** so its targets don't include our copyright limits. **The copyright rules still apply to every project:** [.agents/rules/core-copyright.md](../../../rules/core-copyright.md) (2-second clips) and the niche rulebook. Precedence stays: copyright rules > the channel's own files (Ra: `EDITING_RULES.md` and `brand/long-form.md`) > this file.
 >
 > The earlier copyright-first version is archived: [archive/visual-editing-2026-12-09-copyright-first.md](archive/visual-editing-2026-12-09-copyright-first.md). Section numbers follow the original style guide.
 

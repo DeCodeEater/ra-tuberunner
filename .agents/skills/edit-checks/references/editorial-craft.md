@@ -1,6 +1,6 @@
 # Cutting Craft That Holds in Every Format
 
-Format-specific style (rhythm, transitions, captions, mix) lives in the niche playbooks and the channel's brand files. The cutting numbers live in [policies/copyright-core.md](../../../../policies/copyright-core.md). This file holds only what applies everywhere.
+Format-specific style (rhythm, transitions, captions, mix) lives in the niche playbooks and the channel's brand files. The cutting numbers live in [.agents/rules/core-copyright.md](../../../rules/core-copyright.md). This file holds only what applies everywhere.
 
 ## Picture
 

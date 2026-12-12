@@ -29,7 +29,6 @@ def _tracked(*patterns: str) -> list[Path]:
 # Files agents read as instructions or playbooks. Project logs (WATCH.md etc.) are read by range.
 AGENT_READ = _tracked(
     "AGENTS.md",
-    "policies/*.md",
     ".agents/*.md",
     ".agents/**/*.md",
     ".claude/agents/*.md",
@@ -39,6 +38,7 @@ AGENT_READ = _tracked(
 )
 SKILLS = _tracked(".agents/skills/*/SKILL.md")
 AGENTS = _tracked(".agents/agents/*.md", ".claude/agents/*.md")
+RULES = sorted((ROOT / ".agents" / "rules").glob("*.md"))
 
 
 def _split(path: Path) -> tuple[str, str]:
@@ -57,7 +57,7 @@ def _id(p: Path) -> str:
 
 
 def test_files_found():
-    assert SKILLS and AGENTS and AGENT_READ
+    assert SKILLS and AGENTS and AGENT_READ and RULES
 
 
 @pytest.mark.parametrize("path", AGENT_READ, ids=_id)
@@ -70,6 +70,15 @@ def test_fits_one_read(path: Path):
 def test_rule_file_under_truncation():
     size = (ROOT / "AGENTS.md").stat().st_size
     assert size <= RULE_BYTES, f"AGENTS.md is {size} bytes; Antigravity truncates rules at {RULE_BYTES}"
+
+
+@pytest.mark.parametrize("path", RULES, ids=_id)
+def test_rule_frontmatter(path: Path):
+    """Antigravity silently drops a rule without a valid trigger."""
+    frontmatter, _ = _split(path)
+    assert _field(frontmatter, "trigger") in {"always_on", "model_decision", "glob", "manual"}
+    assert _field(frontmatter, "description")
+    assert path.stat().st_size <= RULE_BYTES
 
 
 @pytest.mark.parametrize("path", SKILLS, ids=_id)

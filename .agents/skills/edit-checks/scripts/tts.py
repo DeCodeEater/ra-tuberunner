@@ -205,7 +205,7 @@ def _synth_remote(
             payload["reference_id"] = ref_id
         audio = _post_json_wav(
             os.environ.get("FISH_TTS_URL", "https://api.fish.audio/v1/tts").strip(), payload,
-            {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json", "Accept": "audio/wav", "model": _fish_model(), "User-Agent": "video-editor/1.0"},
+            {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json", "Accept": "audio/wav", "model": _fish_model(), "User-Agent": "edit-checks/1.0"},
             "Fish Audio", secret=api_key,
         )
     elif engine == "indextts":

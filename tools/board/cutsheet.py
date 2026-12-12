@@ -22,7 +22,7 @@ from typing import Any
 MIN_FRAMES = 12  # 0.4 s: a shorter shot reads as a flash
 EDGE_S = 0.08  # stay this far inside a film shot, so no frame of its neighbour flashes in
 DARK_LUMA = 25.0  # mean brightness (0-255) under which a shot is hard to see
-CLIP_LIMIT_S, JOIN_GAP_S = 2.0, 1.0  # policies/copyright-core.md rule 1: shots closer than the gap in the film count as one
+CLIP_LIMIT_S, JOIN_GAP_S = 2.0, 1.0  # .agents/rules/core-copyright.md rule 1: shots closer than the gap in the film count as one
 
 Clip = dict[str, Any]
 Cut = dict[str, Any]

@@ -20,7 +20,7 @@ uv run python tools/board/checks.py [project folder]                        # th
 uv run python tools/board/checks.py [project folder] --chatcut <projectId>  # what is really in ChatCut
 ```
 
-They cover sync, black gaps, the cutting numbers ([policies/copyright-core.md](../../policies/copyright-core.md), through `check.py`), reused, dark or flashing footage (clips in the project's `approved_clips.json` may run long), a named person who isn't shown, and in ChatCut also a slid picture, film sound, and missing or muted voice.
+They cover sync, black gaps, the cutting numbers ([.agents/rules/core-copyright.md](../../.agents/rules/core-copyright.md), through `check.py`), reused, dark or flashing footage (clips in the project's `approved_clips.json` may run long), a named person who isn't shown, and in ChatCut also a slid picture, film sound, and missing or muted voice.
 
 ## To ChatCut and back
 

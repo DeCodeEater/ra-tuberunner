@@ -18,7 +18,7 @@ from pathlib import Path
 from typing import Any
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / ".agents" / "skills" / "video-editor" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / ".agents" / "skills" / "edit-checks" / "scripts"))
 import chatcut_check as cc  # noqa: E402
 import cutsheet as cs  # noqa: E402
 from check import MAX_CLIP_S, _check_copyright_cuts, _check_duplicate_clips  # noqa: E402

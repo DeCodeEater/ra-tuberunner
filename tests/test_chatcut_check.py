@@ -5,7 +5,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / ".agents" / "skills" / "video-editor" / "scripts"))
+sys.path.insert(0, str(ROOT / ".agents" / "skills" / "edit-checks" / "scripts"))
 
 import chatcut_check as cc  # noqa: E402
 from check import _check_copyright_cuts  # noqa: E402

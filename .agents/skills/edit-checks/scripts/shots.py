@@ -6,7 +6,7 @@ Each tile is labelled with its shot number and the tile's own film time. A shot 
 long one gets a frame about every 3 s, which also catches cuts ffmpeg missed inside it. Unlike
 `frames.py --shots`, it keeps shots of any length and needs no probe.json.
 
-    uv run python .agents/skills/video-editor/scripts/shots.py <film> --start 1980 --end 2580 --out <project>/media/watch/part_01
+    uv run python .agents/skills/edit-checks/scripts/shots.py <film> --start 1980 --end 2580 --out <project>/media/watch/part_01
 """
 
 from __future__ import annotations
@@ -20,7 +20,7 @@ from pathlib import Path
 from typing import Sequence
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "video-analyzer" / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "reference-video-analysis" / "scripts"))
 
 from _common import parse_fps, probe_media, run_cmd  # noqa: E402
 from analyze_reference import SCORE_FLOOR, detect_cuts, parse_scdet  # noqa: E402

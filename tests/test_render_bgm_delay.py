@@ -18,7 +18,7 @@ from pathlib import Path
 import numpy as np
 
 REPO = Path(__file__).resolve().parents[1]
-RENDER = REPO / ".agents/skills/video-editor/scripts/render.py"
+RENDER = REPO / ".agents/skills/edit-checks/scripts/render.py"
 
 
 def _rms_db(x: np.ndarray) -> float:

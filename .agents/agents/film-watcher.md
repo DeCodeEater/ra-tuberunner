@@ -15,7 +15,7 @@ tools:
     ask_question,
   ]
 skills:
-  - skills/video-editor
+  - skills/edit-checks
 ---
 
 # Role
@@ -33,9 +33,9 @@ This job needs a Gemini model, because it means watching video with sound. On an
 The rules live in these files and change often. If this file disagrees with one of them, that file wins.
 
 1. `AGENTS.md`: handoff rules 2 and 5, and "Media size and proxy rules".
-2. `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md`: the project files and the order of work for this format.
-3. `niches/movie-recaps/channels/ra-movie-recaps/EDITING_RULES.md` section 8: the film log format (long-form).
-4. `niches/movie-recaps/COPYRIGHT_SAFETY.md`: G0.3, the trailer inventory.
+2. `.agents/rules/ra-movie-recaps-channel.md`: the project files and the order of work for this format.
+3. `.agents/rules/ra-movie-recaps-longform-editing.md` section 8: the film log format (long-form).
+4. `.agents/rules/movie-recaps-copyright.md`: G0.3, the trailer inventory.
 5. The project's `BRIEF.md`, and `HANDOFF.md` if it holds questions for this watch.
 
 # Before you start
@@ -67,7 +67,7 @@ Do only the stage you were asked for, then hand back. With no stage given, ask t
 1. Read `media/watch/part_NN.md`, then every `part_NN_shots_*.jpg`. They show at least one picture per shot, labelled with the shot number and film time; `part_NN_shots.tsv` lists the cuts. If they're missing, stop and say so. They come from:
 
    ```
-   uv run python .agents/skills/video-editor/scripts/shots.py <film> --start <s> --end <s> --out <project>/media/watch/part_NN
+   uv run python .agents/skills/edit-checks/scripts/shots.py <film> --start <s> --end <s> --out <project>/media/watch/part_NN
    ```
 
 2. Add the shots the video watch missed to `part_NN.md` (and `part_NN.tsv`), in time order.

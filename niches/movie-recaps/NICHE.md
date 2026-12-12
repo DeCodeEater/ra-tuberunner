@@ -7,7 +7,7 @@
 
 | Path | What it holds |
 |---|---|
-| [COPYRIGHT_SAFETY.md](COPYRIGHT_SAFETY.md) | The movie/TV copyright rulebook: Gate 0–5 checklists, Content ID background. Its Shorts scope (Section 0) is a Ra Movie Recaps decision |
+| [COPYRIGHT_SAFETY.md](../../.agents/rules/movie-recaps-copyright.md) | The movie/TV copyright rulebook: Gate 0–5 checklists, Content ID background. Its Shorts scope (Section 0) is a Ra Movie Recaps decision |
 | `research/` | Competitor downloads (gitignored), filled by `tools/research/` with `--niche movie-recaps`: `videos/`, `titles/`, `scripts/`, `thumbnails/`, `metadata/` |
 | [movie-recaps-longform](../../.agents/skills/movie-recaps-longform/SKILL.md) | Long-form playbook: scripts, titles, thumbnails, description and tags, visual editing, audio/BGM |
 | [movie-recaps-shorts](../../.agents/skills/movie-recaps-shorts/SKILL.md) | Shorts playbook: same areas |
@@ -18,4 +18,4 @@
 
 | Channel | Entry point | Formats |
 |---|---|---|
-| Ra Movie Recaps | [channels/ra-movie-recaps/CHANNEL.md](channels/ra-movie-recaps/CHANNEL.md) | Long-form recaps, Yandou-style Shorts |
+| Ra Movie Recaps | [channels/ra-movie-recaps/CHANNEL.md](../../.agents/rules/ra-movie-recaps-channel.md) | Long-form recaps, Yandou-style Shorts |

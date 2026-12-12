@@ -1,6 +1,6 @@
 # Task for Gemini: review the first cut of The Thing Short in ChatCut
 
-**From:** Claude, 2026-12-08. **Channel:** Ra Movie Recaps (Shorts). Read [AGENTS.md](../../../../../../../AGENTS.md) and the channel's [CHANNEL.md](../../../CHANNEL.md) first. This is the cross-check step: Claude built the cut, and you watch it to confirm the pictures match the narration before captions, mastering and export.
+**From:** Claude, 2026-12-08. **Channel:** Ra Movie Recaps (Shorts). Read [AGENTS.md](../../../../../../../AGENTS.md) and the channel's [CHANNEL.md](../../../../../../../.agents/rules/ra-movie-recaps-channel.md) first. This is the cross-check step: Claude built the cut, and you watch it to confirm the pictures match the narration before captions, mastering and export.
 
 ## Where the cut is
 

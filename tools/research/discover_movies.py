@@ -1,6 +1,6 @@
 """Find movies to recap and pre-screen them against Gate 0 (TMDB + Wikidata).
 
-Gate 0 lives in niches/movie-recaps/COPYRIGHT_SAFETY.md. What this tool covers:
+Gate 0 lives in .agents/rules/movie-recaps-copyright.md. What this tool covers:
 
 - G0.1 release window: checked. Discover mode only returns films at least --min-age-months
   past their primary release; lookup and scan mark each film PASS or FAIL.

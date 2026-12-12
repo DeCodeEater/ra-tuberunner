@@ -59,7 +59,7 @@ No captions, no word-by-word subtitles, no lower-third bars, no callout boxes, n
 | **3. Corner watermark** | Brand watermark (brand/long-form.md) | Bottom-right **inside the picture** (just above the bottom bar, ~2% right inset) | **Withheld for the hook**; appears ~60–90 s in and stays until the end card. |
 | **4. End card** | Brand end card (brand/long-form.md) | Solid black; middle 21–78% of the height left empty for YouTube end-screen elements | ~9–10 s; the final clip fades to black into it. |
 
-Implement name tags and the title card as `overlays[]` PNGs with a `rect` (see `video-editor/references/timeline-schema.md`) or directly in CapCut. Verify placement on a `frames.py` contact sheet: tags must not cover faces.
+Implement name tags and the title card as `overlays[]` PNGs with a `rect` (see `edit-checks/references/timeline-schema.md`) or directly in CapCut. Verify placement on a `frames.py` contact sheet: tags must not cover faces.
 
 ---
 

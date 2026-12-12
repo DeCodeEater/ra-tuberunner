@@ -1,6 +1,6 @@
 # Task for Gemini: voiceover for the Gods of Egypt Short
 
-**From:** Claude, 2026-12-07. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md` first. This is step 5 of CHANNEL.md "New Short: order of work".
+**From:** Claude, 2026-12-07. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `.agents/rules/ra-movie-recaps-channel.md` first. This is step 5 of CHANNEL.md "New Short: order of work".
 
 ## What we need
 
@@ -26,7 +26,7 @@ Run from the repo root:
 
 ```bash
 P=niches/movie-recaps/channels/ra-movie-recaps/projects/shorts/gods-of-egypt
-uv run python .agents/skills/video-editor/scripts/tts.py --segments $P/media/vo/segments.json \
+uv run python .agents/skills/edit-checks/scripts/tts.py --segments $P/media/vo/segments.json \
   --out-dir $P/media/vo --engine fish --speed 1.0 --temperature 0.9 --top-p 0.9 \
   --cache-dir $P/media/vo/cache --out $P/media/vo/measure.json
 ```

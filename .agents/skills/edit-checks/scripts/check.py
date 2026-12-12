@@ -100,7 +100,7 @@ def _scan_edge_audio(media: Path, timeline: dict[str, Any] | None, spans: Sequen
 
 
 _CONTINUATION_S = 1 / 60  # half a frame at 30 fps: a gap this small means one clip split in two
-MAX_CLIP_S = 2.0  # copyright-core rule 1: no uninterrupted source clip may reach this (user decision 2026-12-05)
+MAX_CLIP_S = 2.0  # core-copyright rule 1: no uninterrupted source clip may reach this (user decision 2026-12-05)
 
 
 def _check_copyright_cuts(

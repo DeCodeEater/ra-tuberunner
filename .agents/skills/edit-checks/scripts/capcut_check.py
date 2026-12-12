@@ -7,7 +7,7 @@ It also warns (without failing) about possible same-shot rewinds: a clip that ju
 clip just before it showed, so the viewer sees the same shot twice. Give the film's shot cuts with
 --cuts (e.g. the project's media/scene_cuts.json) to drop pairs that sit in different shots.
 
-Usage: uv run python .agents/skills/video-editor/scripts/capcut_check.py <draft_content.json> [--json] [--cuts cuts.json]
+Usage: uv run python .agents/skills/edit-checks/scripts/capcut_check.py <draft_content.json> [--json] [--cuts cuts.json]
 Clip ids are cN = Nth clip of the movie track in timeline order, counted from 1.
 
 Upscaled-export workflow (--baseline, --topaz): the old cut was exported from CapCut and upscaled

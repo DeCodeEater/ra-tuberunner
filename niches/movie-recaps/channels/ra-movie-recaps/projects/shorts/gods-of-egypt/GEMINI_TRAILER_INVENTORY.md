@@ -1,10 +1,10 @@
 # Task for Gemini: trailer shot inventory for Gods of Egypt (Copyright Gate 0, G0.3)
 
-**From:** Claude, 2026-12-06. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md` first.
+**From:** Claude, 2026-12-06. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `.agents/rules/ra-movie-recaps-channel.md` first.
 
 ## Why
 
-Trailers are registered with Content ID as their own short reference files, so a few seconds of trailer shots can match a large share of that reference (the "trailer trap", `niches/movie-recaps/COPYRIGHT_SAFETY.md` §8). G0.3 needs a list of the film shots that appear in the official trailers, with **source (.mkv) timestamps**. That way Claude can keep trailer shots brief and never back to back when building the edit (G1.7, G2.6). The user chose to hand this to you on 2026-12-06.
+Trailers are registered with Content ID as their own short reference files, so a few seconds of trailer shots can match a large share of that reference (the "trailer trap", `.agents/rules/movie-recaps-copyright.md` §8). G0.3 needs a list of the film shots that appear in the official trailers, with **source (.mkv) timestamps**. That way Claude can keep trailer shots brief and never back to back when building the edit (G1.7, G2.6). The user chose to hand this to you on 2026-12-06.
 
 The Short covers the **coronation coup**: source **627–1093 s** (10:27 → 18:13). Set arrives, gives Horus the horn, the army marches in, Set kills Osiris, Horus and Set fight and transform, and Set tears out Horus's eyes and spares him. The inventory only matters inside that range, but note any trailer shot from anywhere in the film if it's quick to do.
 

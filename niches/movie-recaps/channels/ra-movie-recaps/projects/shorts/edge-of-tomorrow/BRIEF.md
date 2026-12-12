@@ -1,6 +1,6 @@
 # Project Brief: Edge of Tomorrow (2014), Short
 
-**Status: ready for the film watch (2026-12-11).** Next: the main Gemini chat runs the watch with `film-watcher` subagents ([CHANNEL.md](../../../CHANNEL.md), "Watching a film in parallel"), in batches of 4, 4 and 3, and `WATCH.md` is written. No segment pick or script before that is finished.
+**Status: ready for the film watch (2026-12-11).** Next: the main Gemini chat runs the watch with `film-watcher` subagents ([CHANNEL.md](../../../../../../../.agents/rules/ra-movie-recaps-channel.md), "Watching a film in parallel"), in batches of 4, 4 and 3, and `WATCH.md` is written. No segment pick or script before that is finished.
 
 ## 1. Scope
 
@@ -41,7 +41,6 @@
 - Parts split between subtitle lines, so no line is cut in half.
 - **Shot sheets:** `part_NN_shots_*.jpg` and `part_NN_shots.tsv` in the same folder, made from the film file. They're for the `part N check` stage. All 11 parts are done: 1,471 shots on 87 sheets.
 - **Shot lists miss cuts where one "shot" runs very long**, mostly in the dark finale: 4424–4524 s (part 08), 5172–5711 s (part 10), 5884–6100 s and 6197–6326 s (part 11) [measured: long shots; observed on one part 10 sheet: several different shots under one number]. The sheets still show a picture about every 3 s there. Take shot changes in these stretches from the video, not from the `.tsv`, and tell Claude that `cuts.csv` is incomplete there.
-- **Cast sheet:** the long-form project's [MEDIA_NOTES.md](../../long/edge-of-tomorrow/MEDIA_NOTES.md) names and describes the characters, scene by scene. Use it for names and looks only, never to fill in a stretch that wasn't watched.
 - **Time loops:** the same day repeats with small changes. Log what shows which loop it is (injuries, what Cage already knows, who is alive), and mark it "unclear" when the part doesn't show it.
 
 ## 4. Copyright gates

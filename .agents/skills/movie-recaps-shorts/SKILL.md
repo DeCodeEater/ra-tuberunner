@@ -9,7 +9,7 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 ## Precedence (read first)
 
-1. **Copyright:** [policies/copyright-core.md](../../../policies/copyright-core.md), [niches/movie-recaps/COPYRIGHT_SAFETY.md](../../../niches/movie-recaps/COPYRIGHT_SAFETY.md) and [AGENTS.md](../../../AGENTS.md) always win. **copyright-core's cutting rules apply to Shorts** (2-second clips). Where Yandou holds a shot for 2 s or longer, split it with a cutaway, or trim it. Never play the later half and then the earlier half, which shows the same shot twice (video-editor `editorial-craft.md`, "No same-shot rewinds").
+1. **Copyright:** [.agents/rules/core-copyright.md](../../rules/core-copyright.md), [.agents/rules/movie-recaps-copyright.md](../../rules/movie-recaps-copyright.md) and [AGENTS.md](../../../AGENTS.md) always win. **core-copyright's cutting rules apply to Shorts** (2-second clips). Where Yandou holds a shot for 2 s or longer, split it with a cutaway, or trim it. Never play the later half and then the earlier half, which shows the same shot twice (edit-checks `editorial-craft.md`, "No same-shot rewinds").
 2. **The channel's brand file** (Ra Movie Recaps: [brand/short-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)): the channel's decisions on top of this playbook.
 3. **This playbook:** everything else.
 

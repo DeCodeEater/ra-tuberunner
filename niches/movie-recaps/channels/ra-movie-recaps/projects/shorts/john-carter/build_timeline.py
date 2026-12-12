@@ -18,7 +18,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[6]
-sys.path.insert(0, str(REPO / ".agents/skills/video-editor/scripts"))
+sys.path.insert(0, str(REPO / ".agents/skills/edit-checks/scripts"))
 from check import _check_copyright_cuts, _check_duplicate_clips  # noqa: E402
 
 SRC = r"C:\Users\idris\Videos\John Carter (2012) 1080p Bluray x264 1.70GB.mkv"

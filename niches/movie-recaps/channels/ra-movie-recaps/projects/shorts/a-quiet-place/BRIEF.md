@@ -1,6 +1,6 @@
 # Project Brief: A Quiet Place (2018), Short
 
-**Status: ready for the film watch (2026-12-12).** All 17 proxies and shot sheets are built. Next: the main Gemini chat runs the watch with `film-watcher` subagents ([CHANNEL.md](../../../CHANNEL.md), "Watching a film in parallel"), in batches of 4 (17 parts: 4, 4, 4, 4, 1), and `WATCH.md` is written. No segment pick or script before that is finished. Gate 0 is still open (section 4).
+**Status: ready for the film watch (2026-12-12).** All 17 proxies and shot sheets are built. Next: the main Gemini chat runs the watch with `film-watcher` subagents ([CHANNEL.md](../../../../../../../.agents/rules/ra-movie-recaps-channel.md), "Watching a film in parallel"), in batches of 4 (17 parts: 4, 4, 4, 4, 1), and `WATCH.md` is written. No segment pick or script before that is finished. Gate 0 is still open (section 4).
 
 ## 1. Scope
 

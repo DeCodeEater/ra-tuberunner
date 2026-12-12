@@ -1,6 +1,6 @@
 # Task for Gemini: watch the first cut of the Gods of Egypt Short
 
-**From:** Claude, 2026-12-07. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `niches/movie-recaps/channels/ra-movie-recaps/CHANNEL.md` first. This is workflow step 8: you watch, Claude fixes. Follow the media size and proxy rules: watch 540p proxies, never the 1080p master.
+**From:** Claude, 2026-12-07. **Channel:** Ra Movie Recaps (Shorts). Read `AGENTS.md` and `.agents/rules/ra-movie-recaps-channel.md` first. This is workflow step 8: you watch, Claude fixes. Follow the media size and proxy rules: watch 540p proxies, never the 1080p master.
 
 ## What to watch
 
