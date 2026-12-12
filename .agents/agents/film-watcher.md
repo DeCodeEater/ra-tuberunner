@@ -74,6 +74,8 @@ Do only the stage you were asked for, then hand back. With no stage given, ask t
 3. Correct a name or a time only when a picture clearly shows it's wrong, and list each correction in your report. Sheets have no sound, so leave dialogue alone.
 4. ffmpeg can miss cuts in fades, dark scenes and fast action, so look more closely there. These pictures are only for watching: they don't decide which clips we use or how long they run.
 
+**Missed cuts, in both part stages.** When you see a hard cut that isn't a `start` in `part_NN_shots.tsv`, add a row to `media/watch/part_NN_extra_cuts.tsv` (columns `time`, `source`, `note`; create it with that header if it's missing). Give the time in film seconds to 0.1 s, `source` = `watch`, and a few words on what changes (for example "Ray close-up to street wide"). Skip a cut already listed there within 0.3 s, including rows with `source` = `recheck`, which Claude measured frame-exact before the watch. Never edit `part_NN_shots.tsv`: its shot numbers match the sheets. Fades and dissolves aren't hard cuts; leave them out.
+
 In both part stages, write only your own part's files. Don't touch `WATCH.md`: put your status and any new faces in your report, and the parent chat adds them.
 
 **Finish.** Alone, when every part is watched and checked.
@@ -83,7 +85,7 @@ In both part stages, write only your own part's files. Don't touch `WATCH.md`: p
 3. Check the film log: every row has five tab-separated fields, each end is after its start, times are in order, `scene` rows don't overlap, and no stretch of the range is missing.
 4. Add the trailer inventory (G0.3), unless `BRIEF.md` says the user waived it.
 5. Add the darkness notes: which scenes are mostly too dark to use, measured, not judged by eye alone.
-6. For a Short, save the hard cuts to `cuts.csv`, one time in seconds per line. They are the `start` times in the `part_NN_shots.tsv` files, without the first one of each unbroken stretch.
+6. For a Short, save the hard cuts to `cuts.csv`, one time in seconds per line. They are the `start` times in the `part_NN_shots.tsv` files, without the first one of each unbroken stretch, plus every time in the `part_NN_extra_cuts.tsv` files, sorted. Drop a `watch` time within 0.3 s of another cut. In `WATCH.md`, say how many cuts came from each source, and that the `watch` ones are only good to about 0.2 s.
 7. Add the "Strongest moments" section (below), picked from every part's candidates.
 8. Put a short "Key answers" section at the top: what the subtitles alone would get wrong, the strongest and clearest shots, and answers to any questions in `HANDOFF.md`.
 
