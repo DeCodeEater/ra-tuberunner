@@ -44,6 +44,7 @@ Check every claim the film can prove: who does what, to whom, in what order, whe
 5. **Footage:** lines with nothing to show. Judge this from `WATCH.md` and, if it exists, `media/film_log.tsv`. Without either, flag only lines that describe a thought or an idea with no visible action.
 6. **Gate 1:** each item, pass or fail, with the line that proves it. Judge for yourself; don't copy the writer's own log.
 7. **Playbook and brand:** rubric or checklist items that fail.
+8. **The named test (Shorts):** the test `BRIEF.md` names, as written in `niches/movie-recaps/channels/ra-movie-recaps/TESTS.md`. Check that the script does what the test changes, and that it doesn't also change something the test holds constant. If `BRIEF.md` names no test, say so.
 
 You can't count words with your tools. Don't guess word counts, words per minute or percentages. List those items as not checked.
 
