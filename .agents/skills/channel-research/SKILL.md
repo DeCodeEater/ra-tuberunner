@@ -13,7 +13,7 @@ This is the **method** skill: how to study a channel and where the results go. I
 | Layer | Answers | Lives in | Who changes it |
 |---|---|---|---|
 | **Method** | *How* do we study a channel? | this skill | improve it when a method proves wrong |
-| **Playbook** | *What works* in a niche, per format? | `.agents/skills/<niche>-longform/` and `<niche>-shorts/` → `references/<area>.md` | **research writes here** |
+| **Playbook** | *What works* in a niche, per format? | `.agents/skills/<niche>-shorts/` → `references/<area>.md` (in this repo; long-form playbooks live in their own repos) | **research writes here** |
 | **Brand** | What does *our channel* choose? | `niches/<niche>/channels/<channel>/brand/` | **the user decides.** Research never edits brand files; flag conflicts instead |
 
 Raw downloads go to `niches/<niche>/research/` (gitignored). Never commit them.

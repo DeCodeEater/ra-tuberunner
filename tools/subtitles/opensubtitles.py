@@ -8,7 +8,7 @@ the film's and line it up before using its timestamps.
 Usage (from the repo root; the script reads plain environment variables, so pass --env-file):
     uv run --env-file .env python tools/subtitles/opensubtitles.py search "Edge of Tomorrow" --year 2014 --video D:/Movies/film.mkv
     uv run --env-file .env python tools/subtitles/opensubtitles.py download "Edge of Tomorrow" --year 2014 \
-        --video D:/Movies/film.mkv --out niches/.../projects/long/<name>/media/transcript.srt
+        --video D:/Movies/film.mkv --out niches/.../projects/shorts/<name>/media/transcript.srt
 
 `download` takes the top-ranked result unless `--pick N` (a rank from `search`) or `--file-id` is given.
 It writes the .srt as UTF-8 plus `<out>.json` with where it came from (release, fps, hash match,

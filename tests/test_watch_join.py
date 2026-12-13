@@ -1,4 +1,4 @@
-"""tools/watch/join.py: the part files join into WATCH.md, the film log and cuts.csv without an agent retyping them."""
+"""tools/watch/join.py: the part files join into WATCH.md and cuts.csv without an agent retyping them."""
 
 import json
 import sys
@@ -99,23 +99,6 @@ def test_cuts_csv(tmp_path):
     # 0 starts the stretch; 100 joins part 01's end, so it is a cut; 150.2 is the same cut as 150.
     assert cuts == [30.0, 100.0, 120.0, 150.0, 175.5]
     assert "5 hard cuts (1 from recheck, 3 from shots, 1 from watch)" in (proj / "WATCH.md").read_text(encoding="utf-8")
-
-
-def test_film_log_merges_continued_scenes_and_checks_cover(tmp_path):
-    proj, watch = make_project(tmp_path, kind="long")
-    (watch / "part_01.tsv").write_text(
-        "start\tend\tlevel\ttags\twhat\n0\t40\tscene\tcrash site\tDek lands\n40\t100\tscene\twreck, day\tDek finds Thia\n"
-        "45\t48\tshot\twreck\tThia's face close\n")
-    (watch / "part_02.tsv").write_text(
-        "100\t150\tscene\twreck, night\tcontinued: Bud arrives\n160\t200\tscene\tgrass\tFight\n")
-    assert join.main([str(proj)]) == 1  # 150–160 has no scene row
-    log = (proj / "media" / "film_log.tsv").read_text(encoding="utf-8").splitlines()
-    assert log[0] == "start\tend\tlevel\ttags\twhat"
-    assert "40.0\t150.0\tscene\twreck, day, night\tDek finds Thia; Bud arrives" in log
-    assert len(log) == 5
-    review = (watch / "review.md").read_text(encoding="utf-8")
-    assert "no scene row for 150.0–160.0 s" in review
-    assert not (proj / "cuts.csv").exists()
 
 
 def test_darkness_from_luma(tmp_path):

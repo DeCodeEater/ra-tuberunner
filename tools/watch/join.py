@@ -1,16 +1,14 @@
 #!/usr/bin/env python3
-"""Join the film-watcher part files into WATCH.md, the film log and cuts.csv, and list what needs a judgment.
+"""Join the film-watcher part files into WATCH.md and cuts.csv, and list what needs a judgment.
 
-The watchers write one file per part (`media/watch/part_NN.md`, and `part_NN.tsv` for long-form). This script does
+The watchers write one file per part (`media/watch/part_NN.md`). This script does
 the copying and the checks that need no judgment, so no agent has to read and retype the whole film:
 
 - WATCH.md: replaces only the block between the join markers (parts table, beat log, darkness, cut counts).
   Everything outside the block (cast sheet, key answers, strongest moments, re-watches) is left as it is.
-- media/film_log.tsv (when part .tsv files exist): all rows, a scene row starting "continued:" merged into the
-  scene before it, then checked.
-- cuts.csv (Shorts): hard cuts from the shot lists and the extra-cuts files.
+- cuts.csv: hard cuts from the shot lists and the extra-cuts files.
 - media/watch/review.md: only what needs a judgment (names not on the cast sheet, "unclear" and "depends on an
-  earlier part" rows, scenes meeting at a part edge, candidate moments, quiet stretches, problems).
+  earlier part" rows, candidate moments, quiet stretches, problems).
 
 The part files stay the source: fix a row there and run this again. Run it from the repo root:
 
@@ -18,7 +16,7 @@ The part files stay the source: fix a row there and run this again. Run it from 
 
 --film measures keyframe brightness once (saved to media/watch/luma.tsv, about 4–5 min for a 10-bit HEVC feature)
 for the darkness notes. Later runs reuse luma.tsv, so pass --film only once.
-Exits 1 if a watched part has a problem (gaps, bad rows, a broken film log).
+Exits 1 if a watched part has a problem (gaps, bad rows).
 """
 
 from __future__ import annotations
@@ -36,12 +34,11 @@ from typing import Sequence
 BEGIN, END = "<!-- join.py: begin (generated, edit the part files instead) -->", "<!-- join.py: end -->"
 BEAT_COLS = ["start", "end", "what", "who", "dialogue", "shots", "meaning", "tag"]
 MOMENT_COLS = ["time", "what", "type", "why", "needs", "hook", "picture"]
-LOG_COLS = ["start", "end", "level", "tags", "what"]
 GAP_S = 5.0  # a hole between beats longer than this is a coverage problem
-EDGE_S = 1.0  # beats and log rows may sit this far outside their part's range
+EDGE_S = 1.0  # beats may sit this far outside their part's range
 QUIET_S = 120.0  # a stretch this long with no candidate moment is worth a look as a flat stretch
 WATCH_CUT_S = 0.3  # a cut seen on the watch this close to a measured one is the same cut
-DARK_LUMA = 25.0  # tools/board/cutsheet.py: mean brightness (0-255) under which a shot is hard to see
+DARK_LUMA = 25.0  # mean brightness (0-255) under which a shot is hard to see
 DARK_SHARE = 0.5  # a beat is "too dark" when at least this share of its keyframes is under DARK_LUMA
 
 
@@ -55,7 +52,6 @@ class Part:
     checked: bool = False
     beats: list[dict] = field(default_factory=list)
     moments: list[dict] = field(default_factory=list)
-    log: list[dict] = field(default_factory=list)
     problems: list[str] = field(default_factory=list)
 
 
@@ -121,55 +117,6 @@ def read_part(p: Part) -> None:
         m["_s"] = float(t[0]) if t else p.start
         m["_part"] = p.n
         p.moments.append(m)
-    tsv = p.file.with_suffix(".tsv")
-    if tsv.exists():
-        for i, row in enumerate(csv.reader(tsv.open(encoding="utf-8"), delimiter="\t"), 1):
-            if not row or [c.strip().lower() for c in row] == LOG_COLS:
-                continue
-            s, e = (num(row[0]), num(row[1])) if len(row) >= 2 else (None, None)
-            if len(row) != 5 or s is None or e is None or e <= s or row[2] not in ("scene", "shot"):
-                p.problems.append(f"part {p.n:02d}.tsv line {i}: needs 5 fields, start < end, level scene or shot")
-                continue
-            if s < p.start - EDGE_S or e > p.end + EDGE_S:
-                p.problems.append(f"part {p.n:02d}.tsv line {i}: {s:.1f}–{e:.1f} s is outside the part")
-            p.log.append(dict(start=s, end=e, level=row[2], tags=row[3], what=row[4], part=p.n))
-
-
-def join_log(parts: Sequence[Part]) -> tuple[list[dict], list[str], list[str]]:
-    """Film log rows in time order, with continued scenes merged; plus problems and part-edge scene pairs."""
-    rows = sorted((r for p in parts for r in p.log), key=lambda r: (r["start"], r["level"] != "scene"))
-    out, problems, edges = [], [], []
-    for r in rows:
-        if r["level"] == "scene" and r["what"].lower().startswith("continued:"):
-            prev = next((x for x in reversed(out) if x["level"] == "scene"), None)
-            if prev is None:
-                problems.append(f"{r['start']:.1f} s: 'continued:' scene with no scene before it")
-            else:
-                prev["end"] = max(prev["end"], r["end"])
-                tags = [t.strip() for t in f"{prev['tags']},{r['tags']}".split(",") if t.strip()]
-                prev["tags"] = ", ".join(dict.fromkeys(tags))
-                rest = r["what"].split(":", 1)[1].strip()
-                prev["what"] = f"{prev['what']}; {rest}" if rest else prev["what"]
-                continue
-        out.append(dict(r))
-    scenes = [r for r in out if r["level"] == "scene"]
-    for a, b in zip(scenes, scenes[1:]):
-        if b["start"] < a["end"] - 0.05:
-            problems.append(f"scenes overlap: {a['start']:.1f}–{a['end']:.1f} and {b['start']:.1f}–{b['end']:.1f} s")
-        if b["part"] != a["part"] and abs(b["start"] - a["end"]) <= EDGE_S:
-            edges.append(f"{a['end']:.1f} s: \"{a['what']}\" (part {a['part']:02d}) → \"{b['what']}\" (part {b['part']:02d})")
-    for p in parts:
-        if not p.log:
-            continue
-        own = sorted((r["start"], r["end"]) for r in scenes if r["start"] < p.end and r["end"] > p.start)
-        at = p.start
-        for s, e in own:
-            if s - at > EDGE_S:
-                problems.append(f"film log: no scene row for {at:.1f}–{s:.1f} s")
-            at = max(at, e)
-        if p.end - at > EDGE_S:
-            problems.append(f"film log: no scene row for {at:.1f}–{p.end:.1f} s")
-    return out, problems, edges
 
 
 def read_cuts(watch: Path, parts: Sequence[Part]) -> tuple[list[float], dict[str, int]]:
@@ -268,14 +215,12 @@ def stray_names(beats: Sequence[dict], cast: set[str]) -> dict[str, list[float]]
 
 
 def main(argv: Sequence[str] | None = None) -> int:
-    ap = argparse.ArgumentParser(description="Join film-watcher part files into WATCH.md, the film log and cuts.csv.")
+    ap = argparse.ArgumentParser(description="Join film-watcher part files into WATCH.md and cuts.csv.")
     ap.add_argument("project", type=Path)
     ap.add_argument("--film", type=Path, help="Film file; measures keyframe brightness for the darkness notes.")
-    ap.add_argument("--format", choices=["short", "long"], help="Default: from the project path.")
     args = ap.parse_args(argv)
 
     proj, watch = args.project, args.project / "media" / "watch"
-    fmt = args.format or ("short" if "shorts" in proj.resolve().parts else "long")
     watch_md = proj / "WATCH.md"
     if not watch_md.exists() or not (watch / "parts.json").exists():
         print(f"Needs {watch_md} (the setup stage) and {watch / 'parts.json'}.", file=sys.stderr)
@@ -288,22 +233,13 @@ def main(argv: Sequence[str] | None = None) -> int:
     beats = sorted((b for p in done for b in p.beats), key=lambda b: b["_s"])
     problems = [x for p in done for x in p.problems]
 
-    log, log_problems, scene_edges = join_log(done)
-    problems += log_problems
-    if log:
-        with (proj / "media" / "film_log.tsv").open("w", encoding="utf-8", newline="") as f:
-            f.write("\t".join(LOG_COLS) + "\n")
-            for r in log:
-                f.write(f"{r['start']:.1f}\t{r['end']:.1f}\t{r['level']}\t{r['tags']}\t{r['what']}\n")
-
     cut_lines = []
-    if fmt == "short":
-        cuts, counts = read_cuts(watch, parts)
-        if cuts:
-            (proj / "cuts.csv").write_text("".join(f"{c:.3f}\n" for c in cuts), encoding="utf-8")
-            by = ", ".join(f"{v} from {k}" for k, v in sorted(counts.items()))
-            cut_lines = [f"`cuts.csv`: {len(cuts)} hard cuts ({by}) [measured]. The `watch` ones are only good to "
-                         "about 0.2 s; `shots` and `recheck` are frame-exact."]
+    cuts, counts = read_cuts(watch, parts)
+    if cuts:
+        (proj / "cuts.csv").write_text("".join(f"{c:.3f}\n" for c in cuts), encoding="utf-8")
+        by = ", ".join(f"{v} from {k}" for k, v in sorted(counts.items()))
+        cut_lines = [f"`cuts.csv`: {len(cuts)} hard cuts ({by}) [measured]. The `watch` ones are only good to "
+                     "about 0.2 s; `shots` and `recheck` are frame-exact."]
 
     if args.film:
         measure_luma(args.film, watch / "luma.tsv")
@@ -347,10 +283,6 @@ def main(argv: Sequence[str] | None = None) -> int:
     unclear = [line(b) for b in beats if "unclear" in body(b) and "depends on an earlier part" not in body(b)]
     review += ["## Depends on an earlier part", "", *(depends or ["- none"]), ""]
     review += ["## Unclear", "", *(unclear or ["- none"]), ""]
-    if scene_edges:
-        review += ["## Scenes meeting at a part edge", "",
-                   "Same scene? Start the later row's `what` with `continued:` in its part file.", "",
-                   *(f"- {x}" for x in scene_edges), ""]
     moments = sorted((m for p in done for m in p.moments), key=lambda m: m["_s"])
     review += ["## Candidate moments", "",
                *(table(["part", *MOMENT_COLS], [{**m, "part": f"{m['_part']:02d}"} for m in moments])
@@ -364,9 +296,8 @@ def main(argv: Sequence[str] | None = None) -> int:
     (watch / "review.md").write_text("\n".join(review) + "\n", encoding="utf-8")
 
     print(f"{len(done)}/{len(parts)} parts watched, {len(done) - len(unchecked)} checked, {len(beats)} beats, "
-          f"{len(moments)} candidate moments" + (f", {len(log)} film log rows" if log else ""))
-    print(f"Wrote {watch_md}, {watch / 'review.md'}" + (", media/film_log.tsv" if log else "")
-          + (", cuts.csv" if cut_lines else ""))
+          f"{len(moments)} candidate moments")
+    print(f"Wrote {watch_md}, {watch / 'review.md'}" + (", cuts.csv" if cut_lines else ""))
     for x in problems[:10]:
         print(f"PROBLEM {x}")
     if len(problems) > 10:

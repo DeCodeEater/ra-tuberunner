@@ -2,29 +2,20 @@
 
 Yandou-style captions for Ra Shorts at 1080×1080. **The default is After Effects 2023** (user decision, 2026-12-08). `ae/ra_wipe_captions.jsx` turns a `captions.json` into live, editable text layers over the ChatCut export, and the final `.mp4` comes out of AE's Render Queue. The older Remotion renderer, which burns a transparent overlay `.mov`, is kept as a fallback (see the end of this file).
 
-Ra's caption look is recorded in [brand/short-form.md](../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md); the order of work is in that channel's `CHANNEL.md` ("New Short", steps 8, 9, 11). Calibration studies:
+Ra's caption decisions are recorded in [brand/short-form.md](../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md); the order of work is in that channel's `CHANNEL.md` ("New Short", steps 8, 9, 11). Calibration studies:
 
 - `niches/movie-recaps/research/2026-12-05-yandou-caption-calibration/`: the geometry, measured from Yandou's 1080p frames.
-- `niches/movie-recaps/research/2026-12-08-ae-caption-calibration/`: AE against Remotion, and the approved grey glow.
+- `niches/movie-recaps/research/2026-12-08-ae-caption-calibration/`: AE against Remotion (the grey-glow tuning there is no longer used).
 
 ## The look (After Effects defaults)
 
-These are `DEFAULT_STYLE` in `ae/ra_wipe_captions.jsx`. A project can override any of them with a `"style": {...}` object in its `captions.json`. Values are for a 1080-wide comp and scale with comp width.
+These are `DEFAULT_STYLE` in `ae/ra_wipe_captions.jsx`, the Yandou calibration (the same values as the Remotion `src/style.ts`). Ra copies Yandou's caption with no changes (user decision, 2026-12-13, which removed the 2026-12-08 grey glow and grow). A project can override any value with a `"style": {...}` object in its `captions.json`. Values are for a 1080-wide comp and scale with comp width.
 
-- **Text:** Futura Bold Oblique (`Futura-BoldOblique`), all caps, white, 31.3 px. A 0.55 px `Simple Choker` (`RA Stroke Slim`) slims the stems a little.
+- **Text:** Futura Bold Oblique (`Futura-BoldOblique`), all caps, white, 31.3 px.
 - **Placement:** line 1's cap top at y = 626.5, centred at x = 540, second line 36 px below. One line up to 790 px wide, otherwise a bottom-heavy two-line split (the same rule as `src/layout.ts`).
-- **Glow:** dark grey `#3D3D3D` with no hard outline, built from stacked `Drop Shadow` effects. It matches CapCut's glow at Intensity 80% and Range 90%.
-
-  | Effect | Distance | Softness | Opacity | `style` keys |
-  |---|---|---|---|---|
-  | `RA Glow Core` | 0 | 12 px | 100% | `rimBlur`, `rimOpacity` |
-  | `RA Drop` | 2.83 px at 135° (2 px right, 2 px down) | 7 px | 85% | `shadowX/Y`, `shadowBlur`, `shadowOpacity` |
-  | `RA Glow Range 1` + `2` | 0 | 46 px | 100% + 55% | `glowBlur`, `glowOpacity` (1.55) |
-
-  An opacity above 1 adds another full-strength copy of that layer, so the glow gets denser without getting harder. Opacity 0 turns a layer off.
+- **Shadow:** black, no outline, built from three `Drop Shadow` effects: `RA Rim` (thin soft rim, `rimBlur`, `rimOpacity`), `RA Drop` (2 px right, 2 px down, `shadowBlur`, `shadowOpacity` 0.6) and `RA Haze` (wide faint haze, `glowBlur`, `glowOpacity`). Opacity 0 turns a layer off.
 - **Motion:**
-  - **Grow:** each caption scales smoothly from 100% to 108% while it's up (`scaleGrow`). In two-line captions the line pitch grows with it.
-  - **Letter spacing:** widens from 1.2 to 4.2 px per character (`trackStart`, `trackEnd`) through the `RA Tracking` text animator.
+  - **Letter spacing:** widens from 0 to 4.2 px per character (`trackStart`, `trackEnd`) through the `RA Tracking` text animator. The letters don't scale.
   - **Reveal:** a soft left-to-right front, timed to each caption's words, with a ~50% ghost of the next words ahead of it. It finishes about 72% of the way through the caption.
   - **Erase:** wipes out left to right, line by line.
 
@@ -50,15 +41,15 @@ A full Short builds in about 25 s ([measured]: Gods of Egypt, 89 captions, 127 l
 The script handles line wrapping and word-timed reveals. For a single hand-made text layer you can carry the look over with a preset:
 
 1. Run the script once, open `RA Captions` and select a Main layer.
-2. Ctrl-select `Text > Animators > RA Tracking`, the effects (`RA Stroke Slim`, `RA Glow Core`, `RA Drop`, `RA Glow Range 1`, `RA Glow Range 2`, `RA Reveal`, `RA Erase`) and, for the grow, `Transform > Scale` and `Position`.
+2. Ctrl-select `Text > Animators > RA Tracking` and the effects (`RA Rim`, `RA Drop`, `RA Haze`, `RA Reveal`, `RA Erase`).
 3. Choose `Animation > Save Animation Preset...` and save it as `RA_Movie_Recaps_Caption.ffx` in your AE User Presets folder.
 
-The tracking, reveal, erase and grow keyframes come over at that caption's timing, so stretch them to the new layer's length. The reveal stays a plain wipe, not word-timed.
+The tracking, reveal and erase keyframes come over at that caption's timing, so stretch them to the new layer's length. The reveal stays a plain wipe, not word-timed.
 
 ### Font and performance
 
 - **Font:** Futura is a commercial typeface and isn't in the repo. AE loads `Futura-BoldOblique` from the Windows user fonts (`%LOCALAPPDATA%\Microsoft\Windows\Fonts\futura-bold-oblique.otf`). If it's missing, the script falls back to Jost ExtraBold Italic, then Arial Bold Italic; the closing alert names the font it used, so check it.
-- **Disk cache and preview:** set `Edit > Preferences > Media & Disk Cache` to `D:` to keep `C:` clear. Scrub at Half resolution, and switch to Full only to check the glow on bright frames.
+- **Disk cache and preview:** set `Edit > Preferences > Media & Disk Cache` to `D:` to keep `C:` clear. Scrub at Half resolution, and switch to Full only to check the shadow on bright frames.
 
 ## `capcut_to_captions.py`: caption timings from a CapCut draft
 
@@ -73,7 +64,7 @@ It takes each caption's start and end from CapCut, and uses CapCut's word timing
 
 ## Remotion overlay (fallback)
 
-Use this only when After Effects isn't available. It renders a transparent 1080×1080 overlay to lay over the CapCut edit. **It still has the 2026-12-05 look** (`src/style.ts`): three black layers (a drop shadow at 2 px, 4 px blur, 60%; a rim at 2 px blur, 1.8; a haze at 14 px blur, 90%), letter spacing 0 → 4.2 px, and no grow or stroke trim. It doesn't match the current brand look.
+Use this only when After Effects isn't available. It renders a transparent 1080×1080 overlay to lay over the CapCut edit. It has the same Yandou look (`src/style.ts`): three black layers (a drop shadow at 2 px, 4 px blur, 60%; a rim at 2 px blur, 1.8; a haze at 14 px blur, 90%) and letter spacing 0 → 4.2 px.
 
 Without a licensed Futura at `public/fonts/futura-bold-oblique.otf` (gitignored), it falls back to Jost ExtraBold Italic sized to the same cap height.
 

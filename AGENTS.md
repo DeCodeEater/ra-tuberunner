@@ -1,8 +1,8 @@
 # Project Rules
 
-This workspace is a **movie-recap** YouTube research, scripting and editing toolkit, organized as **niche > channel > format**. A niche (`niches/<niche>/`) holds what its channels share: the copyright rulebook and competitor research. Each channel inside it (`channels/<channel>/`) has its own brand and projects, split into long-form and Shorts. The tools and generic skills are shared across everything.
+This workspace is a **movie-recap** YouTube research, scripting and editing toolkit, organized as **niche > channel > format**. A niche (`niches/<niche>/`) holds what its channels share: the copyright rulebook and competitor research. Each channel inside it (`channels/<channel>/`) has its own brand and projects. This repo makes **Shorts only**. The tools and generic skills are shared across everything.
 
-Documentaries moved to their own repo, `ra-tuberunner-documentaries`, on 2026-12-11. Send documentary work there.
+Documentaries moved to their own repo, `ra-tuberunner-documentaries`, on 2026-12-11. Long-form was removed on 2026-12-13 (user decision): it belongs to a separate channel, Blue Fly Movies, in its own repo, and Ra Movie Recaps' long-form rules and research don't carry over to it. Don't add long-form work here.
 
 ## Where the rule files are
 
@@ -13,7 +13,6 @@ Rule files sit in [`.agents/rules/`](.agents/rules/) (user decision, 2026-12-12)
 | copyright core | `.agents/rules/core-copyright.md` | always |
 | `COPYRIGHT_SAFETY.md` | `.agents/rules/<niche>-copyright.md` | when the task matches |
 | `CHANNEL.md` | `.agents/rules/<channel>-channel.md` | when the task matches |
-| `EDITING_RULES.md` | `.agents/rules/<channel>-longform-editing.md` | when the task matches |
 
 Keep the folder flat (subfolders are ignored) and give every file a valid `trigger`, or Antigravity drops it silently.
 
@@ -27,25 +26,25 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 
 | Niche | Channel | Entry point | Formats |
 |---|---|---|---|
-| [movie-recaps](niches/movie-recaps/NICHE.md) | Ra Movie Recaps | [CHANNEL.md](.agents/rules/ra-movie-recaps-channel.md) | Long-form recaps, Yandou-style Shorts |
+| [movie-recaps](niches/movie-recaps/NICHE.md) | Ra Movie Recaps | [CHANNEL.md](.agents/rules/ra-movie-recaps-channel.md) | Yandou-style Shorts |
 
 ## Copyright core (every channel)
 
-[.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) holds the cutting rules for any video that uses third-party footage or audio. Read it before cutting. The summary:
+[.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) holds what copyright still asks of a cut. Read it before cutting. The summary:
 
-- **No single uninterrupted source clip (video or source audio) may play for 2.0 s or longer** (the 2-second rule). Only Ra Movie Recaps long-form may go over, for picture clips the user approved one by one (2026-12-10).
-- There is no minimum skip between clips from the same source, but clips less than 1.0 s apart in the source count as one clip under the 2-second rule.
-- `chatcut_check.py` must pass on the ChatCut timeline (`check.py` on a `timeline.json`), and the final export must clear YouTube's Checks as a Private upload before it goes public.
+- **Shorts copy Yandou in full, copyright included** (user decision, 2026-12-13). There is no clip-length ceiling and no limit on film-audio lines: cut and hold the way the `movie-recaps-shorts` playbook measures Yandou doing it. The user accepts the added Content ID risk.
+- No reused footage: `chatcut_check.py` must show zero `DUP` on the ChatCut timeline.
+- Every final export goes up as a Private test upload first, and the user sees YouTube's Checks result before it goes public.
 
-Niche rulebooks add gates on top. If any two rules disagree, the stricter one wins. A channel's `CHANNEL.md` records any target it relaxes, and never relaxes the 2-second ceiling beyond the approved clips above.
+The niche rulebook adds a few gates that don't change the style (no logos, own music, original wording). **Never add a rule that makes our Shorts differ from Yandou** without the user's say-so. Propose it, and say it departs from Yandou.
 
 ## Where knowledge lives (three layers)
 
 | Layer | Answers | Lives in |
 |---|---|---|
 | **Method** | *How* do we research a channel? | `.agents/skills/channel-research/` (generic) |
-| **Playbook** | *What works* in a niche, per format? | `.agents/skills/<niche>-longform/` and `<niche>-shorts/`, one `references/<area>.md` per area: scripts, titles, thumbnails, description-tags, visual-editing, audio-bgm |
-| **Brand** | What does *our channel* choose? | `niches/<niche>/channels/<channel>/brand/` (`long-form.md`, `short-form.md`): only where the channel adds to or departs from the playbook |
+| **Playbook** | *What works* in a niche's Shorts? | `.agents/skills/<niche>-shorts/`, one `references/<area>.md` per area: scripts, titles, thumbnails, description-tags, visual-editing, audio-bgm |
+| **Brand** | What does *our channel* choose? | `niches/<niche>/channels/<channel>/brand/short-form.md`: only where the channel adds to or departs from the playbook |
 
 Rule of thumb for any new file: method → generic skill; competitor findings → niche playbook; our own choices → channel brand. Research updates playbooks. **Only the user decides brand.** Precedence: copyright > brand > playbook.
 
@@ -77,11 +76,10 @@ A rule stated in several files drifts: one copy gets updated and the others beco
 
 | Rule | Its home |
 |---|---|
-| Cutting numbers (2-second ceiling) | [.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) |
-| Niche copyright gates (Gate 0–5, Shorts scope) | `.agents/rules/<niche>-copyright.md` |
-| Order of work, project files, how we edit | the channel's `CHANNEL.md` |
-| Choosing footage: shot match, scene reuse, shot order, slow motion, transition types, approvals (Ra long-form) | [EDITING_RULES.md](.agents/rules/ra-movie-recaps-longform-editing.md) |
-| Look, sound, text elements | the channel's `brand/long-form.md` / `short-form.md` |
+| What copyright still asks of a cut | [.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) |
+| Niche copyright gates (Gate 0–5) | `.agents/rules/<niche>-copyright.md` |
+| Order of work, project files, how we edit, shot picks | the channel's `CHANNEL.md` |
+| Look, sound, text elements | the channel's `brand/short-form.md` |
 | What competitors do | the niche playbooks |
 
 When the user makes a decision, write it in its home with the date, then search the repo for older copies of the same rule and replace them with a link.
@@ -97,7 +95,7 @@ The user splits work between Claude (Claude Code) and Gemini (Antigravity). Both
 | **Picture and taste** | The user | Approving the script and the hook's shots; the main picture pass in ChatCut; music; final export and upload (user decision, 2026-12-09) |
 | **Cross-check** | Both | Before anything goes public, the other agent reviews it: Claude checks Gemini's numbers before they become playbook rules, and Gemini watches the user's finished cut once (no review rounds unless the user asks) |
 
-**Edits can also go to one agent** (user decision, 2026-12-11): [`longform-editor`](.agents/agents/longform-editor.md) for long-form and [`shorts-editor`](.agents/agents/shorts-editor.md) for Shorts, both custom agents in Antigravity. On a project the user gives it, the editor covers both agents' editing steps in CHANNEL.md (shot picks, hook, rough cut, checks, the one watch), and the lanes above don't block it. Claude still runs `chatcut_check.py` once on the final timeline before export.
+**Edits can also go to one agent** (user decision, 2026-12-11): [`shorts-editor`](.agents/agents/shorts-editor.md), a custom agent in Antigravity. On a project the user gives it, it covers both agents' editing steps in CHANNEL.md (shot picks, hook, rough cut, checks, the one watch), and the lanes above don't block it. Claude still runs `chatcut_check.py` once on the final timeline before export.
 
 **Two more agents cover the steps before the edit** (user decision, 2026-12-11): [`film-watcher`](.agents/agents/film-watcher.md) (Gemini, in Antigravity) watches the film and writes `WATCH.md` and the film log, as subagents that the main Gemini chat starts in batches (the channel's `CHANNEL.md`, "Watching a film in parallel"), and [`script-checker`](.claude/agents/script-checker.md) (Claude Code, read-only) checks a finished script once before the user sees it.
 
@@ -108,7 +106,7 @@ Handoff rules:
 3. **Research lands in playbooks, not brand.** Either agent may propose brand changes. Only the user approves them.
 4. **Copyright gate.** Claude runs `chatcut_check.py` on the ChatCut timeline after every round of changes, the user's included. The other agent's review never replaces it.
 5. **Gemini watches, Claude reads text** (user decision, 2026-12-06). Images cost Claude far more context than text, so footage review goes through Gemini:
-   - **Gemini:** for every new film, long-form or Short, watch the whole film before any script (user decision, 2026-12-11), in parts, from contact sheets and proxies. For a rewrite, re-watch only a stretch the log doesn't cover well enough. Then save a text beat log, `WATCH.md`, in the project folder. Give one row per beat: start–end in source seconds, what happens, who's on screen, the dialogue or key sound, and 1–3 best shots with the subject's position in the frame. Mark anything you can't make out as "unclear" with its timestamp. Tag each claim [measured] or [observed].
+   - **Gemini:** for every new film, watch the whole film before any script (user decision, 2026-12-11), in parts, from contact sheets and proxies. For a rewrite, re-watch only a stretch the log doesn't cover well enough. Then save a text beat log, `WATCH.md`, in the project folder. Give one row per beat: start–end in source seconds, what happens, who's on screen, the dialogue or key sound, and 1–3 best shots with the subject's position in the frame. Mark anything you can't make out as "unclear" with its timestamp. Tag each claim [measured] or [observed].
    - **Claude:** write scripts and edit plans from `WATCH.md` and the subtitles, not from full-segment contact sheets. Open frames only to spot-check a moment marked "unclear", or a claim the script depends on (one small, targeted sheet each). That keeps the cross-check above without re-watching the whole segment.
    - **Claude, subtitles:** don't read a film's whole transcript. Read the chosen segment's range, and search for any setups or payoffs outside it.
 
@@ -135,16 +133,16 @@ ChatCut (desktop app, `chatcut_desktop` MCP tools) is the editor of record (user
 |---|---|
 | `.agents/rules/` | Copyright core, niche rulebooks, channel rules (table above) |
 | `niches/<niche>/` | `NICHE.md`, `research/` (competitor downloads, gitignored) |
-| `niches/<niche>/channels/<channel>/` | `brand/` (`long-form.md`, `short-form.md`, `assets/`), `projects/long/<name>/`, `projects/shorts/<name>/` |
+| `niches/<niche>/channels/<channel>/` | `brand/short-form.md`, `projects/shorts/<name>/` |
 | `tools/research/` | Competitor fetchers, plus `gemini_watch.py` (asks Gemini about a public YouTube video by URL, no download; needs `GEMINI_API_KEY`, run with `--env-file .env`). Run from the repo root with `uv run python tools/research/<script>.py`. Pass `--niche <niche>` to file output under that niche's `research/` |
-| `.agents/skills/` | Generic skills (`edit-checks`, `reference-video-analysis`, `channel-research`), niche playbooks (`movie-recaps-longform`, `movie-recaps-shorts`) |
-| `.agents/agents/` | Custom Antigravity agents, one `.md` file each: `longform-editor`, `shorts-editor`, `film-watcher` |
+| `.agents/skills/` | Generic skills (`edit-checks`, `reference-video-analysis`, `channel-research`), the niche playbook (`movie-recaps-shorts`) |
+| `.agents/agents/` | Custom Antigravity agents, one `.md` file each: `shorts-editor`, `film-watcher` |
 | `.claude/agents/` | Custom Claude Code agents: `script-checker` |
 | `tools/subtitles/` | `opensubtitles.py` downloads film subtitles from OpenSubtitles, our subtitle source: `uv run --env-file .env python tools/subtitles/opensubtitles.py download "<title>" --year <y> --video <film> --out <project>/media/transcript.srt`. Setup and ranking: [tools/subtitles/README.md](tools/subtitles/README.md) |
 | `tools/analytics/` | Our own channels' YouTube analytics (read-only): `youtube_analytics.py` pulls views, retention, traffic and CTR into each channel's `analytics/` (gitignored) and writes a project's `POSTMORTEM.md`. Setup and routine: [tools/analytics/README.md](tools/analytics/README.md) |
-| `tools/watch/` | `join.py` joins the `film-watcher` part files into `WATCH.md`, `media/film_log.tsv` and `cuts.csv`, checks them, measures darkness and lists what needs a judgment in `media/watch/review.md`: `uv run python tools/watch/join.py <project> [--film <film>]` |
+| `tools/watch/` | `join.py` joins the `film-watcher` part files into `WATCH.md` and `cuts.csv`, checks them, measures darkness and lists what needs a judgment in `media/watch/review.md`: `uv run python tools/watch/join.py <project> [--film <film>]` |
 | `tools/captions/` | Shorts captions: the After Effects script `ae/ra_wipe_captions.jsx` (the default) and a Remotion fallback. [tools/captions/README.md](tools/captions/README.md) |
-| `.agents/skills/edit-checks/scripts/` | The edit's checks and helpers: `chatcut_check.py` (copyright rules on the ChatCut timeline), `check.py` and `render.py` (for a `timeline.json`), `capcut_check.py` (old CapCut drafts), `tts.py`, `probe.py`, `frames.py`, `shots.py` (one picture per shot, for the film watch) |
+| `.agents/skills/edit-checks/scripts/` | The edit's checks and helpers: `chatcut_check.py` (reused footage and cut lengths on the ChatCut timeline), `check.py` and `render.py` (for a `timeline.json`), `capcut_check.py` (old CapCut drafts), `tts.py`, `probe.py`, `frames.py`, `shots.py` (one picture per shot, for the film watch) |
 | `tests/` | `uv run pytest` |
 
 ## Files shared with the documentary repo
@@ -153,6 +151,6 @@ These exist in both repos and are separate copies: `tools/research/`, `tools/ana
 
 ## Adding a niche or channel
 
-- **New niche** (first ask the user whether it belongs here or in its own repo)**:** create `niches/<niche>/` with `NICHE.md` and `channels/`, plus `.agents/rules/<niche>-copyright.md` written for that niche's risks. Copy the movie-recaps ones as the template. Create the playbooks `.agents/skills/<niche>-longform/` and `<niche>-shorts/` (copy the movie-recaps ones' structure) and fill them with the `channel-research` skill.
-- **New channel:** add `.agents/rules/<channel>-channel.md` and create `niches/<niche>/channels/<channel>/` with `brand/long-form.md`, `brand/short-form.md`, `brand/assets/`, `projects/long/` and `projects/shorts/`. Copy the Ra Movie Recaps ones as the template. Brand files record only the channel's own choices on top of the niche playbooks.
+- **New niche** (first ask the user whether it belongs here or in its own repo)**:** create `niches/<niche>/` with `NICHE.md` and `channels/`, plus `.agents/rules/<niche>-copyright.md` written for that niche's risks. Copy the movie-recaps ones as the template. Create the playbook `.agents/skills/<niche>-shorts/` (copy the movie-recaps one's structure) and fill it with the `channel-research` skill.
+- **New channel:** add `.agents/rules/<channel>-channel.md` and create `niches/<niche>/channels/<channel>/` with `brand/short-form.md` and `projects/shorts/`. Copy the Ra Movie Recaps ones as the template. The brand file records only the channel's own choices on top of the niche playbooks.
 - Add a row to the table above, and to the niche's `NICHE.md`.

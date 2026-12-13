@@ -23,8 +23,8 @@ from fetch_competitor_scripts import (
 )
 from fetch_competitor_thumbnails import slugify_title
 
-DEFAULT_CHANNEL_URL = "https://www.youtube.com/@movierecapsofficial/videos"
-DEFAULT_OUTPUT_SUBDIR = "movierecapsofficial"
+DEFAULT_CHANNEL_URL = "https://www.youtube.com/@Yandou-stories/shorts"
+DEFAULT_OUTPUT_SUBDIR = "yandou-stories"
 DEFAULT_OUTPUT_DIR = research_dir(DEFAULT_NICHE, "titles") / DEFAULT_OUTPUT_SUBDIR
 DEFAULT_CACHE_DIR = Path(".cache") / "titles"
 DEFAULT_TOP_N = 100

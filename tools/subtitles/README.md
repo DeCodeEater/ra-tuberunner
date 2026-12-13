@@ -13,7 +13,7 @@ Run from the repo root. Always pass `--env-file .env`, because the script doesn'
 
 ```
 uv run --env-file .env python tools/subtitles/opensubtitles.py search "Edge of Tomorrow" --year 2014 --video "D:/Movies/film.mkv"
-uv run --env-file .env python tools/subtitles/opensubtitles.py download "Edge of Tomorrow" --year 2014 --video "D:/Movies/film.mkv" --out niches/<niche>/channels/<channel>/projects/long/<name>/media/transcript.srt
+uv run --env-file .env python tools/subtitles/opensubtitles.py download "Edge of Tomorrow" --year 2014 --video "D:/Movies/film.mkv" --out niches/<niche>/channels/<channel>/projects/shorts/<name>/media/transcript.srt
 ```
 
 - **`--video`:** give the local film file whenever you have it. The tool hashes it, and subtitles made for that exact release show `yes` in the `hash` column. Those line up with no shift. Re-encodes (x265, dubbed versions) usually have no match.

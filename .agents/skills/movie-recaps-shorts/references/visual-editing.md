@@ -32,7 +32,7 @@
 
 Same-scene jump % = share of cuts that jump forward within the same shot. R−B = mean red minus mean blue; positive means warm.
 
-> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 2-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
+> Part of the `movie-recaps-shorts` playbook: Yandou's practice, measured. Ra copies it in full (user decision, 2026-12-13); the channel's brand file (Ra: `brand/short-form.md`) only adds what this can't decide.
 
 ---
 
@@ -77,7 +77,7 @@ Same-scene jump % = share of cuts that jump forward within the same shot. R−B 
   - **Tracking:** while the caption is on screen its letter spacing widens linearly from ~0 to ~4 px, outward from the centre; the letters themselves don't scale.
   - **Erase:** at the end of the phrase the caption wipes **out** left to right with a soft edge, ~0.26 s per line, line 2 starting ~0.18 s after line 1. There's no hard swap. The next caption starts after a ~0.2 s gap.
   - There are no bounce, scale-pop, or per-word colour flips.
-  - **Tooling:** `tools/captions/ae/ra_wipe_captions.jsx` builds all three parts as live text layers in After Effects 2023 from a `captions.json`. This is the default since 2026-12-08. The Remotion renderer in `tools/captions/` is the fallback. A channel's own departures from this caption go in its brand file. Ra's, for example, adds a grey glow, a slight grow and wider starting letter spacing (`brand/short-form.md`).
+  - **Tooling:** `tools/captions/ae/ra_wipe_captions.jsx` builds all three parts as live text layers in After Effects 2023 from a `captions.json`. This is the default since 2026-12-08. The Remotion renderer in `tools/captions/` is the fallback.
 - Captions are present for essentially the full runtime. The only gaps are original-film-audio moments (see Audio).
 
 #### Color grading & lighting [measured + observed]

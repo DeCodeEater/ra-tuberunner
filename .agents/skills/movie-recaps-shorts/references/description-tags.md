@@ -2,7 +2,7 @@
 
 **Measured from:** 46 Shorts (the 25 most-watched plus the 25 most recent, deduplicated). Tool: `fetch_competitor_metadata.py --content-type shorts`, run 2026-12-03. Raw: `niches/movie-recaps/research/metadata/yandou-stories/` (gitignored). [titles.md](titles.md) §4 verified the same format on 9 Shorts across eras.
 
-> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules > the channel's brand file > this file.
+> Part of the `movie-recaps-shorts` playbook: Yandou's practice, measured. Ra copies it in full (user decision, 2026-12-13); the channel's brand file (Ra: `brand/short-form.md`) only adds what this can't decide.
 
 ## What the competitor does [measured]
 
@@ -28,7 +28,7 @@ Two brothers find cursed gold, and the younger's greed triggers a dark spell. Un
 
 ## Playbook defaults
 
-- **Line 1:** `Official Title (Year)`. Unlike long-form, Shorts name the film in the description, because the title is an abstract tagline.
+- **Line 1:** `Official Title (Year)`. Shorts name the film in the description, because the title is an abstract tagline.
 - **Then:** 2–4 original plain sentences about the segment. No CTAs or links unless the channel brand adds them.
 - **Tags:** not needed. **Hashtags:** none by default, in the title or the description (opt-in only if the user asks).
 - **Copyright (G1.8):** never "Full Movie", "Watch Free", "Free Download", or similar piracy-style terms.

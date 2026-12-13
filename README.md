@@ -1,23 +1,21 @@
 # Ra Tuberunner
 
-A toolkit for researching competitors, then writing, editing and packaging movie-recap YouTube videos (long-form and Shorts). Documentaries live in a separate repo, `ra-tuberunner-documentaries`. Work is organized as **niche > channel > format**. A niche holds what its channels share (the copyright rulebook, competitor research). Each channel holds its own brand and projects, split into long-form and Shorts. The research tools and the editing engine are shared.
+A toolkit for researching competitors, then writing, editing and packaging movie-recap YouTube Shorts. Documentaries live in a separate repo, `ra-tuberunner-documentaries`, and long-form recaps belong to the Blue Fly Movies channel in its own repo. Work is organized as **niche > channel > format**. A niche holds what its channels share (the copyright rulebook, competitor research). Each channel holds its own brand and projects. The research tools and the editing engine are shared.
 
 ## Layout
 
 ```text
 AGENTS.md                        # agent entry point: pick the channel, then read its CHANNEL.md
 .agents/rules/                   # rules: always-on cutting rules, niche and channel rulebooks
-  core-copyright.md              # cutting rules every channel follows (2-second clips)
+  core-copyright.md              # what copyright still asks of a cut (no reused footage, test upload)
   movie-recaps-copyright.md   # movie/TV copyright rulebook with Gate 0-5 checklists
   ra-movie-recaps-channel.md     # CHANNEL.md: what the channel makes, which rules and skills apply
-  ra-movie-recaps-longform-editing.md   # long-form footage rules
 tools/research/                  # competitor research tools (titles, thumbnails, metadata, scripts, videos, BGM)
 tools/subtitles/                 # film subtitles from OpenSubtitles
 tools/analytics/                 # our own channels' YouTube analytics and post-mortems
 tools/captions/                  # Shorts captions (After Effects script, Remotion fallback)
 .agents/skills/
   channel-research/              # METHOD: how to research a channel, one guide per area
-  movie-recaps-longform/         # PLAYBOOK: what works in long-form movie recaps, one file per area
   movie-recaps-shorts/           # PLAYBOOK: what works in movie-recap Shorts
   edit-checks/  reference-video-analysis/ # edit checks (chatcut_check, check), TTS, renderer; reference-video analysis
 niches/
@@ -26,13 +24,12 @@ niches/
     research/                    # competitor downloads (gitignored)
     channels/
       ra-movie-recaps/           # Ra Movie Recaps
-        brand/                   # BRAND: long-form.md, short-form.md (Ra's own choices), assets/
-        projects/long/<film>/    # one folder per long-form recap
+        brand/                   # BRAND: short-form.md (Ra's own choices)
         projects/shorts/<film>/  # one folder per Short
 tests/
 ```
 
-Knowledge sits in three layers: **method** (how to research: `channel-research`), **playbook** (what works in a niche, per format: `<niche>-longform`, `<niche>-shorts`), and **brand** (what our channel chooses: `niches/<niche>/channels/<channel>/brand/`). Research updates playbooks; only you decide brand. See [AGENTS.md](AGENTS.md).
+Knowledge sits in three layers: **method** (how to research: `channel-research`), **playbook** (what works in a niche's Shorts: `<niche>-shorts`), and **brand** (what our channel chooses: `niches/<niche>/channels/<channel>/brand/`). Research updates playbooks; only you decide brand. See [AGENTS.md](AGENTS.md).
 
 **Research tools** (`tools/research/`; each takes `--niche <niche>`, default `movie-recaps`, and writes under `niches/<niche>/research/`):
 
@@ -46,14 +43,12 @@ Knowledge sits in three layers: **method** (how to research: `channel-research`)
 **Skills:**
 
 - **`.agents/skills/channel-research/`** (method): how to research a channel across titles, thumbnails, description and tags, scripts, visual editing, and audio/BGM, and how to write the findings into a niche playbook.
-- **`.agents/skills/movie-recaps-longform/`** (playbook): long-form movie/TV recaps, measured from Movie Recaps (`@movierecapsofficial`). One reference file per area, plus the full forensic visual audit in `references/evidence/`.
 - **`.agents/skills/movie-recaps-shorts/`** (playbook): movie-recap Shorts, measured from 烟斗侃故事 (Yandou Stories). One reference file per area.
 - **`.agents/skills/edit-checks/`**: the edit's tools. `chatcut_check.py` runs the copyright cutting rules on a ChatCut timeline (the editor of record), `check.py` does the same plus render QC on a `timeline.json`, `tts.py` synthesizes and measures narration, and `render.py` is an optional ffmpeg renderer.
 - **`.agents/skills/reference-video-analysis/`**: breaks down the pacing, loudness, and shot rhythm of a finished reference video.
 
 **Ra Movie Recaps** ([CHANNEL.md](.agents/rules/ra-movie-recaps-channel.md)):
 
-- **[`brand/long-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/long-form.md)**: the channel's brand tokens (colors, fonts, watermark, chapter cards, end card, loudness) and where we deliberately differ from the competitor.
 - **[`brand/short-form.md`](niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)**: Ra's Shorts decisions on top of the Shorts playbook (film-audio lines, loudness, captions).
 
 **Movie Recaps niche** ([NICHE.md](niches/movie-recaps/NICHE.md)), shared by every channel in it:
@@ -103,7 +98,7 @@ Always run scripts through `uv run ...` so they use `.venv`.
 | --- | --- | --- | --- |
 | **Offline narration voice** (`tts.py --engine local`) | macOS `say` (built in), or `espeak-ng` | `espeak-ng --version` | Windows: `winget install eSpeak-NG.eSpeak-NG` · Linux: `sudo apt install espeak-ng` |
 | **Cloud narration voice** (`tts.py --engine fish/openai/indextts`) | An API key | `.env` filled in | Fish Audio: <https://fish.audio> → API key into `FISH_API_KEY` (and `FISH_VOICE_ID`). OpenAI: `OPENAI_API_KEY` |
-| **Remotion** (chapter cards in `brand/motion/`, caption fallback in `tools/captions/`) | **Node.js 18+** with `npm`/`npx` | `node --version` | Windows: `winget install OpenJS.NodeJS.LTS` · macOS: `brew install node` · Linux: `sudo apt install nodejs npm` |
+| **Remotion** (caption fallback in `tools/captions/`) | **Node.js 18+** with `npm`/`npx` | `node --version` | Windows: `winget install OpenJS.NodeJS.LTS` · macOS: `brew install node` · Linux: `sudo apt install nodejs npm` |
 | **ChatCut desktop** (the editor of record) | ChatCut app with its MCP server | n/a | Install from ChatCut; agents use the `chatcut_desktop` MCP tools |
 | **Chinese/CJK text** in overlays and subtitles | A CJK font | n/a | Windows and macOS: built in (Microsoft YaHei / PingFang). Linux: `sudo apt install fonts-noto-cjk` |
 
@@ -159,31 +154,31 @@ Per-video results are cached in `.cache/`, so re-runs are fast.
 ### Research a channel's top thumbnails
 
 ```bash
-uv run python tools/research/fetch_competitor_thumbnails.py --url https://www.youtube.com/@movierecapsofficial/videos --limit 50 --niche movie-recaps
+uv run python tools/research/fetch_competitor_thumbnails.py --url https://www.youtube.com/@Yandou-stories/shorts --limit 50 --niche movie-recaps
 ```
 
-Downloads ranked full-resolution thumbnails into `niches/<niche>/research/thumbnails/movierecapsofficial/` (or `--output-dir`) alongside `manifest.json`, `index.txt`, and numbered `contact_sheet_*.jpg` grids. Per-video downloads are cached in `.cache/thumbnails/`.
+Downloads ranked full-resolution thumbnails into `niches/<niche>/research/thumbnails/<competitor>/` (or `--output-dir`) alongside `manifest.json`, `index.txt`, and numbered `contact_sheet_*.jpg` grids. Per-video downloads are cached in `.cache/thumbnails/`.
 
 ### Research a channel's title patterns
 
 ```bash
-uv run python tools/research/fetch_competitor_titles.py --url https://www.youtube.com/@movierecapsofficial/videos --top-n 100 --recent-n 100 --niche movie-recaps
+uv run python tools/research/fetch_competitor_titles.py --url https://www.youtube.com/@Yandou-stories/shorts --top-n 100 --recent-n 100 --niche movie-recaps
 ```
 
-Scans a channel's `/videos` catalog and writes `manifest.json`, `top_titles.txt`, and `analysis_report.md` into `niches/<niche>/research/titles/movierecapsofficial/` (or `--output-dir`). Channel listings are cached in `.cache/titles/` (pass `--refresh` to re-fetch).
+Scans a channel's `/videos` catalog and writes `manifest.json`, `top_titles.txt`, and `analysis_report.md` into `niches/<niche>/research/titles/<competitor>/` (or `--output-dir`). Channel listings are cached in `.cache/titles/` (pass `--refresh` to re-fetch).
 
 ### Research a channel's top and recent videos
 
 ```bash
-uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial --niche movie-recaps --content-type videos --top-n 5 --recent-n 5 --max-height 360
+uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@Yandou-stories --niche movie-recaps --content-type shorts --top-n 5 --recent-n 5 --max-height 360
 ```
 
-Downloads the top 5 most watched and top 5 most recent uploads (or `--content-type shorts` / `all`) as compact `360p` MP4s into `niches/<niche>/research/videos/<competitor>/videos/` (saving overlapping videos once and listing them in both sets), runs local pacing/audio/contact-sheet analysis into `analysis/<video_id>/`, and writes `manifest.json` and `summary.md`. Catalog scans are cached in `.cache/videos/`.
+Downloads the top 5 most watched and top 5 most recent uploads (or `--content-type videos` / `all`) as compact `360p` MP4s into `niches/<niche>/research/videos/<competitor>/videos/` (saving overlapping videos once and listing them in both sets), runs local pacing/audio/contact-sheet analysis into `analysis/<video_id>/`, and writes `manifest.json` and `summary.md`. Catalog scans are cached in `.cache/videos/`.
 
 ### Research descriptions, tags, and hashtags
 
 ```bash
-uv run python tools/research/fetch_competitor_metadata.py https://www.youtube.com/@movierecapsofficial --niche movie-recaps --top-n 25 --recent-n 25
+uv run python tools/research/fetch_competitor_metadata.py https://www.youtube.com/@Yandou-stories --niche movie-recaps --top-n 25 --recent-n 25
 ```
 
 Writes `report.md`, `descriptions.txt`, and `manifest.json` into `niches/<niche>/research/metadata/<competitor>/`. Per-video metadata is cached in `.cache/metadata/`.
@@ -191,14 +186,14 @@ Writes `report.md`, `descriptions.txt`, and `manifest.json` into `niches/<niche>
 ### Measure a channel's music bed (BGM)
 
 ```bash
-uv run python tools/research/analyze_audio_bgm.py niches/movie-recaps/research/videos/movierecapsofficial-recent-top-10
+uv run python tools/research/analyze_audio_bgm.py niches/movie-recaps/research/videos/yandou-stories
 ```
 
 Run it on a folder created by `fetch_competitor_videos.py` (or on a single video file). It writes `analysis/<video_id>/audio_bgm.json` and `.png` per video, plus `audio_bgm_summary.md`. Limits (mono mixes, stereo SFX) are listed in each JSON.
 
 ### Make a video
 
-Each video lives in its own folder under `niches/<niche>/channels/<channel>/projects/long/<name>/` or `.../projects/shorts/<name>/` (`media/` and `out/` inside it are gitignored). The order of work and the project's file set are in the channel's `CHANNEL.md`. In short: Gemini watches and picks shots, Claude places the hook and the rough cut in a ChatCut project, the user approves the hook and makes the picture pass there, and Claude checks the result:
+Each video lives in its own folder under `niches/<niche>/channels/<channel>/projects/shorts/<name>/` (`media/` and `out/` inside it are gitignored). The order of work and the project's file set are in the channel's `CHANNEL.md`. In short: Gemini watches and picks shots, Claude places the hook and the rough cut in a ChatCut project, the user approves the hook and makes the picture pass there, and Claude checks the result:
 
 ```bash
 S=.agents/skills/edit-checks/scripts
@@ -209,11 +204,11 @@ uv run python $S/chatcut_check.py <ChatCut projectId>      # copyright rules on 
 
 `render.py` and `check.py` still work on a `timeline.json` (see [timeline-schema.md](.agents/skills/edit-checks/references/timeline-schema.md)) if you want an ffmpeg render instead.
 
-## Copyright-safe cutting rules
+## Copyright
 
-Every cut must keep each uninterrupted source clip **under 2 seconds** (Ra long-form: unless the user approved that clip) and aim for about 1.5-second cuts overall. `chatcut_check.py` (ChatCut timelines) and `check.py` (`timeline.json`) enforce this, and every final export goes through YouTube's Checks as a Private upload before it is published. See [.agents/rules/core-copyright.md](.agents/rules/core-copyright.md); each niche's `COPYRIGHT_SAFETY.md` adds its own gates.
+Since 2026-12-13 Shorts copy Yandou's cutting in full: there is no clip-length ceiling. What's left is no reused footage (`chatcut_check.py` fails on `DUP`) and a Private test upload of every final export, so the user sees YouTube's Checks result before publishing. See [.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) and the niche's `COPYRIGHT_SAFETY.md`.
 
-These rules reduce automated Content ID matches. They are not legal advice and don't make any use of copyrighted footage automatically fair use.
+None of this is legal advice, and passing Checks doesn't make any use of copyrighted footage fair use.
 
 ## Licenses
 

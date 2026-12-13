@@ -1,12 +1,10 @@
 # Shorts Scripts: Yandou Stories (烟斗侃故事)
 
-> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 2-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
+> Part of the `movie-recaps-shorts` playbook: Yandou's practice, measured. Ra copies it in full (user decision, 2026-12-13); the channel's brand file (Ra: `brand/short-form.md`) only adds what this can't decide.
 
-A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃故事 (https://www.youtube.com/@Yandou-stories/shorts), ranging from 171K to 13.4M views. Source transcripts: `niches/movie-recaps/research/scripts/yandou-stories-top-50.txt` in the Ra Tuberunner project (gitignored; if missing, regenerate it with `uv run python tools/research/fetch_competitor_scripts.py`).
+A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃故事 (<https://www.youtube.com/@Yandou-stories/shorts>), ranging from 171K to 13.4M views. Source transcripts: `niches/movie-recaps/research/scripts/yandou-stories-top-50.txt` in the Ra Tuberunner project (gitignored; if missing, regenerate it with `uv run python tools/research/fetch_competitor_scripts.py`).
 
-Use it to reproduce the *structure, pacing, and voice* of the channel. Never copy the competitor's sentences. Every script must be original wording about the chosen film or story.
-
-> **Copyright Gate 1 applies.** Every script written with this skill must also pass Gate 1 of `.agents/rules/movie-recaps-copyright.md`. Add at least one commentary or analysis beat (an opinion, a "why it works" point, or a plot-hole observation) to the narration so the script is not a pure plot retelling. Keep each of the 1–4 original-audio lines short, about 1–2 s (Yandou-style; Ra decision 2026-12-03, rulebook Section 0), and always under 2.0 s.
+Use it to reproduce the _structure, pacing, and voice_ of the channel. Never copy the competitor's sentences. Every script must be original wording about the chosen film or story.
 
 > Caveat: the source text is YouTube auto-captions, so punctuation and some words are machine-generated. Sentence-length numbers below are approximate; word counts and durations are reliable.
 
@@ -14,18 +12,18 @@ Use it to reproduce the *structure, pacing, and voice* of the channel. Never cop
 
 ## 1. The format at a glance
 
-| Property | Competitor pattern | Target for new scripts |
-|---|---|---|
-| Content | Narrated recap of one continuous stretch of a fantasy, sci-fi, superhero, or mythology film, played over the footage. The stretch runs from a single set piece to most of the film: median 18% of the plot, 70% of them within one act [measured, structure study, n=56 films; see section 10] | One stretch, sized to the story. No act limit (section 10) |
-| Duration | 61s to 180s, median 139s | 100s to 180s (60 to 90s for a single gag or single power reveal) |
-| Word count | 194 to 645, median ~490 | Duration in seconds x 3.5 (e.g. 140s = ~490 words) |
-| Narration pace | ~210 words/minute (range 167 to 236) | Write for fast, flat, energetic TTS or voiceover |
-| Sentence length | ~13 words average, mostly simple subject-verb-object | 8 to 18 words, never more than 25 |
-| Tense | Past tense in ~4 of 5 scripts; present tense for pure action set pieces | Past by default; present for nonstop action |
-| Point of view | Third-person omniscient narrator. 2 of 50 are first-person character monologues ("I am Arishem...", "I was a marshal...") | Third person by default; first person as an occasional variant |
-| Movie title | Never said. Only 1 of 50 has a call to action ("the movie is called...") | Do not name the film in narration; put it in the description if wanted |
-| Original movie audio | 1 to 4 short original lines kept per script (taunts, one-liners, reveals) | Mark 1 to 4 clip moments |
-| Paragraphing | One continuous breathless block | One block; a line break only where a clip plays |
+| Property             | Competitor pattern                                                                                                                                                                                                                                                                             | Target for new scripts                                                 |
+| -------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Content              | Narrated recap of one continuous stretch of a fantasy, sci-fi, superhero, or mythology film, played over the footage. The stretch runs from a single set piece to most of the film: median 18% of the plot, 70% of them within one act [measured, structure study, n=56 films; see section 10] | One stretch, sized to the story. No act limit (section 10)             |
+| Duration             | 61s to 180s, median 139s                                                                                                                                                                                                                                                                       | 100s to 180s (60 to 90s for a single gag or single power reveal)       |
+| Word count           | 194 to 645, median ~490                                                                                                                                                                                                                                                                        | Duration in seconds x 3.5 (e.g. 140s = ~490 words)                     |
+| Narration pace       | ~210 words/minute (range 167 to 236)                                                                                                                                                                                                                                                           | Write for fast, flat, energetic TTS or voiceover                       |
+| Sentence length      | ~13 words average, mostly simple subject-verb-object                                                                                                                                                                                                                                           | 8 to 18 words, never more than 25                                      |
+| Tense                | Past tense in ~4 of 5 scripts; present tense for pure action set pieces                                                                                                                                                                                                                        | Past by default; present for nonstop action                            |
+| Point of view        | Third-person omniscient narrator. 2 of 50 are first-person character monologues ("I am Arishem...", "I was a marshal...")                                                                                                                                                                      | Third person by default; first person as an occasional variant         |
+| Movie title          | Never said. Only 1 of 50 has a call to action ("the movie is called...")                                                                                                                                                                                                                       | Do not name the film in narration; put it in the description if wanted |
+| Original movie audio | 1 to 4 short original lines kept per script (taunts, one-liners, reveals)                                                                                                                                                                                                                      | Mark 1 to 4 clip moments                                               |
+| Paragraphing         | One continuous breathless block                                                                                                                                                                                                                                                                | One block; a line break only where a clip plays                        |
 
 ---
 
@@ -43,6 +41,7 @@ ESCALATION -> the stakes climb one rung, then the loop repeats
 ```
 
 Example of the loop in their voice (paraphrased pattern, not a quote):
+
 > He swung with everything he had and split the creature in half. But it didn't die. It pulled itself back together. Before he could react, it grabbed him by the throat.
 
 Rule: no more than 3 consecutive sentences without a reversal, a new threat, a reveal, or a reaction beat.
@@ -53,37 +52,29 @@ Rule: no more than 3 consecutive sentences without a reversal, a new threat, a r
 
 Timings are percentages of runtime.
 
-| Beat | Share | What happens | Typical wording |
-|---|---|---|---|
-| 1. Hook | 0 to 5% (first 1 to 2 sentences) | Open on the most visually extreme or strangest moment of the segment, in progress, as long as the story escalates past it. Never the segment's biggest payoff (see below). No setup, no greeting. | see section 4 |
-| 2. Rule / stakes | 5 to 15% | State the power, curse, law, or contest in one plain sentence so the viewer knows the game. | "Anything it touches freezes instantly." / "Whoever gives up first loses." / "Only the true king could pull the sword from the stone." |
-| 3. Escalation ladder | 15 to 55% | 3 to 6 rounds of the But-loop. Each round raises danger, scale, or emotional cost. Insert crowd-reaction beats. | "Just then...", "At that moment...", "Before he could react..." |
-| 4. Reveal (optional) | often 40 to 65% | Drop the backstory or hidden truth as a twist, not as chronology. This is where context lives. [measured, structure study] About a third of Yandou's Shorts have one (21 of 65 spend words on backstory). Its position varies: 9 of 25 reveals fall between 40% and 65%, and 7 open the Short. | "It turned out...", "The truth is...", "What he didn't know was...", "Only then did he realize..." |
-| 5. Climax push | 65 to 95% | Biggest action, sacrifice, betrayal, or transformation. Shortest sentences of the script. | "In an instant...", "The next second...", "At this critical moment..." |
-| 6. Exit | last 1 to 2 sentences | End on an open loop (default), a sting, or a short resolution. | see section 9 |
+| Beat                 | Share                            | What happens                                                                                                                                                                                                                                                                                   | Typical wording                                                                                                                        |
+| -------------------- | -------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
+| 1. Hook              | 0 to 5% (first 1 to 2 sentences) | Open on the most visually extreme or strangest moment of the segment, in progress, as long as the story escalates past it. Never the segment's biggest payoff (see below). No setup, no greeting.                                                                                              | see section 4                                                                                                                          |
+| 2. Rule / stakes     | 5 to 15%                         | State the power, curse, law, or contest in one plain sentence so the viewer knows the game.                                                                                                                                                                                                    | "Anything it touches freezes instantly." / "Whoever gives up first loses." / "Only the true king could pull the sword from the stone." |
+| 3. Escalation ladder | 15 to 55%                        | 3 to 6 rounds of the But-loop. Each round raises danger, scale, or emotional cost. Insert crowd-reaction beats.                                                                                                                                                                                | "Just then...", "At that moment...", "Before he could react..."                                                                        |
+| 4. Reveal (optional) | often 40 to 65%                  | Drop the backstory or hidden truth as a twist, not as chronology. This is where context lives. [measured, structure study] About a third of Yandou's Shorts have one (21 of 65 spend words on backstory). Its position varies: 9 of 25 reveals fall between 40% and 65%, and 7 open the Short. | "It turned out...", "The truth is...", "What he didn't know was...", "Only then did he realize..."                                     |
+| 5. Climax push       | 65 to 95%                        | Biggest action, sacrifice, betrayal, or transformation. Shortest sentences of the script.                                                                                                                                                                                                      | "In an instant...", "The next second...", "At this critical moment..."                                                                 |
+| 6. Exit              | last 1 to 2 sentences            | End on an open loop (default), a sting, or a short resolution.                                                                                                                                                                                                                                 | see section 9                                                                                                                          |
 
 Tell the stretch in film order by default, starting mid-action at its first strong moment. [measured, structure study, n=65] Yandou tells 58 of 65 Shorts in film order. 6 of 65 open cold on a later peak, then go back and fill in. 11 of 56 film Shorts start at the film's opening, and 22 start after act 1 has ended.
 
-**Keep the Reveal short and end it on a live hook.** [measured, n=1: Ra John Carter Short, 2:57, 253K views in the first 21 h, checked in YouTube Studio 2026-12-06] The video's one sharp mid-video drop came during its 12 s backstory reveal (the Arizona cave and the medallion, 1:05–1:13): retention fell from 74.1% to 67.8%, about 4x the rate across the rest of the curve. Viewers came back at the line that tied the backstory to a threat in the present ("...completely unaware that a green hand had just picked it up"). So:
-
-- Keep the Reveal to about 2 sentences (~6 s).
-- Show footage from the main setting during it where you can, not long stretches of the backstory location.
-- Make its last sentence a present threat or open loop that pulls the story back to the main action.
-
-The narration and the footage both changed at that moment, so the cause isn't isolated yet. Re-check this against the next Shorts' retention curves. [measured, 2026-12-08] Our Analytics API curve for the same video's first 6 h shows the same dip: 1:04–1:14, 7.4 points.
-
-**Don't spend the climax on the hook.** The rule rests on Yandou's Shorts: 62 of 65 don't preview their own peak (the "Lead" bullet below), and his own Gods of Egypt Short holds the eye-gouging back until 0:45 (end of this section). Ra's own test was inconclusive. [observed] Ra's Gods of Egypt Short (2:21) hooked on its climax ("his own uncle ripped both eyes out of his skull"), which then only played at 1:58 (84%). John Carter's hook was its first strange moment, shown at once, and every later beat went past it. [measured, Studio's first 6 h and our full 3-day curve, 2026-12-12] Gods of Egypt held the hook as well as John Carter (stayed to watch 80.5% vs 81.5%) and ended at 64% average viewed against 70%. The gap opened right after the hook: between 0:08 and 0:20 its curve fell from 102% to 75%, while John Carter's fell from 103% to 89% over the same seconds. After 0:30 it lost viewers no faster than John Carter, with no drop after the betrayal (1:08–1:20) and no leak while viewers waited for the eyes (1:20–1:58). The curve can't show whether the spent climax made those early viewers leave. (Until 2026-12-12 this paragraph said it lost them mid-video. That came from first-6-hour averages, before the curve landed.) So:
+**Don't spend the climax on the hook.** 62 of Yandou's 65 coded Shorts don't preview their own peak (the "Lead" bullet below), and his Gods of Egypt Short holds the eye-gouging back until 0:45 (end of this section). So:
 
 - Hook on an extreme moment that the story escalates past. If the segment's most extreme moment is its climax, hook on an earlier extreme moment or on the stakes, and keep the climax for the climax push.
 - The ending's open loop doesn't make up for a climax spent in sentence 1.
-- **Lead: previewing the peak can work, under three conditions.** [measured, structure study] 62 of Yandou's 65 coded Shorts don't preview their own peak in the hook (Gemini's blind re-code agreed with Claude's on this for 10 of 10). Three open with a one-line preview of their peak and then build back up to it. Two of those were big hits: The Hobbit's molten-gold trap (2.9M views, 6.9× his neighbouring uploads) and Hobbs & Shaw's helicopter (5.4×). The third, Iron Man's escape, flopped (0.1×). [observed, n=3] The lead is weak. About 1 in 5 of his Shorts reach 5× their neighbours, so 2 of 3 would happen by luck about 1 time in 9, and none of his 8 biggest Shorts uses the device. Ra's Gods of Egypt previewed its peak too, but its curve doesn't settle the question: it lost viewers right after the hook, not on the way to the payoff. Use it only as a deliberate test, and only when all three conditions hold:
-  1. The peak is a visual spectacle (a vehicle stunt, a giant trap, a monster's arrival), not a plot twist, a death or a mutilation. The two hits previewed spectacle; Iron Man previewed a plot payoff, and Gods of Egypt an eye-gouging.
+- **Lead: previewing the peak can work, under three conditions.** [measured, structure study] 62 of Yandou's 65 coded Shorts don't preview their own peak in the hook (Gemini's blind re-code agreed with Claude's on this for 10 of 10). Three open with a one-line preview of their peak and then build back up to it. Two of those were big hits: The Hobbit's molten-gold trap (2.9M views, 6.9× his neighbouring uploads) and Hobbs & Shaw's helicopter (5.4×). The third, Iron Man's escape, flopped (0.1×). [observed, n=3] The lead is weak. About 1 in 5 of his Shorts reach 5× their neighbours, so 2 of 3 would happen by luck about 1 time in 9, and none of his 8 biggest Shorts uses the device. Use it only when all three conditions hold:
+  1. The peak is a visual spectacle (a vehicle stunt, a giant trap, a monster's arrival), not a plot twist, a death or a mutilation. The two hits previewed spectacle; Iron Man previewed a plot payoff.
   2. The title and the first line promise the same moment.
   3. The build toward it starts at once and keeps escalating, and the payoff plays bigger than the preview.
 
-  Afterwards, check the retention curve: did viewers stay to the payoff? The Hobbit Short also narrates the film's ending beat by beat; Copyright G1.3 rules that part out.
+  The Hobbit Short also narrates the film's ending beat by beat.
 
-Yandou handled the same story this way. [measured: Gemini's watch log, cross-checked by Claude against the burned-in captions on 4 frames, 2026-12-08] Yandou's Gods of Egypt Short ("The God Who Got His Eye Stolen.", 2:18, 160K views in its first 14 h) names the eye theft in its title but not in its hook. It opens on Horus's power ("He stands over twenty-six feet tall… a god who can turn into any creature he wants") and gouges the eye at 0:45 (33%). Then it keeps going: a dungeon, Set's tyranny, a three-trap vault heist, a chariot chase, the underworld and a Sphinx cliffhanger. The coronation coup, the whole of Ra's Short, takes it 37 seconds. A title can name an early event, as this one does; the hook shouldn't spend the climax. Ra's Gods of Egypt curve landed on 2026-12-12; what it shows is under "Don't spend the climax on the hook" above.
+Yandou handled the same story this way. [measured: Gemini's watch log, cross-checked by Claude against the burned-in captions on 4 frames, 2026-12-08] Yandou's Gods of Egypt Short ("The God Who Got His Eye Stolen.", 2:18, 160K views in its first 14 h) names the eye theft in its title but not in its hook. It opens on Horus's power ("He stands over twenty-six feet tall… a god who can turn into any creature he wants") and gouges the eye at 0:45 (33%). Then it keeps going: a dungeon, Set's tyranny, a three-trap vault heist, a chariot chase, the underworld and a Sphinx cliffhanger. The coronation coup takes it 37 seconds. A title can name an early event, as this one does; the hook shouldn't spend the climax.
 
 ---
 
@@ -113,6 +104,7 @@ Observed openers across the 50 scripts, ordered by how often they appear. Pick o
    Pattern: `I am [name], [title]. And my duty is [ominous purpose].`
 
 Hook checks:
+
 - Is something already happening in the first 5 words?
 - Would the sentence make sense as a caption over the first frame?
 - Does it create a question the viewer needs answered?
@@ -123,17 +115,17 @@ Hook checks:
 
 These connectors are the rhythm of the channel. Rotate them; never use the same one twice in a row.
 
-| Function | Phrases (counts across 50 scripts where measured) |
-|---|---|
-| Reversal | But (229), However (17), Yet (23), Unexpectedly (9), But just then, But right at that moment |
-| Interruption / time pressure | Just then (14), Just as X was about to Y (19), Just when he thought..., Right then, At that moment (19), At this critical moment |
-| Speed | Suddenly (56), Immediately (56), Instantly (31), In an instant (10), The next second (8), The next moment, Without hesitation (7), Before X could react (14) |
-| Parallel action | Meanwhile (10), At the same time (7), Yet even more thrilling was what was happening [elsewhere] |
-| Reveal | It turned out / Turns out (16), The truth (13), What he didn't know was..., Only then did he realize..., As it turns out |
-| Forced choice | He had no choice (9+), Left with no choice, With no other options left, for one reason only |
-| Reaction | Seeing this (7), Witnessing this, Everyone was stunned, Under everyone's terrified gaze, This scene left everyone speechless |
-| Time jump | 20 years passed., Time flies. 30 years later..., After 5 days and nights on foot... |
-| Payoff | Finally (46), From that moment on, In the end |
+| Function                     | Phrases (counts across 50 scripts where measured)                                                                                                            |
+| ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Reversal                     | But (229), However (17), Yet (23), Unexpectedly (9), But just then, But right at that moment                                                                 |
+| Interruption / time pressure | Just then (14), Just as X was about to Y (19), Just when he thought..., Right then, At that moment (19), At this critical moment                             |
+| Speed                        | Suddenly (56), Immediately (56), Instantly (31), In an instant (10), The next second (8), The next moment, Without hesitation (7), Before X could react (14) |
+| Parallel action              | Meanwhile (10), At the same time (7), Yet even more thrilling was what was happening [elsewhere]                                                             |
+| Reveal                       | It turned out / Turns out (16), The truth (13), What he didn't know was..., Only then did he realize..., As it turns out                                     |
+| Forced choice                | He had no choice (9+), Left with no choice, With no other options left, for one reason only                                                                  |
+| Reaction                     | Seeing this (7), Witnessing this, Everyone was stunned, Under everyone's terrified gaze, This scene left everyone speechless                                 |
+| Time jump                    | 20 years passed., Time flies. 30 years later..., After 5 days and nights on foot...                                                                          |
+| Payoff                       | Finally (46), From that moment on, In the end                                                                                                                |
 
 ---
 
@@ -164,7 +156,7 @@ These connectors are the rhythm of the channel. Rotate them; never use the same 
 
 ## 8. Original movie clips
 
-- Keep 1 to 4 short lines of real dialogue from the film at peaks: a villain taunt, a one-liner joke, a reveal line, a battle cry. Each line is about **1–2 s** (always under 2.0 s), trimmed at a clean word or silence boundary.
+- Keep 1 to 4 short lines of real dialogue from the film at peaks: a villain taunt, a one-liner joke, a reveal line, a battle cry. Each line is about **1–2 s**, trimmed at a clean word or silence boundary.
 - The narration sets up the line, the clip lands it, and the narration resumes instantly without repeating it.
 - Comedic clips are used as release valves in tense scripts (e.g. a one-liner after a big action beat).
 - Mark them in the script as `[CLIP: "exact line"]` on its own line.
@@ -175,25 +167,24 @@ These connectors are the rhythm of the channel. Rotate them; never use the same 
 
 Distribution across 65 coded Shorts [measured, structure study]. One more, an epilogue after the story, appeared once. Cliffhanger endings had no view advantage over the others: median 0.74× vs 1.18× their neighbouring uploads, p=0.18 [observed, age window n=61].
 
-| Ending type | Share | Pattern |
-|---|---|---|
+| Ending type                       | Share          | Pattern                                                                                                                                                                                                |
+| --------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Open loop / cliffhanger (default) | 62% (40 of 65) | Cut at the highest-tension moment, sometimes mid-sentence. "But just then," / "everyone was left stunned by the overwhelming presence that emerged." / "But there's a problem: his father can't swim." |
-| Sting / twist | 17% (11) | A one-line dark, ironic, or comedic twist. "Instead, Lisa impaled the cat with her tail... It was too late." / "...before the fuel gauge went completely empty." |
-| Short resolution | 20% (13) | Wrap in 1 to 2 sentences, often with a power payoff or a moral. "From that moment on, he swore he would never let greed rule him again." |
+| Sting / twist                     | 17% (11)       | A one-line dark, ironic, or comedic twist. "Instead, Lisa impaled the cat with her tail... It was too late." / "...before the fuel gauge went completely empty."                                       |
+| Short resolution                  | 20% (13)       | Wrap in 1 to 2 sentences, often with a power payoff or a moral. "From that moment on, he swore he would never let greed rule him again."                                                               |
 
 Rules:
+
 - Never summarize or recap at the end.
 - Never add a "follow for part 2" line unless the user asks for a CTA.
 - The final sentence should either raise a new question or deliver a punch. Never a soft fade.
-
-**Loop ending: being tested** (user decision, 2026-12-12; idea from the [Gemini retention study](../../../../niches/movie-recaps/research/2026-12-12-gemini-shorts-retention/README.md)) [not yet measured]. Write the last line so it runs straight into the hook's first line, and a viewer who lets the Short replay hears one continuous sentence. Example pattern: last line "And none of it would have happened if, on the day of his crowning," → hook "his own uncle hadn't ripped both eyes out of his skull." It still has to work as an open loop or sting for viewers who don't replay. Yandou doesn't do this, so treat it as our test, not the playbook default: use it on one Short as that Short's named test (CHANNEL.md, "New Short" step 4) and compare the end of its curve and its replays (retention above 100%) with the Shorts before it.
 
 ---
 
 ## 10. Story and segment selection
 
 - **The lane:** films with strong visual spectacle and a clear power, curse, or rule: fantasy, mythology, superhero, sci-fi invasion, monster, post-apocalyptic, historical war epics. [observed: every Yandou pick sits in this lane, so the study below compares films inside it, not against other genres]
-- **Choosing the film inside the lane.** [measured: Yandou film-selection study, 134 of his 137 Shorts matched to TMDB, Wikidata and Wikipedia-traffic data, views relative to his 10 nearest uploads, 2026-12-08; `niches/movie-recaps/research/2026-12-08-yandou-film-selection/README.md`] Copyright Gate 0 (release window, studio tier) comes first. This only ranks films that pass it.
+- **Choosing the film inside the lane.** [measured: Yandou film-selection study, 134 of his 137 Shorts matched to TMDB, Wikidata and Wikipedia-traffic data, views relative to his 10 nearest uploads, 2026-12-08; `niches/movie-recaps/research/2026-12-08-yandou-film-selection/README.md`]
   - **Prefer films critics were lukewarm on.**
     - Films scored 70% or more on Rotten Tomatoes did worst: median 0.32× his neighbouring uploads, and 13% reached 3× (n=23, age window).
     - Under 40%: median 1.49× (n=17).
@@ -208,12 +199,12 @@ Rules:
     - Older films did a little better: released 12+ years before upload, median 1.62×; under 7 years, 0.57×. All four films under 18 months old underperformed.
     - No reliable difference: TV seasons, non-English films, sci-fi, horror, comedy, superhero and monster films, and buzz in the month before upload (a sequel or a trailer).
   - **The film sets the odds, not the outcome.** The same film gave Kalki 2898-AD 0.46× and 14.9×, and Pinocchio 0.82× and 14.6×. A repeat Short on a film did no reliably better than a first one [observed, 14 films with 2+ Shorts]. The stretch, hook and title still decide much of it.
-  - **His film list can't be copied.** 61 of his 76 window Shorts are films from Extreme- or High-tier studios (G0.2). Apply the traits to films that pass Gate 0. Gods of Egypt (Lionsgate, RT 14%, mythology, 10 years old) fits all of them, and Yandou's two Shorts on it drew 7.3× and 1.4×.
+  - **His studios.** 61 of his 76 window Shorts are films from Disney, Warner, Universal, Sony or Paramount, so big-studio films are in the lane. Gods of Egypt (Lionsgate, RT 14%, mythology, 10 years old) fits all the traits above, and his two Shorts on it drew 7.3× and 1.4×.
 - Pick a stretch of the film, not the whole film, and size it to the story. There is no act limit. [measured: Yandou structure study, 65 of his 137 Shorts hand-coded by Claude against Wikipedia plot summaries, 2026-12-08. Gemini's blind re-code of 10 agreed on span 10/10, acts 8/10 and order 9/10; `niches/movie-recaps/research/2026-12-08-yandou-structure/README.md`] His film Shorts cover a median 18% of the plot (quartiles 12–31%). 12% stay inside one scene (under 5% of the plot), 25% cover 5–14%, 41% cover 15–34% and 21% cover 35% or more. 70% stay within one act (2a and 2b counted as one act 2), 29% cross into a second and 2% touch all three. A one-act Short usually covers a large share of its act: median 42% of it. Act 3 on its own is as common as act 2 on its own (11 and 10 of 56).
 - Neither span width nor act count predicted views. [observed, age window n=61, views relative to the 10 nearest uploads] Shorts covering 15% or more of the plot and those covering less had the same median (0.99×), and one act vs two or more made no clear difference. A single set piece can carry a Short when it's self-contained: two final-battle Shorts were among his best (3–5× their neighbours), and two mid-film fights with no setup were among his worst (under a tenth).
 - Splitting one film into back-to-back parts: in all 3 of Yandou's pairs uploaded within a week, part 2 drew fewer views than part 1 (69K vs 88K, 206K vs 2.9M, 22K vs 69K). [observed, n=3]
 - The best segments contain: an impossible event in the first seconds, a rule that can be stated in one line, a reversal, a hidden truth, and a moment of overwhelming scale.
-- Between candidate segments, prefer the one with several set pieces or settings over one long scene. [measured] John Carter's Short covered 19.4 film-minutes in 2:56 (desert, eggs, riders, camp, fight). Gods of Egypt covered 7.1 film-minutes in 2:20, all in one coronation. They held 67% and 52% average viewed in their first 6 h, and 70% and 64% on the full curves (2026-12-12). But Gods of Egypt's gap opened in its first 20 s, and through the long coronation scene (0:30–1:58) it lost viewers no faster than John Carter. So this pair doesn't show that one long scene cost viewers. [measured, 2026-12-08] Yandou's own Gods of Egypt Short covered about 32 film-minutes in detail (Horus's morning to Bek's bargain, film 5–37 min) before jumping to the Sphinx (~80 min), all in 2:18. It spent 37 s on the coup that filled Ra's whole Short. By the plot's proportions, that's all of act 1 (plot 0–22%) told end to end, plus a jump to a cliffhanger at 46%: one act, covered fully, not two. Ra's Short covered plot 0–7%, one scene. The gap was how much of the act, not how many acts. [measured, structure study] Across Yandou's Shorts, those with only 1–2 settings did worse (median 0.56× their neighbours, n=13) than those with 3–4 (1.07×, n=37), though span width itself made no difference. [observed, weak]
+- Between candidate segments, prefer the one with several set pieces or settings over one long scene. [measured, structure study] Across Yandou's Shorts, those with only 1–2 settings did worse (median 0.56× their neighbours, n=13) than those with 3–4 (1.07×, n=37), though span width itself made no difference. [observed, weak] His Gods of Egypt Short covered about 32 film-minutes (all of act 1, then a jump to a cliffhanger at 46% of the plot) in 2:18.
 
 ---
 
@@ -230,15 +221,15 @@ A Shorts title is a **movie-poster tagline**, not a plot summary:
 - **Zero hashtags** in the title or description (Yandou dropped them on 2026-10-21 with no loss of reach). The old `#movie #film #movieclips #shorts #4k` tail is opt-in only, if the user asks.
 - **The film is named in the description instead:** `Official Title (Year)` on line 1, then 2–4 plain sentences (see [description-tags.md](description-tags.md)).
 
-| Formula | Corpus examples |
-|---|---|
-| `One [X] vs. [Overwhelming Y].` | One Man vs. a King's Army. / One Kid vs. the Entire Pantheon. / 300 Men vs. 300,000. No Retreat. |
+| Formula                                                 | Corpus examples                                                                                     |
+| ------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| `One [X] vs. [Overwhelming Y].`                         | One Man vs. a King's Army. / One Kid vs. the Entire Pantheon. / 300 Men vs. 300,000. No Retreat.    |
 | `[They] [Messed With / Woke / Betrayed] the Wrong [X].` | They Messed With the Wrong Robot. / They Woke the Wrong Dragon. / The King Betrayed the Wrong Hero. |
-| `Never [Touch / Trust] [X].` | Never Touch the Golden Bow in the Desert. / Never trust strangers in the wasteland. |
-| `He Was a Nobody. Then He [Y].` | He Was a Nobody. Then He Pulled Excalibur. / He Wasn't a Nobody After All |
-| `[Statement]. [Twist].` | The Sword Chose Him. The World Wants Him Dead. / He Gave Them Everything. They Wanted Him Gone. |
-| `[Three fragments].` | Instant Freeze. Instant Regeneration. No Escape. / Human. Amphibian. Airborne. She's all three. |
-| `The [Thing] [Ominous verb].` | The Dragon Has Awakened. / A Ship Bigger Than the Moon Is Coming. |
+| `Never [Touch / Trust] [X].`                            | Never Touch the Golden Bow in the Desert. / Never trust strangers in the wasteland.                 |
+| `He Was a Nobody. Then He [Y].`                         | He Was a Nobody. Then He Pulled Excalibur. / He Wasn't a Nobody After All                           |
+| `[Statement]. [Twist].`                                 | The Sword Chose Him. The World Wants Him Dead. / He Gave Them Everything. They Wanted Him Gone.     |
+| `[Three fragments].`                                    | Instant Freeze. Instant Regeneration. No Escape. / Human. Amphibian. Airborne. She's all three.     |
+| `The [Thing] [Ominous verb].`                           | The Dragon Has Awakened. / A Ship Bigger Than the Moon Is Coming.                                   |
 
 Run the [titles.md](titles.md) §10 workflow: 5 candidates, one per archetype, each scored on its 10-point rubric (ship only at 8/10 or above).
 
@@ -289,11 +280,11 @@ DESCRIPTION
 ## 14. Self-check checklist
 
 - [ ] Sentence 1 is mid-action or a "This..." pointer with a superlative or impossible fact. No setup, no greeting.
-- [ ] By default the hook doesn't give away the climax: the story escalates past it, and the biggest payoff comes in the climax push. A one-line preview of the peak is allowed only as a deliberate test that meets all three conditions in section 3 (spectacle peak, title and hook promise the same moment, the payoff plays bigger than the preview).
+- [ ] By default the hook doesn't give away the climax: the story escalates past it, and the biggest payoff comes in the climax push. A one-line preview of the peak is allowed only when it meets all three conditions in section 3 (spectacle peak, title and hook promise the same moment, the payoff plays bigger than the preview).
 - [ ] The rule/stakes are stated in one plain sentence within the first 15%.
 - [ ] A reversal ("But", "However", "Just then", a new threat) appears at least every 3 sentences.
-- [ ] If there is a Reveal beat ("It turned out" / "What he didn't know"), it's about 2 sentences and ends on a present threat or open loop (section 3). It's optional: about a third of Yandou's Shorts have one.
-- [ ] The stretch is sized to the story, not to "one act" (section 10), and it doesn't tell the ending beat by beat (Copyright G1.3).
+- [ ] A Reveal beat ("It turned out" / "What he didn't know") is optional: about a third of Yandou's Shorts have one (section 3).
+- [ ] The stretch is sized to the story, not to "one act" (section 10).
 - [ ] Average sentence is roughly 13 words; none exceed 25.
 - [ ] At least 2 crowd/character reaction beats ("Everyone was stunned").
 - [ ] At least 1 foreshadowing or dramatic-irony line.
@@ -311,7 +302,7 @@ DESCRIPTION
 ## 15. Common mistakes to avoid
 
 - Starting with background ("In a world where...", "Long ago...") instead of the peak moment. Backstory belongs in the Reveal beat.
-- Telling the whole movie, or its ending beat by beat. Copyright G1.3 rules out reproducing the full ending beat by beat: stop before the resolution, or give the outcome in a line or two. [measured, structure study] Yandou tells the ending in 10 of 65 Shorts, 5 of them beat by beat. Ra doesn't copy those.
+- Telling the whole movie. [measured, structure study] Yandou tells the ending in only 10 of 65 Shorts (5 of them beat by beat); most stop on an open loop (section 9).
 - Long descriptive sentences or literary prose. This voice is fast, blunt, and spoken.
 - Stacking adjectives. Use one strong verb instead.
 - Letting tension plateau for more than 3 sentences.

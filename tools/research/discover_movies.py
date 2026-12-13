@@ -535,9 +535,8 @@ def render_markdown(films: list[Film], heading: str, criteria: list[str], missin
     lines += [f"- {c}" for c in criteria]
     lines += [
         "",
-        "Gate 0 pre-screen only. G0.1 is checked against the release date; the G0.2 tier is matched "
-        "from company names, so confirm the distributor and write the tier in BRIEF.md; G0.3 still needs "
-        "the trailer shots noted in WATCH.md.",
+        "Pre-screen only. G0.1 is checked against the release date. The studio tier is matched from "
+        "company names and is information only since 2026-12-13 (it no longer rules a film out).",
         "",
         "| # | Film | Rating (votes) | Box office | Budget | Runtime | Released | G0.1 | Risk tier | Why | Trailers |",
         "|---|---|---|---|---|---|---|---|---|---|---|",

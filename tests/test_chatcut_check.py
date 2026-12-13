@@ -28,10 +28,10 @@ def _item(asset: str, start: int, dur: int, src_s: float) -> dict:
 class ChatCutCheckTest(unittest.TestCase):
     def test_reads_film_clips_and_skips_own_renders(self):
         with tempfile.TemporaryDirectory() as d:
-            card = str(cc.REPO_ROOT / "niches" / "x" / "out" / "chapter.mp4")
+            card = str(cc.REPO_ROOT / "niches" / "x" / "out" / "overlay.mp4")
             proj = _project(Path(d), "D:/Movies/film.mkv", card, [
                 _item("film", 0, 45, 100.0),     # 1.5 s
-                _item("card", 45, 75, 0.0),      # our chapter card: not checked
+                _item("card", 45, 75, 0.0),      # our own render: not checked
                 _item("film", 120, 90, 110.0),   # 3.0 s: too long
             ])
             _, tl = cc.resolve(str(proj), None)
@@ -66,38 +66,6 @@ class ChatCutCheckTest(unittest.TestCase):
         self.assertAlmostEqual(length({"mode": "curve", "points": flat}), 0.5, places=2)
         ramp = [{"rate": 1, "sourceTimestamp": 10_000_000}, {"rate": 0.3, "sourceTimestamp": 11_000_000}]
         self.assertTrue(0.6 < length({"mode": "curve", "points": ramp}) < 0.8)
-
-    def test_approval_covers_only_its_own_clip(self):
-        spans = cc.load_spans({"videoItems": [
-            _item("film", 0, 84, 100.0),    # 2.8 s, approved
-            _item("film", 84, 84, 200.0),   # 2.8 s, not approved
-            _item("film", 168, 120, 300.0),  # approved for 2.8 s, runs 4 s
-        ]}, {"film": "D:/f.mkv"}, None, 30.0, "videoItems")
-        long_clips, _, _ = _check_copyright_cuts(spans)
-        approved = [{"in": 100.0, "out": 102.8, "why": "x", "approved": "2026-12-10"}, {"in": 300.0, "out": 302.8, "why": "x", "approved": "2026-12-10"}]
-        self.assertEqual([c["id"] for c in cc.drop_approved(long_clips, spans, approved)], ["c2", "c3"])
-        self.assertEqual(len(cc.drop_approved(long_clips, spans, [])), 3)
-
-    def test_approval_needs_a_reason_and_a_date(self):
-        with tempfile.TemporaryDirectory() as d:
-            p = Path(d) / "approved_clips.json"
-            self.assertEqual(cc.load_approved(p), [])
-            p.write_text(json.dumps({"long_clips": [{"in": 1.0, "out": 4.0, "why": "the fall needs it"}]}))
-            with self.assertRaises(SystemExit):
-                cc.load_approved(p)
-
-    def test_slowed_clips_and_neighbours(self):
-        items = [_item("film", 0, 30, 10.0), {**_item("film", 30, 30, 20.0), "speed": 0.7}, {**_item("film", 60, 30, 30.0), "speed": 0.7}]
-        spans = cc.load_spans({"videoItems": items}, {"film": "D:/f.mkv"}, None, 30.0, "videoItems")
-        self.assertEqual(cc.slow_clips(spans), (["c2", "c3"], [("c2", "c3")]))
-
-    def test_scene_gap_counts_other_angles_of_the_same_scene(self):
-        with tempfile.TemporaryDirectory() as d:
-            log = Path(d) / "film_log.tsv"
-            log.write_text("start\tend\tlevel\ttags\twhat\n" + "".join(f"{k * 100}\t{k * 100 + 90}\tscene\tNone\tx\n" for k in range(4)) + "5\t9\tshot\tx\tx\n")
-            at = [10, 60, 110, 210, 310, 20, 95]  # scenes 0 0 1 2 3 0 and one between scenes
-            spans = cc.load_spans({"videoItems": [_item("film", i * 30, 30, s) for i, s in enumerate(at)]}, {"film": "D:/f.mkv"}, None, 30.0, "videoItems")
-            self.assertEqual(cc.early_returns(spans, cc.load_scenes(log)), (["c2"], ["c7"]))
 
 
 if __name__ == "__main__":

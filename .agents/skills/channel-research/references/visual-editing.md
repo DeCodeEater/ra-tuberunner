@@ -9,7 +9,7 @@ Run `tools/research/fetch_competitor_videos.py` from the repository root with `u
 
 ```bash
 uv run python tools/research/fetch_competitor_videos.py <channel_url> \
-  --content-type videos \
+  --content-type shorts \
   --top-n 5 \
   --recent-n 5 \
   --max-height 360
@@ -32,14 +32,14 @@ uv run python tools/research/fetch_competitor_videos.py <channel_url> \
 ### Example: Top 10 Highest-Viewed from Last 50 Uploads (All Assets)
 
 ```bash
-uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@movierecapsofficial \
-  --content-type videos \
+uv run python tools/research/fetch_competitor_videos.py https://www.youtube.com/@Yandou-stories \
+  --content-type shorts \
   --max-scan 50 \
   --top-n 10 \
   --recent-n 0 \
   --max-height 360 \
   --include-all-assets \
-  --out-dir "niches/movie-recaps/research/videos/movierecapsofficial-recent-top-10"
+  --out-dir "niches/movie-recaps/research/videos/yandou-stories-recent-top-10"
 ```
 
 ## 2. Storage layout (deduplicated)
@@ -75,4 +75,4 @@ Record a median and range for each, and compare top-watched with most-recent:
 - **Censorship:** how gore, nudity and burned-in logos are handled (B&W, blur, mosaic) and how often.
 - **Branding and CTAs:** intros, logos, subscribe prompts, end screens.
 
-**Copyright note for the playbook:** where the competitor holds shots of 2 s or longer, write the copyright-safe target next to their number (rulebook H1).
+**Record the competitor's numbers as they are.** Don't add our own "safe" targets next to them: Ra copies Yandou's cutting as measured (user decision, 2026-12-13).

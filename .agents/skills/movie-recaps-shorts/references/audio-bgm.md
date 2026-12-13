@@ -2,7 +2,7 @@
 
 **Corpus:** the 10 Shorts audited in [visual-editing.md](visual-editing.md) (method notes are there).
 
-> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 2-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
+> Part of the `movie-recaps-shorts` playbook: Yandou's practice, measured. Ra copies it in full (user decision, 2026-12-13); the channel's brand file (Ra: `brand/short-form.md`) only adds what this can't decide.
 
 ---
 

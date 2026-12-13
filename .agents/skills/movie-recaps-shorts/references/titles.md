@@ -1,6 +1,6 @@
 # Shorts Titles: Yandou Stories (烟斗侃故事)
 
-> Part of the `movie-recaps-shorts` playbook. Precedence: copyright rules (the 2-second rule applies to Shorts) > the channel's brand file (Ra: `brand/short-form.md`) > this file.
+> Part of the `movie-recaps-shorts` playbook: Yandou's practice, measured. Ra copies it in full (user decision, 2026-12-13); the channel's brand file (Ra: `brand/short-form.md`) only adds what this can't decide.
 
 **Channel:** https://www.youtube.com/@Yandou-stories
 **Audience:** agents writing or scoring Shorts titles. The workflow and rubric are in §10.
@@ -29,27 +29,27 @@
 
 Yandou treats a Shorts title as a **6-word movie-poster tagline**, never a plot summary `[measured + observed]`.
 
-In contrast to long-form recap channels like Movie Recaps (`@movierecapsofficial`), which compress an entire film into a 14-word (`~78`-char) descriptive logline, Yandou's mature Shorts titles average **6 to 7 words (`31`–`35` core characters)**, omit all plot mechanics, name zero movies (`0/135`), avoid pop-culture IP proper nouns on all 18 viral 1M+ hits (`0/18`), and since **2026-10-21** use **zero hashtags anywhere** (title, description, or backend tags).
+Yandou's mature Shorts titles average **6 to 7 words (`31`–`35` core characters)**, omit all plot mechanics, name zero movies (`0/135`), avoid pop-culture IP proper nouns on all 18 viral 1M+ hits (`0/18`), and since **2026-10-21** use **zero hashtags anywhere** (title, description, or backend tags).
 
-### Side-by-Side Comparison: Yandou Shorts vs. Movie Recaps Long-Form `[measured]`
+### Yandou Shorts by era `[measured]`
 
-| Property | Yandou Shorts (Modern 80: `r01–r80`) | Yandou Shorts (Era 4 Mature: `r05–r15`) | Yandou Shorts (All-Time Viral 1M+, n=18) | Movie Recaps Long-Form (1,215 videos) |
-|---|---|---|---|---|
-| **Role of title** | Movie-poster tagline / power frame | Clean tagline (zero hashtags) | High-tension trope / mismatch / rule | One-sentence full-plot logline |
-| **Core words (min / med / p90 / max)** | 3 / **6.5** / 9.0 / 11 | 3 / **6.0** / 6.0 / 9 | 5 / **6.5** / 9.6 / 11 | 4 / **14.0** / 17.0 / 22 |
-| **Core chars (min / med / p90 / max)** | 17 / **34.0** / 45.1 / 54 | 20 / **31.0** / 39.0 / 46 | 26 / **34.0** / 48.9 / 56 | 27 / **78.0** / 94.0 / 100 |
-| **Beat count (1 / 2 / 3+)** | **69.7%** / 27.6% / 2.6% *(mature 76)* | **90.9%** / 9.1% / 0% | **66.7%** / 27.8% / 5.6% | ~100% single flowing clause |
-| **Title Case share** | **95.0%** (76/80) | **72.7%** (testing Sentence / ALL CAPS) | **100.0%** (18/18) | **99.8%** (100% Top/Recent) |
-| **Hashtags in title** | 81.2% *(100% Era 3 -> 0% Era 4)* | **0.0%** (0/11) | 83.3% *(legacy)* / 3 Era 4 hits at 0% | **0.0%** |
-| **Film title in YouTube title** | **0.0%** (0/80) | **0.0%** (0/11) | **0.0%** (0/18) | 0.3% (4/1,215) |
-| **Pop-culture IP name in title** | 8.8% (7/80) | 9.1% (1/11) | **0.0%** (0/18) | ~0% (role-only) |
-| **Question marks (`?`)** | 2.5% (2/80) | **0.0%** | **0.0%** (0/18) | 0.0% |
-| **Exclamation marks (`!`)** | **0.0%** | **0.0%** | **0.0%** (0/18) | ~0.2% |
-| **Colons (`:`)** | **0.0%** | **0.0%** | **0.0%** (0/18) | 0.0% |
-| **Commas (`,`)** | 3.8% (3/80) | 0.0% *(1 in `r02`)* | 11.1% (2/18) | 23.7% (28% Recent) |
-| **Median views** | 201,700 | **643,000** | 3,959,624 | 417,000 |
+| Property | Yandou Shorts (Modern 80: `r01–r80`) | Yandou Shorts (Era 4 Mature: `r05–r15`) | Yandou Shorts (All-Time Viral 1M+, n=18) |
+|---|---|---|---|
+| **Role of title** | Movie-poster tagline / power frame | Clean tagline (zero hashtags) | High-tension trope / mismatch / rule |
+| **Core words (min / med / p90 / max)** | 3 / **6.5** / 9.0 / 11 | 3 / **6.0** / 6.0 / 9 | 5 / **6.5** / 9.6 / 11 |
+| **Core chars (min / med / p90 / max)** | 17 / **34.0** / 45.1 / 54 | 20 / **31.0** / 39.0 / 46 | 26 / **34.0** / 48.9 / 56 |
+| **Beat count (1 / 2 / 3+)** | **69.7%** / 27.6% / 2.6% *(mature 76)* | **90.9%** / 9.1% / 0% | **66.7%** / 27.8% / 5.6% |
+| **Title Case share** | **95.0%** (76/80) | **72.7%** (testing Sentence / ALL CAPS) | **100.0%** (18/18) |
+| **Hashtags in title** | 81.2% *(100% Era 3 -> 0% Era 4)* | **0.0%** (0/11) | 83.3% *(legacy)* / 3 Era 4 hits at 0% |
+| **Film title in YouTube title** | **0.0%** (0/80) | **0.0%** (0/11) | **0.0%** (0/18) |
+| **Pop-culture IP name in title** | 8.8% (7/80) | 9.1% (1/11) | **0.0%** (0/18) |
+| **Question marks (`?`)** | 2.5% (2/80) | **0.0%** | **0.0%** (0/18) |
+| **Exclamation marks (`!`)** | **0.0%** | **0.0%** | **0.0%** (0/18) |
+| **Colons (`:`)** | **0.0%** | **0.0%** | **0.0%** (0/18) |
+| **Commas (`,`)** | 3.8% (3/80) | 0.0% *(1 in `r02`)* | 11.1% (2/18) |
+| **Median views** | 201,700 | **643,000** | 3,959,624 |
 
-**Critical skill-boundary rule for Claude:** Agents must NEVER let `movie-recaps-longform` titles reference bleed into Yandou Shorts (no 14-word plot summaries, no `Unaware That...` / `Only to Discover...` / `In Future,...` clauses). Conversely, Yandou's 6-word taglines are optimized for the Shorts vertical feed and should not replace Movie Recaps loglines on 16:9 long-form videos.
+**Critical rule for Claude:** never write a Shorts title as a plot-summary logline (no 14-word plot summaries, no `Unaware That...` / `Only to Discover...` / `In Future,...` clauses).
 
 ---
 
@@ -339,8 +339,6 @@ All comparisons below are restricted to mature Era 3–4 uploads (`n=76`, upload
 ---
 
 ## 10. Title Workflow and Rubric
-
-For Shorts only. For 16:9 long-form titles, use the `movie-recaps-longform` titles reference.
 
 ### Workflow (5 Steps)
 1. **Extract 5 Segment Ingredients** (from the script, `BRIEF.md`, or scene summary):

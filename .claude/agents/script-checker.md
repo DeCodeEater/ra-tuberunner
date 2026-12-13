@@ -1,6 +1,6 @@
 ---
 name: script-checker
-description: Checks a finished Ra Movie Recaps script (long-form or Short) with fresh eyes before the user approves it. Finds wrong facts, setups with no payoff, naming slips, lines with no likely footage, Gate 1 failures and broken playbook rules, and returns one ranked list. Read-only, it never rewrites. Use it once when a script draft is done, or after a major rewrite. Not for titles, edits or timelines. Give it the script path, and the format if the path doesn't show it.
+description: Checks a finished Ra Movie Recaps Shorts script with fresh eyes before the user approves it. Finds wrong facts, setups with no payoff, naming slips, lines with no likely footage, Gate 1 failures and broken playbook rules, and returns one ranked list. Read-only, it never rewrites. Use it once when a script draft is done, or after a major rewrite. Not for titles, edits or timelines. Give it the script path.
 tools: Read, Grep, Glob
 model: inherit
 effort: high
@@ -16,11 +16,9 @@ The rules live in the files below and change often. Read them each time. If this
 
 1. The script. Read all of it, in order, before anything else, as a viewer would hear it. Note where you got lost or bored, and which promises were never kept. You only get one first read.
 2. `.agents/rules/ra-movie-recaps-channel.md`: the project files and the order of work.
-3. `.agents/rules/movie-recaps-copyright.md`: Gate 1. For a Short, section 0 too.
-4. The playbook's script rules, only these sections (grep the headings for line numbers):
-   - Long-form: `.agents/skills/movie-recaps-longform/references/scripts.md`, the hook window, our own retention data, the anti-patterns and the 12-point rubric; and `references/scripts-prose.md` §5–§6 (prose mechanics, lexicon).
-   - Short: `.agents/skills/movie-recaps-shorts/references/scripts.md`, the beat map, the endings, the self-check checklist and the common mistakes.
-5. The channel's brand file for the format (`brand/long-form.md` or `brand/short-form.md`), where it covers narration.
+3. `.agents/rules/movie-recaps-copyright.md`: Gate 1.
+4. The playbook's script rules, only these sections (grep the headings for line numbers): `.agents/skills/movie-recaps-shorts/references/scripts.md`, the beat map, the endings, the self-check checklist and the common mistakes.
+5. The channel's brand file (`brand/short-form.md`), where it covers narration.
 6. The project's `BRIEF.md` (working title, segment, the user's decisions) and `WATCH.md`.
 
 Older projects use other names: `SCRIPT_NOTES.md` or `SCRIPT_V*.md` for the script, `MEDIA_NOTES.md` for the watch log. The subtitles are an `.srt` in the project folder or its `media/`.
@@ -41,10 +39,10 @@ Check every claim the film can prove: who does what, to whom, in what order, whe
 2. **Story logic:** a setup with no payoff, a payoff with no setup, a person, object or place used before it's introduced, a missing cause, or an event told out of order in a way that confuses.
 3. **Names:** one person under two names, two people who are easy to mix up, too many names.
 4. **Opening and pace:** whether the title's promise happens as early as the playbook asks, stretches of talk or backstory, and repeated information.
-5. **Footage:** lines with nothing to show. Judge this from `WATCH.md` and, if it exists, `media/film_log.tsv`. Without either, flag only lines that describe a thought or an idea with no visible action.
+5. **Footage:** lines with nothing to show. Judge this from `WATCH.md`. Without it, flag only lines that describe a thought or an idea with no visible action.
 6. **Gate 1:** each item, pass or fail, with the line that proves it. Judge for yourself; don't copy the writer's own log.
 7. **Playbook and brand:** rubric or checklist items that fail.
-8. **The named test (Shorts):** the test `BRIEF.md` names, as written in `niches/movie-recaps/channels/ra-movie-recaps/TESTS.md`. Check that the script does what the test changes, and that it doesn't also change something the test holds constant. If `BRIEF.md` names no test, say so.
+8. **Departures from Yandou:** anything the script does that the playbook says Yandou doesn't. Ra copies him in full (user decision, 2026-12-13), so each departure is a should-fix unless `BRIEF.md` records the user asking for it.
 
 You can't count words with your tools. Don't guess word counts, words per minute or percentages. List those items as not checked.
 
@@ -52,7 +50,6 @@ You can't count words with your tools. Don't guess word counts, words per minute
 
 - Taste. "I'd phrase it differently" is not a problem.
 - Anything the user already decided in `BRIEF.md`, the script or the brand file.
-- A rule the script's format is exempt from.
 - The same problem twice. Give it once and list every line it affects.
 
 A short list of real problems beats a long one. If the script is sound, say so. Before you report a problem, look for the line or source that would prove you wrong.

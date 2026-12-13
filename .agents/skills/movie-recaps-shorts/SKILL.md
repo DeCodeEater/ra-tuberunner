@@ -9,8 +9,10 @@ What works in movie/TV recap Shorts, measured from competitors (so far 烟斗侃
 
 ## Precedence (read first)
 
-1. **Copyright:** [.agents/rules/core-copyright.md](../../rules/core-copyright.md), [.agents/rules/movie-recaps-copyright.md](../../rules/movie-recaps-copyright.md) and [AGENTS.md](../../../AGENTS.md) always win. **core-copyright's cutting rules apply to Shorts** (2-second clips). Where Yandou holds a shot for 2 s or longer, split it with a cutaway, or trim it. Never play the later half and then the earlier half, which shows the same shot twice (edit-checks `editorial-craft.md`, "No same-shot rewinds").
-2. **The channel's brand file** (Ra Movie Recaps: [brand/short-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)): the channel's decisions on top of this playbook.
+**Ra copies this playbook in full** (user decision, 2026-12-13), with no copyright or retention exceptions: cut, hold, use film audio and tell the story the way Yandou does.
+
+1. **Copyright** ([core-copyright.md](../../rules/core-copyright.md), [movie-recaps-copyright.md](../../rules/movie-recaps-copyright.md)) no longer limits the style. It keeps only: no reused footage (never play the later half of a shot and then the earlier half), no logos or credits, own music, original wording, and a Private test upload.
+2. **The channel's brand file** (Ra Movie Recaps: [brand/short-form.md](../../../niches/movie-recaps/channels/ra-movie-recaps/brand/short-form.md)): only what this playbook can't decide (music source, caption tool, voice).
 3. **This playbook:** everything else.
 
 ## The style at a glance (Yandou audit, 10 Shorts)
@@ -54,9 +56,9 @@ Every file fits one Antigravity read (800 lines / 45 KiB). The title data append
 
 ## Workflow
 
-1. **Pick the film:** Copyright Gate 0 first (release window, studio tier). Then rank the films that pass by the evidence in [references/scripts.md](references/scripts.md) §10: prefer films critics were lukewarm on, and don't pick for fame.
-2. **Script:** [references/scripts.md](references/scripts.md) (Copyright Gate 1 applies).
-3. **Edit:** follow the channel's order of work (Ra: CHANNEL.md, "How we edit": the cut lives in ChatCut), using [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md), then the channel brand file's exceptions. Log Copyright Gates 2–4.
+1. **Pick the film** by the evidence in [references/scripts.md](references/scripts.md) §10: prefer films critics were lukewarm on, and don't pick for fame. (Copyright Gate 0 only checks it's not a leak.)
+2. **Script:** [references/scripts.md](references/scripts.md).
+3. **Edit:** follow the channel's order of work (Ra: CHANNEL.md, "How we edit": the cut lives in ChatCut), using [references/visual-editing.md](references/visual-editing.md) and [references/audio-bgm.md](references/audio-bgm.md). Log Copyright Gates 2–4.
 4. **Package:** write titles with the [references/titles.md](references/titles.md) §10 workflow (5 archetype candidates, 10-point rubric, ship at 8/10 or above): 5–8-word taglines, no film or franchise names, **zero hashtags**. The description is `Official Title (Year)` plus 2–4 sentences ([references/description-tags.md](references/description-tags.md)). Thumbnail: [references/thumbnails.md](references/thumbnails.md).
 
 ## Sources and refresh

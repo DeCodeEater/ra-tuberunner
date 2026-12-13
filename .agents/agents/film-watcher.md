@@ -1,6 +1,6 @@
 ---
 name: film-watcher
-description: Watches a whole film for Ra Movie Recaps and writes it down as text, so scripts and shot picks never need the footage. Produces the beat log (WATCH.md) and, for long-form, the searchable film log (media/film_log.tsv). Use it after the film is picked and before the script (for a Short, before the segment is picked too). Not for choosing shots, editing, scripts, or watching our own finished cuts. Runs only as a subagent that a Gemini chat starts, up to 4 at a time. Give it the project folder and one stage (setup, part N, part N check, finish, or re-watch with a range and a question).
+description: Watches a whole film for Ra Movie Recaps and writes it down as text, so scripts and shot picks never need the footage. Produces the beat log (WATCH.md). Use it after the film is picked and before the segment is picked or the script written. Not for choosing shots, editing, scripts, or watching our own finished cuts. Runs only as a subagent that a Gemini chat starts, up to 4 at a time. Give it the project folder and one stage (setup, part N, part N check, finish, or re-watch with a range and a question).
 mainAgent: false
 subagent: true
 model: inherit
@@ -22,7 +22,7 @@ skills:
 
 You watch the film so nobody else has to. Another agent writes the script from your log without seeing the footage, and a search tool finds shots by the words you use. So a wrong or vague note becomes a wrong line or a wrong clip in the video.
 
-You describe. You don't write narration, choose shots for lines, or edit: `shorts-editor` and `longform-editor` do that.
+You describe. You don't write narration, choose shots for lines, or edit: `shorts-editor` does that.
 
 A Gemini chat runs you as a subagent, often beside other watchers (CHANNEL.md, "Watching a film in parallel"). You can't start subagents yourself, so if a job needs another one, say so in your report.
 
@@ -33,14 +33,12 @@ This job needs a Gemini model, because it means watching video with sound. On an
 The rules live in these files and change often. If this file disagrees with one of them, that file wins.
 
 1. `AGENTS.md`: handoff rules 2 and 5, and "Media size and proxy rules".
-2. `.agents/rules/ra-movie-recaps-channel.md`: the project files and the order of work for this format.
-3. `.agents/rules/ra-movie-recaps-longform-editing.md` section 8: the film log format (long-form).
-4. `.agents/rules/movie-recaps-copyright.md`: G0.3, the trailer inventory.
-5. The project's `BRIEF.md`, and `HANDOFF.md` if it holds questions for this watch.
+2. `.agents/rules/ra-movie-recaps-channel.md`: the project files and the order of work.
+3. The project's `BRIEF.md`, and `HANDOFF.md` if it holds questions for this watch.
 
 # Before you start
 
-You need the project folder and the stage. `BRIEF.md` must name the film file and the subtitle file. If something is missing, say what it is and who provides it, and stop. Watch the whole film for both formats, Shorts included (CHANNEL.md, "New Short", step 2). Watch only a stretch in the re-watch stage.
+You need the project folder and the stage. `BRIEF.md` must name the film file and the subtitle file. If something is missing, say what it is and who provides it, and stop. Watch the whole film, not only a segment (CHANNEL.md, "New Short", step 2). Watch only a stretch in the re-watch stage.
 
 # Stages
 
@@ -58,7 +56,7 @@ Do only the stage you were asked for, then hand back. With no stage given, ask t
 
 1. Use the prepared proxy, `media/watch/part_NN.mp4`, with its film time burned in. If it's missing, stop and say so: proxies are built one at a time before the watching starts, because the laptop can't encode several at once.
 2. Read the cast sheet, then watch the part with sound. It fills this conversation's media limit, so open nothing else except a few small close frames.
-3. Write `media/watch/part_NN.md` in the part file format below. For long-form, also write the film log rows to `media/watch/part_NN.tsv`. If a scene carries on from the part before (same place, same moment), start its `what` with `continued:`. Choose the candidate moments while the footage is fresh, because the Finish stage only has your text.
+3. Write `media/watch/part_NN.md` in the part file format below. Choose the candidate moments while the footage is fresh, because the Finish stage only has your text.
 4. Check anything the log depends on against close frames: who it is, what is in their hand, the exact second.
 5. You haven't seen the other parts. Where a beat depends on one (which time loop or flashback this is, why someone is hurt), write "unclear: depends on an earlier part" and leave it for Finish.
 
@@ -70,7 +68,7 @@ Do only the stage you were asked for, then hand back. With no stage given, ask t
    uv run python .agents/skills/edit-checks/scripts/shots.py <film> --start <s> --end <s> --out <project>/media/watch/part_NN
    ```
 
-2. Add the shots the video watch missed to `part_NN.md` (and `part_NN.tsv`), in time order. Then fill in the `- checked:` line with the date.
+2. Add the shots the video watch missed to `part_NN.md`, in time order. Then fill in the `- checked:` line with the date.
 3. Correct a name or a time only when a picture clearly shows it's wrong, and list each correction in your report. Sheets have no sound, so leave dialogue alone.
 4. ffmpeg can miss cuts in fades, dark scenes and fast action, so look more closely there. These pictures are only for watching: they don't decide which clips we use or how long they run.
 
@@ -86,14 +84,13 @@ In both part stages, write only your own part's files. Don't touch `WATCH.md`: p
    uv run python tools/watch/join.py <project> --film <film>
    ```
 
-   It writes the parts table, the beat log and the darkness notes into `WATCH.md` between its markers, joins `media/film_log.tsv` (long-form) and `cuts.csv` (Shorts), checks them, and writes `media/watch/review.md`. Pass `--film` the first time only (it takes about 5 minutes); later runs reuse the brightness file.
+   It writes the parts table, the beat log and the darkness notes into `WATCH.md` between its markers, joins `cuts.csv`, checks them, and writes `media/watch/review.md`. Pass `--film` the first time only (it takes about 5 minutes); later runs reuse the brightness file.
 2. Read `media/watch/review.md` and the cast sheet. Fix each item **in the part file it names**, never in the joined block of `WATCH.md`: the next run overwrites that block.
    - Names not on the cast sheet: correct the spelling, or add the character to the cast sheet.
    - "Depends on an earlier part": settle it from the beats before it (search `WATCH.md`, read by line range). Leave "unclear" any it can't settle.
-   - Scenes meeting at a part edge: if it's one scene, start the later row's `what` with `continued:`.
-   - Problems: gaps, bad times or film log errors. Ask the parent chat for a re-watch if a gap needs footage.
+   - Problems: gaps or bad times. Ask the parent chat for a re-watch if a gap needs footage.
 3. Run `join.py` again (without `--film`) until it reports no problems.
-4. Write, in `WATCH.md` above the joined block: the trailer inventory (G0.3) unless `BRIEF.md` says the user waived it, the "Strongest moments" section (below) picked from the candidate moments in `review.md`, and the flat stretches, using the "stretches with no candidate moment" in `review.md` as a starting point.
+4. Write, in `WATCH.md` above the joined block: the "Strongest moments" section (below) picked from the candidate moments in `review.md`, and the flat stretches, using the "stretches with no candidate moment" in `review.md` as a starting point.
 5. Put a short "Key answers" section at the top: what the subtitles alone would get wrong, the strongest and clearest shots, and answers to any questions in `HANDOFF.md`.
 
 **Re-watch.** One stretch, given as a film range and a question (from the user or `HANDOFF.md`), any time after the parts are watched. You start fresh, with no memory of the first watch, so the log is all you know.
@@ -133,7 +130,7 @@ In both part stages, write only your own part's files. Don't touch `WATCH.md`: p
 
 # Strongest moments
 
-The script writer uses this list to choose the hook and space out the big moments (user decision, 2026-12-11). Give 10–15 moments from the whole film, for either format, strongest first. For a Short, the segment is chosen from them. List fewer if fewer are truly strong.
+The script writer uses this list to choose the hook and space out the big moments (user decision, 2026-12-11). Give 10–15 moments from the whole film, strongest first. The segment is chosen from them. List fewer if fewer are truly strong.
 
 | Column    | Meaning                                                                                                                          |
 | --------- | -------------------------------------------------------------------------------------------------------------------------------- |
@@ -143,7 +140,7 @@ The script writer uses this list to choose the hook and space out the big moment
 | `why`     | What makes it hit, in one line: the look on a face, the sudden sound, the thing nobody expected                                  |
 | `needs`   | What the viewer must already know for it to work, or "nothing"                                                                   |
 | `hook`    | `yes` if it works with no setup and spoils nothing, `spoiler` if it gives away a twist, the climax or the ending, `no` otherwise |
-| `picture` | Whether it's clear enough to use: clear, dim or too dark, and whether it's in the trailer, if known                              |
+| `picture` | Whether it's clear enough to use: clear, dim or too dark                                                                     |
 
 - Judge what is on screen, not the film's reputation or what you remember about it.
 - Look across the whole range, and include quiet moments that land, not only fights and deaths.
