@@ -1,13 +1,15 @@
 # Project Brief: Monster Hunter (2020), Short
 
-**Status: ready for the film watch (2026-12-11).** All 19 proxies and shot sheets are built. Next: the main Gemini chat runs the watch with `film-watcher` subagents ([CHANNEL.md](../../../../../../../.agents/rules/ra-movie-recaps-channel.md), "Watching a film in parallel"), in batches of 4 (19 parts: 4, 4, 4, 4, 3), and `WATCH.md` is written. No segment pick or script before that is finished.
+**Status: new script D written (2026-12-13), waiting for the user's approval ([SCRIPT.md](SCRIPT.md)).** The user found script A flat after its rough cut (136.5 s once the holds came out; [EDIT_PLAN.md](EDIT_PLAN.md)) and asked for a canyon hook, one flashback and two names. Next: approval, then new voice lines, Gemini's shot picks for the hook and backstory, and a rebuild in a copy of the ChatCut project. The film watch is done (`WATCH.md`, all 19 parts watched and checked). The user deleted the first drafts.
 
 ## 1. Scope
 
 - **Channel / format:** Ra Movie Recaps, Short (Yandou style), 1:1 1080x1080, 30 fps. Spec: `movie-recaps-shorts` playbook + [brand/short-form.md](../../../brand/short-form.md).
 - **Film pick:** user, 2026-12-11 (from the [Yandou shortlist](../../../../../research/2026-12-08-yandou-film-selection/SHORTLIST.md)).
-- **Format:** filed as a Short because the film came from the Shorts shortlist. Move the folder if it turns out to be long-form.
-- **Segment, working title, runtime:** not chosen yet. Claude proposes 2–4 segments from `WATCH.md`, and the user picks.
+- **Format:** filed as a Short because the film came from the Shorts shortlist.
+- **Segment (user's pick, 2026-12-13):** the spider cave, `s1` 1321–1975 s, one continuous stretch. The user turned down a whole-film spine as too jumpy.
+- **Script and runtime:** [SCRIPT.md](SCRIPT.md) D, "Left for dead", about 2:36 (written 2026-12-13 at the user's request, replacing A). Its flashback adds footage from 437–1357 s to the cave stretch. Titles in [PROMO.md](PROMO.md) were written for A and need a check against D.
+- **Test:** none. Named tests were retired on 2026-12-13 (Shorts copy Yandou); judge this Short against John Carter in the post-mortem. The first frame is a night canyon: open on the flare or muzzle flashes.
 
 ## 2. Source
 
