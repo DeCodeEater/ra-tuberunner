@@ -32,11 +32,11 @@ Before any script, edit, thumbnail, title, upload or competitor-research task:
 
 [.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) holds what copyright still asks of a cut. Read it before cutting. The summary:
 
-- **Shorts copy Yandou in full, copyright included** (user decision, 2026-12-13). There is no clip-length ceiling and no limit on film-audio lines: cut and hold the way the `movie-recaps-shorts` playbook measures Yandou doing it. The user accepts the added Content ID risk.
+- **Shorts copy Yandou, copyright included** (user decision, 2026-12-13), except two Ra additions the user kept: required commentary beats (Gate 1) and the grey-glow captions. There is no clip-length ceiling and no limit on film-audio lines: cut and hold the way the `movie-recaps-shorts` playbook measures Yandou doing it. The user accepts the added Content ID risk.
 - No reused footage: `chatcut_check.py` must show zero `DUP` on the ChatCut timeline.
 - Every final export goes up as a Private test upload first, and the user sees YouTube's Checks result before it goes public.
 
-The niche rulebook adds a few gates that don't change the style (no logos, own music, original wording). **Never add a rule that makes our Shorts differ from Yandou** without the user's say-so. Propose it, and say it departs from Yandou.
+The niche rulebook adds commentary beats (Gate 1) and a few gates that don't change the style (no logos, own music, original wording). **Never add a rule that makes our Shorts differ from Yandou** without the user's say-so. Propose it, and say it departs from Yandou.
 
 ## Where knowledge lives (three layers)
 

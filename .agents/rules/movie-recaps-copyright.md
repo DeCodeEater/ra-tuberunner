@@ -8,14 +8,14 @@ description: "Movie-recaps niche copyright rulebook (Gates 0-5). Read in full be
 **Who reads this:** every AI agent (and human) working on a recap Short in this workspace.
 **When:** read it at the start of every project, then run the matching **Gate** checklist at each phase.
 
-**User decision, 2026-12-13:** Shorts copy Yandou's style in full, copyright included. Every rule here that made our Shorts differ from Yandou was removed: the 2-second clip ceiling, the film-audio length cap, the studio-tier and release-window limits on film choice, the trailer-shot limits, the required commentary beats, and the ban on telling the ending. The playbook (`movie-recaps-shorts`) decides those now. The user accepts the added Content ID and monetization risk. What's left below doesn't change how a Short looks, sounds or reads.
+**User decision, 2026-12-13:** Shorts copy Yandou's style in full, copyright included. Every rule here that made our Shorts differ from Yandou was removed: the 2-second clip ceiling, the film-audio length cap, the studio-tier and release-window limits on film choice, the trailer-shot limits and the ban on telling the ending. The playbook (`movie-recaps-shorts`) decides those now. The user accepts the added Content ID risk. The required commentary beats stay (H7, G1.1, G1.2; the user kept them on 2026-12-13): write them as Yandou-style narrator verdicts, not as meta talk about the film. Everything else below doesn't change how a Short looks, sounds or reads.
 
 **How to use it:**
 
 - Write each gate's result into the project file under `## Copyright Gate N` (Gate 1 in `SCRIPT.md`, the others in `EDIT_PLAN.md`). Mark each item `PASS`, `FAIL`, or `N/A (reason)`.
 - Any `FAIL` blocks the next phase until it is fixed or the user accepts the risk in writing. Record that in the gate log.
 
-> **Retired item numbers:** H1, H2, H3, H5, H7, G0.2, G0.3, G1.1, G1.2, G1.3, G1.6, G1.7, G2.1, G2.2, G2.3, G2.4, G2.6, G3.1, G3.2, G3.4, G4.2, G4.4, G4.5 no longer apply. Old gate logs still use them, so don't reuse the numbers.
+> **Retired item numbers:** H1, H2, H3, H5, G0.2, G0.3, G1.3, G1.6, G1.7, G2.1, G2.2, G2.3, G2.4, G2.6, G3.1, G3.2, G3.4, G4.2, G4.4 no longer apply. Old gate logs still use them, so don't reuse the numbers.
 
 ---
 
@@ -25,6 +25,7 @@ description: "Movie-recaps niche copyright rulebook (Gates 0-5). Read in full be
 | --- | --- | --- |
 | H4 | Never reuse the same source footage: no overlapping source `[in, out]` intervals anywhere in the timeline. Another moment of the same scene is fine | **[auto]** `chatcut_check.py` (`DUP`) |
 | H6 | No studio logos, opening title cards, or end credits | **[manual]** |
+| H7 | The video must not be pure plot retelling: commentary, analysis or critique beats are required (Gate 1) | **[manual]** |
 
 ---
 
@@ -34,6 +35,8 @@ description: "Movie-recaps niche copyright rulebook (Gates 0-5). Read in full be
 
 ## 3. Gate 1: Script
 
+- [ ] **G1.1 Transformative thesis.** The script states at least one clear point of view: a theme, a character or filmmaking critique, a plot-hole analysis, or an editorial or comedic angle. It appears in the **intro**, at **act transitions**, and in the **ending**. A pure "first X, then Y" retelling fails this item. In a Short, the intro beat comes right after the hook, so the hook itself stays Yandou's.
+- [ ] **G1.2 Commentary density.** At least **one commentary/analysis beat for every ~60 s of runtime** (Shorts under 60 s: at least one) _(workspace target)_. List the beat timestamps or line numbers in the gate log.
 - [ ] **G1.4 Original wording.** No copied sentences from competitor scripts, plot synopses, or Wikipedia. Follow Yandou's style, in our own sentences.
 - [ ] **G1.5 Not a template fill (YPP "Inauthentic content").** The script has specific observations and deliberate pacing, not generic filler. AI voiceover is allowed.
 - [ ] **G1.8 Metadata hygiene (PROMO.md).** Titles, descriptions, and tags never include "Full Movie", "Watch Free", "Free Download", or similar piracy-style terms.
@@ -52,6 +55,7 @@ description: "Movie-recaps niche copyright rulebook (Gates 0-5). Read in full be
 
 - [ ] **G4.1** `chatcut_check.py` passes on the final ChatCut timeline (zero `DUP`). Each `REWIND?` line is checked by eye.
 - [ ] **G4.3** Gemini watches a proxy of the export: no logos or credits, footage matches the narration.
+- [ ] **G4.5** Re-read the final narration against G1.1–G1.2. Edits made for timing often cut commentary first, so check that it survived.
 
 ## 7. Gate 5: Upload
 
@@ -71,5 +75,5 @@ description: "Movie-recaps niche copyright rulebook (Gates 0-5). Read in full be
 
 ## 9. Legal reality
 
-- Avoiding Content ID is not fair use. Retelling a plot in order can be an unauthorized abridgment, and commentary is what makes a recap more defensible.
+- Avoiding Content ID is not fair use. Retelling a plot in order can be an unauthorized abridgment, and commentary is what makes a recap more defensible. Gate 1 exists for this reason, and for YouTube's "reused content" review.
 - Agents don't give legal advice beyond pointing out these risks. For disputes, counter-notifications or high-value titles, suggest the user talk to a qualified lawyer.

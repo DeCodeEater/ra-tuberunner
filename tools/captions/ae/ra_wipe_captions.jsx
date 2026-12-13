@@ -10,29 +10,32 @@
 
 (function () {
   // ---------------------------------------------------------------------------
-  // Defaults matching tools/captions/src/style.ts (calibrated at 1080x1080)
-  // ---------------------------------------------------------------------------
+  // Defaults calibrated in After Effects 2023 (2026-12-08, 1080x1080).
+  // CapCut-style dark-grey glow (Intensity 80%, Range 90%), slimmed stroke,
+  // smooth caption grow (100% -> 108%) and tracking spread (1.2 -> 4.2 px/char).
   var DEFAULT_STYLE = {
     fontFamily: "Futura Caption",
     fontWeight: 700,
     italic: true,
     fontSize: 31.3,
+    strokeChokePx: 0.55,
     color: "#FFFFFF",
-    shadowColor: "#000000",
+    shadowColor: "#3D3D3D",
     shadowX: 2,
     shadowY: 2,
-    shadowBlur: 4,
-    shadowOpacity: 0.6,
-    rimBlur: 2,
-    rimOpacity: 1.8,
-    glowBlur: 14,
-    glowOpacity: 0.9,
+    shadowBlur: 7,
+    shadowOpacity: 0.85,
+    rimBlur: 12,
+    rimOpacity: 1.0,
+    glowBlur: 46,
+    glowOpacity: 1.55,
     capTopY: 626.5,
     linePitch: 36,
     centerX: 540,
     maxLineWidth: 790,
-    trackStart: 0,
+    trackStart: 1.2,
     trackEnd: 4.2,
+    scaleGrow: 1.08,
     revealFraction: 0.72,
     revealSoftPx: 24,
     ghostAlpha: 0.5,
@@ -95,7 +98,7 @@
     if (Math.abs(scale - 1) < 0.0001) return s;
     var out = mergeStyle(s, null);
     var fields = [
-      "fontSize", "shadowX", "shadowY", "shadowBlur", "rimBlur", "glowBlur",
+      "fontSize", "strokeChokePx", "shadowX", "shadowY", "shadowBlur", "rimBlur", "glowBlur",
       "capTopY", "linePitch", "centerX", "maxLineWidth", "trackStart", "trackEnd",
       "revealSoftPx", "eraseSoftPx"
     ];
@@ -461,22 +464,38 @@
   }
 
   function applyThreeLayerShadow(layer, style) {
-    var col = hexToRgb01(style.shadowColor);
-    // AE sequential Drop Shadows compound on earlier shadows' alpha (unlike CSS text-shadow),
-    // so opacities and softnesses are calibrated to match Remotion's soft smoky halo without
-    // creating a hard dark outline on bright sand.
-    if (style.rimOpacity > 0) {
-      var rimAlpha = clamp(0.42 * style.rimOpacity, 0, 1);
-      addShadowEffect(layer, "RA Rim", col, rimAlpha, 135, 0, style.rimBlur * 2.3);
+    if (style.strokeChokePx > 0) {
+      var chFx = layer.property("ADBE Effect Parade").addProperty("ADBE Simple Choker");
+      chFx.name = "RA Stroke Slim";
+      chFx.property(2).setValue(style.strokeChokePx);
     }
+
+    var col = hexToRgb01(style.shadowColor);
+    // CapCut-style grey glow stack (Core -> Drop -> Wide Range).
+    // Opacity > 1 stacks full 100% passes plus the remainder pass for denser wide halos.
+    function addStackedShadow(baseName, opacity, dir, dist, soft) {
+      if (opacity <= 0) return;
+      var full = Math.floor(opacity);
+      var rem = opacity - full;
+      var idx = 1;
+      for (var i = 0; i < full; i++) {
+        var label = full === 1 && rem <= 0.01 ? baseName : baseName + " " + idx;
+        addShadowEffect(layer, label, col, 1.0, dir, dist, soft);
+        idx++;
+      }
+      if (rem > 0.01) {
+        var remLabel = full === 0 ? baseName : baseName + " " + idx;
+        addShadowEffect(layer, remLabel, col, rem, dir, dist, soft);
+      }
+    }
+
+    addStackedShadow("RA Glow Core", style.rimOpacity, 135, 0, style.rimBlur);
     if (style.shadowOpacity > 0) {
       var dist = Math.sqrt(style.shadowX * style.shadowX + style.shadowY * style.shadowY);
       var dir = 90 + Math.atan2(style.shadowY, style.shadowX) * (180 / Math.PI);
-      addShadowEffect(layer, "RA Drop", col, clamp(style.shadowOpacity * 0.72, 0, 1), dir, dist, style.shadowBlur * 1.6);
+      addStackedShadow("RA Drop", style.shadowOpacity, dir, dist, style.shadowBlur);
     }
-    if (style.glowOpacity > 0) {
-      addShadowEffect(layer, "RA Haze", col, clamp(style.glowOpacity * 0.58, 0, 1), 135, 0, style.glowBlur * 1.9);
-    }
+    addStackedShadow("RA Glow Range", style.glowOpacity, 135, 0, style.glowBlur);
   }
 
   function addLinearWipe(layer, name, angleDeg, featherPx) {
@@ -526,14 +545,34 @@
     var T1 = Math.max(T0 + 0.001, cap.end);
     var dtDur = T1 - T0;
 
-    // Set text & position
-    mainLayer.position.setValue([style.centerX, posY]);
+    // Set text, position, and smooth whole-caption scale grow (keeping 2-line pitch proportional)
+    var scaleGrow = style.scaleGrow || 1.0;
+    var midLineIdx = (n - 1) * 0.5;
+    var dyGrow = (lineIdx - midLineIdx) * style.linePitch * (scaleGrow - 1.0);
+    if (Math.abs(scaleGrow - 1.0) > 0.0001) {
+      var growTimes = [T0, T1];
+      var posVals = [
+        [style.centerX, posY],
+        [style.centerX, posY + dyGrow]
+      ];
+      var scaleVals = [
+        [100, 100],
+        [100 * scaleGrow, 100 * scaleGrow]
+      ];
+      mainLayer.position.setValuesAtTimes(growTimes, posVals);
+      mainLayer.scale.setValuesAtTimes(growTimes, scaleVals);
+      ghostLayer.position.setValuesAtTimes(growTimes, posVals);
+      ghostLayer.scale.setValuesAtTimes(growTimes, scaleVals);
+    } else {
+      mainLayer.position.setValue([style.centerX, posY]);
+      ghostLayer.position.setValue([style.centerX, posY]);
+    }
+
     var mainTextProp = mainLayer.property("ADBE Text Properties").property("ADBE Text Document");
     var mainDoc = mainTextProp.value;
     mainDoc.text = line.text;
     mainTextProp.setValue(mainDoc);
 
-    ghostLayer.position.setValue([style.centerX, posY]);
     ghostLayer.property("ADBE Text Properties").property("ADBE Text Document").expression =
       "thisComp.layer(index - 1).text.sourceText;";
 
@@ -606,10 +645,16 @@
       return f;
     }
 
+    function scaleAt(t) {
+      var p = clamp((t - T0) / dtDur, 0, 1);
+      return 1.0 + (scaleGrow - 1.0) * p;
+    }
+
     function compXFromLinePx(pxVal, tt) {
-      var wNow = lineWidth(line, trackAt(tt));
+      var sc = scaleAt(tt);
+      var wNow = lineWidth(line, trackAt(tt)) * sc;
       var leftEdge = style.centerX - wNow / 2;
-      return leftEdge + pxVal;
+      return leftEdge + pxVal * sc;
     }
 
     function wipePctMinus90(xMid, feather) {
@@ -651,7 +696,7 @@
       leadPcts.push(wipePctMinus90(xLeadMid, leadFeather));
       leadFeathers.push(leadFeather);
 
-      var lineRight = style.centerX + lineWidth(line, trackAt(t)) / 2 + style.revealSoftPx + 10;
+      var lineRight = style.centerX + (lineWidth(line, trackAt(t)) * scaleAt(t)) / 2 + style.revealSoftPx + 10;
       if (t >= revealEnd && xSolid >= lineRight) break;
     }
 
@@ -683,8 +728,8 @@
     if (eEnd <= eStart + 0.0005) eEnd = eStart + 0.0005;
 
     var padX = Math.max(18 * (compWidth / 1080), Math.ceil(style.glowBlur * 1.25) + 6);
-    var eraseMid0 = (style.centerX - lineWidth(line, trackAt(eStart)) / 2) - style.eraseSoftPx * 0.5;
-    var eraseMid1 = (style.centerX + lineWidth(line, trackAt(eEnd)) / 2) + padX + style.eraseSoftPx * 0.5;
+    var eraseMid0 = (style.centerX - (lineWidth(line, trackAt(eStart)) * scaleAt(eStart)) / 2) - style.eraseSoftPx * 0.5;
+    var eraseMid1 = (style.centerX + (lineWidth(line, trackAt(eEnd)) * scaleAt(eEnd)) / 2) + padX + style.eraseSoftPx * 0.5;
     var eraseTimes = [eStart, eEnd];
     var eraseVals = [wipePctPlus90(eraseMid0, style.eraseSoftPx), wipePctPlus90(eraseMid1, style.eraseSoftPx)];
 

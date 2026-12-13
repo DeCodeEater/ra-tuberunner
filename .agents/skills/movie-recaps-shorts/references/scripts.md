@@ -6,6 +6,8 @@ A style blueprint reverse-engineered from the 50 most-viewed Shorts on 烟斗侃
 
 Use it to reproduce the _structure, pacing, and voice_ of the channel. Never copy the competitor's sentences. Every script must be original wording about the chosen film or story.
 
+> **Copyright Gate 1 applies.** Every script must pass Gate 1 of `.agents/rules/movie-recaps-copyright.md` (G1.1, G1.2): add commentary or analysis beats (an opinion, a "why it works" point, or a plot-hole observation), at least one per ~60 s, so the script isn't a pure plot retelling. Write them as Yandou-style narrator verdicts ("Clearly…", "This proved…").
+
 > Caveat: the source text is YouTube auto-captions, so punctuation and some words are machine-generated. Sentence-length numbers below are approximate; word counts and durations are reliable.
 
 ---

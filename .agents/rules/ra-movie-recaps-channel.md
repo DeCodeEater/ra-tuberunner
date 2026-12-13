@@ -39,7 +39,7 @@ Projects started before 2026-12-09 keep their own files.
 
 ## Rules and precedence
 
-**Copy Yandou in full (user decision, 2026-12-13).** The `movie-recaps-shorts` playbook, measured from Yandou, is the spec for every Short, and no rule of ours overrides it: not copyright, not retention ideas, not taste. The copyright files keep only what doesn't change the style (no reused footage, no logos, own music, original wording, a Private test upload). Our earlier tweaks (the 2-second ceiling, film-audio caps, "Keeping viewers" rules, named tests, the grey-glow captions) were removed because the Shorts made with them did worse than John Carter, the first one made fully in his style. **Don't add a departure from Yandou** unless the user asks; if you think one is worth trying, propose it and say it departs from him.
+**Copy Yandou (user decision, 2026-12-13).** The `movie-recaps-shorts` playbook, measured from Yandou, is the spec for every Short. The user kept two Ra additions on purpose: the **required commentary beats** (copyright Gate 1, written as Yandou-style narrator verdicts) and Ra's **grey-glow caption look** (brand file). Otherwise the copyright files keep only what doesn't change the style (no reused footage, no logos, own music, original wording, a Private test upload). Our other tweaks (the 2-second ceiling, film-audio caps, "Keeping viewers" rules, named tests) were removed because the Shorts made with them did worse than John Carter, the first one made fully in his style. **Don't add a departure from Yandou** unless the user asks; if you think one is worth trying, propose it and say it departs from him.
 
 **Skills:** the niche playbook `movie-recaps-shorts` (scripts, titles, thumbnails, description and tags, visual editing, audio) holds the craft. The brand file holds Ra's own choices. Shared skills: `edit-checks` (tools for the edit and its checks), `reference-video-analysis` and `channel-research` (refreshing the playbooks).
 
@@ -56,7 +56,7 @@ The `movie-recaps-shorts` playbook (measured from Yandou) is the complete script
 
 ### Script voice (user decision, 2026-12-03)
 
-Ra has no script voice of its own for now. Shorts follow Yandou's voice (the playbook's scripts reference), including his narrator verdicts where he uses them.
+Ra has no script voice of its own for now. Shorts follow Yandou's voice (the playbook's scripts reference). Gate 1 commentary is still required, carried by Yandou-style narrator verdicts ("Clearly…", "This proved…"), never by meta talk about the film.
 
 ## How we edit (user decision, 2026-12-09)
 

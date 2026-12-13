@@ -42,7 +42,7 @@ Check every claim the film can prove: who does what, to whom, in what order, whe
 5. **Footage:** lines with nothing to show. Judge this from `WATCH.md`. Without it, flag only lines that describe a thought or an idea with no visible action.
 6. **Gate 1:** each item, pass or fail, with the line that proves it. Judge for yourself; don't copy the writer's own log.
 7. **Playbook and brand:** rubric or checklist items that fail.
-8. **Departures from Yandou:** anything the script does that the playbook says Yandou doesn't. Ra copies him in full (user decision, 2026-12-13), so each departure is a should-fix unless `BRIEF.md` records the user asking for it.
+8. **Departures from Yandou:** anything the script does that the playbook says Yandou doesn't. Ra copies him (user decision, 2026-12-13), so each departure is a should-fix unless it's a Gate 1 commentary beat or `BRIEF.md` records the user asking for it.
 
 You can't count words with your tools. Don't guess word counts, words per minute or percentages. List those items as not checked.
 

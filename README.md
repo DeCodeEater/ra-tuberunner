@@ -206,7 +206,7 @@ uv run python $S/chatcut_check.py <ChatCut projectId>      # copyright rules on 
 
 ## Copyright
 
-Since 2026-12-13 Shorts copy Yandou's cutting in full: there is no clip-length ceiling. What's left is no reused footage (`chatcut_check.py` fails on `DUP`) and a Private test upload of every final export, so the user sees YouTube's Checks result before publishing. See [.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) and the niche's `COPYRIGHT_SAFETY.md`.
+Since 2026-12-13 Shorts copy Yandou's cutting in full: there is no clip-length ceiling. What's left is the required commentary beats (Gate 1), no reused footage (`chatcut_check.py` fails on `DUP`) and a Private test upload of every final export, so the user sees YouTube's Checks result before publishing. See [.agents/rules/core-copyright.md](.agents/rules/core-copyright.md) and the niche's `COPYRIGHT_SAFETY.md`.
 
 None of this is legal advice, and passing Checks doesn't make any use of copyrighted footage fair use.
 

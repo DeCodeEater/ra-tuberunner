@@ -7,7 +7,7 @@ description: "Copyright core: no cutting limits; Shorts are cut like Yandou. Wha
 
 **Who reads this:** every agent or editor cutting third-party footage or audio in this workspace.
 
-**User decision, 2026-12-13:** Ra Movie Recaps Shorts copy Yandou's style in full, copyright rules included. Our own cutting limits are removed: there is **no 2-second clip ceiling, no target cut length and no limit on film-audio lines.** Cut the way the `movie-recaps-shorts` playbook measures Yandou cutting (median shot about 1.6 s, holds where he holds). The user accepts the added Content ID risk.
+**User decision, 2026-12-13:** Ra Movie Recaps Shorts copy Yandou's style, copyright rules included. Our own cutting limits are removed: there is **no 2-second clip ceiling, no target cut length and no limit on film-audio lines.** Cut the way the `movie-recaps-shorts` playbook measures Yandou cutting (median shot about 1.6 s, holds where he holds). The user accepts the added Content ID risk.
 
 What still applies, because it doesn't change the look or sound:
 
