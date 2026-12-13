@@ -6,7 +6,7 @@
 
 - **Channel / format:** Ra Movie Recaps, Short (Yandou style), 1:1 1080x1080, 30 fps. Spec: `movie-recaps-shorts` playbook + [brand/short-form.md](../../../brand/short-form.md).
 - **Film pick:** user, 2026-12-11. It's on the [Yandou shortlist](../../../../../research/2026-12-08-yandou-film-selection/SHORTLIST.md).
-- **Format:** filed as a Short because the film is on the Shorts shortlist. Move the folder if it turns out to be long-form.
+- **Format:** filed as a Short because the film is on the Shorts shortlist.
 - **Segment, working title, runtime:** not chosen yet. Claude proposes 2–4 segments from `WATCH.md`, and the user picks.
 
 ## 2. Source

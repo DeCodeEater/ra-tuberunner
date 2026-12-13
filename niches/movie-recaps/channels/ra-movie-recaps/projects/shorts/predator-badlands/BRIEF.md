@@ -5,7 +5,7 @@
 ## 1. Scope
 
 - **Channel / format:** Ra Movie Recaps, Short (Yandou style), 1:1 1080x1080, 30 fps. Spec: `movie-recaps-shorts` playbook + [brand/short-form.md](../../../brand/short-form.md).
-- **Format:** filed as a Short. Move the folder if it turns out to be long-form.
+- **Format:** filed as a Short.
 - **Segment, working title, runtime:** not chosen yet. Claude proposes 2–4 segments from `WATCH.md`, and the user picks.
 - **Not done yet:** Gate 0 (release window, studio tier, trailer inventory) and the darkness map.
 

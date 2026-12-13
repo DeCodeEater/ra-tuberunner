@@ -6,7 +6,7 @@
 
 - **Channel / format:** Ra Movie Recaps, Short (Yandou style), 1:1 1080x1080, 30 fps. Spec: `movie-recaps-shorts` playbook + [brand/short-form.md](../../../brand/short-form.md).
 - **Film pick:** user, 2026-12-12.
-- **Format:** filed as a Short. Move the folder if it turns out to be long-form.
+- **Format:** filed as a Short.
 - **Segment, working title, runtime:** not chosen yet. Claude proposes 2–4 segments from `WATCH.md`, and the user picks. Mind the darkness map (section 5).
 
 ## 2. Source
