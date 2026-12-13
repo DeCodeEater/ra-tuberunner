@@ -86,9 +86,10 @@ User decision, 2026-12-11, for both formats. The main Gemini chat is the **paren
 2. **Check the Gemini allowance** (the user, in Antigravity; or `agy usage`). Don't start a batch on a nearly empty one.
 3. **Setup, alone.** One `film-watcher` with the stage `setup`. Wait for it.
 4. **Watch in batches of 4.** Start the batch in one step: one `invoke_subagent` call per part, with `TypeName: film-watcher`, `Workspace: inherit`, and a prompt giving the project folder and the stage `part N`. Never give one watcher two parts.
-5. **After each batch,** add new faces to the cast sheet and update the parts table in `WATCH.md`. Check that each `part_NN.md` exists and covers its whole range. Re-run a failed or half-done part with a fresh watcher, and only then start the next batch. After the first batch, tell the user how much of the allowance it used.
+5. **After each batch,** add the new faces from the reports to the cast sheet, then run `uv run python tools/watch/join.py <project>`. Its few lines of output show which parts are watched and checked and any gaps; don't open the part files yourself (user decision, 2026-12-13: the joining is a script, so no agent rereads the whole log). Re-run a failed or half-done part with a fresh watcher, and only then start the next batch. After the first batch, tell the user how much of the allowance it used.
 6. **Check in batches of 4,** the same way, with the stage `part N check`.
-7. **Finish, alone.** One `film-watcher` with the stage `finish`, once every part is watched and checked.
+7. **Finish, alone.** One `film-watcher` with the stage `finish`, once every part is watched and checked. It runs `join.py`, which writes the beat log, film log, `cuts.csv` and darkness notes, then fixes only what `media/watch/review.md` lists and writes the judgment sections.
+8. **Re-watch, when needed.** One `film-watcher` with the stage `re-watch`, a film range and the question. Build its proxy, `media/watch/rewatch_<start>.mp4`, first, the same way as the part proxies. It corrects the part files for that range only and runs `join.py` again.
 
 If the allowance runs out partway, finished parts are safe in their own files. Carry on later from the parts table.
 

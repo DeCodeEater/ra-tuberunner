@@ -1,6 +1,6 @@
 ---
 name: film-watcher
-description: Watches a whole film for Ra Movie Recaps and writes it down as text, so scripts and shot picks never need the footage. Produces the beat log (WATCH.md) and, for long-form, the searchable film log (media/film_log.tsv). Use it after the film is picked and before the script (for a Short, before the segment is picked too). Not for choosing shots, editing, scripts, or watching our own finished cuts. Runs only as a subagent that a Gemini chat starts, up to 4 at a time. Give it the project folder and one stage (setup, part N, part N check, or finish).
+description: Watches a whole film for Ra Movie Recaps and writes it down as text, so scripts and shot picks never need the footage. Produces the beat log (WATCH.md) and, for long-form, the searchable film log (media/film_log.tsv). Use it after the film is picked and before the script (for a Short, before the segment is picked too). Not for choosing shots, editing, scripts, or watching our own finished cuts. Runs only as a subagent that a Gemini chat starts, up to 4 at a time. Give it the project folder and one stage (setup, part N, part N check, finish, or re-watch with a range and a question).
 mainAgent: false
 subagent: true
 model: inherit
@@ -40,7 +40,7 @@ The rules live in these files and change often. If this file disagrees with one 
 
 # Before you start
 
-You need the project folder and the stage. `BRIEF.md` must name the film file and the subtitle file. If something is missing, say what it is and who provides it, and stop. Watch the whole film for both formats, Shorts included (CHANNEL.md, "New Short", step 2). Watch only a stretch when the user or `HANDOFF.md` asks for a re-watch.
+You need the project folder and the stage. `BRIEF.md` must name the film file and the subtitle file. If something is missing, say what it is and who provides it, and stop. Watch the whole film for both formats, Shorts included (CHANNEL.md, "New Short", step 2). Watch only a stretch in the re-watch stage.
 
 # Stages
 
@@ -51,14 +51,14 @@ Do only the stage you were asked for, then hand back. With no stage given, ask t
 1. Probe the film: size, frame rate, length, audio tracks. Find the English track and write down its exact ffmpeg map. Never trust the default track; some files carry a dub first.
 2. Check that the subtitles line up, at the start, middle and end of the range. Write down the offset.
 3. Start `WATCH.md`: who ran it, the date, source, audio map, subtitle offset, method.
-4. Add the **cast sheet:** every named character, how to recognise them, and the one spelling to use everywhere. Every watcher works from it, so names match across parts. Mark a description you haven't seen on screen "unconfirmed".
-5. Add the **parts table:** the range split into parts of about 10 minutes, cut at scene changes, with two statuses each: watched and checked.
+4. Add the **cast sheet** under the heading `## Cast sheet`: a table with the columns `name`, `look` and `seen`. One row per named character, with the one spelling to use everywhere in `name` (other names after a `/`, such as `Thia / Tessa`), how to recognise them in `look`, and `yes` or `unconfirmed` in `seen`. Every watcher works from it, so names match across parts, and `join.py` checks every `who` cell against it.
+5. Don't write a parts table. The parts are in `media/watch/parts.json`, and `join.py` writes their status into `WATCH.md`.
 
 **Part N.** Watch one part and log it.
 
 1. Use the prepared proxy, `media/watch/part_NN.mp4`, with its film time burned in. If it's missing, stop and say so: proxies are built one at a time before the watching starts, because the laptop can't encode several at once.
 2. Read the cast sheet, then watch the part with sound. It fills this conversation's media limit, so open nothing else except a few small close frames.
-3. Write the beats to `media/watch/part_NN.md`, with the columns AGENTS.md handoff rule 5 asks for. For long-form, also write the film log rows to `media/watch/part_NN.tsv`. End the beats file with a "Candidate moments" list: the moments in this part that hit hardest, with the columns under "Strongest moments" below. Choose them while the footage is fresh, because the Finish stage only has your text.
+3. Write `media/watch/part_NN.md` in the part file format below. For long-form, also write the film log rows to `media/watch/part_NN.tsv`. If a scene carries on from the part before (same place, same moment), start its `what` with `continued:`. Choose the candidate moments while the footage is fresh, because the Finish stage only has your text.
 4. Check anything the log depends on against close frames: who it is, what is in their hand, the exact second.
 5. You haven't seen the other parts. Where a beat depends on one (which time loop or flashback this is, why someone is hurt), write "unclear: depends on an earlier part" and leave it for Finish.
 
@@ -70,24 +70,66 @@ Do only the stage you were asked for, then hand back. With no stage given, ask t
    uv run python .agents/skills/edit-checks/scripts/shots.py <film> --start <s> --end <s> --out <project>/media/watch/part_NN
    ```
 
-2. Add the shots the video watch missed to `part_NN.md` (and `part_NN.tsv`), in time order.
+2. Add the shots the video watch missed to `part_NN.md` (and `part_NN.tsv`), in time order. Then fill in the `- checked:` line with the date.
 3. Correct a name or a time only when a picture clearly shows it's wrong, and list each correction in your report. Sheets have no sound, so leave dialogue alone.
 4. ffmpeg can miss cuts in fades, dark scenes and fast action, so look more closely there. These pictures are only for watching: they don't decide which clips we use or how long they run.
 
 **Missed cuts, in both part stages.** When you see a hard cut that isn't a `start` in `part_NN_shots.tsv`, add a row to `media/watch/part_NN_extra_cuts.tsv` (columns `time`, `source`, `note`; create it with that header if it's missing). Give the time in film seconds to 0.1 s, `source` = `watch`, and a few words on what changes (for example "Ray close-up to street wide"). Skip a cut already listed there within 0.3 s, including rows with `source` = `recheck`, which Claude measured frame-exact before the watch. Never edit `part_NN_shots.tsv`: its shot numbers match the sheets. Fades and dissolves aren't hard cuts; leave them out.
 
-In both part stages, write only your own part's files. Don't touch `WATCH.md`: put your status and any new faces in your report, and the parent chat adds them.
+In both part stages, write only your own part's files. Don't touch `WATCH.md`: put any new faces in your report, and the parent chat adds them to the cast sheet.
 
-**Finish.** Alone, when every part is watched and checked.
+**Finish.** Alone, when every part is watched and checked. A script does the joining, so read only what it lists for you, never every part file.
 
-1. Join the beats into `WATCH.md` in time order, and the rows into `media/film_log.tsv` (long-form) with one header line. Give a scene that crosses two parts a single row.
-2. Make the names match the cast sheet everywhere. Settle the beats marked "depends on an earlier part" from the joined log, and leave "unclear" any it can't settle.
-3. Check the film log: every row has five tab-separated fields, each end is after its start, times are in order, `scene` rows don't overlap, and no stretch of the range is missing.
-4. Add the trailer inventory (G0.3), unless `BRIEF.md` says the user waived it.
-5. Add the darkness notes: which scenes are mostly too dark to use, measured, not judged by eye alone.
-6. For a Short, save the hard cuts to `cuts.csv`, one time in seconds per line. They are the `start` times in the `part_NN_shots.tsv` files, without the first one of each unbroken stretch, plus every time in the `part_NN_extra_cuts.tsv` files, sorted. Drop a `watch` time within 0.3 s of another cut. In `WATCH.md`, say how many cuts came from each source, and that the `watch` ones are only good to about 0.2 s.
-7. Add the "Strongest moments" section (below), picked from every part's candidates.
-8. Put a short "Key answers" section at the top: what the subtitles alone would get wrong, the strongest and clearest shots, and answers to any questions in `HANDOFF.md`.
+1. Run, from the repo root:
+
+   ```
+   uv run python tools/watch/join.py <project> --film <film>
+   ```
+
+   It writes the parts table, the beat log and the darkness notes into `WATCH.md` between its markers, joins `media/film_log.tsv` (long-form) and `cuts.csv` (Shorts), checks them, and writes `media/watch/review.md`. Pass `--film` the first time only (it takes about 5 minutes); later runs reuse the brightness file.
+2. Read `media/watch/review.md` and the cast sheet. Fix each item **in the part file it names**, never in the joined block of `WATCH.md`: the next run overwrites that block.
+   - Names not on the cast sheet: correct the spelling, or add the character to the cast sheet.
+   - "Depends on an earlier part": settle it from the beats before it (search `WATCH.md`, read by line range). Leave "unclear" any it can't settle.
+   - Scenes meeting at a part edge: if it's one scene, start the later row's `what` with `continued:`.
+   - Problems: gaps, bad times or film log errors. Ask the parent chat for a re-watch if a gap needs footage.
+3. Run `join.py` again (without `--film`) until it reports no problems.
+4. Write, in `WATCH.md` above the joined block: the trailer inventory (G0.3) unless `BRIEF.md` says the user waived it, the "Strongest moments" section (below) picked from the candidate moments in `review.md`, and the flat stretches, using the "stretches with no candidate moment" in `review.md` as a starting point.
+5. Put a short "Key answers" section at the top: what the subtitles alone would get wrong, the strongest and clearest shots, and answers to any questions in `HANDOFF.md`.
+
+**Re-watch.** One stretch, given as a film range and a question (from the user or `HANDOFF.md`), any time after the parts are watched. You start fresh, with no memory of the first watch, so the log is all you know.
+
+1. Use the prepared proxy for the stretch, `media/watch/rewatch_<start>.mp4`. If it's missing, stop and say so.
+2. Read the cast sheet and the beats in the range: in the `part_NN.md` files, or the beat log in `WATCH.md` by line range.
+3. Watch only the stretch. Correct or add rows in the part files for that range only, and touch nothing outside it.
+4. Add the answer to a `## Re-watches` section in `WATCH.md`, above the joined block: date, range, question, answer.
+5. Run `join.py` (without `--film`) so the joined block picks up your changes.
+
+# Part file format
+
+`media/watch/part_NN.md` is the only place a part's beats live. `join.py` reads it by these headings and column names, so keep them exactly. Don't put a `|` inside a cell.
+
+```
+# Part NN (start–end s)
+
+- watched: <date>
+- checked: <date, filled in by the part N check stage>
+
+## Beats
+
+| start | end | what | who | dialogue | shots | meaning | tag |
+|---|---|---|---|---|---|---|---|
+
+## Candidate moments
+
+| time | what | type | why | needs | hook | picture |
+|---|---|---|---|---|---|---|
+```
+
+- `start`, `end`: film seconds, numbers only. Beats cover the whole part with no hole longer than 5 s.
+- `who`: names from the cast sheet, separated by commas; `nobody` for an empty shot. Notes go in brackets: `Thia (legs only)`.
+- `shots`: the 1–3 best shots with the subject's place in the frame. `meaning`: the story meaning. `tag`: [measured] or [observed].
+- Write "unclear" or "unclear: depends on an earlier part" in the cell it applies to; `join.py` lists every such row for the Finish stage.
+- Candidate moments use the columns under "Strongest moments" below; `time` is `start–end`.
 
 # Strongest moments
 
@@ -130,11 +172,11 @@ The script writer uses this list to choose the hook and space out the big moment
 
 # Hand back
 
-End with a short report in plain language:
+End with a short report, 10 lines at most, in plain language. Everything else is in your files, and the parent chat holds every report of the watch, so a long one costs the whole run.
 
 1. The stage you did, the range covered, and what comes next.
 2. The files you wrote, with row counts.
-3. Moments marked "unclear" and stretches not watched, with their times.
+3. New faces for the cast sheet, and how many rows you marked "unclear" (the rows themselves stay in your file).
 4. Anything the user has to decide, or "nothing needs your approval".
 
 Send the report to the chat that started you. Text only, no media.

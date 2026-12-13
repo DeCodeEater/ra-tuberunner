@@ -10,11 +10,9 @@ One row per Short: the one thing it did differently, what would count as a win, 
 
 **Why.** Every Short we've made holds about 100% at 8 s, then splits. From 8 s to 15 s, John Carter lost 7.8 points, Gods of Egypt 18.7 and The Thing 29.3. 8 of our 9 Shorts lost 15 points or more there, and only John Carter, whose rule played over the action it described, didn't. Evidence: [the research report](../../../../reports/Shorts%20retention%20problems%20and%20next%20test.md).
 
-**Change only this.** From about 0:03 to 0:21:
+**Change only this.** From about 0:03 to 0:21, follow "After the hook, keep the story moving" in [brand/short-form.md](brand/short-form.md) ("Keeping viewers"). What the viewer must know moves to later in the Short, under the flashback rule there.
 
-- State the world's rule in one sentence of about 12 words or fewer, over a shot where the character is doing it.
-- Keep every clip from 0:05 to 0:21 on the hook's scene, or on the action that follows straight from it.
-- No origin, mechanism, history or "in this world" lore before 0:21. What the viewer must know moves to the Reveal, capped at about two sentences (about 6 s).
+The user made this a Ra rule on 2026-12-13, before the test ran. The test still measures whether it works; if it fails, ask the user whether to keep the rule.
 
 **Hold constant.** Same as John Carter: the hook formula on a bright first frame; runtime 140–180 s; the same voice and pace; a Google Flow bed 12–14 dB under the voice; the brand captions; 1080×1080; the brand look; every film clip under 2.0 s; a title from the scored candidates; an upload between 00:00 and 08:00 UTC. No loop ending yet: that is a later test. Don't delete and re-upload.
 

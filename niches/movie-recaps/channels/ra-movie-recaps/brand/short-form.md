@@ -31,6 +31,14 @@ For Shorts, that means:
   The values are `DEFAULT_STYLE` in `tools/captions/ae/ra_wipe_captions.jsx`. Calibration study: `niches/movie-recaps/research/2026-12-08-ae-caption-calibration/`. The Remotion renderer (`tools/captions/src/style.ts`) still has the 2026-12-05 black shadow and serves only as a fallback.
 - **Risk note:** film-audio lines add some Content ID risk, and the user accepts that for Shorts. Holds of 2 s or longer are the bigger risk, so they are banned.
 
+## Keeping viewers (user decision, 2026-12-13)
+
+From YouTube Studio's review of our three latest Shorts, with the drops checked against our retention curves. These apply to the script and the cut, on top of the playbook.
+
+- **After the hook, keep the story moving.** No origin, mechanism, history or world lore before 0:21. Give only the one detail the viewer needs right now, in one sentence of about 12 words or fewer, over a shot where the character is doing it. Every clip from 0:05 to 0:21 stays on the hook's scene or the action that follows straight from it. ([TESTS.md](../TESTS.md) test 1 measures this.)
+- **No mid-video flashbacks.** If the viewer needs to know how a character got here, say it in one sentence over the current scene. Don't cut away to the other timeline or place. This is tighter than the playbook's two-sentence Reveal.
+- **Let big action beats land.** In a fast fight, give the shot that shows the impact or the reaction about half a second more than the shots around it, so it's clear who hit whom and who's winning. Pick a clear, readable shot for it. It still stays under 2.0 s (core-copyright).
+
 ## Identity
 
 - **Branding:** none for now. Ra Shorts follow the playbook's "no branding" signature (no logo, watermark, intro, end card, or subscribe prompt). There is no user decision yet on a Shorts watermark.
